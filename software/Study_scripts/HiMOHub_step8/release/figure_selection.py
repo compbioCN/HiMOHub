@@ -1,9 +1,15 @@
 """Single Step 8 analysis cohort. All views select the same archive rows."""
+
+import os
 import csv
 from pathlib import Path
 import re
 
-ROOT = Path(__file__).resolve().parent
+ROOT = (
+    Path(os.environ.get("HIMOHUB_STEP8_RELEASE") or Path(__file__).resolve().parent)
+    .expanduser()
+    .resolve()
+)
 LEVELS = ("named", "global", "assigned")  # Backward-compatible argument names.
 EXPECTED_N = 23_031_807
 PLACEHOLDER = re.compile(r"\b(?:unresolved|unknown|unassigned|unclassified|undetermined)\b", re.I)
@@ -19,10 +25,16 @@ def allowed_clusters(level="named"):
             if r["kind"] != "named_cluster" or r["confidence"] not in {"high", "moderate"}:
                 continue
             lineage, cluster = r["lineage"].strip(), r["cluster"].strip()
-            if (not lineage or lineage.lower() == "other" or PLACEHOLDER.search(lineage)
-                    or not re.fullmatch(re.escape(lineage) + r"\.\d+", cluster)
-                    or cluster.endswith(".00") or not r["name"].strip()
-                    or PLACEHOLDER.search(r["name"]) or cluster in rows):
+            if (
+                not lineage
+                or lineage.lower() == "other"
+                or PLACEHOLDER.search(lineage)
+                or not re.fullmatch(re.escape(lineage) + r"\.\d+", cluster)
+                or cluster.endswith(".00")
+                or not r["name"].strip()
+                or PLACEHOLDER.search(r["name"])
+                or cluster in rows
+            ):
                 raise ValueError(f"Invalid named cluster {cluster}")
             rows[cluster] = r
     if len(rows) != 258 or sum(int(r["n"]) for r in rows.values()) != EXPECTED_N:
@@ -34,6 +46,7 @@ def figure_mask(level="named", start=0, stop=None):
     """Return a Boolean mask for archive rows [start, stop), in original H5AD order."""
     import h5py
     import numpy as np
+
     keep = allowed_clusters(level)
     with h5py.File(ROOT / "HiMOHub.h5ad", "r") as f:
         obs = f["obs"]
@@ -47,10 +60,14 @@ def figure_mask(level="named", start=0, stop=None):
         mask = (codes >= 0) & np.isin(names, list(keep))[codes]
         # Require each selected cell's assignment to match its own cluster, not
         # merely some other allowed name or lineage.
-        for field, key in (("lineage","lineage"), ("subtype","name"), ("confidence","confidence")):
-            ids = {v:i for i,v in enumerate(obs[field+"/categories"].asstr()[:])}
+        for field, key in (
+            ("lineage", "lineage"),
+            ("subtype", "name"),
+            ("confidence", "confidence"),
+        ):
+            ids = {v: i for i, v in enumerate(obs[field + "/categories"].asstr()[:])}
             expected = np.array([ids[keep[k][key]] if k in keep else -2 for k in names], dtype="i4")
-            mask &= (obs[field+"/codes"][start:stop] == expected[codes])
+            mask &= obs[field + "/codes"][start:stop] == expected[codes]
         if start == 0 and stop == n and mask.sum() != EXPECTED_N:
             raise ValueError("Unexpected analysis row count in the current H5AD")
         return mask

@@ -1,0 +1,41 @@
+#workspace66 .follow85,#panel37 .follow85 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px 10px;
+  min-width: 0;
+  flex: none;
+  background: #e6f6f4;
+  color: #084d51;
+  border-left: 3px solid #107873;
+  padding: 3px 12px 3px 14px;
+  line-height: 1.35;
+  font-size: 14px;
+}
+
+#workspace66 .follow85 strong,#panel37 .follow85 strong {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+#workspace66 .follow85 button,#panel37 .follow85 button {
+  font-size: 14px;
+  min-height: 30px;
+  border: 0;
+  padding: 3px 0;
+  background: none;
+  color: #075f69;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  flex: none;
+}
+
+#workspace66 .follow85 button:focus-visible,#panel37 .follow85 button:focus-visible {
+  outline: 2px solid #12689a;
+}
+
+@media(max-width:540px) {
+  #workspace66 .follow85,#panel37 .follow85 {
+    padding: 3px 10px;
+  }
+}

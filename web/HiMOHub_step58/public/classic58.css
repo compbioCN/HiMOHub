@@ -1,0 +1,184 @@
+body.classic58 {
+  background: #fff;
+  --ink: #112240;
+  --teal: #075fa8;
+  --edge: #cbd8e6;
+  --muted: #223652;
+  font: 15px/1.5 Arial,Helvetica,sans-serif;
+}
+
+body.classic58 main {
+  margin: 0 auto;
+  width: 100%;
+  max-width: none;
+  padding: 0 0 46px;
+}
+
+.classic58 #title {
+  margin: 0;
+  padding: 22px max(3%,(100% - 1376px)/2) 18px;
+  background: #ecf3f8;
+  border-bottom: 1px solid #d2e0ea;
+}
+
+.classic58 #title h1 {
+  font-size: clamp(25px,2vw,31px);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -.5px;
+  color: #112240;
+}
+
+body.classic58:not(.landing) #view {
+  max-width: 1376px;
+  width: 94%;
+  margin: 24px auto 0;
+}
+
+body.classic58 #view article {
+  border-color: #cbd8e6;
+  border-radius: 5px;
+  min-width: 0;
+}
+
+.classic58 #view h2 {
+  letter-spacing: 0;
+  font-size: 18px;
+  color: #112240;
+}
+
+.classic58 #view :is(select,input,button,.btn) {
+  font-family: Arial,Helvetica,sans-serif;
+  border-radius: 4px;
+}
+
+.classic58 #view :is(select,input[type=search],input[type=text]) {
+  border-color: #afc5db;
+  padding: 9px 11px;
+  min-height: 38px;
+  background: white;
+}
+
+.classic58 #view .btn {
+  background: #fff;
+  color: #075fa8;
+  border: 1px solid #a4bed9;
+  white-space: nowrap;
+}
+
+.classic58 #view .btn:hover {
+  background: #f0f7fe;
+  color: #153c61;
+}
+
+.classic58 #view .tabs {
+  gap: 4px 8px;
+  max-width: 100%;
+  flex-wrap: wrap;
+}
+
+.classic58 #view .tabs .tab {
+  border: none;
+  border-bottom: 3px solid transparent;
+  background: #f2f7fb;
+  border-radius: 0;
+  padding: 8px 11px;
+  color: #143459;
+}
+
+.classic58 #view .tabs .tab.active {
+  border-bottom-color: #1767a6;
+  background: #e6f2fc;
+  color: #075fa8;
+}
+
+#heat14 {
+  padding: 16px 18px;
+}
+
+#heat14 .bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+#heat14 .bar :is(input,select,button,a) {
+  font-size: 15px;
+  min-height: 40px;
+}
+
+#heat14 .bar input {
+  flex: 1 1 260px;
+  min-width: 160px;
+}
+
+#heat14 #legend14 {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+#heat14 #matrix14 {
+  max-height: 68vh;
+  min-height: 130px;
+  scrollbar-width: thin;
+}
+
+#heat14 .matrixGrid {
+  min-width: 100%;
+}
+
+#heat14 #mapSummary {
+  font-size: 14px;
+  margin-top: 12px;
+}
+
+#heat14 .mh14 b,#heat14 .mr14 b {
+  padding-left: 5px;
+}
+
+@media(max-width:760px) {
+  .classic58 #title {
+    padding: 16px 3% 10px;
+  }
+  body.classic58:not(.landing) #view {
+    margin-top: 14px;
+  }
+  #heat14 {
+    padding: 10px;
+  }
+  #heat14 .bar input {
+    flex-basis: 100%;
+  }
+  #heat14 .bar select {
+    flex: 1 1 100%;
+  }
+  #heat14 .bar :is(button,a.btn) {
+    font-size: 14px;
+  }
+  .classic58 #view .tabs {
+    gap: 3px;
+  }
+  .classic58 #view .tabs .tab {
+    font-size: 13px;
+    padding-inline: 8px;
+  }
+  .classic58 #view .stats section b {
+    font-size: 19px;
+  }
+}
+
+@media(max-width:650px) {
+  #matrix14 :is(.mh14,.mr14) b {
+    width: 145px;
+    min-width: 145px;
+    font-size: 12px;
+  }
+  #matrix14 .matrixGrid {
+    width: max-content!important;
+  }
+  #legend14 i {
+    width: 82px;
+  }
+}

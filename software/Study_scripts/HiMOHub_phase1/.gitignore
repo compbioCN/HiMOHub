@@ -1,0 +1,9 @@
+*
+!*/
+!*.py
+!*.R
+!*.cpp
+!*.sh
+!*.cjs
+!.gitignore
+!/README.md

@@ -1,0 +1,302 @@
+.analysis44 {
+  margin: 18px 0 15px;
+  padding: 17px 20px 15px;
+  border: 1px solid #ccdceb;
+  border-top: 3px solid #225987;
+  background: #f4f8fc;
+}
+
+.pick44,.genePair44,.context44,.order44 {
+  display: grid;
+  align-items: end;
+  gap: 12px;
+}
+
+.pick44 {
+  grid-template-columns: minmax(0,1.22fr) minmax(0,1fr) auto minmax(0,1fr) auto;
+}
+
+.context44 {
+  margin-top: 13px;
+  grid-template-columns: minmax(0,1fr) minmax(0,1.7fr);
+  align-items: center;
+}
+
+.comparisonHint44 {
+  font-size: 14px;
+  padding-top: 18px;
+  overflow-wrap: anywhere;
+}
+
+form.genePair44 {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr 1fr 1fr auto;
+}
+
+form.order44 {
+  display: grid;
+  grid-template-columns: 1.45fr 1.2fr 1fr auto;
+}
+
+.analysis44 label,.bar30.genePair44 label,.bar30.order44 label {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: #162445;
+}
+
+.analysis44 select,.bar30.genePair44 select,.bar30.genePair44 input,.bar30.order44 input,.bar30.order44 select {
+  width: 100%;
+  min-width: 0;
+  max-width: none;
+  height: 38px;
+  font-size: 15px;
+  font-weight: 400;
+}
+
+.analysis44 button,.genePair44 button,.order44 button {
+  height: 38px;
+  min-width: 40px;
+}
+
+.analysis44 .swap44 {
+  font-size: 21px;
+  line-height: 1;
+  padding: 0 8px;
+}
+
+.twocol44 {
+  display: grid;
+  gap: 22px;
+  grid-template-columns: minmax(0,1.12fr) minmax(0,1fr);
+  align-items: start;
+  margin: 12px 0 24px;
+}
+
+.twocol44>* {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.twocol44 .scroll30 {
+  overflow: auto;
+}
+
+.twocol44 .grid30 {
+  font-size: 14px;
+}
+
+.twocol44 .grid30 th,.twocol44 .grid30 td {
+  padding: 8px 9px;
+  white-space: nowrap;
+}
+
+.twocol44 .grid30 th button {
+  padding: 0;
+}
+
+.twocol44 .bar30 {
+  margin: 0 0 8px;
+  gap: 6px;
+}
+
+.twocol44 .bar30 input {
+  min-width: 110px;
+  width: 150px;
+}
+
+.twocol44 .bar30 button,.twocol44 .grid30 .pop44 {
+  padding: 5px 8px;
+  font-size: 14px;
+}
+
+.twocol44 .grid30 .pop44 {
+  border: 0;
+  background: transparent;
+  text-align: left;
+  color: #045e9f;
+  white-space: normal;
+}
+
+.twocol44 .grid30 .pop44:hover {
+  text-decoration: underline;
+}
+
+.volcano44 canvas,.twocol44 svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+}
+
+.ora44 {
+  border-top: 1px solid #b5cada;
+  margin-top: 20px;
+  padding-top: 10px;
+}
+
+.ora44 h2 {
+  margin: 0 auto 4px 0;
+  font-size: 22px;
+}
+
+.ora44 .method44,.compareResult44 .with44,.axis44 p {
+  font-size: 15px;
+  color: #142742;
+  line-height: 1.5;
+}
+
+.terms44 .grid30 td:first-child,.terms44 details[open] {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  min-width: 170px;
+  max-width: 260px;
+}
+
+.terms44 .grid30 td:first-child {
+  text-transform: none;
+  font-size: 13px;
+}
+
+.terms44 .grid30 td,.terms44 .grid30 th {
+  padding: 7px;
+}
+
+.abChart44 {
+  max-width: 970px;
+  margin: 0 auto 18px;
+}
+
+.keyab44 {
+  display: flex;
+  gap: 22px;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  margin: 18px 0;
+}
+
+.keyab44 i {
+  display: inline-block;
+  height: 12px;
+  width: 12px;
+  margin-right: 6px;
+}
+
+.countChoice44 {
+  cursor: pointer;
+}
+
+.countChoice44:hover rect {
+  stroke: #ea5837;
+  stroke-width: 2.5;
+}
+
+.mapCounts44 {
+  margin: 18px 0;
+  max-width: 100%;
+}
+
+.mapCounts44 .ex-plot {
+  max-height: 710px;
+  overflow: auto;
+}
+
+.mapCounts44 .ex-plot svg {
+  width: var(--matrixw);
+  min-width: var(--matrixw);
+  max-width: none;
+  margin: auto;
+  display: block;
+  height: auto;
+}
+
+@media(max-width:1120px) {
+  .twocol44 {
+    grid-template-columns: minmax(0,1fr);
+  }
+  .twocol44 svg,.volcano44,.ordermap44 {
+    max-width: 710px;
+    margin: auto;
+  }
+  .pick44 {
+    grid-template-columns: minmax(0,1fr) auto minmax(0,1fr) auto;
+  }
+  .pick44 label:first-child {
+    grid-column: 1/-1;
+  }
+  form.genePair44,form.order44 {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+}
+
+@media(max-width:680px) {
+  .analysis44 {
+    padding: 12px;
+  }
+  .context44,form.order44,form.genePair44 {
+    grid-template-columns: minmax(0,1fr);
+  }
+  .comparisonHint44 {
+    padding-top: 0;
+  }
+  .pick44 {
+    grid-template-columns: minmax(0,1fr) auto;
+  }
+  .pick44 label {
+    grid-column: 1;
+  }
+  .pick44 .swap44 {
+    grid-row: 2/4;
+    grid-column: 2;
+    align-self: center;
+  }
+  .pick44 button.primary {
+    grid-column: 1/-1;
+  }
+  .pick44 label:first-child {
+    grid-column: 1/-1;
+  }
+  .twocol44 .bar30 {
+    flex-wrap: wrap;
+  }
+}
+
+.ex30 .mapCounts44 .ex-plot svg {
+  width: var(--matrixw);
+  min-width: var(--matrixw);
+  max-width: none;
+}
+
+.ex30 .mapCounts44 .ex-plot svg text[fill="white"] {
+  fill: white;
+}
+
+.ex30 .mapCounts44 .ex-plot svg text[fill="black"] {
+  fill: black;
+}
+
+.twocol44 .grid30 td:first-child {
+  font-weight: 500;
+}
+
+.pcaKey44 {
+  display: flex;
+  flex-flow: row wrap;
+  gap: 6px 15px;
+  margin: 12px 0;
+}
+
+.pcaKey44 i {
+  display: inline-block;
+  height: 12px;
+  width: 12px;
+  border-radius: 50%;
+  margin-right: 6px;
+}
+
+.pcaKey44 span {
+  overflow-wrap: anywhere;
+}

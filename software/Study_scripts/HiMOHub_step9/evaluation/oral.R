@@ -1,0 +1,17 @@
+suppressPackageStartupMessages({library(edgeR);library(limma)})
+for(tag in c('mir','circle','linear')){
+ a=read.delim(paste0(tag,'_counts.tsv'),row.names=1,check.names=F)
+ d=DGEList(counts=as.matrix(a))
+ d=calcNormFactors(d,method='TMM')
+ y=cpm(d,log=TRUE,prior.count=1)
+ o=data.frame(feature=rownames(y),y)
+ write.table(o,paste0(tag,'_normalized.tsv'),sep='\t',row.names=F,quote=FALSE)
+}
+x=as.matrix(read.delim('circ_array.tsv',row.names=1))
+stopifnot(is.numeric(x),all(is.finite(x)))
+design=model.matrix(~rep(0:1,each=6))
+fit=eBayes(lmFit(x,design))
+z=topTable(fit,coef=2,number=Inf,sort.by='none',confint=TRUE)
+o=data.frame(probe=rownames(z),z)
+write.table(o,'circ_limma.tsv',sep='\t',row.names=F,quote=FALSE)
+cat('Array probes, FDR < 0.05',nrow(z),sum(z$adj.P.Val<.05),'\n')

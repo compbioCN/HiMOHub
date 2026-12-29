@@ -1,0 +1,24 @@
+suppressPackageStartupMessages({library(data.table);library(edgeR)})
+setDTthreads(1)
+dk=Sys.getenv('DK')
+s=fread('samples.tsv',sep='\t',quote='',colClasses='character',na.strings=NULL)
+panel=strsplit(fread('programs.tsv')[program=='SK1',panel],',')[[1]]
+M=list()
+for(k in c('PSO_tx_skin','PSO_tx_blood','137218','137220','201827','268958')){
+ z=s[source==k];x=readRDS(file.path(dk,paste0(k,'.rds')))[,z$column,drop=FALSE]
+ a=intersect(panel,rownames(x))
+ if(startsWith(k,'PSO')){
+  x=cpm(x)
+  measured=rowMeans(x[a,z$day=='0',drop=FALSE]>=1)
+  if(k=='PSO_tx_skin')expr=data.table(symbol=names(measured),skin=measured)
+  if(k=='PSO_tx_blood'){
+   stopifnot(identical(names(measured),expr$symbol))
+   expr$blood=measured
+   expr$both=as.numeric(pmin(expr$skin,expr$blood)>=.5)
+   fwrite(expr,'detection.tsv',sep='\t')
+  }
+ }
+ if(startsWith(k,'PSO')||k=='268958')x=log2(x+1)
+ M[[k]]=data.table(source=k,sample=z$sample,mean_log=rowMeans(t(x[a,,drop=FALSE])))
+}
+fwrite(rbindlist(M),file.path(dk,'log.tsv'),sep='\t')

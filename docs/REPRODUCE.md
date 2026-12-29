@@ -1,6 +1,6 @@
 # Reproduce HiMOHub results
 
-[Repository](../README.md) · [HiMOHub portal](https://himohub.sklod.top/) · [Derived data on Zenodo](https://doi.org/10.5281/zenodo.25744494) · [Data sources](data.md)
+[Repository](../README.md) · [HiMOHub portal](https://himohub.sklod.top/) · [Derived data on Zenodo](https://doi.org/10.5281/zenodo.25744494) · [Data sources](data.md) · [Study workflow](pipeline.md) · [Server guide](../web/README.md)
 
 Use the portal to explore the atlas and the archived tables to check a reported result. The repository includes enough data to verify selected figures, score two synthetic profiles and rerun six analyses offline. Each analysis starts from a specified set of summary tables. Rebuilding the atlas and fitting the original donor models require additional inputs.
 

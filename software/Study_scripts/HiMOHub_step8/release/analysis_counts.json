@@ -1,0 +1,35 @@
+{
+  "profiles": 23031807,
+  "archive_rows": 27327813,
+  "excluded": 4296006,
+  "lineages": 33,
+  "clusters": 258,
+  "display_names": 176,
+  "projects": 260,
+  "blocks": 240,
+  "donor_codes": 3643,
+  "without_donor": 7230234,
+  "modality": {
+    "cell": 18770949,
+    "nucleus": 4260858
+  },
+  "confidence": {
+    "moderate": 7871242,
+    "high": 15160565
+  },
+  "scale": {
+    "counts": 22839614,
+    "lognorm": 192193
+  },
+  "reference_class": {
+    "control": 6388138,
+    "case": 11129411,
+    "at_risk": 693416,
+    "same_donor_reference": 57501,
+    "reference_uncertain": 92098,
+    "context_only": 161734,
+    "unassigned": 4355647,
+    "disease_reference": 67846,
+    "adjacent_cancer_reference": 86016
+  }
+}

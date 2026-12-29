@@ -1,0 +1,96 @@
+context	disease_id	tissue	train	k	status	nmodules
+0101_Blood	01.01	Blood	41	1	insufficient replication or training depth	0
+0101_PBMC	01.01	PBMC	229	2	trained	8
+0101_Synovium	01.01	Synovium	43	4	trained	12
+0102_Blood	01.02	Blood	14	6	trained	12
+0102_PBMC	01.02	PBMC	188	6	trained	13
+0103_Blood	01.03	Blood	30	4	trained	9
+0104_Blood	01.04	Blood	266	2	trained	22
+0104_PBMC	01.04	PBMC	265	2	trained	6
+0104_Salivary	01.04	Salivary	171	4	trained	1
+0105_Blood	01.05	Blood	275	2	trained	12
+0105_Lung	01.05	Lung	175	1	insufficient replication or training depth	0
+0105_PBMC	01.05	PBMC	277	2	trained	1
+0105_Skin	01.05	Skin	46	3	trained	9
+0106_Muscle	01.06	Muscle	280	2	insufficient replication or training depth	0
+0107_Blood	01.07	Blood	555	1	insufficient replication or training depth	0
+0107_Muscle	01.07	Muscle	157	3	trained	12
+0107_Skin	01.07	Skin	201	2	trained	10
+0108_Blood	01.08	Blood	7	1	insufficient replication or training depth	0
+0108_PBMC	01.08	PBMC	405	2	trained	13
+0111_Blood	01.11	Blood	191	2	trained	11
+0112_Lung	01.12	Lung	401	1	insufficient replication or training depth	0
+0112_Nose	01.12	Nose	464	1	insufficient replication or training depth	0
+0112_PBMC	01.12	PBMC	410	1	insufficient replication or training depth	0
+0201_Blood	02.01	Blood	293	3	trained	9
+0201_Colon	02.01	Colon	421	7	trained	6
+0201_Ileum	02.01	Ileum	90	5	trained	6
+0201_Intestine_unspecified	02.01	Intestine_unspecified	11	1	insufficient replication or training depth	0
+0201_PBMC	02.01	PBMC	291	2	trained	8
+0201_Rectum	02.01	Rectum	CD_rectum	3	trained	9
+0202_Blood	02.02	Blood	406	4	trained	9
+0202_Colon	02.02	Colon	UC_baseline	14	trained	8
+0202_Ileum	02.02	Ileum	40	2	trained	7
+0202_Intestine_unspecified	02.02	Intestine_unspecified	12	2	trained	5
+0202_PBMC	02.02	PBMC	292	1	insufficient replication or training depth	0
+0202_Rectum	02.02	Rectum	38	2	trained	11
+0204_Liver	02.04	Liver	416	2	insufficient replication or training depth	0
+0205_Blood	02.05	Blood	295	1	insufficient replication or training depth	0
+0205_Liver	02.05	Liver	303	1	insufficient replication or training depth	0
+0206_Kidney	02.06	Kidney	620	1	insufficient replication or training depth	0
+0206_Liver	02.06	Liver	307	5	trained	6
+0207_Blood	02.07	Blood	176	1	insufficient replication or training depth	0
+0209_Blood	02.09	Blood	31	1	insufficient replication or training depth	0
+0209_PBMC	02.09	PBMC	22	1	insufficient replication or training depth	0
+0301_Airway_epithelium	03.01	Airway_epithelium	320	4	trained	14
+0301_Blood	03.01	Blood	594	7	trained	12
+0301_Bronchus	03.01	Bronchus	403	2	trained	12
+0301_Nose	03.01	Nose	426	5	trained	6
+0301_PBMC	03.01	PBMC	429	9	trained	8
+0301_Sputum	03.01	Sputum	400	5	trained	8
+0302_Airway_epithelium	03.02	Airway_epithelium	120	1	insufficient replication or training depth	0
+0302_Blood	03.02	Blood	453	2	trained	13
+0302_Leukocytes	03.02	Leukocytes	334	1	insufficient replication or training depth	0
+0302_Lung	03.02	Lung	440	6	trained	16
+0302_Muscle	03.02	Muscle	333	1	insufficient replication or training depth	0
+0302_PBMC	03.02	PBMC	434	1	insufficient replication or training depth	0
+0302_Sputum	03.02	Sputum	27	2	trained	4
+0305_Blood	03.05	Blood	595	2	trained	11
+0305_Bronchus	03.05	Bronchus	219	1	insufficient replication or training depth	0
+0305_Nose	03.05	Nose	571	2	insufficient replication or training depth	0
+0305_PBMC	03.05	PBMC	446	1	insufficient replication or training depth	0
+0401_Blood	04.01	Blood	501	2	trained	1
+0401_Cortex	04.01	Cortex	67	2	insufficient replication or training depth	0
+0401_PBMC	04.01	PBMC	8	3	trained	20
+0401_White_matter	04.01	White_matter	566	2	insufficient replication or training depth	0
+0405_Leukocytes	04.05	Leukocytes	509	1	insufficient replication or training depth	0
+0405_PBMC	04.05	PBMC	454	1	insufficient replication or training depth	0
+0501_PBMC	05.01	PBMC	57	1	insufficient replication or training depth	0
+0601_Blood	06.01	Blood	PSO_blood	1	insufficient replication or training depth	0
+0601_PBMC	06.01	PBMC	58	2	insufficient replication or training depth	0
+0601_Skin	06.01	Skin	132	15	trained	16
+0602_Blood	06.02	Blood	221	1	insufficient replication or training depth	0
+0602_Skin	06.02	Skin	134	10	trained	10
+0603_PBMC	06.03	PBMC	354	1	insufficient replication or training depth	0
+0603_Skin	06.03	Skin	353	1	insufficient replication or training depth	0
+0606_Blood	06.06	Blood	HS_blood	1	insufficient replication or training depth	0
+0606_Skin	06.06	Skin	115	4	trained	8
+0701_Glomerulus	07.01	Glomerulus	564	1	insufficient replication or training depth	0
+0701_Kidney	07.01	Kidney	357	1	insufficient replication or training depth	0
+0701_PBMC	07.01	PBMC	577	1	insufficient replication or training depth	0
+0701_Tubulointerstitium	07.01	Tubulointerstitium	169	3	trained	10
+0702_Glomerulus	07.02	Glomerulus	479	1	insufficient replication or training depth	0
+0702_Kidney	07.02	Kidney	63	2	trained	3
+0702_PBMC	07.02	PBMC	258	1	insufficient replication or training depth	0
+0704_Bladder	07.04	Bladder	360	2	insufficient replication or training depth	0
+0705_Endometrium	07.05	Endometrium	362	4	insufficient replication or training depth	0
+0801_Gingiva	08.01	Gingiva	PD_RNA	5	trained	7
+0801_PBMC	08.01	PBMC	364	1	insufficient replication or training depth	0
+0803_Gingiva	08.03	Gingiva	81	1	insufficient replication or training depth	0
+0804_Oral_mucosa	08.04	Oral_mucosa	64	2	trained	9
+0805_Oral_mucosa	08.05	Oral_mucosa	84	1	insufficient replication or training depth	0
+0809_Pulp	08.09	Pulp	137	2	insufficient replication or training depth	0
+0901_Blood	09.01	Blood	209	11	trained	11
+0901_Muscle	09.01	Muscle	366	1	insufficient replication or training depth	0
+0901_Myocardium	09.01	Myocardium	375	1	insufficient replication or training depth	0
+0901_PBMC	09.01	PBMC	376	3	trained	8

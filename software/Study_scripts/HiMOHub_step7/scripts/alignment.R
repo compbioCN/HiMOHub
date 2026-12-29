@@ -1,0 +1,28 @@
+library(uwot)
+library(data.table)
+library(FNN)
+v=read.delim("matrix/pca.tsv.gz",row.names=1,check.names=FALSE)
+r=fread(cmd="gzip -dc matrix/profiles.tsv.gz")
+r=r[match(rownames(v),record)]
+X=as.matrix(v)
+C=aggregate(X,list(project=r$project,lineage=r$lineage),median)
+idx=paste(C$project,C$lineage)
+G=aggregate(C[,-(1:2)],list(lineage=C$lineage),median)
+d=as.matrix(C[,-(1:2)])-as.matrix(G[match(C$lineage,G$lineage),-1])
+delta=aggregate(d,list(project=C$project),median)
+V0=X-as.matrix(delta[match(r$project,delta$project),-1])
+jj=match(paste(r$project,r$lineage),idx)
+stopifnot(!anyNA(jj))
+n=tabulate(jj)[jj]
+lambda=.93*n/(n+1.5)
+V=(1-lambda)*V0+lambda*(X-d[jj,])
+set.seed(711)
+coord=umap(V,n_threads=4,n_sgd_threads=1,n_neighbors=30,min_dist=.3,metric='cosine',n_epochs=270)
+fwrite(data.table(record=r$record,U1=coord[,1],U2=coord[,2]),'atlas/aligned.tsv',sep='\t')
+fwrite(data.table(record=r$record,V),'matrix/aligned.tsv.gz',sep='\t')
+readout=function(m){
+ n=get.knn(m,15)$nn.index
+ c(same_lineage=mean(r$lineage[n]==rep(r$lineage,ncol(n))),same_project=mean(r$project[n]==rep(r$project,ncol(n))),same_block=mean(r$block[n]==rep(r$block,ncol(n))))
+}
+res=rbind(uncorrected=readout(X),common_shift=readout(V0),aligned=readout(V))
+print(res);fwrite(as.data.table(res,keep.rownames='method'),'report/alignment.tsv',sep='\t')

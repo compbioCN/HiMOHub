@@ -1,0 +1,39 @@
+suppressPackageStartupMessages({library(limma);library(edgeR)})
+d=read.delim("refits.tsv",colClasses="character")
+dir.create("tests",showWarnings=FALSE)
+one=function(i){
+  r=d[i,];k=r$key
+  of=file.path('tests',paste0(k,'.de.tsv.gz'))
+  f=file.path('models',k)
+  X=as.matrix(read.delim(paste0(f,'.design')))
+  g=read.delim(paste0(f,'.gene'),colClasses="character",na.strings="")$gene
+  y=matrix(readBin(paste0(f,'.bin'),integer(),nrow(X)*length(g),size=4,endian="little"),nrow=length(g),dimnames=list(g,NULL))
+  stopifnot(all(colSums(y)>=10000),all(y>=0),all(is.finite(X)),qr(X)$rank==ncol(X))
+  stopifnot(sum(colSums(y))>0,sum(X[,2])==as.integer(r$n_case),length(g)==length(unique(g)))
+  a=DGEList(y)
+  keep=filterByExpr(a,group=X[,2])
+  result=data.frame(key=k,genes=0,hits=0)
+  if(sum(keep)>=30 || !grepl("^(x[0-9]+_|new|c46_)",r$cid)){
+    a=a[keep,,keep.lib.sizes=FALSE]
+    if(all(colSums(a$counts)>0)){
+      a=calcNormFactors(a,method="TMM")
+      v=voom(a,design=X,plot=FALSE)
+      fit=eBayes(lmFit(v,X))
+      tt=topTable(fit,coef=2,number=Inf,confint=TRUE,sort.by='P')
+      stopifnot(all(is.finite(tt$P.Value)),all(is.finite(tt$logFC)),all(is.finite(tt$adj.P.Val)),isTRUE(all.equal(tt$adj.P.Val,p.adjust(tt$P.Value,'BH'))))
+      con=gzfile(paste0(of,'.tmp'),'wt',compression=1)
+      write.table(data.frame(gene=rownames(tt),tt),con,sep='\t',quote=FALSE,row.names=FALSE)
+      close(con)
+      stopifnot(file.rename(paste0(of,'.tmp'),of))
+      saveRDS(list(samples=a$samples,prior=fit$df.prior,s2=fit$s2.prior),paste0(f,'.fit.rds'))
+      result$genes=nrow(tt);result$hits=sum(tt$adj.P.Val<.05)
+    }
+  }
+  return(result)
+}
+res=parallel::mclapply(seq_len(nrow(d)),one,mc.cores=14,mc.preschedule=FALSE)
+errs=which(sapply(res,inherits,'try-error'))
+if(length(errs)){print(d[errs,]); print(res[errs[1]]);stop('model failure')}
+dt=merge(d,do.call(rbind,res),by='key')
+write.table(dt,'summary.tsv',sep='\t',quote=FALSE,row.names=FALSE)
+print(colSums(dt[,c("genes","hits")]))

@@ -1,0 +1,578 @@
+#view .overview58 {
+  font: 15px/1.4 Arial,sans-serif;
+  color: #142746;
+  background: white;
+  min-width: 0;
+}
+
+.overview58 .filters58 {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+  padding: 14px;
+  background: #f1f6fa;
+  border-top: 2px solid #1d507d;
+}
+
+.overview58 .filters58 :is(select,input,button) {
+  font: 15px Arial,sans-serif;
+  min-width: 0;
+  color: #142746;
+  background: white;
+  border: 1px solid #aac0d6;
+  border-radius: 4px;
+  padding: 9px 12px;
+  min-height: 40px;
+  max-width: 100%;
+}
+
+.overview58 .filters58 select {
+  flex: 1 1 205px;
+  text-overflow: ellipsis;
+}
+
+.overview58 .filters58 [name=cluster] {
+  flex: 1.5 1 300px;
+}
+
+.overview58 .filters58 input {
+  flex: 1 1 200px;
+}
+
+.overview58 .filters58 button {
+  color: #1d507d;
+  cursor: pointer;
+}
+
+.overview58 .note58 {
+  margin: 14px 0 0;
+  font-size: 14px;
+}
+
+.overview58 .tools15 {
+  margin: 10px 0;
+}
+
+.overview58 .tools15 .export15 {
+  background: #1d507d;
+}
+
+.overview58 .scroll15 {
+  border: 1px solid #cdddeb;
+  border-radius: 4px;
+  max-height: 70vh;
+}
+
+.overview58 .scroll15 table {
+  border-collapse: separate;
+  border-spacing: 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.overview58 .scroll15 table th {
+  background: #eaf1f8;
+  color: #1d507d;
+  white-space: nowrap;
+}
+
+.overview58 .scroll15 th button {
+  cursor: pointer;
+  color: #153f67;
+}
+
+.overview58 .scroll15 td a {
+  color: #135b97;
+}
+
+.overview58 .scroll15 td:first-child a {
+  font-weight: 600;
+}
+
+.overview58 .scroll15 td:first-child {
+  overflow: visible;
+}
+
+.overview58 .dot58 {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin-right: 8px;
+}
+
+.overview58:is([data-tab="subtypes"],[data-tab="composition"]) table :is(th,td):nth-child(2),
+.overview58[data-tab="markers"] table :is(th,td):nth-child(n+3) {
+  text-align: left;
+  min-width: 190px;
+}
+
+.overview58[data-tab="markers"] table td:last-child a {
+  white-space: nowrap;
+}
+
+.overview58[data-tab="composition"] table :is(th,td) {
+  text-align: left;
+}
+
+.overview58 .bar58 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 155px;
+  justify-content: space-between;
+}
+
+.overview58 .bar58 i,.overview58 .bar58 b {
+  display: block;
+  height: 9px;
+  background: #e9f0f5;
+  border-radius: 2px;
+}
+
+.overview58 .bar58 i {
+  width: calc(100% - 72px);
+}
+
+.overview58 .bar58 b {
+  background: #1d507d;
+}
+
+.overview58 td:nth-last-child(2) .bar58 b {
+  background: #59a89a;
+}
+
+.overview58 td:last-child .bar58 b {
+  background: #726bae;
+}
+
+.overview58 :is(a,button,select,input):focus-visible {
+  outline: 2px solid #1d507d;
+  outline-offset: 2px;
+}
+
+@media(max-width:700px) {
+  .overview58 .filters58 {
+    gap: 8px;
+    padding: 10px;
+  }
+  .overview58 .filters58 select {
+    flex-basis: 100%;
+  }
+  .overview58 .filters58 input {
+    flex-basis: 120px;
+  }
+  .overview58 .tools15 {
+    gap: 6px;
+  }
+  .overview58 .tools15 span {
+    width: 100%;
+  }
+  .overview58 .tools15 button {
+    font-size: 13px;
+    padding: 8px;
+  }
+  .overview58 .scroll15 table :is(td,th):first-child {
+    min-width: 108px;
+    max-width: 126px;
+  }
+  .overview58 .scroll15 table :is(td,th) {
+    padding: 8px;
+  }
+}
+
+#atlas52 #projects69,#finder69 #export69 {
+  background: #185887;
+  border: 1px solid #185887;
+  color: #fff;
+  white-space: nowrap;
+}
+
+#atlas52 #projects69:not(:disabled):hover,#finder69 #export69:not(:disabled):hover {
+  background: #113f68;
+  color: #fff;
+}
+
+#atlas52 .mapTools {
+  flex-wrap: wrap;
+}
+
+#atlas52 .mapbar>.mapTools {
+  max-width: 100%;
+}
+
+#atlas52 #chart text {
+  cursor: pointer;
+}
+
+#atlas52 #chart g[data-label]:hover text {
+  fill: #064576;
+  stroke: #ffef9e;
+}
+
+#atlas52 #chart g[data-label]:focus-visible text {
+  fill: #064576;
+  stroke: #ffef9e;
+}
+
+#atlas52 #chart g[data-label]:focus-visible {
+  outline: none;
+}
+
+#atlas52 #chart g[data-label] tspan {
+  pointer-events: all;
+}
+
+#atlas52 .mapbar h2 {
+  overflow-wrap: anywhere;
+}
+
+#finder69 {
+  font-family: Arial,sans-serif;
+  font-size: 15px;
+  color: #152e4c;
+  scroll-margin-top: 85px;
+  min-width: 0;
+  padding: 18px;
+  margin: 16px 0;
+  background: #fff;
+  border: 1px solid #cdddeb;
+  border-top: 3px solid #194d7e;
+  border-radius: 3px;
+  box-sizing: border-box;
+}
+
+#finder69[hidden],#finder69 [hidden] {
+  display: none;
+}
+
+#finder69 :is(.top69,.criteria69,.bottom69) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+#finder69 .top69 h2 {
+  margin: 0;
+  font: bold 18px Arial,sans-serif;
+}
+
+#finder69 .scope69,#finder69 #note69 {
+  flex: 1 1 260px;
+  line-height: 1.35;
+}
+
+#finder69 .scope69 {
+  font-weight: bold;
+  color: #0d6468;
+}
+
+#finder69 .criteria69 {
+  margin: 12px 0;
+  background: #eef5fa;
+  padding: 12px;
+  align-items: flex-end;
+}
+
+#finder69 .criteria69 label {
+  flex: 1 1 140px;
+  font-weight: bold;
+  font-size: 14px;
+  min-width: 0;
+}
+
+#finder69 .criteria69 label.min69 {
+  flex: 0 1 112px;
+}
+
+#finder69 .criteria69 label.every69 {
+  padding: 9px 0;
+  flex: 0 1 auto;
+}
+
+#finder69 input[type="checkbox"] {
+  vertical-align: middle;
+  margin-right: 6px;
+}
+
+#finder69 :is(select,input:not([type=checkbox])) {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  padding: 8px;
+  box-sizing: border-box;
+  line-height: 1.25;
+  margin-top: 5px;
+  height: 38px;
+  text-overflow: ellipsis;
+}
+
+#finder69 :is(button,select,input:not([type=checkbox])) {
+  background: #fff;
+  border: 1px solid #a3bdd8;
+  color: #143552;
+  border-radius: 4px;
+  font: 15px Arial,sans-serif;
+}
+
+#finder69 button {
+  min-height: 38px;
+  padding: 7px 12px;
+}
+
+#finder69 button:not(:disabled):hover {
+  background: #e2f1fd;
+}
+
+#finder69 button:disabled {
+  opacity: .5;
+  cursor: default;
+}
+
+#finder69 :is(button,select,input,a):focus-visible {
+  outline: 2px solid #0a64b2;
+  outline-offset: 2px;
+}
+
+#finder69 .scroll69 {
+  overflow: auto;
+  max-height: 62vh;
+  position: relative;
+}
+
+#finder69 .scroll69 table {
+  width: 100%;
+  font: 15px/1.36 Arial,sans-serif;
+  border-spacing: 0;
+  border-collapse: separate;
+  font-variant-numeric: tabular-nums;
+}
+
+#finder69 .scroll69 :is(td,th) {
+  color: #153655;
+  text-align: left;
+  padding: 9px 11px;
+  white-space: normal;
+  border: 0;
+  border-bottom: 1px solid #dbe7f1;
+  vertical-align: top;
+}
+
+#finder69 .scroll69 th {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: #eaf1f8;
+}
+
+#finder69 .scroll69 tr:nth-child(2n) {
+  background: #f6fafd;
+}
+
+#finder69 .scroll69 td:first-child {
+  min-width: 100px;
+  font-weight: bold;
+}
+
+#finder69 .scroll69 td:is(:nth-child(2),:nth-child(3)) {
+  min-width: 122px;
+  max-width: 320px;
+}
+
+#finder69 .scroll69 :is(td,th):is(:nth-child(4),:nth-child(5),:nth-child(6)) {
+  text-align: right;
+}
+
+#finder69 .scroll69 td:last-child {
+  min-width: 94px;
+}
+
+#finder69 .scroll69 tr:hover {
+  background: #e8f3ff;
+}
+
+#finder69 :is(a,summary) {
+  color: #105c9d;
+  cursor: pointer;
+}
+
+#finder69 details {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  background: transparent;
+}
+
+#finder69 details a {
+  display: block;
+  margin: 7px 0;
+}
+
+#finder69 .portion69 {
+  display: block;
+  text-align: right;
+  min-width: 82px;
+  position: relative;
+}
+
+#finder69 .portion69 i {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  background: #bce3df;
+}
+
+#finder69 .portion69 span {
+  position: relative;
+  padding-right: 3px;
+}
+
+#finder69 .bottom69 {
+  margin-top: 12px;
+}
+
+#finder69 #note69 {
+  font-size: 14px;
+}
+
+@media (max-width:680px) {
+  #finder69 {
+    padding: 10px;
+  }
+  #finder69 .criteria69 label {
+    flex: 1 1 122px;
+  }
+  #finder69 .scope69,#finder69 #note69 {
+    flex-basis: 100%;
+  }
+  #finder69 .scroll69 table {
+    font-size: 14px;
+  }
+  #finder69 .scroll69 :is(td,th) {
+    padding: 7px;
+  }
+  #finder69 .scroll69 :is(td,th):first-child {
+    position: sticky;
+    left: 0;
+    background: #eef5fa;
+    z-index: 1;
+    max-width: 95px;
+    min-width: 88px;
+    overflow-wrap: anywhere;
+  }
+  #finder69 .scroll69 th:first-child {
+    z-index: 3;
+  }
+}
+
+#atlas52 .target52 {
+  pointer-events: none;
+}
+
+#atlas52 .mapbar .mapTools :is(button,a) {
+  white-space: nowrap;
+}
+
+.study68 .share69 {
+  font-weight: bold;
+  color: #114f62;
+}
+
+#atlas52 #state52[hidden],#atlas52 #back52[hidden],#atlas52 #matches52[hidden],#atlas52 #meta52[hidden] {
+  display: none!important;
+  pointer-events: none;
+}
+
+#atlas52 #rows .row52[hidden],#atlas52 #rows .empty52[hidden] {
+  display: none!important;
+}
+
+@media (max-width:680px) {
+  #finder69 .scroll69 {
+    max-height: 66vh;
+  }
+  #finder69 .scroll69 table,#finder69 .scroll69 tbody {
+    display: block;
+  }
+  #finder69 .scroll69 thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  #finder69 .scroll69 tbody tr {
+    display: grid;
+    grid-template-columns: 1fr 1.06fr 1fr;
+    gap: 4px 8px;
+    padding: 12px 6px;
+    border-bottom: 1px solid #d4e2ef;
+  }
+  #finder69 .scroll69 tbody tr td {
+    max-width: none!important;
+    min-width: 0!important;
+    position: static!important;
+    background: transparent!important;
+    padding: 0;
+    text-align: left!important;
+    border: 0;
+    overflow-wrap: anywhere;
+    white-space: normal;
+  }
+  #finder69 .scroll69 tbody tr td:first-child {
+    grid-column: 1/3;
+    align-self: start;
+  }
+  #finder69 .scroll69 tbody tr td[colspan],#finder69 .scroll69 tbody tr td:nth-child(2),#finder69 .scroll69 tbody tr td:nth-child(3) {
+    grid-column: 1/-1;
+  }
+  #finder69 .scroll69 tbody tr td:nth-child(2) {
+    font-weight: bold;
+  }
+  #finder69 .scroll69 tbody tr td:nth-child(7) {
+    grid-row: 1;
+    grid-column: 3;
+    text-align: right!important;
+  }
+  #finder69 .scroll69 tbody tr td:nth-child(7):has(details[open]) {
+    grid-row: 5;
+    grid-column: 1/-1;
+    text-align: left!important;
+  }
+  #finder69 .scroll69 tbody td[data-label]::before {
+    display: block;
+    font-size: 12px;
+    font-weight: bold;
+    color: #224b72;
+    content: attr(data-label);
+    margin: 3px 0 1px;
+  }
+  #finder69 .portion69 {
+    text-align: left;
+    min-width: 0;
+  }
+  #finder69 .bottom69 {
+    justify-content: flex-end;
+  }
+  #finder69 .bottom69 button {
+    min-height: 35px;
+  }
+}
+
+#finder69 .criteria69 label.every69:not([hidden]) {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+#finder69 .criteria69 .every69 input[type=checkbox] {
+  flex: 0 0 16px;
+  width: 16px;
+  min-width: 16px;
+  max-width: 16px;
+  height: 16px;
+  margin: 0;
+  accent-color: #185887;
+}

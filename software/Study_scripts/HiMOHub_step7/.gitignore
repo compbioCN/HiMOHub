@@ -1,0 +1,26 @@
+# Local workflows generate individual records and caches. Keep the source tree private by default.
+*
+!*/
+!*.py
+!*.cpp
+!*.R
+!*.sh
+!*.cjs
+!*.md
+!.gitignore
+!therapy/inputs.sha256
+!scripts/programs.tsv
+!atlas/programs.tsv
+!skin/programs.tsv
+!skin/background.txt
+!skin/inputs.tsv
+!cells/registry.tsv
+!inventory/diseases.tsv
+!cells/panel.tsv
+!expanded_cells/panel.tsv
+!additional_cells/panel.tsv
+.cache/
+.tmp/
+__pycache__/
+logs/
+work/

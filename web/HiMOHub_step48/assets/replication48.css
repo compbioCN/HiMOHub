@@ -1,0 +1,175 @@
+#rep48 {
+  color: #0f2345;
+  font-family: Arial,sans-serif;
+  margin-bottom: 3rem;
+}
+
+#rep48 nav,.tools48 {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  flex-wrap: wrap;
+}
+
+#rep48 nav button {
+  font: 600 15px Arial;
+  padding: 11px 16px;
+  color: #164c77;
+  background: white;
+  border: 1px solid #adc5da;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+#rep48 nav button[aria-pressed=true] {
+  background: #174f7c;
+  color: white;
+}
+
+.headline48 {
+  margin: 20px 0 15px;
+  padding: 0 0 16px;
+  border-bottom: 1px solid #bfd4e6;
+}
+
+#rep48 h2 {
+  font-size: 23px;
+  margin: 0 0 8px;
+}
+
+#rep48 p {
+  color: #10284a;
+  font-size: 16px;
+  line-height: 1.55;
+  margin: 0 0 16px;
+  max-width: 92ch;
+}
+
+.scroll48 {
+  overflow: auto;
+  max-height: 510px;
+}
+
+.est48 {
+  display: grid;
+  grid-template-columns: 30% 32% 24% 11%;
+  column-gap: 1%;
+  align-items: center;
+  min-width: 860px;
+  padding: 10px 8px 10px 14px;
+  font-size: 15px;
+  border-bottom: 1px solid #e2ebf2;
+  font-variant-numeric: tabular-nums;
+}
+
+.est48>:nth-child(n+2) {
+  text-align: center;
+}
+
+.interval48 {
+  position: relative;
+  height: 20px;
+}
+
+.interval48:before {
+  position: absolute;
+  left: 50%;
+  height: 40px;
+  top: -10px;
+  border-left: 1px dashed #385274;
+  content: '';
+}
+
+.interval48 i {
+  position: absolute;
+  height: 3px;
+  top: 9px;
+  background: #243b5a;
+}
+
+.interval48 span {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  top: 4px;
+  transform: translateX(-50%);
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px white;
+}
+
+.head48,#rep48 th {
+  background: #e8f2fa;
+  color: #112844;
+}
+
+.tools48 {
+  margin-bottom: 14px;
+}
+
+.tools48 strong {
+  margin-right: auto;
+}
+
+#rep48 summary {
+  margin: 13px 0 6px;
+  color: #135c97;
+  cursor: pointer;
+}
+
+#rep48 table {
+  border-collapse: separate;
+  border-spacing: 0;
+  width: 100%;
+  font-size: 15px;
+}
+
+#rep48 th {
+  position: sticky;
+  top: 0;
+  white-space: nowrap;
+  text-align: left;
+}
+
+#rep48 td,#rep48 th {
+  padding: 10px;
+  border-bottom: 1px solid #d6e4ef;
+}
+
+#rep48 td:first-child,#rep48 td:nth-last-child(-n+3) {
+  white-space: nowrap;
+}
+
+#rep48 tbody tr:hover {
+  background: #f3f9ff;
+}
+
+#rep48 .tools48 label {
+  display: grid;
+  gap: 6px;
+  font-weight: 600;
+  min-width: 0;
+}
+
+#rep48 .tools48 label:nth-child(2) {
+  flex: 1 1 320px;
+}
+
+#rep48 .tools48 select {
+  min-width: 0;
+  max-width: 100%;
+  font-weight: 400;
+}
+
+#rep48 #setOut48 {
+  padding-top: 16px;
+}
+
+#rep48 #setOut48 h3 {
+  margin: 20px 0 6px;
+  color: #0c3658;
+  font-size: 18px;
+}
+
+#rep48 #setOut48 p {
+  overflow-wrap: anywhere;
+}

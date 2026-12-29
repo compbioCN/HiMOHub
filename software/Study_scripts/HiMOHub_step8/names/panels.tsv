@@ -1,0 +1,179 @@
+lineage	panel	subtype	anchors	genes	label_pattern	context
+T	Tnaive	naive-like T cells	CCR7|LEF1|TCF7	CCR7|LEF1|TCF7|SELL|MAL|NOSIP|LTB|BACH2|SATB1	naive|cd4 cm|tcm	
+T	Tmem	memory-like T cells	IL7R|LTB|CD40LG	IL7R|LTB|CD40LG|AQP3|ANXA1|GPR183|MAL|KLRB1|S100A4	memory|tmm	
+T	Treg	regulatory T cells	FOXP3|IL2RA	FOXP3|IL2RA|CTLA4|TIGIT|IKZF2|TNFRSF18|RTKN2|LRRC32	treg|t regulatory|regulatory t	
+T	Tfh	follicular helper-like T cells	CXCR5|BCL6|IL21	CXCR5|BCL6|IL21|PDCD1|ICOS|TOX2|SH2D1A|CD40LG	tfh|follicular helper	
+T	Tph	CXCL13-expressing helper-like T cells	CXCL13	CXCL13|PDCD1|ICOS|TIGIT|MAF|CD4|TOX	peripheral helper|tph	
+T	Th17	Th17-like cells	CCR6|RORC|IL17A|IL17F	CCR6|RORC|IL17A|IL17F|IL23R|IL7R|KLRB1|CCL20|IL26|CD4	t-helper 17|th17	
+T	Th2	type 2 helper-like T cells	IL13|IL5|IL4|PTGDR2	IL13|IL5|IL4|PTGDR2|GATA3|CCR4|IL17RB|IL1RL1|IL9|CD4	t-helper 2|th2	
+T	Tcyt	cytotoxic T cells	GZMH|GZMB|PRF1|FGFBP2	GZMH|GZMB|PRF1|FGFBP2|GZMA|CTSW|NKG7|CCL5|CST7|CD8A|CD8B	cytotoxic|ctl|cd8 em	
+T	Tem	effector memory-like T cells	GZMK|GZMA	GZMK|GZMA|CD8A|CD8B|CCL5|CST7|EOMES|CD27	gzmk|cd8 em|effector memory	
+T	Trm	resident memory-like T cells	ITGAE|CXCR6|ZNF683	ITGAE|CXCR6|ZNF683|CD69|ITGA1|RGS1|RUNX3|CD8A	resident memory|trm|tissue-resident	
+T	Tgd	gamma delta T cells	TRDC|TRGC1|TRGC2	TRDC|TRGC1|TRGC2|TRDV1|TRDV2|TRGV9|KLRC1	gd ?t|t cells gd|gamma.delta|trgc	
+T	Tmait	MAIT-like cells	TRAV1-2|SLC4A10|ZBTB16	TRAV1-2|SLC4A10|ZBTB16|KLRB1|IL18RAP|DPP4|IL7R|RORC|NCR3	mait|mucosal.*invariant	
+T	Tcoi	T cells expressing inhibitory receptors	PDCD1|LAG3|HAVCR2	PDCD1|LAG3|HAVCR2|TIGIT|TOX|CTLA4|ENTPD1|LAYN|CXCL13	ctlex|exhaust	
+T	Tthy	immature T cells	RAG1|RAG2|DNTT|PTCRA	RAG1|RAG2|DNTT|PTCRA|CD1A|CD1B|CD1C|LEF1|CD4|CD8A	thymocyte|pro-t cell	thymus
+B	Bnaive	naive-like B cells	IGHD|TCL1A|FCER2	IGHD|TCL1A|FCER2|IGHM|IL4R|HVCN1|YBX3|CCR7	naive|fcer2	
+B	Bmem	memory-like B cells	CD27|TNFRSF13B|AIM2	CD27|TNFRSF13B|AIM2|GPR183|CD82|CD44|FCRL2|BANK1	memory|b.memory	
+B	Batyp	atypical B cells	FCRL5|ITGAX|TBX21	FCRL5|ITGAX|TBX21|FCRL3|CD86|ZEB2|FCRL4|FCGR2B	atypical|age-associated	
+B	Bgc	germinal center-like B cells	AICDA|BCL6|RGS13	AICDA|BCL6|RGS13|MEF2B|S1PR2|LMO2|CD38|MME	germinal	
+B	Bpre	precursor B cells	VPREB1|IGLL1|DNTT	VPREB1|IGLL1|DNTT|MME|RAG1|RAG2|CD34|SOX4	pro-b|immature|precursor	
+B	Bactivated	activated B cells	CD83|CD69|CD86	CD83|CD69|CD86|MIR155HG|NFKBIA|NR4A1|CD40|EGR1	activat|be cell	
+Plasma	PlIgA	IgA plasma cells	IGHA1|IGHA2	IGHA1|IGHA2|JCHAIN|MZB1|DERL3|XBP1|SSR4	iga	
+Plasma	PlIgG	IgG plasma cells	IGHG1|IGHG2|IGHG3|IGHG4	IGHG1|IGHG2|IGHG3|IGHG4|MZB1|DERL3|TNFRSF17|XBP1	igg	
+Plasma	PlIgM	IgM plasma cells	IGHM	IGHM|JCHAIN|MZB1|DERL3|XBP1	igm	
+Plasma	Plblast	cycling plasmablasts	MKI67|TOP2A	MKI67|TOP2A|CD38|TYMS|PCLAF|PCNA|STMN1|BIRC5	plasmablast|cycling plasma	
+NK	NKbright	CD56-bright-like NK cells	XCL1|XCL2|NCAM1	XCL1|XCL2|NCAM1|GZMK|KLRC1|SELL|IL7R|TCF7|CD27	56.bright|56bright	
+NK	NKdim	cytotoxic NK cells	FCGR3A|FGFBP2|GZMB	FCGR3A|FGFBP2|GZMB|GNLY|PRF1|GZMH|CX3CR1|S1PR5|KLRF1	56.dim|56dim	
+NK	NKresident	resident-like NK cells	CXCR6|ITGAE|ZNF683	CXCR6|ITGAE|ZNF683|CD69|EOMES|ITGA1|XCL1|CRTAM	resident|hepatic pit	
+ILC	ILC2	group 2 innate lymphoid cells	IL1RL1|IL17RB|PTGDR2|IL13	IL1RL1|IL17RB|PTGDR2|IL13|RORA|GATA3|IL5|IL2RA|AREG	ilc2|group 2	
+ILC	ILC3	group 3 innate lymphoid cells	RORC|IL23R|IL22|NCR2	RORC|IL23R|IL22|NCR2|KIT|IL1R1|IL7R|AHR|CCR6	ilc3|group 3|ncr2	
+MonoMac	Mo14	classical monocytes	CD14|FCN1|VCAN	CD14|FCN1|VCAN|S100A8|S100A9|S100A12|LYZ|MNDA|SELL	cd14|classical mono|cmonocyte|mono.s100	
+MonoMac	Mo16	nonclassical monocytes	FCGR3A|MS4A7|CDKN1C	FCGR3A|MS4A7|CDKN1C|CX3CR1|RHOC|LILRB1|TCF7L2|SERPINA1|IFITM3	cd16|non.classical|nonclassical|ncmonocyte	
+MonoMac	Moinf	inflammatory monocytes	IL1B|CXCL8|OSM	IL1B|CXCL8|OSM|S100A8|FCN1|CCL3|CCL4|TNF|NLRP3|PTGS2	infmono|sod2	
+MonoMac	MacC1q	complement-rich macrophages	C1QA|C1QB|C1QC	C1QA|C1QB|C1QC|MERTK|CD163|APOE|CSF1R|VSIG4	macrophage	
+MonoMac	MacLYVE	perivascular-like macrophages	LYVE1|FOLR2|TIMD4	LYVE1|FOLR2|TIMD4|MRC1|SELENOP|CD163|VSIG4|F13A1	perivascular|cd163hi|cd163-hi	
+MonoMac	MacSPP	SPP1-expressing macrophages	SPP1	SPP1|GPNMB|MMP9|LGALS3|FN1|CD9|CTSL	mmp9|spp1	
+MonoMac	MacTREM	lipid-associated macrophages	TREM2|GPNMB|LPL	TREM2|GPNMB|LPL|APOC1|APOE|LIPA|CD9|CTSB|FABP5	trem2|lipid	
+MonoMac	MacCX	chemokine-rich macrophages	CXCL9|CXCL10|CXCL11	CXCL9|CXCL10|CXCL11|CCL3|CCL4|GBP1|STAT1|CXCL16	cxcl9|cxcl10	
+MonoMac	MacAM	alveolar macrophages	FABP4|PPARG|MARCO	FABP4|PPARG|MARCO|INHBA|CYP27A1|LPL|MRC1|FABP5	alveolar|moam|tram-	lung
+MonoMac	MacKC	Kupffer-like macrophages	VSIG4|TIMD4|MARCO|CD5L	VSIG4|TIMD4|MARCO|CD5L|C1QC|FOLR2|CD163|CD68	kupffer	liver
+MonoMac	MacOC	osteoclast-like cells	ACP5|CTSK|DCSTAMP	ACP5|CTSK|DCSTAMP|MMP9|ATP6V0D2|CALCR|OSCAR	osteoclast	bone
+DC	DC1	type 1 conventional dendritic cells	CLEC9A|XCR1|CADM1	CLEC9A|XCR1|CADM1|BATF3|IRF8|WDFY4|THBD|FLT3	cdc1|^dc1|cd141	
+DC	DC2	type 2 conventional dendritic cells	CD1C|CLEC10A|CD1E	CD1C|CLEC10A|CD1E|FCER1A|CD1D|IRF4|FLT3|HLA-DQA1	cdc2|^dc2|cd1c	
+DC	DC3	monocyte-like dendritic cells	CD14|CD163|FCGR2A	CD14|CD163|FCGR2A|CD1C|FCER1A|S100A8|S100A9|LYZ	dc3|modc	
+DC	DCp	plasmacytoid dendritic cells	LILRA4|CLEC4C|GZMB	LILRA4|CLEC4C|GZMB|IL3RA|TCF4|IRF7|JCHAIN|PLD4|SERPINF1	pdc|plasmacytoid	
+DC	DCm	migratory dendritic cells	LAMP3|FSCN1|CCR7	LAMP3|FSCN1|CCR7|CCL19|CCL22|CCL17|MARCKSL1|CD83	mig|mature|activat	
+DC	DClc	Langerhans cells	CD207|CD1A	CD207|CD1A|EPCAM|CDH1|FCER1A|HLA-DQA1|ID2	langerhans|^lc\d	
+DC	DCas	AXL-expressing dendritic cells	AXL|SIGLEC6	AXL|SIGLEC6|CD2|CD5|CD33|CD22|IL3RA	axl	
+Mast	Mch	chymase-rich mast cells	CMA1|CTSG	CMA1|CTSG|TPSAB1|TPSB2|CPA3|KIT	chymase	
+Mast	Mtr	tryptase-rich mast cells	TPSAB1|TPSB2|TPSG1	TPSAB1|TPSB2|TPSG1|HDC|CPA3|MS4A2|HPGDS	tryptase	
+Neutrophil	NeuM	mature neutrophils	CXCR2|FCGR3B|CXCR1	CXCR2|FCGR3B|CXCR1|CSF3R|FPR1|SELL|CEACAM8|S100A12	^mature	
+Neutrophil	NeuI	immature neutrophils	MPO|ELANE|PRTN3|BPI	MPO|ELANE|PRTN3|BPI|MMP8|LTF|CAMP|OLFM4|DEFA4|AZU1	immature|progenitor	
+Neutrophil	NeuIL	chemokine-rich neutrophils	CXCL8|CXCL2	CXCL8|CXCL2|IL1B|CCL3|PTGS2|NFKBIA|ICAM1	inflam	
+Basophil	Baso	basophils	PRSS33|MS4A2|HDC	PRSS33|MS4A2|HDC|GATA2|IL3RA|FCER1A|CLC	basophil	
+Eosinophil	Eos	eosinophils	EPX|PRG2|RNASE3	EPX|PRG2|RNASE3|PRG3|CLC|IL5RA|CCR3|SIGLEC8	eosinophil	
+HSPC	HSC	primitive hematopoietic progenitors	HLF|AVP|MLLT3	HLF|AVP|MLLT3|MEIS1|CD34|HOPX|SPINK2|MECOM	stem|hsc	
+HSPC	HMy	myeloid progenitors	MPO|ELANE|CEBPA	MPO|ELANE|CEBPA|CD34|CTSG|PRTN3|GFI1|MS4A3	myeloid progenitor	
+HSPC	HLy	lymphoid progenitors	DNTT|RAG1|IL7R	DNTT|RAG1|IL7R|CD34|SOX4|RAG2|MME|FLT3	lymphoid progenitor	
+HSPC	HEr	erythroid-biased progenitors	GATA1|KLF1|ALAS2	GATA1|KLF1|ALAS2|GATA2|TAL1|TFRC|GYPA|HBA1	erythroid progenitor|meps	
+Erythroid	ErB	erythroblasts	GATA1|KLF1|TFRC	GATA1|KLF1|TFRC|GYPA|ALAS2|AHSP|MKI67|EPOR	erythroblast	
+Erythroid	ErM	hemoglobin-rich erythroid cells	HBA1|HBA2|HBB	HBA1|HBA2|HBB|SLC4A1|AHSP|GYPA|BPGM|ALAS2	reticulocyte|erythrocyte	
+Platelet	Plt	platelets	PPBP|PF4|GP9	PPBP|PF4|GP9|ITGA2B|GP1BA|GP1BB|TUBB1|TREML1	platelet	
+Platelet	Mega	megakaryocytes	MPL|NFE2|GATA1	MPL|NFE2|GATA1|ITGA2B|FLI1|TUBB1|GP9|PF4	megakaryocyte	
+Epithelial	Ebas	basal epithelial cells	KRT5|KRT14|TP63	KRT5|KRT14|TP63|KRT15|COL17A1|DST|KRT17|ITGA6|ITGB4	\bbasal|keratinocyte	
+Epithelial	Esq	suprabasal squamous cells	KRT4|KRT13|KRT76	KRT4|KRT13|KRT76|KRT6A|KRT16|KRT6B|SPRR1B|IVL|DSG3	suprabasal|squamous	
+Epithelial	Eker	spinous keratinocytes	KRT1|KRT10|DSG1	KRT1|KRT10|DSG1|KRT2|DSC1|IVL|SFN|DMKN|KRTDAP	spinous|keratinocyte	squamous
+Epithelial	Egr	granular keratinocytes	FLG|LORICRIN|FLG2	FLG|LORICRIN|FLG2|KRTDAP|CDSN|TGM1|CALML5|SPINK5	granular|cornified	squamous
+Epithelial	Ewound	keratin-rich reactive epithelial cells	KRT6A|KRT16|KRT6B	KRT6A|KRT16|KRT6B|KRT17|S100A7|SPRR1B|S100A8|PI3	wound|reactive	
+Epithelial	Ehair	hair follicle cells	KRT75|KRT71|KRT25|KRT85	KRT75|KRT71|KRT25|KRT85|KRT17|KRT15|SOX9|LHX2|KRT31	hair follic	skin
+Epithelial	Esweat	sweat gland cells	DCD|PIP|AQP5	DCD|PIP|AQP5|KRT18|KRT7|CA2|CFTR|FOXA1	sweat	skin
+Epithelial	Eser	serous acinar cells	PRB1|PRB3|STATH|AMY1A|LTF	PRB1|PRB3|STATH|AMY1A|LTF|LYZ|BPIFA2|AQP5|PIP|HTN1|PRH1	serous|acinar	gland
+Epithelial	Emuc	mucous acinar cells	MUC5B|MUC7|BPIFB2	MUC5B|MUC7|BPIFB2|TFF3|AQP5|AGR2|ZG16B|MUC19	mucous|muc5b	gland
+Epithelial	Educt	ductal cells	KRT7|KRT19|KRT8	KRT7|KRT19|KRT8|KRT18|CFTR|SLC12A2|KRT23|SLC26A6|MUC1	duct	gland
+Epithelial	Emyo	myoepithelial cells	ACTA2|MYL9|CNN1	ACTA2|MYL9|CNN1|TAGLN|KRT14|KRT5|TP63|KRT17|CALD1	myoepi	gland
+Epithelial	EAT1	type 1 alveolar cells	AGER|AQP5|CAV1	AGER|AQP5|CAV1|PDPN|CLIC5|HOPX|EMP2|RTKN2|CAV2	^at1|^ati$|type.1.alveolar|alveolar type 1	lung
+Epithelial	EAT2	type 2 alveolar cells	SFTPC|SFTPA1|SFTPA2|SFTPB	SFTPC|SFTPA1|SFTPA2|SFTPB|ABCA3|NAPSA|LAMP3|SLC34A2|SFTPD|LPCAT1	at2|atii|type.2.alveolar|alveolar type 2	lung
+Epithelial	EATtr	transitional alveolar cells	KRT8|CLDN4|KRT17	KRT8|CLDN4|KRT17|KRT19|SFN|KRT18|LGALS3|KRT7|CDKN1A	transitional at|basaloid|krt5-	lung
+Epithelial	Eclub	club cells	SCGB1A1|SCGB3A2|SCGB3A1	SCGB1A1|SCGB3A2|SCGB3A1|CYP2F1|CYP2B6|SLC34A2|MUC1|LTF	club|scgb	lung
+Epithelial	Ecil	ciliated cells	FOXJ1|RSPH1|TPPP3	FOXJ1|RSPH1|TPPP3|CAPS|RSPH9|DNAH5|CFAP70|CFAP43	ciliated	
+Epithelial	Edeu	deuterosomal cells	DEUP1|CDC20B|CCNO	DEUP1|CDC20B|CCNO|MCIDAS|FOXJ1|PLK4|RFX2|CEP78	deuterosomal|differentiating ciliated	
+Epithelial	Eion	ionocytes	FOXI1|ASCL3|CFTR	FOXI1|ASCL3|CFTR|ATP6V1B1|ATP6V0D2|SLC26A4|BSND	ionocyte	airway
+Epithelial	Egate	goblet cells	MUC5AC|MUC5B|SPDEF	MUC5AC|MUC5B|SPDEF|TFF3|AGR2|BPIFB1|FOXA3|CLCA1	goblet|muc5	airway
+Epithelial	Egutg	intestinal goblet cells	MUC2|SPINK4|CLCA1	MUC2|SPINK4|CLCA1|TFF3|FCGBP|ZG16|AGR2|ATOH1|RETNLB	goblet	gut
+Epithelial	EEnt	absorptive enterocytes	ALPI|APOA4|FABP2|SI	ALPI|APOA4|FABP2|SI|APOA1|FABP1|SLC5A1|ALDOB|VIL1	enterocyte|villus	gut
+Epithelial	ECol	absorptive colonocytes	CA1|SLC26A3|CEACAM7	CA1|SLC26A3|CEACAM7|KRT20|CEACAM1|AQP8|GUCA2A|GUCA2B	colonocyte	gut
+Epithelial	EBest	BEST4-like absorptive cells	BEST4|OTOP2|CA7	BEST4|OTOP2|CA7|GUCA2A|GUCA2B|SPIB|CFTR	best4	gut
+Epithelial	EPan	Paneth cells	DEFA5|DEFA6|REG3A	DEFA5|DEFA6|REG3A|LYZ|PLA2G2A|ITLN2|MMP7|REG1A	paneth	gut
+Epithelial	Ecrypt	crypt stem-like cells	LGR5|OLFM4|ASCL2|SMOC2	LGR5|OLFM4|ASCL2|SMOC2|SOX9|RNF43|AXIN2|EPHB2|CD44	stem|olfm4|crypt	gut
+Epithelial	ETA	transit amplifying cells	MKI67|TOP2A|PCNA	MKI67|TOP2A|PCNA|PCLAF|UBE2C|TYMS|CENPF|OLFM4	^ta$|mki67|transit amplifying	gut
+Epithelial	Emcell	intestinal M cells	GP2|SPIB|CCL20	GP2|SPIB|CCL20|TNFRSF11A|MARCKSL1|TNFAIP2|SOX8	m cell	gut
+Epithelial	Etuft	tuft cells	POU2F3|TRPM5|DCLK1	POU2F3|TRPM5|DCLK1|AVIL|GFI1B|PLCB2|IL17RB|RGS13	tuft|brush cell	
+Epithelial	Eend	neuroendocrine cells	CHGA|CHGB|INSM1	CHGA|CHGB|INSM1|NEUROD1|SCG2|SCG3|PCSK1|PCSK2|SYP	enteroendocrine|neuroendocrine|pnec|^nec	
+Epithelial	Eec	enterochromaffin cells	TPH1|DDC	TPH1|DDC|CHGA|CHGB|SLC18A1|PCSK1|REG4	enterochromaffin	gut
+Epithelial	Echief	gastric chief cells	PGC|PGA3|PGA4|PGA5	PGC|PGA3|PGA4|PGA5|CBLIF|LIPF|AZGP1	peptic	gut
+Epithelial	EPar	gastric parietal cells	ATP4A|ATP4B	ATP4A|ATP4B|CBLIF|CLIC6|KCNQ1|SLC26A7	parietal	gut
+Epithelial	EKp	proximal tubule cells	LRP2|CUBN|SLC34A1	LRP2|CUBN|SLC34A1|SLC5A2|SLC13A1|ALDOB|AQP1|SLC22A6	^pt$|proximal tubule	kidney
+Epithelial	EKt	thick ascending limb cells	UMOD|SLC12A1|KCNJ1	UMOD|SLC12A1|KCNJ1|CLDN16|CASR|CLDN10|HNF1B	^tal$|thick ascending	kidney
+Epithelial	EKd	distal tubule cells	SLC12A3|PVALB	SLC12A3|PVALB|TRPM6|SLC8A1|CALB1|FXYD2	^dct|distal convoluted	kidney
+Epithelial	EKc	collecting duct principal cells	AQP2|AQP3|SCNN1G	AQP2|AQP3|SCNN1G|SCNN1B|FXYD4|AVPR2|AQP4	^pc$|principal	kidney
+Epithelial	EKi	intercalated cells	ATP6V1B1|ATP6V0A4|SLC4A1	ATP6V1B1|ATP6V0A4|SLC4A1|FOXI1|SLC26A4|CA2|SLC4A9	^ic$|intercalated	kidney
+Epithelial	EKpo	podocytes	NPHS1|NPHS2|SYNPO	NPHS1|NPHS2|SYNPO|PODXL|WT1|PLCE1|MAGI2|PTPRO	podocyt	kidney
+Epithelial	EEndo	endometrial secretory cells	PAEP|SCGB2A1|GPX3	PAEP|SCGB2A1|GPX3|MUC1|SPP1|PAX8|KRT8|WFDC2	secretory	uterus
+Endothelial	EnArt	arterial endothelial cells	GJA5|EFNB2|BMX|SOX17	GJA5|EFNB2|BMX|SOX17|SEMA3G|HEY1|DLL4|CXCL12|GJA4	arterial|artery|ve art	
+Endothelial	EnVen	venous endothelial cells	ACKR1|NR2F2|SELP	ACKR1|NR2F2|SELP|VWF|ICAM1|PLVAP|VCAM1|SELE	venous|venule|vein|ve ven	
+Endothelial	EnCap	capillary endothelial cells	CA4|RGCC|EMCN	CA4|RGCC|EMCN|CD36|PLVAP|KDR|GPIHBP1|RAMP2	capillary|ve cap|/cap	
+Endothelial	EnLym	lymphatic endothelial cells	PROX1|LYVE1|FLT4|CCL21	PROX1|LYVE1|FLT4|CCL21|PDPN|TFF3|MMRN1|RELN	lymphatic|lec	
+Endothelial	EnSin	sinusoidal endothelial cells	CLEC4G|STAB2|CLEC4M	CLEC4G|STAB2|CLEC4M|FCGR2B|LYVE1|OIT3|DNASE1L3|F8	sinusoid|lsec	liver
+Endothelial	EnAir	aerocyte capillary cells	EDNRB|TBX2|SOSTDC1	EDNRB|TBX2|SOSTDC1|CA4|KDR|HPGD|FOXP2	aerocyte	lung
+Endothelial	EnGCap	general capillary cells	GPIHBP1|FCN3|EDN1	GPIHBP1|FCN3|EDN1|CD36|CA4|RGCC|IL7R	general capillary	lung
+Endothelial	EnCNS	brain endothelial cells	SLC2A1|MFSD2A|ABCB1	SLC2A1|MFSD2A|ABCB1|CLDN5|ABCG2|SLCO1C1|SLC7A5	brain|cerebr	cns
+Endothelial	EnInfl	adhesion molecule-rich endothelial cells	SELE|VCAM1|ICAM1	SELE|VCAM1|ICAM1|ACKR1|SELP|CXCL8|CCL2|CLU	inflam|activat	
+Endothelial	EnAng	angiogenic endothelial cells	ESM1|APLN|ANGPT2	ESM1|APLN|ANGPT2|CXCR4|DLL4|KDR|PGF|COL4A1	angiogenic|tip	
+Fibroblast	Fpi	adventitial-like fibroblasts	PI16|DPT|CD34	PI16|DPT|CD34|DPP4|CFD|SFRP2|C7|C3|APOD	adventitial|pi16	
+Fibroblast	Fc15	basement membrane-associated fibroblasts	COL15A1|FBLN1|MFAP5	COL15A1|FBLN1|MFAP5|COL18A1|CXCL14|C7|EFEMP1	col15	
+Fibroblast	Fecm	matrix-rich fibroblasts	POSTN|CTHRC1|COL11A1	POSTN|CTHRC1|COL11A1|COL1A1|COL3A1|FAP|TNC|COL12A1|COMP	postn|cthrc	
+Fibroblast	Fmyo	myofibroblasts	ACTA2|TAGLN|MYL9	ACTA2|TAGLN|MYL9|TPM2|CNN1|MYLK|COL1A1|COL3A1	myofibro	
+Fibroblast	Finf	inflammatory fibroblasts	IL6|CXCL8|CXCL1|CXCL2	IL6|CXCL8|CXCL1|CXCL2|CCL2|CCL7|CXCL3|PTGS2|IL11|ICAM1	inflam	
+Fibroblast	Fcx	chemokine-rich fibroblasts	CXCL12|CCL19|CCL21	CXCL12|CCL19|CCL21|CXCL13|CCL2|CCL11|IL33|IL7|C3	reticular|cxcl12	
+Fibroblast	Fhla	MHC class II-rich fibroblasts	HLA-DRA|HLA-DPA1|HLA-DRB1	HLA-DRA|HLA-DPA1|HLA-DRB1|CD74|HLA-DQA1|HLA-DPB1|CIITA	hla	
+Fibroblast	Fsyn	lining-like synovial fibroblasts	PRG4|HAS1|CD55	PRG4|HAS1|CD55|CLIC5|HBEGF|MMP3|HTRA1|PDPN	\blining|prg4	joint
+Fibroblast	Fsub	sublining-like synovial fibroblasts	THY1|CXCL12|NOTCH3	THY1|CXCL12|NOTCH3|C3|CCL2|COL1A1|FAP|CD34	sublining	joint
+Fibroblast	Fvg	leptomeningeal-like fibroblasts	COL1A1|COL1A2|DCN	COL1A1|COL1A2|DCN|LUM|COL3A1|PDGFRA|APOD|PTGDS	leptomeningeal	cns
+Fibroblast	Falv	alveolar fibroblasts	COL13A1|NPNT|TCF21	COL13A1|NPNT|TCF21|ITGA8|WNT2|INMT|LIMCH1|PDGFRA	alveolar	lung
+Fibroblast	Fgum	periodontal ligament-like fibroblasts	ASPN|POSTN|SCX	ASPN|POSTN|SCX|COL12A1|OMD|TNMD|COL1A1	ligament	oral
+Fibroblast	Fendo	decidual-like stromal cells	IGFBP1|PRL|LEFTY2	IGFBP1|PRL|LEFTY2|FOXO1|DCN|CXCL14|HAND2	decidual	uterus
+Fibroblast	Fgut	intestinal niche fibroblasts	WNT2B|RSPO3|GREM1	WNT2B|RSPO3|GREM1|WNT5A|SOX6|BMP4|BMP5|FOXL1	crypt|grem	gut
+Mural	Mperi	pericytes	RGS5|KCNJ8|ABCC9	RGS5|KCNJ8|ABCC9|CSPG4|PDGFRB|NDUFA4L2|HIGD1B|NOTCH3	pericyte|^per$	
+Mural	Msm	smooth muscle cells	MYH11|CNN1|ACTG2|LMOD1	MYH11|CNN1|ACTG2|LMOD1|ACTA2|TAGLN|MYL9|DES|MYLK	smooth|smc|^sm$	
+Mural	Mmes	mesangial cells	ITGA8|PDGFRB|GATA3	ITGA8|PDGFRB|GATA3|MEIS1|COL4A1|DES|ACTA2|POSTN	mesangial	kidney
+Mesothelial	Mes	mesothelial cells	MSLN|UPK3B|WT1	MSLN|UPK3B|WT1|UPK1B|LRRN4|KRT19|KRT8|PDPN	mesothel	
+Adipocyte	Adw	lipid-storing adipocytes	ADIPOQ|PLIN1|CIDEC	ADIPOQ|PLIN1|CIDEC|LEP|LPL|FABP4|AQP7|LIPE|DGAT2	adipocyte	
+Adipocyte	Adb	thermogenic-like adipocytes	UCP1|CIDEA|PPARGC1A	UCP1|CIDEA|PPARGC1A|DIO2|ELOVL3|ADIPOQ|PLIN1	brown|beige	
+Hepatocyte	Hcen	pericentral hepatocytes	CYP2E1|GLUL|CYP1A2	CYP2E1|GLUL|CYP1A2|CYP3A4|OAT|AXIN2|LGR5	centralhep|centrilobular|pericentral	liver
+Hepatocyte	Hport	periportal hepatocytes	HAL|CPS1|ASS1	HAL|CPS1|ASS1|PCK1|OTC|G6PC1|ARG1|ASL	portalhep|periportal	liver
+Hepatocyte	Hlip	lipid metabolism-rich hepatocytes	FASN|SCD|ACACA	FASN|SCD|ACACA|APOB|APOA1|ACLY|DGAT2|PLIN2	lipid	liver
+Cholangiocyte	Chol	biliary epithelial cells	KRT19|KRT7|CFTR	KRT19|KRT7|CFTR|EPCAM|MUC1|ANXA4|SOX9|SCTR	cholang	liver
+Stellate	STq	retinoid-associated stellate cells	LRAT|RBP1|RELN	LRAT|RBP1|RELN|CYGB|COLEC11|LHX2|HGF	quiescent	
+Stellate	STa	matrix-rich stellate cells	COL1A1|ACTA2|POSTN	COL1A1|ACTA2|POSTN|TAGLN|COL3A1|COL1A2|PDGFRB|TIMP1	activat	
+Cardiomyocyte	Catr	atrial-like cardiomyocytes	MYL7|MYH6|NPPA	MYL7|MYH6|NPPA|SLN|KCNJ3|GJA5|MYL4	atrial	
+Cardiomyocyte	Cven	ventricular-like cardiomyocytes	MYL2|MYH7|IRX4	MYL2|MYH7|IRX4|HEY2|PLN|TNNI3|HAND1	ventric	
+Cardiomyocyte	Cstr	stress-associated cardiomyocytes	NPPB|ANKRD1|FHL1	NPPB|ANKRD1|FHL1|NPPA|ACTA1|MYH7|CSRP3	stress	
+Chondrocyte	Cmat	matrix-rich chondrocytes	ACAN|COL2A1|MATN3	ACAN|COL2A1|MATN3|COL9A1|COL9A2|COMP|HAPLN1|CHAD	articular	
+Chondrocyte	Chyp	hypertrophic-like chondrocytes	COL10A1|MMP13|RUNX2	COL10A1|MMP13|RUNX2|ALPL|IHH|MEF2C|SPP1	hypertroph	
+Chondrocyte	Csup	surface-like chondrocytes	PRG4|CLU|CRTAC1	PRG4|CLU|CRTAC1|TNC|VIM|HAS1|CD55	surface	
+Odontoblast	Oden	dentin-forming odontoblasts	DSPP|DMP1|PHEX	DSPP|DMP1|PHEX|MEPE|MMP20|SP7|IBSP	dmp1|dspp	
+Odontoblast	Omat	matrix-rich odontoblasts	OMD|ALPL|BGLAP	OMD|ALPL|BGLAP|COL1A1|SPARC|SPP1|COL1A2	omd|alpl|early	
+Melanocyte	Mel	pigment-producing melanocytes	TYR|TYRP1|DCT	TYR|TYRP1|DCT|PMEL|MLANA|OCA2|SLC45A2|MITF	melanocyte	
+Neuron	Nexc	glutamatergic neurons	SLC17A7|SLC17A6|CAMK2A	SLC17A7|SLC17A6|CAMK2A|SATB2|TBR1|NEUROD2|CUX2|NRGN	glutamatergic|exc	cns
+Neuron	Nit	upper-layer excitatory neurons	CUX2|CUX1|LINC00507	CUX2|CUX1|LINC00507|SATB2|RORB|SLC17A7|CALB1	l2/3|l4 |upper.layer	cns
+Neuron	Ndeep	deep-layer excitatory neurons	TLE4|FOXP2|FEZF2|TBR1	TLE4|FOXP2|FEZF2|TBR1|BCL11B|SLC17A7|CRYM|RORB	l5|l6|deep.layer	cns
+Neuron	Ninh	GABAergic neurons	GAD1|GAD2|SLC32A1	GAD1|GAD2|SLC32A1|DLX1|DLX2|SLC6A1|ERBB4	gaba|inh|interneuron	
+Neuron	Npval	parvalbumin interneurons	PVALB|KCNC1	PVALB|KCNC1|GAD1|GAD2|LHX6|GABRA1|TAC1	pvalb	cns
+Neuron	Nsst	somatostatin interneurons	SST	SST|GAD1|GAD2|LHX6|NPY|GRM1	sst	cns
+Neuron	Nvip	VIP interneurons	VIP	VIP|GAD1|GAD2|HTR3A|CALB2|CRH	vip	cns
+Neuron	Nlamp	LAMP5 interneurons	LAMP5|RELN	LAMP5|RELN|GAD1|GAD2|LHX1|KIT|NDST4	lamp5	cns
+Neuron	Ndopa	dopaminergic neurons	TH|SLC6A3|NR4A2	TH|SLC6A3|NR4A2|SLC18A2|DDC|ALDH1A1|PITX3|EN1	dopamin	cns
+Neuron	Nch	cholinergic neurons	CHAT|SLC18A3|SLC5A7	CHAT|SLC18A3|SLC5A7|ACHE|ISL1|SLC17A6|PRPH	cholinerg	
+Neuron	Nent	enteric neurons	PHOX2B|RET|HAND2	PHOX2B|RET|HAND2|ELAVL4|PRPH|TUBB3|NOS1|VIP	enteric	gut
+Neuron	Nsen	sensory neurons	SCN10A|TRPV1|P2RX3	SCN10A|TRPV1|P2RX3|PRPH|CALCA|TAC1|NTRK1|SCN11A	sensory|afferent	
+Astrocyte	Ahome	transporter-rich astrocytes	SLC1A2|SLC1A3|SLC6A11	SLC1A2|SLC1A3|SLC6A11|GLUL|ATP1A2|ALDH1L1|SLC4A4|AQP4	homeostat	
+Astrocyte	Areact	reactive-like astrocytes	GFAP|SERPINA3|VIM	GFAP|SERPINA3|VIM|C3|CHI3L1|CD44|CLU|OSMR	reactive	
+Astrocyte	Aves	perivascular-like astrocytes	AQP4|GJA1|KCNJ10	AQP4|GJA1|KCNJ10|MLC1|AGT|DTNA|SLC4A4	perivascular	
+Oligodendrocyte	Oimm	immature oligodendrocytes	BCAS1|ENPP6|TCF7L2	BCAS1|ENPP6|TCF7L2|GPR17|MYRF|ITPR2|SOX10|TNS3	immature|imolg	
+Oligodendrocyte	Omy	myelin-rich oligodendrocytes	MOG|MOBP|MBP|MAG	MOG|MOBP|MBP|MAG|PLP1|OPALIN|CLDN11|CNP|MAL	myelin|mature	
+Oligodendrocyte	Ostr	stress-associated oligodendrocytes	CRYAB|HSPA1A|HSPB1	CRYAB|HSPA1A|HSPB1|HSP90AA1|HSPH1|DNAJB1|FOS|JUN	stress	
+OPC	Opre	oligodendrocyte precursors	PDGFRA|VCAN|CSPG4	PDGFRA|VCAN|CSPG4|SOX6|OLIG2|PTPRZ1|LHFPL3|BCAN	opc|precursor	
+OPC	Ocom	committed oligodendrocyte precursors	GPR17|TCF7L2|ENPP6	GPR17|TCF7L2|ENPP6|BCAS1|OLIG1|SOX10|ITPR2	committed|cops	
+Microglia	MGhome	homeostatic-like microglia	P2RY12|TMEM119|GPR34	P2RY12|TMEM119|GPR34|CX3CR1|P2RY13|SALL1|OLFML3|HEXB	homeostat	
+Microglia	MGlip	lipid-associated microglia	TREM2|LPL|GPNMB|APOE	TREM2|LPL|GPNMB|APOE|SPP1|APOC1|CD9|CTSB|AXL	trem2|lipid	
+Microglia	MGhla	MHC class II-rich microglia	HLA-DRA|HLA-DPA1|HLA-DRB1	HLA-DRA|HLA-DPA1|HLA-DRB1|CD74|HLA-DQA1|HLA-DPB1|CIITA	hla	
+Microglia	MGinf	chemokine-rich microglia	CCL3|CCL4|CXCL8	CCL3|CCL4|CXCL8|IL1B|TNF|CCL2|NFKBIA|PTGS2	chemokine|inflam	
+Microglia	MGsyn	complement-rich microglia	C1QA|C1QB|C1QC	C1QA|C1QB|C1QC|C3|CSF1R|TYROBP|CTSS|C3AR1	complement	
+Glia	Gmy	myelinating Schwann cells	MPZ|PMP22|PRX	MPZ|PMP22|PRX|EGR2|MAG|MBP|SOX10|PLP1	schwann	
+Glia	Gnm	nonmyelinating Schwann-like cells	NGFR|NCAM1|CDH19	NGFR|NCAM1|CDH19|S100B|SOX10|GFAP|FABP7|ERBB3	schwann	
+Glia	Gent	enteric glia	S100B|PLP1|SOX10	S100B|PLP1|SOX10|SLC1A3|GFAP|FABP7|ERBB3|SLC6A11	enteric|enteroglial	gut
+*	Scycle	cycling	MKI67|TOP2A|TYMS	MKI67|TOP2A|TYMS|PCLAF|PCNA|CENPF|UBE2C|BIRC5|RRM2|STMN1	mki67|cycling|proliferat	
+*	Sifn	interferon-responsive	ISG15|IFIT1|IFIT3|MX1	ISG15|IFIT1|IFIT3|MX1|OAS1|OAS2|IFITM1|IFI6|RSAD2|IFI44L|IFIT2	interferon|ifn	
+*	Sieg	immediate early response	FOS|JUN|EGR1	FOS|JUN|EGR1|FOSB|DUSP1|IER2|JUNB|NR4A1|ATF3	immediate early	
+*	Sstress	heat shock response	HSPA1A|HSPA1B|DNAJB1	HSPA1A|HSPA1B|DNAJB1|HSPH1|HSP90AA1|HSPA6|HSPB1|HSPD1	stress|heat shock	

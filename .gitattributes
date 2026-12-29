@@ -4,3 +4,5 @@
 *.tsv linguist-generated=true
 *.tsv.gz binary
 *.npz binary
+# Empty terminal fields in the source tables are significant.
+*.tsv whitespace=-blank-at-eol

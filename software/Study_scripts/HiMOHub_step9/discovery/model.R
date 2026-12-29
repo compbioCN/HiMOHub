@@ -1,0 +1,23 @@
+suppressPackageStartupMessages({library(limma);library(edgeR)})
+d=read.delim("designs.tsv",colClasses="character")
+fit_one=function(tag){
+  f=file.path('models',tag)
+  X=as.matrix(read.delim(paste0(f,'.design')))
+  g=read.delim(paste0(f,'.gene'),colClasses="character")$gene
+  y=matrix(readBin(paste0(f,'.bin'),integer(),nrow(X)*length(g),size=4,endian="little"),nrow=length(g),dimnames=list(g,NULL))
+  stopifnot(all(colSums(y)>0))
+  a=DGEList(y)
+  a=a[filterByExpr(a,group=X[,2]),,keep.lib.sizes=FALSE]
+  a=calcNormFactors(a)
+  v=voom(a,design=X,plot=FALSE)
+  fit=eBayes(lmFit(v,X))
+  tt=topTable(fit,coef=2,number=Inf,confint=TRUE,sort.by='P')
+  con=gzfile(paste0(f,'.de.tsv.gz'),'wt',compression=1)
+  write.table(data.frame(gene=rownames(tt),tt),con,sep='\t',quote=FALSE,row.names=FALSE)
+  close(con)
+  saveRDS(list(samples=a$samples,prior=fit$df.prior,s2=fit$s2.prior),paste0(f,'.fit.rds'))
+  c(nrow(tt),sum(tt$adj.P.Val<.05))
+}
+o=parallel::mclapply(d$tag,fit_one,mc.cores=18,mc.preschedule=FALSE)
+stopifnot(!any(sapply(o,inherits,'try-error')))
+write.table(cbind(d,genes=sapply(o,'[',1),hits=sapply(o,'[',2)),'de.tsv',sep='\t',quote=FALSE,row.names=FALSE)

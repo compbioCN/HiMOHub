@@ -1,0 +1,40 @@
+#links a[href="/workspace"] {
+  white-space: nowrap;
+}
+
+@media(min-width:1061px) and (max-width:1200px) {
+  .hd nav {
+    gap: 6px;
+    width: 98%;
+  }
+  .hd #links {
+    gap: 9px;
+    font-size: 14px;
+  }
+  .hd .wordmark {
+    font-size: 21px;
+    gap: 4px;
+  }
+  .hd .wordmark img {
+    width: 34px;
+    height: 34px;
+  }
+  .hd #open37 {
+    padding: 7px;
+    font-size: 14px;
+  }
+  .hd #open37 svg {
+    display: none;
+  }
+}
+
+@media(min-width:1201px) and (max-width:1499px) {
+  .hd nav {
+    width: 96%;
+    gap: 10px;
+  }
+  .hd #links {
+    gap: clamp(11px,1vw,15px);
+    font-size: clamp(14px,1.15vw,16px);
+  }
+}

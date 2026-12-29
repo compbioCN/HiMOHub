@@ -1,0 +1,26 @@
+suppressPackageStartupMessages({library(data.table);library(matrixStats)})
+setDTthreads(1)
+dk=Sys.getenv('DK')
+s=fread('samples.tsv',sep='\t',quote='',colClasses='character',na.strings=NULL)
+ks=unique(s$source)
+get=function(k)readRDS(file.path(dk,paste0(k,'.rds')))
+gn=setNames(lapply(ks,function(k)rownames(get(k))),ks)
+genes=sort(intersect(gn[['14905']],gn[['121212']]),method='radix')
+genes=genes[!grepl('^(LOC[0-9]|MT-|RPS[0-9]|RPL[0-9]|XIST$|RPS4Y[12]$|KDM5D$|DDX3Y$|UTY$|EIF1AY$|ZFY$)',genes)]
+print(c(length(genes),length(Reduce(intersect,gn))))
+writeLines(genes,'background.txt')
+for(k in ks){
+ a=get(k)
+ sub=s[source==k]
+ g=intersect(genes,gn[[k]])
+ if(k%in%c('PSO_tx_skin','PSO_tx_blood'))g=intersect(g,intersect(gn[['PSO_tx_skin']],gn[['PSO_tx_blood']]))
+ if(k%in%c('137218','137220'))g=intersect(g,intersect(gn[['137218']],gn[['137220']]))
+ bad=setdiff(sub$column,colnames(a))
+ print(c(k,length(g),length(bad),head(bad,3)))
+ stopifnot(!length(bad))
+ x=a[g,sub$column,drop=FALSE]
+ m=(t(colRanks(x,ties.method='average',preserveShape=TRUE))-.5)*100/length(g)
+ stopifnot(ncol(m)==length(g),max(abs(rowMeans(m)-50))<1e-4)
+ writeLines(g,file.path(dk,paste0(k,'.genes')))
+ writeBin(as.numeric(t(m)),file.path(dk,paste0(k,'.bin')),size=4,endian="little")
+}

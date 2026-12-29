@@ -1,0 +1,22 @@
+# Keep all generated data, private intermediate files and local builds out of Git.
+*
+!*/
+!*.py
+!*.cpp
+!*.R
+!*.md
+!Makefile
+!.gitignore
+!requirements.txt
+!core/genes.tsv
+!core/ensembl.tsv
+!names/major.tsv
+!names/panels.tsv
+!names/conflicts.tsv
+!technical/other_project_keys.tsv
+!release/analysis_counts.json
+!release/clusters.tsv
+!report/Atlas_global_lineages.tsv
+.cache/
+.tmp/
+__pycache__/

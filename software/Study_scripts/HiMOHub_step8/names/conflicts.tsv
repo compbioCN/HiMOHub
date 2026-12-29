@@ -1,0 +1,8 @@
+project	label	proposed	basis
+CELLxGENE/0e5c75da-7bc9-4a2c-83fc-ef1e378bd5f9	platelet	Basophil	Reference subsample of 233 profiles. Two or more of CLC, HDC, FCER1A, IL3RA, CCR3, MS4A2 detected in 97.4%. Two or more of PF4, PPBP, GP9, GP1BA, GP1BB, GP6 detected in 0.0%.
+CELLxGENE/19053a82-9c89-4fb8-bd19-d7b1800b0b7b	gastrointestinal tract (lamina propria) macrophage	Fibroblast	Reference subsample of 306 profiles. Two or more of COL3A1, COL1A1, COL1A2, DCN, LUM, DPT detected in 98.0%. Two or more of C1QA, C1QC, CD68, LST1, CD14, TYROBP detected in 1.6%.
+CELLxGENE/5e9d9956-b1f8-4b59-9c67-91d13b47c8bd	subepithelial intestinal fibroblast	MonoMac	Reference subsample of 32 profiles. Two or more of LST1, TYROBP, CD14, CD68, FCN1, C1QA detected in 81.2%. Two or more of COL3A1, COL1A1, COL1A2, DCN, LUM, DPT detected in 0.0%.
+CELLxGENE/d18736c3-6292-4379-919a-d6d973204c87	myeloid dendritic cell	Other	Reference subsample of 147 profiles. Two or more of CD3D, CD3E, CD3G, TRAC, TRBC1, TRBC2 detected in 29.9%. Two or more of CD1C, CD1E, CLEC10A, FCER1A, CLEC9A, XCR1 detected in 0.0%.
+CELLxGENE/fe7aae33-6f7c-41a5-8d29-9996a9ddf1ab	cardiac neuron	Glia	Reference subsample of 31 profiles. Two or more of MPZ, CDH19, S100B, SOX10, ERBB3, PMP22 detected in 83.9%. Two or more of SNAP25, SYT1, STMN2, TUBB3, NEFL, MAP2 detected in 0.0%.
+GEO/GSE212837	NKTcell	Other	Reference subsample of 97 profiles. Two or more of CPS1, ALB, FGB, APOB, SERPINA1, CYP2E1 detected in 79.4%. Two or more of CD3D, CD3E, CD3G, TRAC, TRBC1, TRBC2 detected in 5.2%.
+GEO/GSE324954	Neuron	Glia	Reference subsample of 24 profiles. Two or more of MPZ, CDH19, S100B, SOX10, PLP1, PMP22 detected in 100.0%. Two or more of SNAP25, SYT1, STMN2, TUBB3, NEFL, MAP2 detected in 0.0%.

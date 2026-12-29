@@ -1,0 +1,6 @@
+# CPython 3.13 on Linux. Build tools and the optional mapper have separate dependencies.
+numpy==2.4.6
+scipy==1.18.0
+Pillow==12.2.0
+defusedxml==0.7.1
+pyBigWig==0.3.30

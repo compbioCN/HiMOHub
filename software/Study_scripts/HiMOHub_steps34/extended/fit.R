@@ -1,0 +1,50 @@
+suppressPackageStartupMessages({library(data.table);library(limma);library(edgeR)})
+options(warn=1);setDTthreads(1)
+read1=function(p)fread(p,sep='\t',header=T,quote='',na.strings=c(''),data.table=F)
+write1=function(v,p)fwrite(v,p,sep='\t',quote=F,na='')
+model=function(path){
+ rd=function(n)read1(file.path(path,n));job=fread(file.path(path,'model.tsv'),sep='\t',quote='',na.strings='',data.table=FALSE,colClasses=list(character='disease_id'));m=rd('design.tsv');f=rd('features.tsv')
+ y=as.matrix(fread(file.path(path,'matrix.tsv.gz'),header=F,sep='\t',showProgress=FALSE))
+ a=m$arm=='case';n1=sum(a);n0=sum(!a)
+ stopifnot(nrow(y)==nrow(f),ncol(y)==nrow(m),n1==job$n_case,n0==job$n_control,min(n1,n0)>=3,all(is.finite(y)),!anyDuplicated(f$feature))
+ pack=function(f,b,s,df,p=NULL){if(is.null(p))p=2*pt(-abs(b/s),df)
+  d=qt(.975,df)*s
+  z=data.table(job=job$job,feature=f$feature,symbol=f$symbol,effect=b,se=s,lo=b-d,hi=b+d,p=p,n_case=n1,n_control=n0)
+  z=z[is.finite(se)&se>1e-12&is.finite(p)&is.finite(lo)&is.finite(hi)]
+  if(nrow(z)==0)stop('No estimable effects ',job$job)
+  z[,fdr:=p.adjust(p,'BH')];z
+ }
+ if(job$paired==1){
+  stopifnot(job$method=='paired_t',n1>=4,setequal(m$donor[a],m$donor[!a]))
+  d=y[,a,drop=F]-y[,!a,drop=F][,match(m$donor[a],m$donor[!a]),drop=F]
+  b=rowMeans(d);s=sqrt(rowSums((d-b)^2)/(n1*(n1-1)))
+  z=pack(f,b,s,n1-1)
+ }else{
+  x=cbind(intercept=1,case=as.numeric(a))
+  if(job$adjust!='none')for(k in strsplit(job$adjust,'+',fixed=T)[[1]]){
+   v=m[[k]];stopifnot(length(v)==nrow(m),!anyNA(v))
+   if(length(unique(v))==1)next
+   if(k%in%c('log_peaks','age','log_depth'))x=cbind(x,as.numeric(v)-mean(as.numeric(v)))else x=cbind(x,model.matrix(~factor(v))[,-1,drop=F])
+  }
+  df=nrow(x)-ncol(x);stopifnot(qr(x)$rank==ncol(x),df>=3)
+  if(job$method=='voom'){
+   d=DGEList(counts=y);keep=filterByExpr(d,group=a);d=calcNormFactors(d[keep,,keep.lib.sizes=FALSE])
+   v=voom(d,x,plot=FALSE);fit=eBayes(lmFit(v,x),robust=TRUE)
+   z=pack(f[keep,],fit$coefficients[,2],fit$stdev.unscaled[,2]*sqrt(fit$s2.post),fit$df.total,fit$p.value[,2])
+  }else{
+   stopifnot(job$method=='HC3')
+   u=solve(crossprod(x),t(x));b=y%*%t(u);h=rowSums(t(u)*x);stopifnot(max(h)<.999999)
+   e=(y-b%*%t(x));s=sqrt(drop((e^2)%*%((u[2,]/(1-h))^2)))
+   z=pack(f,b[,2],s,df)
+  }
+ }
+ job$n_input=nrow(f);job$n_features=nrow(z);job$n_fdr05=sum(z$fdr<.05)
+ cat(job$job,nrow(z),job$n_fdr05,'\n')
+ list(q=job,v=z)
+}
+dirs=list.dirs('input',recursive=FALSE,full.names=TRUE)
+all0=lapply(dirs,model)
+v=rbindlist(lapply(all0,'[[','v'));v[,q_global:=p.adjust(p,'BH')]
+q=rbindlist(lapply(all0,'[[','q'))
+q[,n_global05:=v[,.(n=sum(q_global<.05)),by=job]$n]
+write1(v,'evidence.tsv.gz');write1(q,'summary.tsv')

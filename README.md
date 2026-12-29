@@ -5,6 +5,8 @@
 <p align="center">
   <a href="https://himohub.sklod.top/"><strong>Explore HiMOHub</strong></a> ·
   <a href="https://himohub.sklod.top/research">Ask HiMOAgent</a> ·
+  <a href="docs/pipeline.md">Study code</a> ·
+  <a href="web/README.md">Web application</a> ·
   <a href="docs/REPRODUCE.md">Reproduce results</a> ·
   <a href="https://doi.org/10.5281/zenodo.25744494">Zenodo data</a> ·
   <a href="CITATION.cff">Cite</a>
@@ -12,13 +14,25 @@
 
 HiMOHub connects inflammatory responses across diseases to the cells and tissue sites in which they occur. Start with a disease, a gene or a transcriptional program. Follow its signal from a tissue measurement to a cell population, then check how consistently the pattern appears across studies.
 
-The [web portal](https://himohub.sklod.top/) provides interactive analyses. This repository contains the analysis code, reference tables and reproducible examples for *A multi-omic atlas reveals the cellular architecture of inflammation across human diseases*.
+The [web portal](https://himohub.sklod.top/) provides interactive analyses. This repository contains the atlas construction and analysis code, web application, reference tables and reproducible examples for *A multi-omic atlas reveals the cellular architecture of inflammation across human diseases*.
 
 | Reference atlas | Cellular resolution | Transcriptional programs | Portal catalog |
 | --- | --- | --- | --- |
 | **23,031,807** profiles across [260 projects](software/Reference_mapping/ref51/studies.tsv) | **33** cell classes and [258 named clusters](software/Reference_mapping/ref51/clusters.tsv) | [**85** gene sets](software/Reference_mapping/ref51/program_genes.tsv) · 77 measurable in bulk tissue · 11 recurrent across diseases | [**2,998** assay records](https://himohub.sklod.top/datasets) across 59 diseases |
 
 The atlas includes 18,770,949 single cells and 4,260,858 nuclei. Its 260 projects represent 240 source groups. The broader portal catalog counts assay records, so one study can contribute several entries.
+
+## Navigate the source
+
+| Task | Guide | Code |
+| --- | --- | --- |
+| Integrate single-cell and single-nucleus data | [Study workflow](docs/pipeline.md) | [Reference construction and annotations](software/Study_scripts/HiMOHub_step8/README.md) |
+| Identify inflammatory programs | [Local factor models](software/Study_scripts/HiMOHub_step9/README.md) · [Cross-study families](software/Study_scripts/HiMOHub_step10/README.md) | [Recompute the 85 programs from aggregate inputs](software/Study_scripts/HiMOHub_step13/README.md) |
+| Reproduce a reported result | [Numerical checks](docs/REPRODUCE.md) · [Source workbooks](software/Study_scripts/Source_workbooks.md) | [Figure and script index](software/Study_scripts/HiMOHub_step56/figures.tsv) |
+| Run the portal | [Offline example](web/FRONTEND.md) · [Server setup](web/README.md) | [Browser applications](web/frontend.tsv) · [API](web/HiMOHub_step30/portal31/server31.py) · [Data builders](web/BUILD_DATA.md) |
+| Trace a HiMOAgent response | [Question benchmark](software/Benchmark29/README.md) | [Agent engine](web/HiMOHub_step29/agents29/engine29.py) · [Evidence retrieval](web/HiMOHub_step426/agent/evidence426.py) |
+
+Use `python3 -B tools/check_source.py` to verify the release files and source indexes. The included examples work offline. The full atlas build and live catalog require [external inputs](docs/data.md).
 
 ## Explore the portal
 

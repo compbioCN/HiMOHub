@@ -1,0 +1,24 @@
+suppressPackageStartupMessages(library(data.table))
+setDTthreads(1)
+D='../../HiMOHub_steps34'
+raw=function(p,...)fread(cmd=paste("gzip -cd",shQuote(p)),sep='\t',quote='',showProgress=FALSE,...)
+A=unique(raw(file.path(D,'methyl/probe_gene.tsv.gz')))
+A=A[!duplicated(probe)&!duplicated(probe,fromLast=TRUE)&gene!='']
+out=Sys.getenv('MM_CACHE');stopifnot(dir.exists(out))
+runs=rbindlist(lapply(c('methyl','more_methyl'),function(k){
+ x=fread(file.path(D,k,'summary.tsv'),sep='\t')
+ x[,list(block=k,contrast,tested)]}))
+job=function(i){
+ z=runs[i];dest=file.path(out,paste0(z$contrast,'.tsv.gz'))
+ a=raw(file.path(D,z$block,'models',paste0(z$contrast,'.tsv.gz')))
+ stopifnot(nrow(a)==z$tested,all(is.finite(a$p)),!anyDuplicated(a$probe))
+ a[,gene:=A$gene[match(probe,A$probe)]];a=a[!is.na(gene)]
+ setorder(a,p,probe)
+ a[,n:=.N,by=gene];b=a[!duplicated(gene)]
+ b[,gb:=pmin(1,n*p)];b[,gq:=p.adjust(gb,'BH')]
+ fwrite(b[,.(gene,n,probe,effect,p,fdr,gb,gq)],dest,sep='\t',quote=FALSE,compress='gzip')
+ nrow(a)
+}
+res=unlist(parallel::mclapply(seq_len(nrow(runs)),job,mc.cores=4))
+stopifnot(is.numeric(res),length(res)==nrow(runs))
+cat(nrow(runs),sum(runs$tested),sum(res),'\n')

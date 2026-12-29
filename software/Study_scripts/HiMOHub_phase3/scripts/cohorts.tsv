@@ -1,0 +1,17 @@
+job	tag	disease_id	case_label	tissue	selection	adjust
+PD_gum	ba1681	08.01	periodontitis	gingiva	primary	study+chemistry+sex
+SS_gland	a2756b	01.04	Sjogren syndrome	labial gland	primary	chemistry+sex
+CD_child	85051d	02.01	Crohn disease	ileal mucosa	primary	sex
+CD_ileum	6b73b1	02.01	Crohn disease	ileum	primary	sex
+RA_blood	cea8d4	01.01	rheumatoid arthritis	blood	singlets	batch+sex
+COPD_lung	2603c4	03.02	chronic obstructive pulmonary disease	lung parenchyma	primary	sex
+COPD_bronchi	39b531	03.02	chronic obstructive pulmonary disease	bronchus	bronchus_v3	sex
+PSO_skin	d91629	06.01	psoriasis	skin of body	primary	none
+AD_skin	6d2d1a	06.02	atopic eczema	skin of body	lesional	chemistry+sex
+CF_lavage	057120	03.04	cystic fibrosis	lung	untreated	sex
+JDM_blood	33f657	01.07	juvenile dermatomyositis	blood	V1	none
+SLE_blood	e9313d	01.02	systemic lupus erythematosus	blood	cohort2	sex
+MS_B	80191d	04.01	multiple sclerosis	blood	pbmc_v3	sex
+CD_sigmoid	e8efe4	02.01	Crohn disease	mucosa of sigmoid colon	sigmoid	none
+UC_sigmoid	e8efe4	02.02	ulcerative colitis	mucosa of sigmoid colon	sigmoid	none
+ASCVD_cortex	ba84f8	05.01	atherosclerotic cardiovascular disease	dorsolateral prefrontal cortex	cortex	age

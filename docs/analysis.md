@@ -1,6 +1,6 @@
 # Analyses and inputs
 
-[Home](../README.md) · [Data and provenance](data.md) · [Reference mapping](../software/Reference_mapping/README.md)
+[Home](../README.md) · [Data and provenance](data.md) · [Reference mapping](../software/Reference_mapping/README.md) · [Study workflow](pipeline.md) · [Server guide](../web/README.md)
 
 ## Replays in this checkout
 

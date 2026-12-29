@@ -1,0 +1,139 @@
+/* Keep the landmark coordinates relative to the uncropped body image. */
+
+.homegrid.map50 .anatomy {
+  --accent50: #c73615;
+  container-type: inline-size;
+  isolation: isolate;
+}
+
+.homegrid.map50 .anatomy .pin {
+  display: grid;
+  place-items: center;
+  width: min(24px, 12%);
+  height: min(24px, 12cqw);
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  z-index: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.homegrid.map50 .anatomy .pin::after {
+  content: '';
+  position: absolute;
+  width: clamp(9px, 5.5cqw, 13px);
+  aspect-ratio: 1;
+  border: 2px solid white;
+  box-sizing: border-box;
+  border-radius: 50%;
+  background: #164b82;
+  box-shadow: 0 0 0 1px #0e416e;
+}
+
+.homegrid.map50 .anatomy .pin[data-highlight50] {
+  z-index: 1;
+}
+
+.homegrid.map50 .anatomy .pin[data-highlight50]::after {
+  width: clamp(12px, 9cqw, 21px);
+  background: var(--accent50);
+  box-shadow: 0 0 0 clamp(2px, 1.3cqw, 4px) var(--accent50),
+              0 0 0 clamp(5px, 3.5cqw, 9px) #f05a273d;
+}
+
+.homegrid.map50 .anatomy .pin:focus-visible {
+  outline: 2px solid #0a3b70;
+  outline-offset: 2px;
+}
+
+.map50-label {
+  position: absolute;
+  z-index: 2;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  white-space: nowrap;
+  padding: .32em .65em;
+  color: white;
+  background: #122c4c;
+  border-radius: 4px;
+  box-shadow: 0 0 0 2px white;
+  font: 700 clamp(13px, 8.2cqw, 16px)/1.25 Arial, sans-serif;
+}
+
+.homegrid.map50 .sysgrid article.active {
+  background: transparent;
+  border-top-color: #d5e0eb;
+}
+
+.homegrid.map50 .sysgrid article[data-highlight50] {
+  background: #eef6fc;
+  border-top-color: #1667a4;
+  box-shadow: inset 0 2px #1667a4;
+}
+
+.homegrid.map50 .sysgrid article[data-highlight50] .organ {
+  background: white;
+  box-shadow: 0 0 0 2px #1667a4;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .map50 .pin[data-highlight50]::after {
+    animation: pinpoint50 .25s ease-out;
+  }
+  @keyframes pinpoint50 {
+    from {
+      transform: scale(.8);
+    }
+    55% {
+      transform: scale(1.18);
+    }
+    to {
+      transform: scale(1);
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .homegrid.map50 .sysgrid article {
+    transition: none;
+  }
+}
+
+@media (max-width: 650px) {
+  .homegrid.map50 {
+    display: grid;
+    grid-template-columns: clamp(110px, 33vw, 145px) minmax(0, 1fr);
+    gap: 12px;
+  }
+  .homegrid.map50 .anatomy {
+    display: block;
+    width: 100%;
+  }
+  .homegrid.map50 .sysgrid h3 {
+    gap: 8px;
+    font-size: 16px;
+  }
+  .homegrid.map50 .sysgrid .organ {
+    width: 32px;
+    height: 32px;
+  }
+  .homegrid.map50 .abbr {
+    gap: 4px 12px;
+  }
+  .map50-label {
+    padding-inline: .32em;
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 365px) {
+  .homegrid.map50 .sysgrid h3 {
+    gap: 5px;
+    font-size: 14px;
+  }
+  .homegrid.map50 .sysgrid .organ {
+    width: 28px;
+    height: 28px;
+  }
+}

@@ -1,0 +1,19 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HiMOHub | Research workspace</title>
+<link rel="stylesheet" href="/agent/app.css"></head>
+<body><header><nav><a class="brand" href="/">HiMO<span>Hub</span></a><a href="/datasets">Datasets</a><a href="/classic#atlas">Cell atlas</a><a href="/classic#landscape">Programs</a><a href="/validation28">Validation</a><a href="/agent" aria-current="page">HiMOAgent</a></nav></header>
+<main><div class="tabs"><a href="#query">Evidence query</a><a href="#plot">Study plots</a><a href="#data">Source data</a></div>
+<section id="query"><h1>HiMOAgent</h1>
+<div class="query"><div><label for="ask">Research question</label><textarea maxlength="650" rows="3" id="ask">Compare tissue and blood S100A8/A9 AUROCs in endoscopic remission.</textarea>
+<div class="bar"><select aria-label="Method" id="mode"><option value="team">Qwen · Four roles</option><option value="single" selected>Qwen · Single controller</option><option value="rules">Rules</option></select><button id="run">Run analysis</button></div></div>
+<div><b>Examples</b><div id="examples"></div></div></div>
+<div id="status" role="status"></div><div id="result"></div>
+<h2>Source exclusion analysis</h2><div class="bar"><select id="program" aria-label="Held-out program"></select><button id="recompute">Calculate full and leave-largest-out estimates</button></div><div id="recomputed" class="scroll"></div><details><summary>Scope and reproducibility</summary><p>Ask in English or Chinese. Use public study IDs, named programs and published results. Keep patient details out of queries. Qwen runs locally. A controller can route questions to Research, Atlas and Analysis. Research looks up curated references. Atlas retrieves program and study annotations. Analysis retrieves estimates and recalculates coordination after excluding a source. Each operation has a fixed set of arguments.</p><p>Numeric results come directly from the listed tools. Check the selected operation and arguments before interpreting a result. Replay runs those tools again without calling a model. The model uses a fixed evidence catalogue. Browse additional results under <a href="#data">Source data</a>.</p><a href="/validation28">Check the source tables</a></details></section>
+<section id="plot" hidden><h1>Study plots</h1><div class="bar"><select id="assay" aria-label="Assay"></select><input id="search" type="search" aria-label="Find a study" placeholder="Find a study or contrast"><b id="count"></b></div><select id="study" aria-label="Study or comparison"></select><div class="bar"><input id="feature" aria-label="Feature" value="S100A8" maxlength="80"><button id="generate">Plot data</button><a href="/analysis">Study analyses</a></div>
+<p id="hint"></p><div id="chart"></div></section>
+<section id="data" hidden><h1>Source data</h1><div id="files" class="bar"></div><h2>Result tables</h2><div class="bar"><select id="table" aria-label="Aggregate data"></select><input id="filter" type="search" placeholder="Search within table" aria-label="Filter"><button id="read">View</button></div><div id="out"></div></section>
+</main>
+<script src="/agent/app.js"></script></body></html>

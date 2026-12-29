@@ -1,0 +1,9 @@
+series	phase	endpoint	first	second	n	specimens	term	beta	low	high	p	q
+GSE168735	primary	Skin reaction grade	IFN response	Early response	45	99	intensity	0.956939944335	0.765343241908	1.14853664676	5.45439936638e-13	4.36351949311e-12
+GSE168735	primary	Skin reaction grade	IFN response	Early response	45	99	bias	-0.0490228643324	-0.235593020408	0.137547291743	0.599082700217	0.661056772653
+GSE68801	primary	Lesional vs nonlesional scalp	IFN response	Early response	26	52	intensity	0.639595752889	-0.206178859448	1.48537036523	0.131928220478	0.201033478823
+GSE68801	primary	Lesional vs nonlesional scalp	IFN response	Early response	26	52	bias	1.41343190417	0.546344082276	2.28051972606	0.00252117104296	0.00806774733747
+GSE113341	primary	Esophageal eosinophils per field	IFN response	Early response	20	20	intensity	0.330654160164	-0.151937907799	0.813246228127	0.16648175097	0.242155274138
+GSE113341	primary	Esophageal eosinophils per field	IFN response	Early response	20	20	bias	-0.193204955642	-0.648064818937	0.261654907654	0.382682611269	0.510243481692
+GSE148381	primary	Active esophagitis vs control	IFN response	Early response	17	17	intensity	0.848516144785	0.685054027966	1.0119782616	2.43299132588e-08	1.55711444856e-07
+GSE148381	primary	Active esophagitis vs control	IFN response	Early response	17	17	bias	0.136902831538	-0.274677641742	0.548483304818	0.487312481631	0.591978606442

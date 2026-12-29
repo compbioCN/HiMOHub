@@ -1,0 +1,6 @@
+library(uwot)
+library(data.table)
+set.seed(7416)
+x=as.matrix(fread("logs/joint.tsv",header=TRUE))
+U=umap(x,n_threads=5,n_sgd_threads=1,n_neighbors=21,min_dist=.28,metric='cosine',n_epochs=140)
+fwrite(data.frame(U1=U[,1],U2=U[,2]),"logs/coords.tsv",sep="\t")

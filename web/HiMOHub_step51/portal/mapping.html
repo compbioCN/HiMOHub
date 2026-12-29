@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HiMOHub | Human inflammation multi-omics hub</title>
+<link rel="icon" type="image/svg+xml" href="/v30/brand.svg">
+<link rel="stylesheet" href="/style15.css">
+<link rel="stylesheet" href="/style16.css">
+<link rel="stylesheet" href="/style17.css">
+<link rel="stylesheet" href="/assay14.css">
+<link rel="stylesheet" href="/v30/site.css">
+<link rel="stylesheet" href="/v30/metadata44.css">
+<link rel="stylesheet" href="/v30/matrix44.css">
+<link rel="stylesheet" href="/v30/layout44.css">
+<link rel="stylesheet" href="/v30/tools46.css">
+<link rel="stylesheet" href="/v30/design47.css">
+<link rel="stylesheet" href="/v30/nav50.css">
+<link rel="stylesheet" href="/v30/features50.css">
+<link rel="stylesheet" href="/v30/workspace50.css">
+<link rel="stylesheet" href="/v30/map51.css"></head>
+<body>
+<header class="hd"><nav><a class="wordmark" href="/"><img alt="" src="/v30/brand.svg" width="42" height="42">HiMO<span>Hub</span></a>
+<button id="hamburger" aria-expanded="false" aria-controls="links">Menu</button>
+<div id="links"><a href="/">Home</a><a href="/diseases">Disease</a><a href="/datasets">Dataset</a><a href="/gene">Gene</a><a href="/analysis">Analysis</a><a href="/workspace">Upload &amp; Analyze</a><a href="/spatial">Spatial</a><a href="/classic#landscape">Programs</a><a href="/documentation">Documentation</a><a href="/statistics">Statistics</a><a href="/downloads">Download</a></div>
+<a id="open37" class="b30" href="/research">HiMOAgent</a>
+</nav></header>
+<main id="map51"><div class="title51"><div><h1>Upload &amp; Analyze</h1></div></div><div class="body51"><nav class="switch51"><a href="/workspace">Matrix analysis</a><a href="/mapping" aria-current="page">Single-cell mapping</a></nav><section class="intake51">
+<div><h2>Map cells and nuclei</h2>
+<label id="drop51"><svg viewBox="0 0 24 24" width="25" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 14v7h18v-7M12 3v13M6 9l6-6 6 6"/></svg><span id="filename51">Choose or drop a human expression matrix</span><input id="file51" type="file" accept=".h5ad,.h5seurat,.h5Seurat,.zip,.h5"></label>
+<p>H5AD, h5Seurat, 10x H5 or a 10x ZIP · up to 128 MiB and 20,000 cells</p>
+<label class="agree51"><input id="agree51" type="checkbox">I can send this de-identified file to the HiMOHub server for temporary processing.</label>
+<div class="actions51"><button class="primary" id="run51" disabled>Map cells</button><button id="reset51">Clear</button></div>
+</div>
+<div><h2>Reference atlas</h2><div class="demo51">
+<canvas id="atlas51" width="380" height="280" aria-label="Atlas reference preview"></canvas>
+<div><strong>33 cell classes · 258 clusters</strong><p>Compare cells within each lineage and explore 85 inflammatory and cell identity programs.</p><button class="primary" id="demo51">Run example</button> <a href="/study?id=0">Source</a></div>
+</div>
+<div class="links51">Example files <a download href="/mapping/demo.h5ad">H5AD</a><a download href="/mapping/demo.h5">10x H5</a><a download href="/mapping/demo.zip">10x ZIP</a><a download href="/mapping/demo.rds">Seurat RDS</a></div></div>
+</section>
+<details id="input51"><summary>File requirements and Seurat conversion</summary>
+<p>Use human gene symbols, unique cell barcodes and unscaled RNA counts. For H5AD, counts in layers/counts take precedence over X. For h5Seurat use the RNA assay. Fractional expression must be log1p counts normalized to 10,000 per cell. For 10x ZIP place matrix.mtx, features.tsv (or genes.tsv) and barcodes.tsv together. The three files may be gzip compressed.</p>
+<p>For a trusted Seurat RDS, download <a href="/mapping/seurat_to_10x.R" download>the R converter</a> and run it locally. Submit the resulting ZIP. Never send raw RDS, identifiable clinical metadata, integrated assay values or scaled residuals.</p>
+<pre dir="ltr" id="cmd51">Rscript seurat_to_10x.R demo.rds converted.zip</pre>
+<p>At most 80,000 features, 30 million stored entries or dense values and 512 MiB of expanded 10x data. The server removes the temporary input at the end of the request. Results stay on this page until cleared or reloaded. HiMOAgent receives no uploaded data. For local analysis of cluster averages, use <a href="/workspace">Matrix analysis</a>.</p></details>
+<div id="message51" role="status" aria-live="polite"></div>
+<section id="out51" hidden>
+<div class="stats51" id="stats51"></div>
+<div class="tabs51"><button data-view="cells">Projection</button><button data-view="programs">Program scores</button><button data-view="diseases">Disease similarity</button><button data-view="annotation">Cell labels</button></div>
+<div id="panel51"></div>
+<div class="links51" id="downloads51"><b>Download</b><button data-export="cells">Cell labels &amp; coordinates</button><button data-export="scores">Cell × program</button><button data-export="programs">Coverage</button><button data-export="diseases">Disease similarity</button><button data-export="json">Full JSON</button></div>
+</section>
+<details id="methods51"><summary>How reference matching works</summary><p>We compare the expression of up to 1,378 markers against mean profiles from 258 reference clusters. A cell needs at least 150 shared and 20 detected markers and a similarity of at least 0.20. A class gap below 0.03 or a subtype gap below 0.02 flags an ambiguous label. Projection interpolates the positions of up to five anchors in the nearest cluster. Overlapping positions are expected. The example is part of the atlas. Removing the source of each query from the reference means gave 92.4% class agreement and 69.5% subtype name agreement in 33,088 profiles. This internal check retained the atlas markers.</p><p>Cell scores average log1p expression per 10,000 counts over measured program genes. At least 80% of each gene set must be covered. Disease comparisons use cosine similarity between square-root transformed mean program scores within a resolved class. They require at least two disease references and 30 common programs. The reference covers 22 diseases across 28 cell classes. Of these classes, 23 have at least two reference diseases. Similarities depend on tissue, study and protocol.</p></details>
+</div></main><footer class="tail lab42">
+  <div class="wrap">
+    <div class="lab42-about">
+      <div class="lab42-title"><strong>Li Lab</strong> in West China School of Stomatology at Sichuan University · 2026</div>
+      <nav aria-label="Research resources"><a href="/classic#atlas">Cell atlas</a><a href="/classic#networks">Networks</a><a href="/validation28">Validation</a><a href="/agent#data">Source data</a></nav>
+    </div>
+  </div>
+</footer>
+<script src="/v30/map51.js"></script></body></html>

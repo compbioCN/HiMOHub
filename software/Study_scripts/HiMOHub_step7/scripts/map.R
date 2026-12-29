@@ -1,0 +1,5 @@
+library(uwot)
+z=read.delim('matrix/pca.tsv.gz',row.names=1,check.names=FALSE)
+set.seed(713)
+y=umap(as.matrix(z),n_threads=4,n_sgd_threads=1,n_neighbors=25,min_dist=.30,metric='cosine',n_epochs=240)
+write.table(data.frame(record=rownames(z),U1=y[,1],U2=y[,2]),'atlas/umap.tsv',row.names=FALSE,quote=FALSE,sep='\t')

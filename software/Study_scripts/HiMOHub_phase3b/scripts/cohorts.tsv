@@ -1,0 +1,16 @@
+job	tag	disease_id	case_label	tissue	selection	adjust
+AD_paired	6d2d1a	06.02	atopic eczema	skin of body	lesional vs non-lesional	paired
+MYO_subtype	9ff15c	05.02	myocarditis	heart left ventricle	Post-COVID-19 vs Non-COVID-19	age+sex
+CD_LP	358f85	02.01	Crohn disease	ileum lamina propria	immune fraction v3	sex
+CD_EP	7693a5	02.01	Crohn disease	ileal epithelium	epithelial fraction v3	sex
+Emp_immune	3aecf0	03.02	pulmonary emphysema	alveolus of lung	immune fraction	none
+Emp_nonimmune	f094b6	03.02	pulmonary emphysema	alveolus of lung	nonimmune fraction	none
+Pulp	a7bbd6	08.09	pulpitis	dental pulp	descriptive	none
+CD_paired	6083fd	02.01	Crohn disease	ileum	Martin2019 inflamed vs neighbouring	paired
+ADem_cortex	ae9020	04.03	Alzheimer disease	dorsolateral prefrontal cortex	MSSM age 65-95	age+sex
+Park_cortex	ae9020	04.04	Parkinson disease	dorsolateral prefrontal cortex	MSSM age 72-94	age+sex
+CD_ibdverse	7f23ac	02.01	Crohn disease	ileum	IBDverse inflamed vs normal	agebin+sex
+CD_activity	7f23ac	02.01	Crohn disease	ileum	IBDverse inflamed vs uninflamed CD	agebin+sex
+CD_stroma	8ee22d	02.01	Crohn disease	ileum lamina propria	stromal fraction v3	sex
+ERA_blood	2a4992	01.01	rheumatoid arthritis	blood	ERA vs HC1 baseline shared batches	age+batch+sex
+MASH_liver	03ae2c	02.06	NASH	liver	human NASH vs control	age+sex

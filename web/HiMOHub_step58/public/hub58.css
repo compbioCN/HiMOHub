@@ -1,0 +1,408 @@
+/* The same geometry and hit targets apply to both the catalogue and analysis tools. */
+
+#hub58,#hub58 * {
+  box-sizing: border-box;
+}
+
+#hub58 {
+  position: relative;
+  inset: auto;
+  z-index: 50;
+  display: block;
+  flex: none;
+  width: 100%;
+  max-width: none;
+  height: auto;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  background: #191c3d;
+  color: #fff;
+  border: 0;
+  box-shadow: none;
+  font: 16px/1.4 Arial,Helvetica,sans-serif;
+  letter-spacing: normal;
+}
+
+#hub58 nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: nowrap;
+  gap: 14px;
+  width: min(96%,clamp(1330px,78vw,1600px));
+  max-width: none;
+  min-height: clamp(68px,4vw,84px);
+  height: auto;
+  padding: 0;
+  margin: 0 auto;
+  background: none;
+  overflow: visible;
+  position: static;
+  border: none;
+}
+
+#hub58 :is(a,button) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: auto;
+  height: auto;
+  max-width: none;
+  white-space: nowrap;
+  font: inherit;
+  letter-spacing: normal;
+  text-decoration: none;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+  box-shadow: none;
+}
+
+#hub58 :is(a,button):focus-visible {
+  outline: 2px solid #76dcff;
+  outline-offset: 2px;
+}
+
+#hub58 a.wordmark {
+  font-size: clamp(22px,1.48vw,27px);
+  font-weight: 700;
+  letter-spacing: -.7px;
+  gap: 0;
+  flex: none;
+}
+
+#hub58 .wordmark span {
+  color: #8edaf3;
+  border: 0;
+  margin: 0;
+  padding: 0;
+}
+
+#hub58 .wordmark img {
+  width: clamp(36px,2.6vw,44px);
+  height: auto;
+  margin: 0 9px 0 0;
+}
+
+#hub58 #links {
+  display: flex;
+  align-items: stretch;
+  align-self: stretch;
+  justify-content: center;
+  gap: clamp(11px,1.06vw,24px);
+  padding: 0;
+  margin: 0;
+  background: transparent;
+  flex-wrap: nowrap;
+  order: 0;
+  width: auto;
+  font-size: clamp(14px,1.10vw,18px);
+}
+
+#hub58 #links a {
+  padding: 3px 0 0;
+  border-bottom: 3px solid transparent;
+  color: white;
+}
+
+#hub58 #links a:hover,#hub58 #links a[aria-current] {
+  color: #94e0fd;
+  border-color: #66cae6;
+}
+
+#hub58 #open37 {
+  border: 1px solid #8ab6d6;
+  padding: 7px 10px;
+  gap: 6px;
+  font-size: clamp(14px,1.1vw,18px);
+  font-weight: bold;
+  color: #153c61;
+  background: white;
+  border-radius: 4px;
+  flex: none;
+  order: 0;
+}
+
+#hub58 #open37 svg {
+  color: #276d9f;
+  width: 20px;
+  height: 20px;
+}
+
+#hub58 #open37:is(:hover,[aria-expanded=true],[aria-current]) {
+  background: #ddf3ff;
+}
+
+#hub58 #hamburger {
+  display: none;
+}
+
+#hub58 button {
+  min-height: 0;
+}
+
+body .tabs58 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0;
+  align-items: stretch;
+  width: auto;
+  height: auto;
+  max-width: none;
+  padding: 0;
+  margin: 12px 0 0;
+  border: 0;
+  border-bottom: 1px solid #b9ccdf;
+  background: transparent;
+  overflow: visible;
+  font: 15px/1.4 Arial,Helvetica,sans-serif;
+}
+
+body .tabs58 a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  height: auto;
+  white-space: nowrap;
+  color: #133755;
+  font: inherit;
+  padding: 8px 15px;
+  border: 0;
+  border-radius: 0;
+  border-bottom: 3px solid transparent;
+  text-decoration: none;
+  background: none;
+  margin: 0;
+}
+
+body .tabs58 a:is([aria-current],:hover) {
+  color: #115f9c;
+  background: white;
+  border-color: #1767a6;
+  text-decoration: none;
+}
+
+body .tabs58 a:focus-visible {
+  outline: 2px solid #206fa2;
+  outline-offset: -2px;
+}
+
+.standalone58 {
+  font-family: Arial,Helvetica,sans-serif;
+  color: #112240;
+  background: white;
+}
+
+.standalone58>main,.standalone58>.sub58 {
+  width: min(94%,1376px);
+  margin-inline: auto;
+  min-width: 0;
+  max-width: none;
+}
+
+.standalone58>.sub58 {
+  margin-bottom: 15px;
+}
+
+.standalone58 main button:not(.active):not([aria-pressed="true"]) {
+  border-radius: 4px;
+}
+
+@media(min-width:1121px) and (max-width:1280px) {
+  #hub58 nav {
+    gap: 8px;
+    width: 98%;
+  }
+  #hub58 #links {
+    gap: 10px;
+    font-size: 14px;
+  }
+  #hub58 #open37 {
+    padding: 7px;
+  }
+  #hub58 #open37 svg {
+    display: none;
+  }
+  #hub58 a.wordmark {
+    font-size: 20px;
+  }
+  #hub58 .wordmark img {
+    width: 32px;
+    margin-right: 5px;
+  }
+}
+
+@media(max-width:1120px) {
+  #hub58 nav {
+    width: 94%;
+    min-height: 60px;
+    gap: 10px;
+    flex-wrap: wrap;
+    padding: 9px 0;
+  }
+  #hub58 #open37 {
+    order: 1;
+    margin-left: auto;
+  }
+  #hub58 #hamburger {
+    order: 2;
+    display: flex;
+    padding: 7px 12px;
+    border: 1px solid #8ab6d6;
+    border-radius: 4px;
+    font-size: 14px;
+  }
+  #hub58 #links {
+    display: none;
+    order: 3;
+    flex-basis: 100%;
+    width: 100%;
+    gap: 1px;
+  }
+  #hub58 #links.open {
+    display: grid;
+    grid-template-columns: repeat(4,minmax(0,1fr));
+  }
+  #hub58 #links a {
+    justify-content: flex-start;
+    padding: 10px 8px;
+    border-bottom-width: 2px;
+    font-size: 15px;
+  }
+  #hub58 #links a[aria-current] {
+    background: #253460;
+  }
+  body .tabs58 a {
+    padding: 7px 11px;
+    font-size: 14px;
+  }
+}
+
+@media(max-width:650px) {
+  #hub58 #links.open {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+  #hub58 a.wordmark {
+    font-size: 20px;
+  }
+  #hub58 .wordmark img {
+    width: 31px;
+    margin-right: 5px;
+  }
+  #hub58 #open37,#hub58 #hamburger {
+    padding: 7px 8px;
+  }
+  #hub58 nav {
+    gap: 6px;
+  }
+  body .tabs58 {
+    display: grid;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    margin-top: 9px;
+  }
+  body .tabs58 a {
+    white-space: normal;
+    text-align: center;
+    line-height: 1.3;
+    padding: 7px 3px;
+    font-size: 14px;
+  }
+}
+
+@media(max-width:420px) {
+  #hub58 #open37 svg {
+    display: none;
+  }
+  #hub58 #open37 {
+    font-size: 13px;
+  }
+}
+
+@media(max-width:335px) {
+  #hub58 .wordmark img {
+    display: none;
+  }
+  #hub58 #links a {
+    font-size: 14px;
+  }
+}
+
+#hub58 #open37 svg {
+  min-width: 0;
+}
+
+.standalone58 .columns .wide {
+  overflow-x: auto;
+}
+
+/* Plot boundaries follow the data area, independent of the label widths. */
+
+.statBars61 {
+  --label-width: 180px;
+  --value-width: 80px;
+  --gap: 14px;
+  display: grid;
+  position: relative;
+  padding: 7px 0;
+  row-gap: 8px;
+}
+
+.statBars61 .stat30 {
+  margin: 0;
+  grid-template-columns: var(--label-width) minmax(0,1fr) var(--value-width);
+  gap: var(--gap);
+}
+
+.statBars61 .stat30 i {
+  background: transparent;
+}
+
+.statBars61 .stat30 b,.meter61,.bar58 i>b,.track51 i {
+  box-shadow: inset 0 0 0 1px rgba(35,53,77,.66);
+}
+
+.statBars61::after {
+  content: "";
+  position: absolute;
+  inset: 0 calc(var(--value-width) + var(--gap)) 0 calc(var(--label-width) + var(--gap));
+  border: 1px solid #23354d;
+  pointer-events: none;
+}
+
+.statBars61 .stat30 strong {
+  text-align: right;
+}
+
+#view :is(.forest15,.range17) i em,#view .effects15 i b {
+  box-shadow: inset 0 0 0 1px rgba(35,53,77,.7);
+}
+
+#heat47 tbody td:first-of-type {
+  border-left: 1px solid #23354d;
+}
+
+#heat47 tbody td:last-child {
+  border-right: 1px solid #23354d;
+}
+
+#heat47 tbody tr:first-child td {
+  border-top: 1px solid #23354d;
+}
+
+#heat47 tbody tr:last-child td {
+  border-bottom: 1px solid #23354d;
+}
+
+@media(max-width:650px) {
+  .statBars61 {
+    --label-width: 105px;
+    --value-width: 48px;
+    --gap: 7px;
+  }
+}

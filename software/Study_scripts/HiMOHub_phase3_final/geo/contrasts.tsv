@@ -1,0 +1,48 @@
+gse	group	job	dx	condition	tissue	note	adjustment	case	ref	mode
+217235	total	NASH_liver_CD4	02.06	nonalcoholic steatohepatitis	liver	memory CD4 T sorted; NASH vs NAFLD as labeled	none	NASH	NAFLD	analysis
+279838	total	RA_Tfh	01.01	rheumatoid arthritis	peripheral blood	sorted follicular helper T cells; RA vs healthy; coded subjects	none	RA	HC	analysis
+298578	total	SLE_pediatric_PBMC	01.02	pediatric SLE	PBMC	pediatric lupus vs healthy donors, all captured cells; ages not specified for controls	none	SLE	HD	analysis
+253568	total	SjD_PBMC	01.04	Sjogren disease	PBMC	SjD vs non-SjD across three SICCA cohorts, all captured cells	cohort	SjD	healthy	analysis
+209635	TOFA	SSc_TOFA_paired	01.05	systemic sclerosis	skin	week 6 vs baseline within tofacitinib arm only, all cells	paired	W6	Bsl	analysis
+209635	PBO	SSc_PBO_paired	01.05	systemic sclerosis	skin	week 6 vs baseline within placebo arm only, all cells	paired	W6	Bsl	analysis
+209832	total	CD_ileum_GEX	02.01	Crohn disease	ileum	CD vs healthy, filtered gene expression barcodes, all cells	sex	CD	Healthy	analysis
+276583	total	ASTHMA_eosinophils	03.01	asthma	blood	moderate and severe asthma vs healthy; eosinophils only	none	asthma	HC	analysis
+217561	total	GOUT_GR_PBMC	01.10	gout	PBMC	intercritical gout remission vs healthy, all cells; shared controls	none	GR	Con	analysis
+217561	total	GOUT_GS_PBMC	01.10	gout	PBMC	advanced gout remission vs healthy, all cells; shared controls	none	GS	Con	analysis
+327243	total	MS_CSF_IIH	04.01	multiple sclerosis	cerebrospinal fluid	MS forms combined vs IIH, all cells; numbered patient groups	none	MS	IIH	analysis
+249622	total	HS_skin_CD4	06.06	hidradenitis suppurativa	skin	lesion vs healthy, sorted regulatory and effector CD4 T pooled per subject, processing covariate, paired study GSE249793	sort	HS	HC	analysis
+249793	total	HS_skin_CD3neg	06.06	hidradenitis suppurativa	skin	lesion vs healthy, CD3-negative immune compartment, same subject panel as GSE249622	none	HS	HC	analysis
+151177	total	PSO_skin_emigrating	06.01	psoriasis	skin	lesion vs healthy; unsuffixed libraries only; exclude F repeats; remove four shared baselines retained in GSE183047 paired analysis	none	Psoriasis	Control	analysis
+183047	total	PSO_SEC_paired	06.01	psoriasis	skin	week 12 vs baseline in lesional skin, secukinumab; paired only, reused baseline removed from GSE151177	paired	post	pre	analysis
+247264	total	CD_T_region_paired	02.01	Crohn disease	small bowel	SM/MP-enriched vs lamina propria, CD3 sorted pairs only; within-disease anatomy, not case-control	paired	SMMP	LP	analysis
+290220	total	CD_rectum_status	02.01	Crohn disease	rectum	inflamed vs uninvolved rectal biopsies from different patients without perianal fistula	age+sex	CDinf	CDun	analysis
+290220	total	CD_PFD_rectum_status	02.01	Crohn disease	rectum	inflamed vs uninvolved rectal biopsies from different patients with perianal fistula	age+sex	CD+PFDinf	CD+PFDun	analysis
+292979	total	SSc_skin_batch	01.05	systemic sclerosis	forearm skin	SSc vs controls, batch-adjusted, mixed cells, unfiltered droplets; no inference	batch	SSc	HC	descriptive
+335832	total	LEAD_plaque_immune	05.01	atherosclerosis	femoral plaque	CTO vs non-CTO within lower extremity arterial disease, authors excluded two subjects	none	LEAD_CTO	LEAD_nonCTO	analysis
+175453	total	SEPSIS_late_blood	09.01	sepsis	blood	day 14-21 sepsis vs healthy, mixture of myeloid-enriched cells and PBMCs, unfiltered droplets; no inference	none	sepsis	HC	descriptive
+334588	total	CLE_skin_paired	CLE	cutaneous lupus erythematosus	skin	lesion vs paired nonlesion, FFPE Flex targeted probes, outside current disease coding	paired	lesion	non	descriptive
+234702	total	RA_cartilage	01.01	rheumatoid arthritis	cartilage	no matched non-RA comparator, articular chondrocytes	none	RA	none	descriptive
+272774	total	PI_gingiva	08.03	peri-implantitis	gingiva	peri-implantitis vs third molar gingiva after inflammation resolved; sites differ, patient IDs not explicit	none	PI	N	descriptive
+231794	total	VIT_PBMC_mix	06.03	vitiligo	PBMC	progressive nonsegmental vitiligo vs healthy, all cells	age+sex	PV	HC	analysis
+229173	total	AC_shock_PBMC	09.01	septic shock	PBMC	septic shock secondary to acute cholangitis vs acute cholangitis, all cells	none	B	A	analysis
+182270	total	UC_colon_inflamed	02.02	ulcerative colitis	colon	inflamed UC vs healthy, omit samples 204 and 206 with label conflicts	none	UC	HC	analysis
+159354	EPCAM	IPF_lung_EPCAM	03.03	idiopathic pulmonary fibrosis	lung	IPF vs lung transplant rejection, EPCAM sorted, shared subjects and controls, not healthy	none	IPF	Control	analysis
+159354	EPCAM	SSc_ILD_lung_EPCAM	01.05	systemic sclerosis-associated ILD	lung	SSc-ILD vs lung transplant rejection, EPCAM sorted, shared subjects and controls, not healthy	none	SSc-ILD	Control	analysis
+159354	CD31	IPF_lung_CD31	03.03	idiopathic pulmonary fibrosis	lung	IPF vs lung transplant rejection, CD31 sorted, shared subjects and controls, not healthy	none	IPF	Control	analysis
+159354	CD31	SSc_ILD_lung_CD31	01.05	systemic sclerosis-associated ILD	lung	SSc-ILD vs lung transplant rejection, CD31 sorted, shared subjects and controls, not healthy	none	SSc-ILD	Control	analysis
+159354	CD45	IPF_lung_CD45	03.03	idiopathic pulmonary fibrosis	lung	IPF vs lung transplant rejection, CD45 sorted, shared subjects and controls, not healthy	none	IPF	Control	analysis
+159354	CD45	SSc_ILD_lung_CD45	01.05	systemic sclerosis-associated ILD	lung	SSc-ILD vs lung transplant rejection, CD45 sorted, shared subjects and controls, not healthy	none	SSc-ILD	Control	analysis
+244515	total	PD_PBMC_244515	08.01	periodontitis	PBMC	periodontitis without diabetes vs healthy, author group-specific codes, potentially shared with GSE174609; common genes only	none	PD	H	descriptive
+244515	total	PDDM_PBMC_244515	08.01	periodontitis with type 2 diabetes	PBMC	periodontitis with diabetes vs healthy, shared controls, potentially shared with GSE174609; common genes only	none	PDDM	H	descriptive
+307297	total	RA_ILD_lung_mix	01.01	rheumatoid arthritis-associated ILD	lung	RA-ILD vs controls in mixed sorted epithelial and immune fractions; excludes other CTD	none	RA-ILD patient	Control	analysis
+354519	total	RA_OA_synovium	01.01	rheumatoid arthritis	synovium	RA vs osteoarthritis within RA_OA_synovium batch, matched B-suffix GEX preparations only; no cell-level assignment	none	RA	OA	analysis
+228421	total	PSO_RIS_paired	06.01	psoriasis	skin	lesional skin day 14 vs day 0 during risankizumab, unfiltered droplets; no inference	paired	V3	V1	descriptive
+283882	total	PD_gingiva_smoking	08.01	periodontitis	gingiva	periodontitis including smokers vs only two healthy subjects; no inference	none	PD	HC	descriptive
+335789	total	AS_PBMC_335789	05.01	atherosclerosis	PBMC	atherosclerosis vs healthy, all cells	none	Atherosclerosis	Healthy	analysis
+342074	total	SEPSIS_PBMC_342074	09.01	sepsis	PBMC	sepsis vs healthy, all cells	none	sepsis	HC	analysis
+138266	PBMC	MS_PBMC_138266	04.01	multiple sclerosis	PBMC	MS vs IIH from subjects also sampled for CSF, all cells	none	MS	IIH	analysis
+138266	CSF	MS_CSF_138266	04.01	multiple sclerosis	cerebrospinal fluid	MS vs IIH with matched PBMC specimens from same subjects, all cells excluding one raw droplet control	none	MS	IIH	analysis
+167363	total	SEPSIS_T6_paired	09.01	sepsis	PBMC	septic patients T6 vs T0, within-patient change across survivors and non-survivors	paired	T6	T0	analysis
+233870	total	AS_PVAT_mix	05.01	atherosclerosis	coronary perivascular adipose tissue	early or advanced vs non-atherosclerosis in transplant recipients, stromal vascular fraction	none	AS	NC	analysis
+214411	total	ENDO_uterus_mix	07.05	endometriosis	endometrium	endometriosis vs healthy; restrict to recorded cycle phase, all cells	cycle	EMS	N	analysis
+270667	total	COPD_tissue_mix	03.02	chronic obstructive pulmonary disease	lung	non-tumor tissue from surgical resections, excludes organoids, reference panel adjusted	reference	COPD	Control	analysis

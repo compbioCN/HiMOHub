@@ -1,6 +1,6 @@
 # Data access and provenance
 
-[Home](../README.md) · [Reproduce results](REPRODUCE.md) · [Analysis guide](analysis.md) · [Portal downloads](https://himohub.sklod.top/downloads)
+[Home](../README.md) · [Reproduce results](REPRODUCE.md) · [Analysis guide](analysis.md) · [Portal downloads](https://himohub.sklod.top/downloads) · [Study workflow](pipeline.md) · [Server guide](../web/README.md)
 
 ## HiMOHub derived data
 
@@ -14,6 +14,7 @@ The public study register lists [260 projects grouped into 240 source groups](..
 
 * Summary tables at program, cohort, source, assay or study-comparison level, plus the internal version 29 benchmark.
 * The [program catalog](../software/Reference_mapping/ref51/program_genes.tsv) and [cluster annotations](../software/Reference_mapping/ref51/clusters.tsv). Program membership is shared across analyses. Each assay can measure a different fraction of a program.
+* The [portal application](../web/README.md), browser assets and data builders. The browser includes a precomputed 120-cell mapping example with display coordinates and scores. The original input matrix and the study-wide coordinate tables are external.
 * Analysis and rendering scripts from Supplementary Software 1–9. The original project layout is retained within each module. Some upstream scripts refer to local intermediate products from preceding pipeline stages. Verify the input paths and output directories before executing a historical stage.
 * The mapping import utility expects an author-supplied `HiMOHub_mapping_reference.zip` with the verified `Reference_mapping/ref51/centers51.npz` and `Reference_mapping/ref51/reference51.json`. The general `HiMOHub_derived_data.zip` archive alone cannot initialize cell projection.
 
@@ -33,6 +34,6 @@ The IBDome DOI identifies an upstream dataset. Use the accession list and source
 
 ## File boundaries
 
-Raw matrices, donor-level records, specimen crosswalks, individual cell coordinate tables, original demonstration cells, credentials, service configuration and manuscript plates are excluded from this checkout. Keep these resources in a separate directory. Use de-identified input for local analyses. The mapper preserves query cell identifiers in output tables. Do not commit user uploads or their outputs.
+Raw matrices, donor-level records, specimen crosswalks, full atlas coordinate tables, original demonstration matrices, credentials, service configuration and manuscript plates are excluded from this checkout. Keep these resources in a separate directory. Use de-identified input for local analyses. The mapper preserves query cell identifiers in output tables. Do not commit user uploads or their outputs.
 
 The [checksums](../SHA256SUMS) describe the files supplied in this repository. From a clean checkout on Linux, run `sha256sum -c SHA256SUMS`. Use `git rev-parse HEAD` to record the analysis revision. Some original scripts can overwrite derived files, so use the temporary-copy helper for the supported replay tasks.

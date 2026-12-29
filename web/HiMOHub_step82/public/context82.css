@@ -1,0 +1,51 @@
+#workspace66 .chart82 {
+  display: flex;
+  align-items: center;
+  gap: 6px 14px;
+  justify-content: space-between;
+  min-width: 0;
+  border-top: 1px solid #c2d5e5;
+  background: #edf5fc;
+  padding: 6px 18px;
+  font-size: 14px;
+  line-height: 1.35;
+  color: #153552;
+}
+
+#workspace66 .chart82 strong {
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+
+#workspace66 .chart82 button {
+  border: 0;
+  background: transparent;
+  padding: 4px 0;
+  color: #025c96;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font-size: 14px;
+  min-height: 32px;
+  flex: none;
+}
+
+.turn66 .earlier82 {
+  display: block;
+  font-size: 14px;
+  line-height: 1.35;
+  color: #285378;
+  font-weight: 400;
+  overflow-wrap: anywhere;
+  padding-bottom: 4px;
+}
+
+#workspace66 .chart82[hidden],.turn66 .earlier82[hidden],.turn66 button[data-follow82][hidden],.turn66 .ask68[hidden] {
+  display: none!important;
+}
+
+@media(max-width:540px) {
+  #workspace66 .chart82 {
+    padding: 4px 10px;
+    gap: 5px 10px;
+  }
+}

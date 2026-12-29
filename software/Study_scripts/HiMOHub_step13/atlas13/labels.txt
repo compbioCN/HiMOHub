@@ -1,0 +1,85 @@
+Immediate early inflammatory response|Early response|Inflammation
+Intestinal epithelial secretion|Gut secretion|Epithelium
+Immunoglobulin expression|Immunoglobulin|Immunity
+Interferon response|IFN response|Inflammation
+USP9Y and UTY expression|USP9Y / UTY|Sex linked
+Mitotic cell cycle|Cell cycle|Cell cycle
+Epithelial stress response|Epithelial stress|Epithelium
+EEF1G and NME2 expression|EEF1G / NME2|Marker defined
+Cytotoxic lymphocyte activity|Cytotoxicity|Immunity
+UTY and ZFY expression|UTY / ZFY|Sex linked
+S100 inflammatory response|S100 response|Inflammation
+Platelet granule expression|Platelets|Immunity
+TSIX and LINC02791 expression|TSIX / LINC02791|Marker defined
+Complement and matrix remodeling|Complement / ECM|Stroma
+ALG13-AS1 and ZRANB2-AS1 expression|ALG13-AS1|Marker defined
+IL1R2-associated myeloid response|IL1R2 response|Inflammation
+CXCL13 and IL21 expression|CXCL13 / IL21|Immunity
+LINC01363 and TSIX expression|LINC01363 / TSIX|Marker defined
+CHI3L1-associated matrix turnover|Matrix turnover|Stroma
+Plasmacytoid dendritic cell identity|pDC identity|Immunity
+Cellular stress response|Cell stress|Cell stress
+Motile cilia assembly|Motile cilia|Epithelium
+CPVL and NRG3 expression|CPVL / NRG3|Marker defined
+Intestinal nutrient absorption|Absorption|Epithelium
+Enteroendocrine secretion|Endocrine|Epithelium
+L1TD1 and CA2 expression|L1TD1 / CA2|Marker defined
+CES1 and LAG3 expression|CES1 / LAG3|Marker defined
+ADAM12 and IL23R expression|ADAM12 / IL23R|Immunity
+Epidermal cornification|Cornification|Epithelium
+RFLNB-associated epithelial identity|RFLNB epithelium|Epithelium
+Tuft cell differentiation|Tuft cells|Epithelium
+FYB1 and LTB expression|FYB1 / LTB|Marker defined
+HLA-DQA2 and FIBCD1 expression|HLA-DQA2 / FIBCD1|Marker defined
+IGF1 and FGF10 expression|IGF1 / FGF10|Stroma
+UTY and LRRN3 expression|UTY / LRRN3|Sex linked
+Astrocyte inflammatory response|Glial response|Inflammation
+CD1 antigen presentation|CD1 presentation|Immunity
+IgG4 and IgE expression|IgG4 / IgE|Immunity
+PKHD1L1-associated vascular identity|PKHD1L1 vessels|Vascular
+H2AC11-associated histone expression|H2AC11 histones|Cell cycle
+LINC00457 and LINC02823 expression|LINC00457|Marker defined
+ITLN2 and ANKRD1 expression|ITLN2 / ANKRD1|Marker defined
+Glandular secretion|Gland secretion|Epithelium
+CST6 and PDLIM3 expression|CST6 / PDLIM3|Marker defined
+Lymphoid chemokine expression|CCL19 / CXCL13|Stroma
+LGR6 and KCNJ16 expression|LGR6 / KCNJ16|Marker defined
+CRH and SST neuropeptide expression|CRH / SST|Neural
+Lymphatic endothelial identity|Lymphatic EC|Vascular
+SLC4A10 and IL23R expression|SLC4A10 / IL23R|Immunity
+TMIGD2 and LRRN3 expression|TMIGD2 / LRRN3|Immunity
+Hair keratin expression|Hair keratins|Epithelium
+ABCA6 and ADTRP expression|ABCA6 / ADTRP|Marker defined
+TOX2 and SLCO4C1 expression|TOX2 / SLCO4C1|Marker defined
+NXPH4 and HRK expression|NXPH4 / HRK|Marker defined
+MLPH and FER1L6 expression|MLPH / FER1L6|Marker defined
+FABP4-associated lipid handling|Lipid handling|Metabolism
+CPAMD8 and CYP4F12 expression|CPAMD8 / CYP4F12|Marker defined
+PTCSC3 and NAA11 expression|PTCSC3 / NAA11|Marker defined
+Mural cell contractility|Contractility|Vascular
+Perivascular matrix organization|Vascular ECM|Stroma
+EYA4 and MCOLN2 expression|EYA4 / MCOLN2|Marker defined
+NPY neuropeptide expression|NPY expression|Neural
+HMGA2-AS1 and VEGFC expression|HMGA2-AS1|Marker defined
+NTNG1 and MIR3659HG expression|NTNG1|Marker defined
+BRIP1 and CENPK expression|BRIP1 / CENPK|Marker defined
+LINC00463 and SIM2 expression|LINC00463|Marker defined
+CLEC2A and LINC02470 expression|CLEC2A|Marker defined
+Vascular inflammatory response|Vascular response|Vascular
+SDR16C5 and PERP expression|SDR16C5 / PERP|Marker defined
+GPNMB-associated lipid remodeling|Lipid remodeling|Metabolism
+Scavenger receptor expression|Scavenger receptors|Immunity
+DPEP2 and RADIL expression|DPEP2 / RADIL|Marker defined
+HLA-DQA2 and DSP expression|HLA-DQA2 / DSP|Marker defined
+Fibrillar collagen expression|Collagen|Stroma
+OSM and HBEGF expression|OSM / HBEGF|Inflammation
+H3C2-associated histone expression|H3C2 histones|Cell cycle
+FOLR2-associated macrophage identity|FOLR2 macrophages|Immunity
+Chitinase and metalloproteinase expression|Chitinases|Stroma
+Hyaluronan turnover|Hyaluronan|Stroma
+Heat shock response|Heat shock|Cell stress
+VEGFA and AREG expression|VEGFA / AREG|Marker defined
+Colonic epithelial identity|Colonic epithelium|Epithelium
+AFF3 and SHISA3 expression|AFF3 / SHISA3|Marker defined
+PLVAP-associated vascular identity|PLVAP vessels|Vascular
+IL4I1 and IDO1 expression|IL4I1 / IDO1|Immunity

@@ -1,0 +1,16 @@
+DIGEST = {
+    "counts_atlas374.tsv.gz": "55ed00278ed135bf6fb217c9ce2c5a433022710e98a53892c1cfe28fe2a0abe2",
+    "counts_geo374.tsv.gz": "1459cee962652aa0a2c6e7d1de4acfc6af3b8a66e50e110f3413249a33787357",
+    "counts_v2374.tsv.gz": "317257f99e2af192c418d7b759bb0f6ba8aba47c788ad6cef18e86d126866dd7",
+    "library_audit374.tsv": "82e995c40d3690536cf37350ef9797dbbec0e8fa58d6d3fc38e7f40e2f1a6695",
+    "missing_atlas374.tsv.gz": "43e7d8dd3fc30e742c85d6b52ddca964b0b674809913159a8abb9495176d5b47",
+    "missing_geo374.tsv.gz": "d8a8e303126ef7bab6ad4a4c6a86cb04f4a7273a6cd37cbfdb0effb6800d6bdb",
+    "missing_v2374.tsv.gz": "5a1c5e3511af3b67f1d9a6346c151f12cf9f8571409670305c918fba1c8b512f",
+    "models374.json": "0ee0953ba0b70c9af1149655855a87e3215b7c3513aa2a86575420baf69057e8",
+    "pairs_atlas374.bin": "0eefbbcd5c71bcdc19d4ec6a6e242d8520104bfe1e4487fe58a8dbc555df46f7",
+    "pairs_geo374.bin": "85a673b95207871168c16c9d6e6f5fea8a2fab0b5afaf8a4188975d9fbeb06ec",
+    "pairs_v2374.bin": "04a3b1636bae962f1642e59d26cb8420866c6b60005ce4dbdeee7260833ff960",
+    "tests_atlas374.tsv.gz": "d93eed9ded91e1451d3915f77a466d70fcc03dfb8d78f1be9d040c2cb1406acd",
+    "tests_geo374.tsv.gz": "f1f73b67f2ad453873e820c3809bd0cf25409c587ce3c811bb4a2f0ed36121ea",
+    "tests_v2374.tsv.gz": "bc2c5d3e9bfcdce224c5ddfa99db6ce6d2d2b21068a817c0645daf32799b42e7",
+}

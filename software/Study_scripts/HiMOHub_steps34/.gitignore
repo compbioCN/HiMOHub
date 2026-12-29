@@ -1,0 +1,13 @@
+*
+!*/
+!*.py
+!*.R
+!*.cpp
+!*.sh
+!*.cjs
+!.gitignore
+!/README.md
+!/bulk/scripts/all.txt
+!/rescue/scripts/dependencies.sha256
+!/bulk/scripts/inputs.sha256
+!/bulk/scripts/staged.sha256

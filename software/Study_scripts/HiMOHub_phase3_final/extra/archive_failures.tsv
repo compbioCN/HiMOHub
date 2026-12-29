@@ -1,0 +1,3 @@
+project	file_id	name	sha256	reason
+ArrayExpress/E-MTAB-14039	7023a7c4caa7c209bbd750162e7993263a04d0485e9ca8a6d6c3fabc692e81f9	UA_Endo12449300_FX9027.tar.gz	948ed3f755a4f20e1707410ebe18579176f1899604a62c3d2a00f08304cf37c7	Failed gzip -t on locally staged input. Excluded before inference
+ArrayExpress/E-MTAB-14039	65d8c0f6eac053a331ebfe82344526266cec4b2630068add6de0590bc8573627	UA_Endo12865963_FX1087.tar.gz	864dd964bbc2364ffe572b4f8a4b73e7ada740640cebe718dc12f3a098900f6c	Failed gzip -t on locally staged input. Excluded before inference

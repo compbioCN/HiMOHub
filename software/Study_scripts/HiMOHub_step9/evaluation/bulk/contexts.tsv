@@ -1,0 +1,275 @@
+idx	contrast	origin	source_id	project	disease_id	tissue	role	group1	group0	unit	covariates	assay	platform	disease	block	compartment	design	n_input	n1	n0	n_program	n_flagged
+1	GSE55235__ra_healthy	bulk3	35	GEO/GSE55235	01.01	synovium	ra_external	RA	healthy	sample	none	array	GPL96	类风湿关节炎	823f5cddbc94288fe65b	Synovium	case_ref	20	10	10	8	
+3	GSE55457__ra_healthy	bulk3	37	GEO/GSE55457	01.01	synovium	ra_external	RA	healthy	sample	age+sex	array	GPL96	类风湿关节炎	823f5cddbc94288fe65b	Synovium	case_ref	23	13	10	8	
+7	GSE209567__case_healthy	bulk3	41	GEO/GSE209567	01.08	blood	tissue_check	case	healthy	sample	age+sex	array	GPL570	白塞病	87861fbefe1128de17b1	Blood	case_ref	44	29	15	8	
+8	GSE21942__case_healthy	bulk3	42	GEO/GSE21942	04.01	PBMC	tissue_check	case	healthy	sample	none	array	GPL570	多发性硬化症	4bbac54af37450e79fbc	PBMC	case_ref	27	12	15	8	
+9	GSE26484__case_healthy	bulk3	43	GEO/GSE26484	04.01	blood	tissue_check	case	healthy	sample	none	array	GPL570	多发性硬化症	57eb212e8de268566cdb	Blood	case_ref	10	6	4	8	
+10	GSE28750__case_healthy	bulk3	44	GEO/GSE28750	09.01	whole_blood	tissue_check	case	healthy	sample	none	array	GPL570	脓毒症	5384375e9eeeb8ab7a73	Blood	case_ref	30	10	20	8	
+11	GSE36807__intestine_0201	bulk3	45	GEO/GSE36807	02.01	intestine	tissue_check	case	healthy	sample	none	array	GPL570	克罗恩病	e6fd7360e79a0c890bcd	Intestine_unspecified	case_ref	20	13	7	8	
+12	GSE36807__intestine_0202	bulk3	46	GEO/GSE36807	02.02	intestine	tissue_check	case	healthy	sample	none	array	GPL570	溃疡性结肠炎	e6fd7360e79a0c890bcd	Intestine_unspecified	case_ref	22	15	7	8	
+14	GSE61635__case_healthy	bulk3	48	GEO/GSE61635	01.02	blood	tissue_check	case	healthy	sample	none	array	GPL570	系统性红斑狼疮	e591d55c12ff8f24cd2f	Blood	case_ref	94	64	30	8	
+15	GSE84844__case_healthy	bulk3	49	GEO/GSE84844	01.04	whole_blood	tissue_check	case	healthy	sample	none	array	GPL570	干燥综合征	1aeaeae360965d174c70	Blood	case_ref	60	30	30	8	
+18	GSE23832__case_healthy	bulk3	52	GEO/GSE23832	04.01	PBMC	tissue_check	case	healthy	sample	none	array	GPL6244	多发性硬化症	31af72e33490ab1d92b0	PBMC	case_ref	12	8	4	7	
+19	GSE38616__case_healthy	bulk3	53	GEO/GSE38616	08.04	oral_mucosa	tissue_check	case	healthy	sample	none	array	GPL6244	口腔扁平苔藓	3d57944ba36f8b1d9d52	Oral_mucosa	case_ref	14	7	7	7	
+22	GSE113469__case_healthy	bulk3	56	GEO/GSE113469	02.09	PBMC	tissue_check	case	healthy	sample	age	array	GPL10558	乳糜泻	69558f703c263e8e3abc	PBMC	case_ref	37	17	20	8	
+23	GSE137340__case_healthy	bulk3	57	GEO/GSE137340	09.01	whole_blood	tissue_check	case	healthy	sample	age+sex	array	GPL10558	脓毒症	5f75993e36d01a62b2bb	Blood	case_ref	33	21	12	8	
+25	GSE169568__blood_0201	bulk3	59	GEO/GSE169568	02.01	blood	tissue_check	case	healthy	sample	age+sex	array	GPL10558	克罗恩病	c3e0a53017c9d0eb23ed	Blood	case_ref	82	52	30	4	
+26	GSE169568__blood_0202	bulk3	60	GEO/GSE169568	02.02	blood	tissue_check	case	healthy	sample	age+sex	array	GPL10558	溃疡性结肠炎	c3e0a53017c9d0eb23ed	Blood	case_ref	88	58	30	4	
+27	GSE212331__case_healthy	bulk3	61	GEO/GSE212331	03.02	sputum	tissue_check	case	healthy	sample	age+sex	array	GPL10558	慢性阻塞性肺疾病	17b46c6ba0ea56f11d43	Sputum	case_ref	87	72	15	8	
+30	GSE73754__case_healthy	bulk3	64	GEO/GSE73754	01.03	whole_blood	tissue_check	case	healthy	sample	age+sex	array	GPL10558	中轴型脊柱关节炎	b034c370e20d6185d819	Blood	case_ref	72	52	20	8	
+31	GSE11501__case_healthy	bulk3	65	GEO/GSE11501	02.09	blood	tissue_check	case	healthy	sample	none	array	GPL6104	乳糜泻	3bc8a9e1384d1b0a5bcc	Blood	case_ref	132	110	22	7	
+32	GSE114669__case_healthy	bulk3	66	GEO/GSE114669	03.01	PBMC	tissue_check	case	healthy	sample	age+sex	array	GPL13158	哮喘	b84b9133171e1b24f119	PBMC	case_ref	22	10	12	8	
+33	GSE48634__ascending_colon_0201	bulk3	67	GEO/GSE48634	02.01	ascending colon	tissue_check	case	healthy	sample	none	array	GPL10558	克罗恩病	00ee1390233f634f48d6	Colon	case_ref	20	7	13	8	
+34	GSE48634__ascending_colon_0202	bulk3	68	GEO/GSE48634	02.02	ascending colon	tissue_check	case	healthy	sample	none	array	GPL10558	溃疡性结肠炎	00ee1390233f634f48d6	Colon	case_ref	29	16	13	8	
+37	GSE48634__rectum_0201	bulk3	71	GEO/GSE48634	02.01	rectum	tissue_check	case	healthy	sample	none	array	GPL10558	克罗恩病	00ee1390233f634f48d6	Rectum	case_ref	39	13	26	8	
+38	GSE48634__rectum_0202	bulk3	72	GEO/GSE48634	02.02	rectum	tissue_check	case	healthy	sample	none	array	GPL10558	溃疡性结肠炎	00ee1390233f634f48d6	Rectum	case_ref	46	20	26	8	
+39	GSE48634__terminal_ileum_0201	bulk3	73	GEO/GSE48634	02.01	terminal ileum	tissue_check	case	healthy	sample	none	array	GPL10558	克罗恩病	00ee1390233f634f48d6	Ileum	case_ref	18	5	13	8	
+40	GSE48634__terminal_ileum_0202	bulk3	74	GEO/GSE48634	02.02	terminal ileum	tissue_check	case	healthy	sample	none	array	GPL10558	溃疡性结肠炎	00ee1390233f634f48d6	Ileum	case_ref	25	12	13	8	
+41	GSE93272__case_healthy	bulk3	75	GEO/GSE93272	01.01	whole_blood	tissue_check	case	healthy	sample	age+sex	array	GPL570	类风湿关节炎	763d71cf3df35eef1e74	Blood	case_ref	60	30	30	8	
+42	GSE147880__case_healthy	bulk3	76	GEO/GSE147880	03.01	sputum	tissue_check	case	healthy	sample	age+sex	array	GPL6104	哮喘	dd4ebfcbb6295bc49a23	Sputum	case_ref	44	34	10	8	
+43	GSE89408__ra_healthy	bulk3	77	GEO/GSE89408	01.01	synovium	ra_external	RA	healthy	sample	sex	RSEM	GPL11154	类风湿关节炎	0903114fe8fb8fbc89e5	Synovium	case_ref	180	152	28	8	
+46	GSE130955__case_healthy	bulk3	80	GEO/GSE130955	01.05	skin	tissue_check	case	healthy	sample	age+sex	counts	GPL16791	系统性硬化症	10d427d3818e12cd9d80	Skin	case_ref	81	48	33	8	
+47	GSE185263__case_healthy	bulk3	81	GEO/GSE185263	09.01	whole_blood	tissue_check	case	healthy	sample	age+sex+center	counts	GPL16791	脓毒症	ec22d24c04cbfe173d05	Blood	case_ref	206	162	44	5	
+48	GSE154926__case_healthy	bulk3	82	GEO/GSE154926	01.04	minor salivary gland	tissue_check	case	healthy	sample	age	counts	GPL18573	干燥综合征	0f06fcc5dc62b8bb1ab3	Salivary	case_ref	50	43	7	8	
+49	GSE153739__case_healthy	bulk3	83	GEO/GSE153739	07.05	endometrium	tissue_check	case	healthy	sample	none	counts	GPL18573	子宫内膜异位症	6d774a33701ee620223e	Endometrium	case_ref	7	4	3	8	
+50	GSE153740__case_healthy	bulk3	84	GEO/GSE153740	07.05	endometrium	tissue_check	case	healthy	sample	none	counts	GPL18573	子宫内膜异位症	6d774a33701ee620223e	Endometrium	case_ref	8	4	4	8	
+52	GSE173735__case_healthy	bulk3	86	GEO/GSE173735	02.06	liver	tissue_check	case	healthy	sample	none	counts	GPL18573	代谢功能障碍相关脂肪性肝炎	8e9ecf31f4187bd476b2	Liver	case_ref	8	4	4	8	
+54	GSE181364__case_healthy	bulk3	88	GEO/GSE181364	01.03	whole_blood	tissue_check	case	healthy	sample	none	counts	GPL24676	中轴型脊柱关节炎	21e924b0219b1e7551d1	Blood	case_ref	8	5	3	5	
+56	GSE195599__case_healthy	bulk3	90	GEO/GSE195599	03.01	whole_blood	tissue_check	case	healthy	sample	none	counts	GPL16791	哮喘	1382ac051c2cb4a9b314	Blood	case_ref	7	4	3	6	
+57	GSE199819__case_healthy	bulk3	91	GEO/GSE199819	05.01	PBMC	tissue_check	case	healthy	sample	none	counts	GPL24676	动脉粥样硬化	cbdacd0c15a2c2d79c51	PBMC	case_ref	7	4	3	7	
+58	GSE200977__GPP	bulk3	92	GEO/GSE200977	06.01	blood	tissue_check	GPP	healthy	sample	none	counts	GPL20795	银屑病	8467823f2daa19d01ef2	PBMC	case_ref	16	8	8	6	
+59	GSE200977__PV	bulk3	93	GEO/GSE200977	06.01	blood	tissue_check	PV	healthy	sample	none	counts	GPL20795	银屑病	8467823f2daa19d01ef2	PBMC	case_ref	16	8	8	6	
+60	GSE226933__case_healthy	bulk3	94	GEO/GSE226933	01.02	PBMC	tissue_check	case	healthy	sample	none	counts	GPL20301	系统性红斑狼疮	6416d70ed1d89db11bef	PBMC	case_ref	8	5	3	6	
+61	GSE237920__case_healthy	bulk3	95	GEO/GSE237920	06.02	skin	tissue_check	case	healthy	sample	none	counts	GPL21290	特应性皮炎	795aec36cd93fc6e784f	Skin	case_ref	8	4	4	7	
+62	GSE241238__case_healthy	bulk3	96	GEO/GSE241238	09.01	PBMC	tissue_check	case	healthy	sample	none	counts	GPL24676	脓毒症	fe1456559d6c49a48713	PBMC	case_ref	8	4	4	6	
+63	GSE98422__case_healthy	bulk3	97	GEO/GSE98422	07.02	kidney	tissue_check	case	healthy	sample	none	counts	GPL11154	狼疮性肾炎	7d54d96454da361a2d94	Kidney	case_ref	27	20	7	8	
+64	GSE303468__case_healthy	bulk3	98	GEO/GSE303468	08.04	oral_mucosa	tissue_check	case	healthy	sample	none	counts	GPL16791	口腔扁平苔藓	dbf57613de3686be1670	Oral_mucosa	case_ref	26	16	10	8	
+65	GSE117405__case_healthy	bulk3	99	GEO/GSE117405	06.01	skin	tissue_check	case	healthy	sample	none	counts	GPL11154	银屑病	95d29efcf2e75b7530dd	Skin	case_ref	13	4	9	8	
+67	GSE123496__frontal_cortex	bulk3	101	GEO/GSE123496	04.01	frontal cortex	tissue_check	case	healthy	sample	none	counts	GPL21290	多发性硬化症	c31064bfe174e01af480	Cortex	case_ref	10	5	5	7	
+70	GSE123496__parietal_cortex	bulk3	104	GEO/GSE123496	04.01	parietal cortex	tissue_check	case	healthy	sample	none	counts	GPL21290	多发性硬化症	c31064bfe174e01af480	Cortex	case_ref	10	5	5	6	
+80	GSE33774__Parodontitis	bulk3b	247	GEO/GSE33774	08.01	gingiva	tissue_check	Parodontitis	healthy	sample	none	array	GPL6244	牙周炎	788d3a0a95f4c7fa9935	Gingiva	case_ref	15	7	8	7	
+81	GSE33774__periimplantitis	bulk3b	248	GEO/GSE33774	08.03	gingiva	tissue_check	periimplantitis	healthy	sample	none	array	GPL6244	种植体周围炎	788d3a0a95f4c7fa9935	Gingiva	case_ref	15	7	8	7	
+84	GSE37265__ulcer_controls	bulk3b	251	GEO/GSE37265	08.05	oral mucosa	tissue_check	ulcer	healthy	sample	none	array	GPL570	复发性阿弗他溃疡	c924cfb66543831daccc	Oral_mucosa	case_ref	19	14	5	8	
+90	GSE112366__baseline_CD	bulk3b	257	GEO/GSE112366	02.01	ileum	tissue_check	CD induction baseline	non-IBD	subject	none	array	GPL13158	克罗恩病	a23450950ec635da3e55	Ileum	case_ref	167	141	26	8	
+93	GSE14580__UC_pre	bulk3b	260	GEO/GSE14580	02.02	colon	tissue_check	UC before infliximab	healthy	sample	none	array	GPL570	溃疡性结肠炎	50ef1fedf5add4623bc9	Colon	case_ref	30	24	6	8	
+94	GSE22619__UC_twins	bulk3b	261	GEO/GSE22619	02.02	colon	paired	UC twin	healthy co-twin	twin_pair	pair	array	GPL570	溃疡性结肠炎	697e8b48590db7f6d39e	Colon	case_ref	20	10	10	8	
+95	GSE37283__UC_quiescent	bulk3b	262	GEO/GSE37283	02.02	colon	tissue_check	quiescent UC	healthy	sample	none	array	GPL13158	溃疡性结肠炎	236f4cf0d33e1c5eccb3	Colon	case_ref	9	4	5	8	
+96	GSE47908__UC_nondysplastic	bulk3b	263	GEO/GSE47908	02.02	colon	tissue_check	UC	healthy	sample	none	array	GPL570	溃疡性结肠炎	e29533fa4e0579e5fb18	Colon	case_ref	54	39	15	8	
+99	GSE75214__UC_colon_active	bulk3b	266	GEO/GSE75214	02.02	colon	tissue_check	UC active	healthy	sample	none	array	GPL6244	溃疡性结肠炎	ef233ace54d06e9a2fa9	Colon	case_ref	85	74	11	7	
+100	GSE75214__UC_colon_inactive	bulk3b	267	GEO/GSE75214	02.02	colon	tissue_check	UC inactive	healthy	sample	none	array	GPL6244	溃疡性结肠炎	ef233ace54d06e9a2fa9	Colon	case_ref	34	23	11	7	
+101	GSE75214__CD_colon_active	bulk3b	268	GEO/GSE75214	02.01	colon	tissue_check	CD active	healthy	sample	none	array	GPL6244	克罗恩病	ef233ace54d06e9a2fa9	Colon	case_ref	19	8	11	7	
+102	GSE75214__CD_ileum_active	bulk3b	269	GEO/GSE75214	02.01	ileum	tissue_check	CD active	healthy	sample	none	array	GPL6244	克罗恩病	ef233ace54d06e9a2fa9	Ileum	case_ref	62	51	11	7	
+103	GSE75214__CD_ileum_inactive	bulk3b	270	GEO/GSE75214	02.01	ileum	tissue_check	CD inactive	healthy	sample	none	array	GPL6244	克罗恩病	ef233ace54d06e9a2fa9	Ileum	case_ref	27	16	11	7	
+104	GSE14905__PSO_LS	bulk3b	271	GEO/GSE14905	06.01	skin	tissue_check	psoriasis lesion	healthy	sample	none	array	GPL570	银屑病	756ca07c879fe7110da3	Skin	case_ref	54	33	21	8	
+105	GSE182740__Psoriasis_LS	bulk3b	272	GEO/GSE182740	06.01	skin	tissue_check	Psoriasis lesion	healthy	sample	none	array	GPL570	银屑病	74186ad683bd69080f93	Skin	case_ref	15	9	6	8	
+106	GSE182740__Atopic_dermatitis_LS	bulk3b	273	GEO/GSE182740	06.02	skin	tissue_check	Atopic_dermatitis lesion	healthy	sample	none	array	GPL570	特应性皮炎	74186ad683bd69080f93	Skin	case_ref	16	10	6	8	
+107	GSE78097__PSO_skin	bulk3b	274	GEO/GSE78097	06.01	skin	tissue_check	psoriasis	healthy	sample	none	array	GPL570	银屑病	74186ad683bd69080f93	Skin	case_ref	33	27	6	8	
+111	GSE60709__AD_LS	bulk3b	278	GEO/GSE60709	06.02	skin	tissue_check	AD lesion	healthy	sample	sex	array	GPL6947	特应性皮炎	adc934d1f4cac49a7eab	Skin	case_ref	26	12	14	8	
+115	GSE128637__HS	bulk3b	282	GEO/GSE128637	06.06	skin	tissue_check	hidradenitis suppurativa	healthy	sample	none	array	GPL10558	化脓性汗腺炎	d09f9677834a8ca816ba	Skin	case_ref	21	10	11	8	
+116	GSE37768__COPD_smokers	bulk3b	283	GEO/GSE37768	03.02	lung	tissue_check	moderate COPD	healthy smoker	sample	none	array	GPL570	慢性阻塞性肺疾病	fb012b4b1754abcc0bcd	Lung	case_ref	29	18	11	8	
+117	GSE76925__COPD_lung	bulk3b	284	GEO/GSE76925	03.02	lung	tissue_check	COPD	control	sample	age+sex+packyears	array	GPL10558	慢性阻塞性肺疾病	db9b8c8bf94bb446e11a	Lung	case_ref	151	111	40	8	
+118	GSE8581__COPD_lung	bulk3b	285	GEO/GSE8581	03.02	lung	tissue_check	COPD	control	sample	none	array	GPL570	慢性阻塞性肺疾病	57e39c9d0a81d5639804	Lung	case_ref	33	15	18	8	
+120	GSE56341__COPD_airway	bulk3b	287	GEO/GSE56341	03.02	small airway	tissue_check	COPD	control	sample	age+sex+packyears	array	GPL6244	慢性阻塞性肺疾病	b9989c213ea1e87655ce	Airway_epithelium	case_ref	22	8	14	7	
+121	GSE43523__rhinitis	bulk3b	288	GEO/GSE43523	03.05	nasal epithelial cells	tissue_check	seasonal allergic rhinitis	non-allergic	sample	none	array	GPL6883	鼻炎	9fb30a15768e8ad69877	Nose	case_ref	12	7	5	8	
+125	GSE351251__PD	bulk3b	292	GEO/GSE351251	08.01	subgingival periodontal tissue	tissue_check	periodontitis	healthy	subject	none	counts	GPL24676	牙周炎	3d23ae7f4b34ebc3a6d6	Gingiva	case_ref	10	5	5	8	
+126	GSE198359__pulpitis	bulk3b	293	GEO/GSE198359	08.09	dental pulp	tissue_check	pulpitis	healthy	sample	none	counts	GPL23227	牙髓炎	c473e4ca8d353279c908	Pulp	case_ref	8	4	4	6	
+129	GSE311923__RA	bulk3b	296	GEO/GSE311923	01.01	synovium	ra_external	RA	healthy	sample	none	counts	GPL24676	类风湿关节炎	5d2c14cd04d3953dfcda	Synovium	case_ref	6	3	3	8	
+132	GSE121212__PSO_LS	bulk3b	299	GEO/GSE121212	06.01	skin	tissue_check	PSO lesion	healthy	sample	none	counts	GPL16791	银屑病	6752b3aa2d1252a8a87a	Skin	case_ref	66	28	38	8	
+134	GSE121212__AD_LS	bulk3b	301	GEO/GSE121212	06.02	skin	tissue_check	AD lesion	healthy	sample	none	counts	GPL16791	特应性皮炎	6752b3aa2d1252a8a87a	Skin	case_ref	65	27	38	7	
+137	GSE77459__contrast	bulk_final	797	GEO/GSE77459	08.09	dental pulp	tissue_check	irreversible pulpitis	normal pulp	sample	none	array	GPL17692	牙髓炎	807eaa7c54fb80c555a5	Pulp	case_ref	12	6	6	8	3
+140	GSE175839__contrast	bulk_final	800	GEO/GSE175839	01.02	PBMC	tissue_check	Tibetan SLE	Tibetan control	sample	none	counts	GPL11154	系统性红斑狼疮	271a6558aa7f2f570fdd	PBMC	case_ref	10	5	5	6	1
+141	GSE164885__contrast	bulk_final	801	GEO/GSE164885	01.04	PBMC	tissue_check	pSS	healthy	sample	none	counts	GPL24676	干燥综合征	89ee7943e1b196d4f7dd	PBMC	case_ref	8	4	4	6	0
+144	GSE165254__contrast	bulk_final	804	GEO/GSE165254	01.08	PBMC	tissue_check	Behcet	healthy	sample	none	counts	GPL21697	白塞病	f6e13f85eeaecba33104	PBMC	case_ref	9	5	4	4	2
+145	GSE106230__contrast	bulk_final	805	GEO/GSE106230	03.01	whole blood	tissue_check	eosinophilic asthma	healthy	sample	none	counts	GPL16791	哮喘	c011bc486e2749fc49c4	Blood	case_ref	12	9	3	6	1
+149	GSE107871__Skin	bulk_final	809	GEO/GSE107871	06.01	skin	tissue_check	psoriasis lesion	normal	donor	none	counts	GPL10999	银屑病	b9afabe9fe468bcbba54	Skin	case_ref	8	4	4	5	3
+154	GSE115099__contrast	bulk_final	814	GEO/GSE115099	06.06	skin	tissue_check	hidradenitis	healthy	sample	none	counts	GPL20795	化脓性汗腺炎	34e40e0b95d09588f158	Skin	case_ref	8	4	4	8	1
+155	GSE122592__contrast	bulk_final	815	GEO/GSE122592	06.06	skin	tissue_check	hidradenitis	healthy	sample	none	counts	GPL20301	化脓性汗腺炎	5211aeccb58b22f60894	Skin	case_ref	7	3	4	8	1
+157	GSE143323__contrast	bulk_final	817	GEO/GSE143323	01.07	muscle	tissue_check	dermatomyositis	normal	sample	none	counts	GPL21290	皮肌炎	c08db091f9a3003e642e	Muscle	case_ref	58	38	20	8	5
+158	GSE80183__contrast	bulk_final	818	GEO/GSE80183	01.02	blood	tissue_check	SLE	control	sample	none	counts	GPL11154	系统性红斑狼疮	c2ced52d7023cf0c2a1a	Blood	case_ref	16	12	4	6	1
+167	GSE174325__contrast	bulk_final	827	GEO/GSE174325	03.01	PBMC	tissue_check	asthma	healthy	sample	none	counts	GPL20301	哮喘	a31994161ed029074988	PBMC	case_ref	6	3	3	3	1
+168	GSE300310__contrast	bulk_final	828	GEO/GSE300310	01.01	PBMC	tissue_check	early RA	healthy	sample	none	counts	GPL24676	类风湿关节炎	42aeab54379ce178143c	PBMC	case_ref	11	6	5	6	1
+169	GSE175759__contrast	bulk_final	829	GEO/GSE175759	07.01	kidney tubulointerstitium	tissue_check	IgAN	control	sample	none	counts	GPL16791	IgA 肾病	8a7b890c0d519a6ae9e5	Tubulointerstitium	case_ref	65	43	22	8	1
+170	GSE102628__contrast	bulk_final	830	GEO/GSE102628	06.02	skin	tissue_check	AD WT	control WT	sample	none	counts	GPL20148	特应性皮炎	afef386f071820f93f4d	Skin	case_ref	16	7	9	4	1
+171	GSE159574__contrast	bulk_final	831	GEO/GSE159574	01.04	salivary gland	tissue_check	pSS	non-pSS	sample	none	counts	GPL20301	干燥综合征	70a4874210d4dec47538	Salivary	case_ref	29	16	13	8	7
+172	GSE231692__baseline	bulk_final	832	GEO/GSE231692	01.05	skin	tissue_check	systemic sclerosis	normal	donor	none	counts	GPL20301	系统性硬化症	10a5be5840671130a989	Skin	case_ref	50	36	14	8	6
+175	GSE231693__contrast	bulk_final	835	GEO/GSE231693	01.05	lung	tissue_check	systemic sclerosis	normal	sample	none	counts	GPL20301	系统性硬化症	24856ea93a425e2fb8b8	Lung	case_ref	40	20	20	8	3
+176	GSE194331__contrast	bulk_final	836	GEO/GSE194331	02.07	whole blood	tissue_check	acute pancreatitis	healthy	sample	none	counts	GPL16791	急性胰腺炎	dcfb24a90ee213f9478c	Blood	case_ref	119	87	32	5	5
+187	GSE114286__contrast	bulk_final	847	GEO/GSE114286	06.01	skin	tissue_check	psoriasis	healthy	sample	age+sex	counts	GPL17303	银屑病	677c620bffd029c90727	Skin	case_ref	27	18	9	8	6
+188	GSE121239__contrast	bulk_final	848	GEO/GSE121239	01.02	PBMC	tissue_check	SLE first visit	healthy	sample	none	array	GPL13158	系统性红斑狼疮	07ab12f400789c7b3c20	PBMC	case_ref	85	65	20	8	3
+189	GSE40263__contrast	bulk_final	849	GEO/GSE40263	06.01	PBMC	tissue_check	psoriasis	healthy	sample	none	array	GPL6244	银屑病	a6606cdf21489d291fcb	PBMC	case_ref	10	5	5	7	2
+190	GSE54514__contrast	bulk_final	850	GEO/GSE54514	09.01	whole blood	tissue_check	sepsis day 1	healthy day 1	sample	age+sex	array	GPL6947	脓毒症	0575f57d5d3dac2aed79	Blood	case_ref	53	35	18	6	1
+191	GSE80060__baseline	bulk_final	851	GEO/GSE80060	01.11	whole blood	tissue_check	sJIA	healthy	donor	none	array	GPL570	Still 病	4620bdb4baa91d4b6a32	Blood	case_ref	126	104	22	8	3
+194	GSE80496__contrast	bulk_final	854	GEO/GSE80496	09.01	whole blood	tissue_check	sepsis	healthy	sample	sex	array	GPL6883	脓毒症	e019591849f32883c123	Blood	case_ref	42	21	21	8	0
+196	GSE75890__PSO	bulk_final	856	GEO/GSE75890	06.01	skin	tissue_check	PSO	healthy	sample	none	array	GPL17692	银屑病	de09de4cea76259e7549	Skin	case_ref	17	9	8	8	0
+197	GSE75890__AD	bulk_final	857	GEO/GSE75890	06.02	skin	tissue_check	AD	healthy	sample	none	array	GPL17692	特应性皮炎	de09de4cea76259e7549	Skin	case_ref	22	14	8	8	2
+198	GSE128314__contrast	bulk_final	858	GEO/GSE128314	01.07	skin	tissue_check	dermatomyositis	healthy	sample	none	array	GPL17586	皮肌炎	4f482dc3f0e8142f35d8	Skin	case_ref	13	8	5	8	0
+199	GSE185764__PSO	bulk_final	859	GEO/GSE185764	06.01	skin	tissue_check	PSO	healthy	sample	none	array	GPL17586	银屑病	5653c378a2a48b609806	Skin	case_ref	8	4	4	8	1
+200	GSE185764__AD	bulk_final	860	GEO/GSE185764	06.02	skin	tissue_check	AD	healthy	sample	none	array	GPL17586	特应性皮炎	5653c378a2a48b609806	Skin	case_ref	8	4	4	8	0
+201	GSE142807__contrast	bulk_final	861	GEO/GSE142807	01.07	skin	tissue_check	dermatomyositis	healthy	donor	none	array	GPL17692	皮肌炎	c9514261207df303b10f	Skin	case_ref	41	36	5	8	5
+202	GSE59019__contrast	bulk_final	862	GEO/GSE59019	03.01	PBMC	tissue_check	asthma	healthy	sample	none	array	GPL15207	哮喘	0f885fe89582eca6db74	PBMC	case_ref	19	13	6	8	0
+206	GSE134544__contrast	bulk_final	866	GEO/GSE134544	03.01	whole blood	tissue_check	asthma	healthy	sample	age+sex	array	GPL10558	哮喘	f28a4d10fcd853e936f8	Blood	case_ref	66	45	21	6	5
+207	GSE74075__contrast	bulk_final	867	GEO/GSE74075	03.01	induced sputum	tissue_check	asthma	healthy	sample	none	array	GPL6883	哮喘	2e034f83445dd5c049a8	Sputum	case_ref	8	5	3	8	0
+209	GSE134347__contrast	bulk_final	869	GEO/GSE134347	09.01	blood	tissue_check	sepsis	healthy	sample	none	array	GPL17586	脓毒症	263f57385f4449288781	Blood	case_ref	239	156	83	8	2
+219	GSE101720__B	bulk_final	879	GEO/GSE101720	03.05	bronchi	tissue_check	rhinitis	healthy	sample	age+sex	counts	GPL18573	鼻炎	adadb1788d82e1687202	Bronchus	case_ref	19	10	9	8	2
+221	GSE116486__contrast	bulk_final	881	GEO/GSE116486	06.02	pediatric blood	tissue_check	AD	normal	sample	none	array	GPL570	特应性皮炎	b341e9233b45025aeef6	Blood	case_ref	46	28	18	8	1
+222	GSE109248__contrast	bulk_final	882	GEO/GSE109248	06.01	skin	tissue_check	psoriasis	skin control	sample	none	array	GPL10558	银屑病	dffe02d4f4554d05a778	Skin	case_ref	31	17	14	8	2
+223	GSE226244__contrast	bulk_final	883	GEO/GSE226244	06.01	skin	tissue_check	psoriasis	control	sample	none	array	GPL570	银屑病	c312c77daf757081cb31	Skin	case_ref	41	33	8	8	1
+229	GSE15573__contrast	bulk_final	889	GEO/GSE15573	01.01	PBMC	tissue_check	RA	control	sample	age+sex	array	GPL6102	类风湿关节炎	08ea61365dee8c7f99c2	PBMC	case_ref	33	18	15	8	3
+255	GSE72326__contrast	bulk_final	915	GEO/GSE72326	01.02	whole blood	tissue_check	SLE	healthy control of SLE cohort	sample	age+sex	array	GPL10558	系统性红斑狼疮	e72421487e10cd2d0c1b	Blood	case_ref	78	58	20	8	3
+256	GSE112943__contrast	bulk_final	916	GEO/GSE112943	07.02	kidney	tissue_check	lupus nephritis	kidney control	sample	none	array	GPL10558	狼疮性肾炎	5a2ba3d28ffc2d30a41d	Kidney	case_ref	21	14	7	8	6
+257	GSE81622__SLE	bulk_final	917	GEO/GSE81622	01.02	PBMC	tissue_check	SLE	normal	sample	sex	array	GPL10558	系统性红斑狼疮	b5d96cf1e2bbd6d3151e	PBMC	case_ref	40	15	25	8	1
+258	GSE81622__LN	bulk_final	918	GEO/GSE81622	07.02	PBMC	tissue_check	LN	normal	sample	sex	array	GPL10558	狼疮性肾炎	b5d96cf1e2bbd6d3151e	PBMC	case_ref	40	15	25	8	5
+259	GSE18781__contrast	bulk_final	919	GEO/GSE18781	01.03	peripheral blood	tissue_check	axial spondyloarthropathy	control	sample	age+sex	array	GPL570	中轴型脊柱关节炎	92d40bc3d25e651812ed	Blood	case_ref	43	18	25	8	1
+262	GSE23117__contrast	bulk_final	922	GEO/GSE23117	01.04	minor salivary gland	tissue_check	SS	non-SS	sample	none	array	GPL570	干燥综合征	3544be0489f5725871cb	Salivary	case_ref	14	10	4	8	1
+263	GSE40568__contrast	bulk_final	923	GEO/GSE40568	01.04	labial salivary gland	tissue_check	SS	healthy	sample	none	array	GPL570	干燥综合征	bbbd1f8ef9b23a6bd7d5	Salivary	case_ref	8	5	3	3	1
+265	GSE48378__contrast	bulk_final	925	GEO/GSE48378	01.04	PBMC	tissue_check	SS	healthy	sample	none	array	GPL5175	干燥综合征	4922545662d558a0d88f	PBMC	case_ref	27	11	16	6	1
+266	GSE51092__contrast	bulk_final	926	GEO/GSE51092	01.04	whole blood	tissue_check	SS	control	sample	none	array	GPL6884	干燥综合征	068ba67463fa7f1bb8db	Blood	case_ref	222	190	32	4	6
+275	GSE130953__contrast	bulk_final	935	GEO/GSE130953	01.05	whole blood	tissue_check	systemic sclerosis pretreatment	control	sample	none	array	GPL10558	系统性硬化症	fdc70bab0e71d39dc64a	Blood	case_ref	107	45	62	8	2
+277	GSE33463__contrast	bulk_final	937	GEO/GSE33463	01.05	PBMC	tissue_check	scleroderma only	control	sample	none	array	GPL6947	系统性硬化症	c1fcbd5529a72aaacee6	PBMC	case_ref	60	19	41	8	0
+279	GSE76807__contrast	bulk_final	939	GEO/GSE76807	01.05	skin	tissue_check	limited systemic sclerosis	normal	sample	none	array	GPL6480	系统性硬化症	b2641f231364d0572fa2	Skin	case_ref	15	10	5	7	0
+280	GSE128470__PM	bulk_final	940	GEO/GSE128470	01.06	skeletal muscle	tissue_check	PM	normal	sample	none	array	GPL96	多肌炎	1da38c3186318d719104	Muscle	case_ref	19	7	12	7	0
+281	GSE128470__DM	bulk_final	941	GEO/GSE128470	01.07	skeletal muscle	tissue_check	DM	normal	sample	none	array	GPL96	皮肌炎	1da38c3186318d719104	Muscle	case_ref	24	12	12	7	0
+282	GSE39454__PM	bulk_final	942	GEO/GSE39454	01.06	skeletal muscle	tissue_check	PM	normal	sample	none	array	GPL570	多肌炎	bb84a3279d4f6ab1fdd2	Muscle	case_ref	13	8	5	8	0
+283	GSE39454__DM	bulk_final	943	GEO/GSE39454	01.07	skeletal muscle	tissue_check	DM	normal	sample	none	array	GPL570	皮肌炎	bb84a3279d4f6ab1fdd2	Muscle	case_ref	13	8	5	8	0
+287	GSE126124__colon_CD	bulk_final	947	GEO/GSE126124	02.01	colon biopsy	tissue_check	CD	control	sample	age+sex	array	GPL6244	克罗恩病	64b608c250ac7f883395	Colon	case_ref	56	37	19	7	6
+288	GSE126124__colon_UC	bulk_final	948	GEO/GSE126124	02.02	colon biopsy	tissue_check	UC	control	sample	age+sex	array	GPL6244	溃疡性结肠炎	64b608c250ac7f883395	Colon	case_ref	37	18	19	7	3
+289	GSE126124__blood_CD	bulk_final	949	GEO/GSE126124	02.01	peripheral whole blood	tissue_check	CD	control	sample	age+sex	array	GPL6244	克罗恩病	64b608c250ac7f883395	Blood	case_ref	71	39	32	7	1
+290	GSE126124__blood_UC	bulk_final	950	GEO/GSE126124	02.02	peripheral whole blood	tissue_check	UC	control	sample	age+sex	array	GPL6244	溃疡性结肠炎	64b608c250ac7f883395	Blood	case_ref	50	18	32	7	1
+291	GSE3365__CD	bulk_final	951	GEO/GSE3365	02.01	PBMC	tissue_check	CD	normal	sample	none	array	GPL96	克罗恩病	fbadb83dd1f38650ea35	PBMC	case_ref	101	59	42	8	1
+292	GSE3365__UC	bulk_final	952	GEO/GSE3365	02.02	PBMC	tissue_check	UC	normal	sample	none	array	GPL96	溃疡性结肠炎	fbadb83dd1f38650ea35	PBMC	case_ref	68	26	42	8	2
+293	GSE119600__CD	bulk_final	953	GEO/GSE119600	02.01	whole blood	tissue_check	CD adult	adult control	sample	none	array	GPL10558	克罗恩病	488a01deb21bb2d8c9ba	Blood	case_ref	95	48	47	8	2
+294	GSE119600__UC	bulk_final	954	GEO/GSE119600	02.02	whole blood	tissue_check	UC adult	adult control	sample	none	array	GPL10558	溃疡性结肠炎	488a01deb21bb2d8c9ba	Blood	case_ref	92	45	47	8	11
+295	GSE119600__PBC	bulk_final	955	GEO/GSE119600	02.05	whole blood	tissue_check	PBC adult	adult control	sample	none	array	GPL10558	原发性胆汁性胆管炎	488a01deb21bb2d8c9ba	Blood	case_ref	137	90	47	8	7
+296	GSE114527__baseline	bulk_final	956	GEO/GSE114527	02.02	intestinal tissue	tissue_check	UC before glucocorticoids	healthy	sample	none	array	GPL14951	溃疡性结肠炎	7614bc35e9c8ea5bc7f0	Intestine_unspecified	case_ref	21	15	6	8	1
+298	GSE42911__contrast	bulk_final	958	GEO/GSE42911	02.02	colon mucosa	tissue_check	UC	normal	sample	none	array	GPL15207	溃疡性结肠炎	560aa5e16e8386c6c70b	Colon	case_ref	10	5	5	8	0
+299	GSE53306__active	bulk_final	959	GEO/GSE53306	02.02	colon	tissue_check	active UC	healthy	subject_aggregated	none	array	GPL14951	溃疡性结肠炎	f5a9ef7f72cde3ae343e	Colon	case_ref	28	12	12	8	1
+302	GSE159676__AIH	bulk_final	962	GEO/GSE159676	02.04	liver	tissue_check	AIH	healthy	sample	none	array	GPL6244	自身免疫性肝炎	f0ce2c9ab44575d291ba	Liver	case_ref	9	3	6	7	1
+303	GSE159676__PBC	bulk_final	963	GEO/GSE159676	02.05	liver	tissue_check	PBC	healthy	sample	none	array	GPL6244	原发性胆汁性胆管炎	f0ce2c9ab44575d291ba	Liver	case_ref	9	3	6	7	1
+304	GSE159676__NASH	bulk_final	964	GEO/GSE159676	02.06	liver	tissue_check	NASH	healthy	sample	none	array	GPL6244	代谢功能障碍相关脂肪性肝炎	f0ce2c9ab44575d291ba	Liver	case_ref	13	7	6	7	3
+305	GSE48452__contrast	bulk_final	965	GEO/GSE48452	02.06	liver	tissue_check	NASH	control	sample	age+sex	array	GPL11532	代谢功能障碍相关脂肪性肝炎	6b50d844482cb489de8c	Liver	case_ref	32	18	14	8	1
+306	GSE63067__contrast	bulk_final	966	GEO/GSE63067	02.06	liver	tissue_check	NASH	healthy	sample	none	array	GPL570	代谢功能障碍相关脂肪性肝炎	c664bb764b7d16f2dd01	Liver	case_ref	16	9	7	8	0
+307	GSE89632__contrast	bulk_final	967	GEO/GSE89632	02.06	liver	tissue_check	NASH	healthy	sample	age+sex	array	GPL14951	代谢功能障碍相关脂肪性肝炎	6439bb11337cba35a506	Liver	case_ref	43	19	24	8	2
+314	GSE27876__contrast	bulk_final	974	GEO/GSE27876	03.01	peripheral blood	tissue_check	asthma	normal	sample	none	array	GPL6480	哮喘	521f838719acd888a79c	Blood	case_ref	15	10	5	8	2
+315	GSE35571__contrast	bulk_final	975	GEO/GSE35571	03.01	peripheral blood	tissue_check	asthma	non-asthma	sample	sex	array	GPL570	哮喘	feb4c6983cc1eaf961c7	Blood	case_ref	124	60	64	8	6
+318	GSE40888__contrast	bulk_final	978	GEO/GSE40888	03.01	peripheral blood	tissue_check	asthma	healthy	sample	none	array	GPL6244	哮喘	fa6c274a9525781eb5e0	PBMC	case_ref	35	22	13	7	9
+319	GSE41649__contrast	bulk_final	979	GEO/GSE41649	03.01	bronchial biopsy	tissue_check	allergic asthma	nonallergic nonasthmatic	sample	none	array	GPL96	哮喘	3b288141da9a1559d7ed	Bronchus	case_ref	8	4	4	8	1
+320	GSE41861__LAE	bulk_final	980	GEO/GSE41861	03.01	bronchial brushing	tissue_check	asthma	control	sample	age+sex	array	GPL570	哮喘	6efd0b8647ca1a7f04af	Airway_epithelium	case_ref	81	51	30	8	3
+321	GSE41861__NS	bulk_final	981	GEO/GSE41861	03.01	nasal scrape	tissue_check	asthma	control	sample	age+sex	array	GPL570	哮喘	6efd0b8647ca1a7f04af	Nose	case_ref	57	40	17	8	4
+322	GSE41862__contrast	bulk_final	982	GEO/GSE41862	03.01	nasal scrape	tissue_check	asthma	control	sample	age+sex	array	GPL570	哮喘	2706cb857614293fbc93	Nose	case_ref	116	95	21	8	5
+323	GSE41863__contrast	bulk_final	983	GEO/GSE41863	03.01	sputum	tissue_check	asthma	control	sample	age+sex	array	GPL570	哮喘	2706cb857614293fbc93	Sputum	case_ref	56	47	9	7	3
+333	GSE27536__contrast	bulk_final	993	GEO/GSE27536	03.02	skeletal muscle	tissue_check	sedentary COPD	sedentary healthy	donor	none	array	GPL570	慢性阻塞性肺疾病	83e01550c2708a27858e	Muscle	case_ref	27	15	12	8	0
+334	GSE55962__contrast	bulk_final	994	GEO/GSE55962	03.02	blood leukocytes	tissue_check	COPD smoker	healthy smoker	sample	sex	array	GPL13667	慢性阻塞性肺疾病	ee306ca5cb440403bc84	Leukocytes	case_ref	66	24	42	7	4
+339	GSE17393__contrast	bulk_final	999	GEO/GSE17393	04.01	PBMC	tissue_check	MS	healthy	sample	none	array	GPL571	多发性硬化症	6c203c5e7f2e94c1319e	PBMC	case_ref	15	8	7	8	1
+347	GSE145304__contrast	bulk_final	1007	GEO/GSE145304	06.01	skin	tissue_check	psoriasis	control	sample	none	array	GPL17586	银屑病	aaeb9c104f360696d1b1	Skin	case_ref	6	3	3	8	0
+352	GSE174582__contrast	bulk_final	1012	GEO/GSE174582	06.02	skin	tissue_check	acute AD	normal	sample	none	array	GPL96	特应性皮炎	99970728b8ece92ba2a3	Skin	case_ref	12	8	4	8	1
+353	GSE53146__contrast	bulk_final	1013	GEO/GSE53146	06.03	skin	tissue_check	vitiligo	control	sample	none	array	GPL14951	白癜风	1bf0a9c60c8c381524e2	Skin	case_ref	10	5	5	8	3
+354	GSE90880__contrast	bulk_final	1014	GEO/GSE90880	06.03	PBMC	tissue_check	vitiligo	healthy	sample	none	array	GPL8300	白癜风	beef13d570c2232ffe31	PBMC	case_ref	14	8	6	8	1
+357	GSE115857__contrast	bulk_final	1017	GEO/GSE115857	07.01	kidney biopsy	tissue_check	IgA nephropathy	living donor	sample	none	array	GPL14951	IgA 肾病	8dabe7b0f893e9b12912	Kidney	case_ref	62	55	7	8	7
+358	GSE116626__contrast	bulk_final	1018	GEO/GSE116626	07.01	kidney biopsy	tissue_check	IgA nephropathy	living donor	sample	none	array	GPL14951	IgA 肾病	8dabe7b0f893e9b12912	Kidney	case_ref	59	52	7	8	0
+360	GSE11783__contrast	bulk_final	1020	GEO/GSE11783	07.04	bladder biopsy	tissue_check	IC nonulcer	healthy	sample	none	array	GPL570	间质性膀胱炎／膀胱疼痛综合征	ca34007ca728ca6c5ca8	Bladder	case_ref	11	5	6	8	0
+362	GSE23339__contrast	bulk_final	1022	GEO/GSE23339	07.05	endometrial tissue	tissue_check	endometrioma	control endometrium	donor	none	array	GPL6102	子宫内膜异位症	8f541399149148e30c12	Endometrium	case_ref	19	10	9	8	0
+364	GSE156993__contrast	bulk_final	1024	GEO/GSE156993	08.01	PBMC	tissue_check	periodontitis	healthy	sample	none	array	GPL570	牙周炎	0b83e1824a810de072e7	PBMC	case_ref	12	6	6	8	1
+366	GSE13205__contrast	bulk_final	1026	GEO/GSE13205	09.01	skeletal muscle	tissue_check	septic	control	sample	none	array	GPL570	脓毒症	4d0be7ef26c2e83c5504	Muscle	case_ref	21	13	8	4	2
+370	GSE48080__contrast	bulk_final	1030	GEO/GSE48080	09.01	blood	tissue_check	sepsis day 0	healthy	sample	none	array	GPL4133	脓毒症	f4eb9bccff510e728bd3	PBMC	case_ref	13	10	3	8	2
+371	GSE66099__contrast	bulk_final	1031	GEO/GSE66099	09.01	whole blood	tissue_check	pediatric septic shock	control	sample	none	array	GPL570	脓毒症	66446c3297a2e1656b78	Blood	case_ref	228	181	47	8	6
+373	GSE69528__contrast	bulk_final	1033	GEO/GSE69528	09.01	whole blood	tissue_check	sepsis	uninfected healthy	sample	none	array	GPL10558	脓毒症	b508dca7a3b3ebcc6cb8	Blood	case_ref	111	83	28	5	3
+375	GSE79962__contrast	bulk_final	1035	GEO/GSE79962	09.01	heart	tissue_check	septic cardiomyopathy	nonfailing	sample	none	array	GPL6244	脓毒症	d26300ffd35e55875d68	Myocardium	case_ref	31	20	11	7	1
+376	GSE9960__contrast	bulk_final	1036	GEO/GSE9960	09.01	PBMC	tissue_check	sepsis	control	sample	none	array	GPL570	脓毒症	9c2001d2973aa4e22b63	PBMC	case_ref	70	54	16	8	2
+378	GSE104468__bronchial	bulk_final	1038	GEO/GSE104468	03.01	bronchial epithelia	tissue_check	asthma	normal	sample	age+sex	array	GPL21185	哮喘	cdc92c3fb8a23cc50e0b	Airway_epithelium	case_ref	24	12	12	8	1
+379	GSE104468__PBMC	bulk_final	1039	GEO/GSE104468	03.01	PBMC	tissue_check	asthma	normal	sample	age+sex	array	GPL21185	哮喘	cdc92c3fb8a23cc50e0b	PBMC	case_ref	24	12	12	8	4
+380	GSE104468__nasal	bulk_final	1040	GEO/GSE104468	03.01	nasal epithelia	tissue_check	asthma	normal	sample	age+sex	array	GPL21185	哮喘	cdc92c3fb8a23cc50e0b	Nose	case_ref	24	12	12	8	4
+385	GSE110174__contrast	bulk_final	1045	GEO/GSE110174	01.02	whole blood	tissue_check	SLE	control	sample	none	array	GPL13158	系统性红斑狼疮	9f34a19644808e20f6e2	Blood	case_ref	154	144	10	8	4
+387	GSE115390__contrast	bulk_final	1047	GEO/GSE115390	02.01	colon	tissue_check	CD at baseline	non-IBD	donor	sex	counts	GPL20301	克罗恩病	2eb8603020b5b117c96f	Colon	case_ref	31	12	19	8	6
+392	GSE127773__contrast	bulk_final	1052	GEO/GSE127773	03.01	bronchial epithelium	tissue_check	asthma	healthy	sample	none	array	GPL21185	哮喘	b33bc923f220f086f354	Airway_epithelium	case_ref	8	5	3	8	1
+396	GSE137141__contrast	bulk_final	1056	GEO/GSE137141	06.06	skin	tissue_check	HS lesion	control	sample	none	array	GPL16699	化脓性汗腺炎	7642035bc3967ed35872	Skin	case_ref	16	8	8	8	0
+400	GSE137268__contrast	bulk_final	1060	GEO/GSE137268	03.01	induced sputum	tissue_check	asthma	healthy	sample	age+sex	array	GPL6104	哮喘	4764ef0aa1ba0b6edb80	Sputum	case_ref	69	54	15	8	1
+401	GSE144302__contrast	bulk_final	1061	GEO/GSE144302	01.12	lung	tissue_check	EGPA	control	donor	none	counts	GPL16791	ANCA 相关血管炎	fe43e8c6d8ef98c4cafe	Lung	case_ref	7	3	4	8	3
+403	GSE147878__contrast	bulk_final	1063	GEO/GSE147878	03.01	endobronchial biopsy	tissue_check	asthma	healthy	sample	age+sex	array	GPL10558	哮喘	dd4ebfcbb6295bc49a23	Bronchus	case_ref	73	60	13	8	4
+404	GSE16161__contrast	bulk_final	1064	GEO/GSE16161	06.02	skin	tissue_check	AD	normal	donor	none	array	GPL570	特应性皮炎	dd9a81ec42cde3d0293a	Skin	case_ref	18	9	9	8	2
+405	GSE17114__contrast	bulk_final	1065	GEO/GSE17114	01.08	PBMC	tissue_check	Behcet	control	sample	sex	array	GPL570	白塞病	c467f39d50f3f8ac3dfb	PBMC	case_ref	29	15	14	8	0
+406	GSE177044__contrast	bulk_final	1066	GEO/GSE177044	02.02	whole blood	tissue_check	UC	control	sample	batch	counts	GPL16791	溃疡性结肠炎	b3723258d52f87957220	Blood	case_ref	492	249	243	5	29
+407	GSE182503__contrast	bulk_final	1067	GEO/GSE182503	03.01	PBMC	tissue_check	adult-onset asthma	healthy	sample	age	array	GPL21185	哮喘	eee8dd077b86b04a38a0	PBMC	case_ref	86	50	36	6	1
+409	GSE185047__contrast	bulk_final	1069	GEO/GSE185047	01.02	blood	tissue_check	SLE at week 0	healthy	sample	none	array	GPL570	系统性红斑狼疮	60b2cdf1c6dfb5a58046	Blood	case_ref	187	177	10	8	4
+410	GSE18885__PBMC	bulk_final	1070	GEO/GSE18885	01.12	PBMC	tissue_check	GPA	normal	sample	none	array	GPL6104	ANCA 相关血管炎	bd343ea39b462d7ed14f	PBMC	case_ref	64	41	23	8	6
+416	GSE206364__contrast	bulk_final	1076	GEO/GSE206364	02.04	liver	tissue_check	pediatric AIH	pediatric normal	sample	none	counts	GPL20301	自身免疫性肝炎	882ec0585a1e5f35f8dc	Liver	case_ref	14	5	9	8	4
+418	GSE212787__contrast	bulk_final	1078	GEO/GSE212787	07.05	endometrium	tissue_check	endometriosis	control	sample	none	counts	GPL24676	子宫内膜异位症	502dbedbe0b78d4bbf79	Endometrium	case_ref	17	11	6	8	4
+419	GSE214334__contrast	bulk_final	1079	GEO/GSE214334	04.01	brain white matter	tissue_check	MS	control	sample	none	counts	GPL24676	多发性硬化症	15413eb9a4c5c696e394	White_matter	case_ref	18	11	7	5	2
+421	GSE230524__contrast	bulk_final	1081	GEO/GSE230524	02.01	colonic biopsy	tissue_check	CD	NC	sample	none	counts	GPL20301	克罗恩病	fdd83b8d10e3493df04d	Colon	case_ref	109	68	41	8	7
+422	GSE231691__contrast	bulk_final	1082	GEO/GSE231691	01.05	blood	tissue_check	systemic sclerosis	normal	sample	none	counts	GPL20301	系统性硬化症	10a5be5840671130a989	Blood	case_ref	67	49	18	5	1
+426	GSE252637__contrast	bulk_final	1086	GEO/GSE252637	03.01	nasal brushing	tissue_check	asthma	healthy	sample	none	array	GPL21185	哮喘	3b340d6788cc102e7361	Nose	case_ref	176	102	74	8	0
+429	GSE298367__contrast	bulk_final	1089	GEO/GSE298367	03.01	PBMC	tissue_check	acute wheeze or asthma	control	sample	age+sex	array	GPL19983	哮喘	732d6cd6dd9a4090e22c	PBMC	case_ref	155	87	68	8	0
+434	GSE42057__contrast	bulk_final	1094	GEO/GSE42057	03.02	PBMC	tissue_check	COPD	control	sample	none	array	GPL570	慢性阻塞性肺疾病	d45744221afebceaff37	PBMC	case_ref	136	94	42	3	10
+438	GSE45923__contrast	bulk_final	1098	GEO/GSE45923	01.02	PBMC	tissue_check	SLE	healthy	sample	none	array	GPL11670	系统性红斑狼疮	b593db42b38a3d570034	PBMC	case_ref	9	4	5	8	1
+440	GSE47460__contrast	bulk_final	1100	GEO/GSE47460	03.02	lung	tissue_check	COPD	control	sample	age	array	GPL14550	慢性阻塞性肺疾病	29ffab8c7a2c133cc2c9	Lung	case_ref	236	145	91	8	15
+444	GSE57148__contrast	bulk_final	1104	GEO/GSE57148	03.02	lung	tissue_check	COPD	normal	sample	none	counts	GPL11154	慢性阻塞性肺疾病	e4dd48b10408b1909f81	Lung	case_ref	184	95	89	8	6
+445	GSE57560__contrast	bulk_final	1105	GEO/GSE57560	07.04	bladder biopsy	tissue_check	IC	control	sample	none	array	GPL16699	间质性膀胱炎／膀胱疼痛综合征	143ae817e7a9b06e861f	Bladder	case_ref	16	13	3	8	5
+446	GSE60677__contrast	bulk_final	1106	GEO/GSE60677	03.05	PBMC	tissue_check	allergic rhinitis	healthy	sample	none	array	GPL14551	鼻炎	9a0e6454ec07fd79307b	PBMC	case_ref	20	10	10	8	0
+447	GSE69063__contrast	bulk_final	1107	GEO/GSE69063	09.01	peripheral blood	tissue_check	sepsis	healthy	sample	none	array	GPL19983	脓毒症	e79dc6ffd684599142af	Blood	case_ref	30	19	11	8	5
+453	GSE71220__contrast	bulk_final	1113	GEO/GSE71220	03.02	whole blood	tissue_check	COPD	control	sample	age+sex	array	GPL11532	慢性阻塞性肺疾病	537595a0d76fa5de2b23	Blood	case_ref	617	560	57	4	21
+454	GSE72748__contrast	bulk_final	1114	GEO/GSE72748	04.05	blood	tissue_check	Guillain-Barre syndrome	healthy	sample	none	counts	GPL10999	吉兰-巴雷综合征	f414a53a542e0f305826	PBMC	case_ref	6	3	3	6	1
+457	GSE79704__contrast	bulk_final	1117	GEO/GSE79704	06.01	skin	tissue_check	plaque psoriasis	normal	sample	none	array	GPL19983	银屑病	3589d4bfe7fb8a9b46ae	Skin	case_ref	32	12	20	8	3
+459	GSE83582__contrast	bulk_final	1119	GEO/GSE83582	06.01	skin	tissue_check	inverse psoriasis	normal	sample	none	array	GPL19983	银屑病	3589d4bfe7fb8a9b46ae	Skin	case_ref	60	40	20	8	2
+462	GSE110186__contrast	bulk_final	1122	GEO/GSE110186	02.01	PBMC	tissue_check	CD	healthy	sample	none	array	GPL23159	克罗恩病	cd7fab584c18b469bdb0	PBMC	case_ref	6	3	3	8	1
+463	GSE110396__contrast	bulk_final	1123	GEO/GSE110396	01.02	blood	tissue_check	SLE	healthy	sample	none	array	GPL23126	系统性红斑狼疮	e5a31605bbd26c2a9250	Blood	case_ref	8	4	4	8	1
+464	GSE119136__GPA	bulk_final	1124	GEO/GSE119136	01.12	nasal brushing	tissue_check	GPA	control	sample	age+sex	array	GPL24532	ANCA 相关血管炎	830049af8578cc43f565	Nose	case_ref	63	32	31	8	5
+465	GSE119136__EGPA	bulk_final	1125	GEO/GSE119136	01.12	nasal brushing	tissue_check	EGPA	control	sample	age+sex	array	GPL24532	ANCA 相关血管炎	830049af8578cc43f565	Nose	case_ref	44	13	31	8	5
+468	GSE134025__contrast	bulk_final	1128	GEO/GSE134025	02.02	colonic mucosa	tissue_check	UC	healthy	sample	none	array	GPL20115	溃疡性结肠炎	f42e11e3b0cd3383dbc4	Colon	case_ref	6	3	3	8	1
+471	GSE160932__contrast	bulk_final	1131	GEO/GSE160932	06.01	skin	tissue_check	psoriasis	normal	sample	none	array	GPL23159	银屑病	e55bafb054e6da40c6da	Skin	case_ref	6	3	3	8	1
+472	GSE165934__contrast	bulk_final	1132	GEO/GSE165934	03.01	blood	tissue_check	asthma	control	sample	sex	array	GPL23126	哮喘	f57b0e8be1f97f261961	PBMC	case_ref	19	10	9	8	0
+479	GSE32591__Glom	bulk_final	1139	GEO/GSE32591	07.02	kidney Glom	tissue_check	LN	control	sample	none	array	GPL14663	狼疮性肾炎	b1fa7c27130237be39bc	Glomerulus	case_ref	46	32	14	8	4
+480	GSE35488__contrast	bulk_final	1140	GEO/GSE35488	07.01	kidney tubulointerstitium	tissue_check	IgAN	control	sample	none	array	GPL14663	IgA 肾病	60413e5775b92a154322	Tubulointerstitium	case_ref	31	25	6	8	2
+481	GSE66407__CD_sigmoideum	bulk_final	1141	GEO/GSE66407	02.01	sigmoideum	tissue_check	CD	control	donor	age	array	GPL19833	克罗恩病	269a948637437af2156d	Colon	case_ref	30	16	14	8	0
+482	GSE66407__CD_rectum	bulk_final	1142	GEO/GSE66407	02.01	rectum	tissue_check	CD	control	donor	age	array	GPL19833	克罗恩病	269a948637437af2156d	Rectum	case_ref	27	12	15	8	3
+483	GSE66407__CD_ileum	bulk_final	1143	GEO/GSE66407	02.01	ileum	tissue_check	CD	control	donor	none	array	GPL19833	克罗恩病	269a948637437af2156d	Ileum	case_ref	23	17	6	8	1
+485	GSE66407__UC_sigmoideum	bulk_final	1145	GEO/GSE66407	02.02	sigmoideum	tissue_check	UC	control	donor	age	array	GPL19833	溃疡性结肠炎	269a948637437af2156d	Colon	case_ref	57	43	14	8	5
+486	GSE66407__UC_rectum	bulk_final	1146	GEO/GSE66407	02.02	rectum	tissue_check	UC	control	donor	age	array	GPL19833	溃疡性结肠炎	269a948637437af2156d	Rectum	case_ref	51	36	15	8	3
+487	GSE66407__UC_ileum	bulk_final	1147	GEO/GSE66407	02.02	ileum	tissue_check	UC	control	donor	none	array	GPL19833	溃疡性结肠炎	269a948637437af2156d	Ileum	case_ref	15	9	6	8	5
+491	GSE6012__contrast	steps34	1	GEO/GSE6012	06.02	skin	tissue_check	atopic eczema	healthy	sample	none	array	GPL96	特应性皮炎	aedbee0351a9636209d7	Skin	case_ref	20	10	10	8	0
+492	GSE6731__CD	steps34	2	GEO/GSE6731	02.01	colon	tissue_check	CD affected	normal	title_aggregated	none	array	GPL8300	克罗恩病	5e2405273b31581d1c17	Colon	case_ref	11	6	4	8	1
+493	GSE6731__UC	steps34	3	GEO/GSE6731	02.02	colon	tissue_check	UC affected	normal	sample	none	array	GPL8300	溃疡性结肠炎	5e2405273b31581d1c17	Colon	case_ref	9	5	4	8	2
+500	GSE17048__RRMS	steps34	10	GEO/GSE17048	04.01	whole blood	tissue_check	RRMS	healthy	sample	none	array	GPL6947	多发性硬化症	ae6763016fea4b003573	Blood	case_ref	81	36	45	8	2
+501	GSE17048__PPMS	steps34	11	GEO/GSE17048	04.01	whole blood	tissue_check	PPMS	healthy	sample	none	array	GPL6947	多发性硬化症	ae6763016fea4b003573	Blood	case_ref	88	43	45	8	1
+502	GSE17048__SPMS	steps34	12	GEO/GSE17048	04.01	whole blood	tissue_check	SPMS	healthy	sample	none	array	GPL6947	多发性硬化症	ae6763016fea4b003573	Blood	case_ref	65	20	45	8	3
+509	GSE31014__contrast	steps34	19	GEO/GSE31014	04.05	peripheral leukocytes	tissue_check	GBS	healthy	sample	none	array	GPL96	吉兰-巴雷综合征	d7bf6aca90d5a7198fe9	Leukocytes	case_ref	14	7	7	8	0
+511	GSE32645__contrast	steps34	21	GEO/GSE32645	04.01	cortex	tissue_check	MS cortical lesion	control cortex	sample	none	array	GPL4133	多发性硬化症	f0597d2922722496ce54	Cortex	case_ref	6	3	3	8	1
+513	GSE35487__contrast	steps34	23	GEO/GSE35487	07.01	renal tubulointerstitium	tissue_check	IgA nephropathy	living donor	sample	none	array	GPL96	IgA 肾病	da6782008d4aa3976bdd	Tubulointerstitium	case_ref	31	25	6	8	2
+524	GSE52471__contrast	steps34	34	GEO/GSE52471	06.01	skin	tissue_check	psoriasis	normal	sample	none	array	GPL571	银屑病	9ca0bac8ff447822c2c1	Skin	case_ref	31	18	13	8	1
+537	GSE57183__contrast	steps34	47	GEO/GSE57183	01.11	whole blood	tissue_check	systemic JIA	healthy	sample	none	array	GPL10558	Still 病	e855ebb432f703badadf	Blood	case_ref	9	6	3	8	2
+540	GSE65204__contrast	steps34	50	GEO/GSE65204	03.01	nasal epithelium	tissue_check	asthma	non-asthma	sample	age+sex	array	GPL14550	哮喘	a6b211e393f5894129e6	Nose	case_ref	69	36	33	7	3
+554	GSE96783__contrast	steps34	64	GEO/GSE96783	03.01	PBMC	tissue_check	asthma	control	sample	batch	counts	GPL16791	哮喘	bd53b1bcff6d1273ccc8	PBMC	case_ref	120	40	80	6	7
+555	GSE100152__contrast	steps34	65	GEO/GSE100152	01.07	whole blood	tissue_check	juvenile dermatomyositis	control	sample	none	array	GPL6884	皮肌炎	441d4797c31e113f47ff	Blood	case_ref	49	40	9	8	1
+556	GSE100153__contrast	steps34	66	GEO/GSE100153	03.02	whole blood	tissue_check	COPD	control	sample	none	array	GPL6884	慢性阻塞性肺疾病	441d4797c31e113f47ff	Blood	case_ref	43	19	24	8	0
+557	GSE100159__contrast	steps34	67	GEO/GSE100159	09.01	whole blood	tissue_check	sepsis	control	sample	none	array	GPL6884	脓毒症	441d4797c31e113f47ff	Blood	case_ref	45	33	12	8	1
+563	GSE103174__contrast	steps34	73	GEO/GSE103174	03.02	lung	tissue_check	current smokers with COPD	current smokers without COPD	sample	batch	array	GPL13667	慢性阻塞性肺疾病	46080f1de146880d42c1	Lung	case_ref	29	23	6	6	2
+564	GSE104066__contrast	steps34	74	GEO/GSE104066	07.01	renal glomeruli	tissue_check	IgA nephropathy	living donor	sample	none	array	GPL19983	IgA 肾病	9d761a3bf388f7c898b6	Glomerulus	case_ref	22	16	6	8	1
+565	GSE108000__Chronic	steps34	75	GEO/GSE108000	04.01	white matter	tissue_check	Chronic active MS lesion rim	control white matter	sample	none	array	GPL13497	多发性硬化症	fd759da1c9fca060511b	White_matter	case_ref	17	7	10	8	0
+566	GSE108000__Inactive	steps34	76	GEO/GSE108000	04.01	white matter	tissue_check	Inactive MS lesion rim	control white matter	sample	age+sex	array	GPL13497	多发性硬化症	fd759da1c9fca060511b	White_matter	case_ref	18	8	10	8	1
+570	GSE117928__contrast	steps34	80	GEO/GSE117928	01.05	PBMC	tissue_check	systemic sclerosis	normal	sample	age	array	GPL14951	系统性硬化症	cfada7e037ff22bf8805	PBMC	case_ref	37	18	19	8	3
+571	GSE118243__contrast	steps34	81	GEO/GSE118243	03.05	nasal brushing	tissue_check	allergic rhinitis baseline	healthy	donor	none	array	GPL21185	鼻炎	0f04780a4652fc6e033a	Nose	case_ref	12	6	6	8	2
+572	GSE120103__fertile	steps34	82	GEO/GSE120103	07.05	endometrium	tissue_check	ovarian endometriosis, fertile	disease free, fertile	sample	none	array	GPL6480	子宫内膜异位症	ee13ee14396504b4f422	Endometrium	case_ref	18	9	9	8	0
+573	GSE120103__infertile	steps34	83	GEO/GSE120103	07.05	endometrium	tissue_check	ovarian endometriosis, infertile	disease free, infertile	sample	none	array	GPL6480	子宫内膜异位症	ee13ee14396504b4f422	Endometrium	case_ref	18	9	9	8	8
+577	GSE125818__contrast	steps34	87	GEO/GSE125818	07.01	PBMC	tissue_check	IgA nephropathy	healthy	sample	none	array	GPL10558	IgA 肾病	db2e89689e1904873495	PBMC	case_ref	9	5	4	8	0
+579	GSE126307__contrast	steps34	89	GEO/GSE126307	01.02	PBMC	tissue_check	SLE	control	sample	none	array	GPL13369	系统性红斑狼疮	2a43545f658a1868f85c	PBMC	case_ref	40	31	9	8	5
+594	GSE141623__asthma	steps34	104	GEO/GSE141623	03.01	whole blood	tissue_check	asthma=1	asthma=0	sample	none	array	GPL17586	哮喘	c9c56b5b1074d8b08a77	Blood	case_ref	256	98	158	8	9
+595	GSE141623__rhinitis	steps34	105	GEO/GSE141623	03.05	whole blood	tissue_check	rhinitis=1	rhinitis=0	sample	none	array	GPL17586	鼻炎	c9c56b5b1074d8b08a77	Blood	case_ref	256	85	171	8	9
+596	GSE141631__asthma	steps34	106	GEO/GSE141631	03.01	whole blood	tissue_check	asthma=1	asthma=0	sample	none	array	GPL17586	哮喘	a7093c1e1963671902d2	Blood	case_ref	201	36	165	8	4
+597	GSE141631__rhinitis	steps34	107	GEO/GSE141631	03.05	whole blood	tissue_check	rhinitis=1	rhinitis=0	sample	none	array	GPL17586	鼻炎	a7093c1e1963671902d2	Blood	case_ref	201	10	191	8	4
+602	GSE148004__AE	steps34	112	GEO/GSE148004	03.01	sputum	tissue_check	asthma	healthy	sample	age+sex+batch	array	GPL13497	哮喘	491e54ca7a5a1aa98ddc	Sputum	case_ref	18	9	9	7	0
+603	GSE148004__CN	steps34	113	GEO/GSE148004	03.02	sputum	tissue_check	COPD	healthy	sample	batch	array	GPL13497	慢性阻塞性肺疾病	491e54ca7a5a1aa98ddc	Sputum	case_ref	16	7	9	7	1
+620	GSE205645__contrast	steps34	130	GEO/GSE205645	02.06	kidney	tissue_check	NASH	normal	sample	none	array	GPL23126	代谢功能障碍相关脂肪性肝炎	b6878cf18d1995c37fad	Kidney	case_ref	12	5	7	8	1
+624	GSE223328__positive	steps34	134	GEO/GSE223328	08.01	gingiva	tissue_check	periodontitis, EBV positive	healthy, EBV positive	sample	none	array	GPL21185	牙周炎	6ceb98fc4d58ec38dbf2	Gingiva	case_ref	8	4	4	8	1
+625	GSE223328__negative	steps34	135	GEO/GSE223328	08.01	gingiva	tissue_check	periodontitis, EBV negative	healthy, EBV negative	sample	none	array	GPL21185	牙周炎	6ceb98fc4d58ec38dbf2	Gingiva	case_ref	8	4	4	8	0
+632	GSE232753__contrast	steps34	142	GEO/GSE232753	09.01	blood	tissue_check	sepsis day 0	control	sample	none	counts	GPL24676	脓毒症	735d32ccb235dc74dd21	Blood	case_ref	28	20	8	5	0
+633	GSE233900__contrast	steps34	143	GEO/GSE233900	02.01	terminal ileum	tissue_check	Crohn disease	control	donor	age+sex	counts	GPL24676	克罗恩病	cb2306d41a3c1e798d09	Ileum	case_ref	40	20	20	8	2
+641	GSE299639__contrast	steps34	151	GEO/GSE299639	01.03	peripheral blood	tissue_check	ankylosing spondylitis	healthy	sample	none	normalized	GPL26167	中轴型脊柱关节炎	023ff25bdb3057a97396	Blood	case_ref	12	6	6	5	1
+UC_colon	UC_colon__case_control	phase2	UC_colon	GEO/GSE206285	02.02	colon	discovery	case	control	subject	none	array	GPL13158	溃疡性结肠炎	6a3d43aca866346b31f7	Colon	case_ref	568	550	18	8	29
+RA_synovium	RA_synovium__case_control	phase2	RA_synovium	GEO/GSE77298	01.01	synovium	discovery	case	control	sample	none	array	GPL570_linear	类风湿关节炎	d99381c09d189fd55f10	Synovium	case_ref	23	16	7	8	1
+PSO_lesion	PSO_lesion__case_control	phase2	PSO_lesion	GEO/GSE268958	06.01	lesional_skin	discovery	case	control	subject	sex	counts	ENSEMBL	银屑病	a74cc53f5b4efb8399b8	Skin	case_ref	54	35	19	8	15
+UC_baseline	UC_baseline__case_control	phase2	UC_baseline	GEO/GSE92415	02.02	colon	context	case	control	sample	none	array	GPL13158	溃疡性结肠炎	3a53947398c2a763af36	Colon	case_ref	108	87	21	8	1
+CD_rectum	CD_rectum__case_control	phase2	CD_rectum	GEO/GSE207022	02.01	rectum	context	case	control	subject	none	array	GPL13158	克罗恩病	a23450950ec635da3e55	Rectum	case_ref	148	125	23	8	14
+HS_blood	HS_blood__case_control	phase2	HS_blood	GEO/GSE79149	06.06	whole_blood	context	case	control	subject	none	array	GPL13158	化脓性汗腺炎	a36a89244b3a4e682a3b	Blood	case_ref	26	16	10	8	0
+PSO_blood	PSO_blood__case_control	phase2	PSO_blood	GEO/GSE55201	06.01	whole_blood	context	case	control	subject	none	array	GPL570	银屑病	21b938de2ec94efd5c5b	Blood	case_ref	74	44	30	8	1
+ASTH_central	ASTH_central__case_control	phase2	ASTH_central	GEO/GSE64913	03.01	central_airway	context	case	control	subject	age+sex	array	GPL570	哮喘	f5e622e52ebc84121a3a	Airway_epithelium	case_ref	36	13	23	7	0
+ASTH_peripheral	ASTH_peripheral__case_control	phase2	ASTH_peripheral	GEO/GSE64913	03.01	peripheral_airway	context	case	control	subject	age+sex	array	GPL570	哮喘	f5e622e52ebc84121a3a	Airway_epithelium	case_ref	34	15	19	8	1
+PD_RNA	PD_RNA__case_control	phase2	PD_RNA	GEO/GSE173078	08.01	gingiva	held_out	case	control	sample	age+sex+batch	counts	SYMBOL	牙周炎	fbe5b675f2331bcb5104	Gingiva	case_ref	24	12	12	8	3
+PD_RNA_2	PD_RNA_2__case_control	phase2	PD_RNA_2	GEO/GSE223924	08.01	gingiva	held_out	case	control	sample	none	counts	SYMBOL	牙周炎	ea574604c3d135ad585b	Gingiva	case_ref	20	10	10	8	4

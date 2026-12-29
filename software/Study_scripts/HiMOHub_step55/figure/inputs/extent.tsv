@@ -1,0 +1,3 @@
+series	phase	endpoint	first	second	n	specimens	term	beta	low	high	p	q
+GSE68801	secondary	Extensive vs patchy alopecia	IFN response	Early response	60	60	intensity	-0.000842855110698	-0.291659430201	0.28997371998	0.99538027366	0.99538027366
+GSE68801	secondary	Extensive vs patchy alopecia	IFN response	Early response	60	60	bias	0.523690277657	0.312822304575	0.734558250739	7.51177939499e-06	0.00018028270548

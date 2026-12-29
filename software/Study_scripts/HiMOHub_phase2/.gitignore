@@ -1,0 +1,12 @@
+*
+!*/
+!*.py
+!*.R
+!*.cpp
+!*.sh
+!*.cjs
+!.gitignore
+!/README.md
+!/design/analysis_plan.md
+!/design/frozen_panel.tsv
+!/design/plan.sha256

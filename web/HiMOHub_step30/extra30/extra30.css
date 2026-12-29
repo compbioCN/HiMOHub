@@ -1,0 +1,388 @@
+.ex30 {
+  font-family: Arial,sans-serif;
+  color: #14243a;
+  font-size: 15px;
+  line-height: 1.4;
+  max-width: 100%;
+  min-width: 0;
+  padding: 4px 0 18px;
+  background: white;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+.ex30 * {
+  box-sizing: border-box;
+}
+
+.ex30 a {
+  color: #125d9a;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.ex30 a:hover,.ex30 .ex-link:hover {
+  color: #083f76;
+}
+
+.ex30 h2,.ex30 h3,.ex30 h4 {
+  font-family: Arial,sans-serif;
+  color: #152641;
+  font-weight: 600;
+  line-height: 1.25;
+  margin: 0;
+  letter-spacing: 0;
+}
+
+.ex30 h2 {
+  font-size: 23px;
+  margin-bottom: 14px;
+}
+
+.ex30 h3 {
+  font-size: 17px;
+}
+
+.ex30 h4 {
+  font-size: 15px;
+}
+
+.ex30 p {
+  margin: 8px 0 12px;
+  font-size: 15px;
+  line-height: 1.5;
+  color: #14243a;
+}
+
+.ex30 .ex-toolbar,.ex30 .ex-links,.ex30 .ex-intro {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px 14px;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 0 10px;
+}
+
+.ex30 .ex-filter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 12px;
+  margin: 0 0 16px;
+  padding: 14px;
+  background: #f2f7fb;
+  border-block: 1px solid #ccdeed;
+}
+
+.ex30 label {
+  display: flex;
+  flex: 1 1 140px;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 14px;
+  color: #152641;
+  font-weight: 600;
+  min-width: 0;
+}
+
+.ex30 .ex-wide {
+  flex: 2 1 220px;
+}
+
+.ex30 select,.ex30 input,.ex30 button {
+  font-family: Arial,sans-serif;
+  font-size: 14px;
+  line-height: 1.3;
+  min-height: 35px;
+  padding: 6px 9px;
+  border-radius: 3px;
+  border: 1px solid #9db9d1;
+  background: white;
+  color: #112948;
+  font-weight: 400;
+  cursor: pointer;
+  min-width: 0;
+}
+
+.ex30 select,.ex30 input {
+  width: 100%;
+}
+
+.ex30 input {
+  cursor: text;
+}
+
+.ex30 button:hover {
+  background: #e7f3fc;
+}
+
+.ex30 .ex-go {
+  color: white;
+  padding-inline: 16px;
+  background: #1867a5;
+  border-color: #1867a5;
+}
+
+.ex30 .ex-go:hover {
+  background: #104777;
+}
+
+.ex30 .ex-link {
+  padding: 0;
+  height: auto;
+  min-height: 0;
+  color: #125d9a;
+  text-align: left;
+  font-size: inherit;
+  background: transparent;
+  border: 0;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  word-break: break-word;
+  white-space: normal;
+}
+
+.ex30 [tabindex],.ex30 [data-receiver],.ex30 [data-label],.ex30 [data-set] {
+  cursor: pointer;
+}
+
+.ex30 .ex-duo {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) minmax(0,1fr);
+  gap: 22px;
+  align-items: start;
+  margin: 12px 0;
+}
+
+.ex30 .ex-km {
+  grid-template-columns: minmax(0,1.55fr) minmax(0,1fr);
+}
+
+.ex30 .ex-plot {
+  min-width: 0;
+  overflow-x: auto;
+  padding: 0;
+  max-width: 100%;
+}
+
+.ex30 .ex-plot svg {
+  display: block;
+  font-family: Arial,sans-serif;
+  width: 100%;
+  height: auto;
+  min-width: 370px;
+}
+
+.ex30 .ex-plot svg text {
+  font-family: Arial,sans-serif;
+  fill: black;
+}
+
+.ex30 .ex-mini {
+  font-size: 14px;
+  line-height: 1.4;
+  color: #1b3753;
+  margin: 6px 0;
+}
+
+.ex30 .ex-table {
+  overflow-x: auto;
+  width: 100%;
+  margin: 10px 0 13px;
+}
+
+.ex30 table {
+  font-size: 14px;
+  line-height: 1.4;
+  color: #101c31;
+  border-collapse: collapse;
+  border-spacing: 0;
+  min-width: 100%;
+  width: 100%;
+  table-layout: auto;
+  font-variant-numeric: tabular-nums;
+}
+
+.ex30 table td,.ex30 table th {
+  padding: 7px 9px;
+  border: 1px solid #d6e2ec;
+  vertical-align: middle;
+  background: white;
+  text-align: left;
+  white-space: nowrap;
+  color: #102039;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+.ex30 table th {
+  background: #eaf3fb;
+  font-weight: bold;
+}
+
+.ex30 table tr.ex-on td {
+  background: #e4f2ff;
+}
+
+.ex30 .ex-wrap {
+  white-space: normal;
+  min-width: 150px;
+}
+
+.ex30 table tbody tr:hover td {
+  background: #f1f8fc;
+}
+
+.ex30 .ex-pager {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  font-size: 14px;
+}
+
+.ex30 button:disabled {
+  opacity: .55;
+  cursor: default;
+}
+
+.ex30 details {
+  margin: 15px 0;
+  border-top: 1px solid #c8ddec;
+  padding-top: 11px;
+}
+
+.ex30 summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: #145783;
+}
+
+.ex30 .ex-genes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 10px;
+  font-size: 14px;
+  padding: 5px 0 10px;
+}
+
+.ex30 .ex-genes a {
+  text-decoration: none;
+  color: #105885;
+  border-bottom: 1px dotted #2871ac;
+}
+
+.ex30 .ex-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px 18px;
+  margin: 12px 0 15px;
+  color: #123253;
+}
+
+.ex30 .ex-stat {
+  display: flex;
+  gap: 4px 14px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid #d9e6f0;
+  font-variant-numeric: tabular-nums;
+}
+
+.ex30 .ex-stat b {
+  text-align: right;
+}
+
+.ex30 ol {
+  padding-left: 18px;
+  margin: 8px 0;
+}
+
+.ex30 li {
+  margin: 2px 0;
+}
+
+.ex30 .ex-empty {
+  padding: 15px 0;
+  border-top: 1px solid #c9ddea;
+}
+
+.ex30 .ex-cinline {
+  display: inline-block;
+  margin: 0 8px 0 0;
+  vertical-align: middle;
+  height: 10px;
+  width: 10px;
+  background: #1f6d9f;
+}
+
+.ex30 .ex-warm {
+  background: #ce503e;
+}
+
+.ex30 .ex-notice {
+  padding: 10px 14px;
+  border-left: 4px solid #ca7c23;
+  background: #fff6e8;
+}
+
+.ex30 .ex-svg {
+  border: 0;
+  background: transparent;
+  padding: 0;
+  min-height: 0;
+  color: #125d9a;
+  text-decoration: underline;
+}
+
+.ex30 .ex-linkrow {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+  font-size: 14px;
+}
+
+@media(max-width:960px) {
+  .ex30 .ex-duo {
+    grid-template-columns: minmax(0,1fr);
+  }
+  .ex30 .ex-plot svg {
+    max-width: 650px;
+    margin: auto;
+  }
+}
+
+@media(max-width:600px) {
+  .ex30 .ex-filter {
+    padding: 10px;
+    gap: 8px;
+  }
+  .ex30 .ex-plot svg {
+    min-width: 295px;
+  }
+  .ex30 .ex-wide {
+    flex: 1 1 100%;
+  }
+  .ex30 table td,.ex30 table th {
+    padding: 6px;
+  }
+}
+
+.ex30 button.ex-sort {
+  font-weight: 600;
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  min-height: 0;
+  font-size: inherit;
+  line-height: inherit;
+  white-space: nowrap;
+  color: #112440;
+}
+
+.ex30 button.ex-sort:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,292 @@
+cluster	level	donors	max_n	fits	sources	factors	status
+Epithelial.01	subtype	259	70	7	4	39	modeled
+Epithelial.07	subtype	26	12	0	0	0	fewer than 15 in any stratum
+Epithelial.04	subtype	105	51	2	1	13	modeled
+Epithelial.03	subtype	126	21	5	5	19	modeled
+Epithelial.10	subtype	520	266	8	4	55	modeled
+Epithelial.02	subtype	72	17	3	3	11	modeled
+Epithelial.11	subtype	418	232	6	4	41	modeled
+Epithelial.08	subtype	217	66	6	3	35	modeled
+Epithelial.12	subtype	3	3	0	0	0	fewer than 15 in any stratum
+Epithelial.09	subtype	188	33	3	3	13	modeled
+Epithelial.22	subtype	60	60	1	1	7	modeled
+Epithelial.15	subtype	7	5	0	0	0	fewer than 15 in any stratum
+Epithelial.17	subtype	376	175	7	5	45	modeled
+Epithelial.16	subtype	19	12	0	0	0	fewer than 15 in any stratum
+Epithelial.14	subtype	126	40	4	3	14	modeled
+Epithelial.20	subtype	27	20	1	1	5	modeled
+Epithelial.19	subtype	61	25	1	1	5	modeled
+Epithelial.18	subtype	8	6	0	0	0	fewer than 15 in any stratum
+Epithelial.23	subtype	70	13	0	0	0	fewer than 15 in any stratum
+Epithelial.21	subtype	7	5	0	0	0	fewer than 15 in any stratum
+Epithelial.26	subtype	142	56	3	3	22	modeled
+Epithelial.25	subtype	80	29	3	2	15	modeled
+Epithelial.24	subtype	20	11	0	0	0	fewer than 15 in any stratum
+Epithelial.30	subtype	271	108	6	3	31	modeled
+Epithelial.28	subtype	7	7	0	0	0	fewer than 15 in any stratum
+Epithelial.29	subtype	0	0	0	0	0	no eligible donor aggregates
+Neuron.01	subtype	797	648	2	2	11	modeled
+Neuron.02	subtype	804	664	2	2	10	modeled
+Neuron.03	subtype	881	709	2	2	13	modeled
+Neuron.04	subtype	804	633	2	2	15	modeled
+Neuron.05	subtype	818	650	2	2	16	modeled
+Neuron.06	subtype	803	655	2	2	14	modeled
+Neuron.08	subtype	791	640	2	2	14	modeled
+Neuron.09	subtype	681	534	2	2	14	modeled
+Neuron.10	subtype	747	592	2	2	13	modeled
+Neuron.11	subtype	657	528	2	2	12	modeled
+Neuron.12	subtype	507	398	2	2	14	modeled
+Neuron.13	subtype	556	436	2	2	16	modeled
+Neuron.14	subtype	584	448	2	2	12	modeled
+Neuron.15	subtype	400	299	2	2	16	modeled
+Neuron.16	subtype	577	440	2	2	11	modeled
+Neuron.18	subtype	430	317	2	2	12	modeled
+Neuron.07	subtype	97	58	2	2	10	modeled
+Neuron.17	subtype	306	232	2	2	15	modeled
+Neuron.19	subtype	0	0	0	0	0	no eligible donor aggregates
+Fibroblast.03	subtype	117	15	1	1	4	modeled
+Fibroblast.04	subtype	31	20	2	1	8	modeled
+Fibroblast.09	subtype	61	60	1	1	7	modeled
+Fibroblast.02	subtype	167	16	4	4	16	modeled
+Fibroblast.01	subtype	124	16	2	2	6	modeled
+Fibroblast.05	subtype	184	29	6	5	37	modeled
+Fibroblast.06	subtype	131	22	3	3	13	modeled
+Fibroblast.10	subtype	57	14	0	0	0	fewer than 15 in any stratum
+Fibroblast.19	subtype	32	32	1	1	8	modeled
+Fibroblast.12	subtype	137	50	2	2	12	modeled
+Fibroblast.11	subtype	171	35	5	5	27	modeled
+Fibroblast.14	subtype	12	11	0	0	0	fewer than 15 in any stratum
+Fibroblast.15	subtype	83	19	3	3	11	modeled
+Fibroblast.23	subtype	5	3	0	0	0	fewer than 15 in any stratum
+Fibroblast.18	subtype	101	81	1	1	6	modeled
+Fibroblast.16	subtype	9	9	0	0	0	fewer than 15 in any stratum
+Fibroblast.24	subtype	58	12	0	0	0	fewer than 15 in any stratum
+Fibroblast.22	subtype	24	24	1	1	6	modeled
+Fibroblast.21	subtype	1	1	0	0	0	fewer than 15 in any stratum
+MonoMac.01	subtype	646	258	11	11	57	modeled
+MonoMac.02	subtype	222	53	4	3	32	modeled
+MonoMac.03	subtype	410	48	8	7	45	modeled
+MonoMac.05	subtype	969	204	20	17	100	modeled
+MonoMac.06	subtype	615	258	12	11	62	modeled
+MonoMac.07	subtype	449	194	7	7	43	modeled
+MonoMac.08	subtype	257	94	7	5	32	modeled
+MonoMac.10	subtype	220	76	3	3	19	modeled
+MonoMac.04	subtype	437	56	11	11	49	modeled
+MonoMac.09	subtype	319	48	5	5	26	modeled
+MonoMac.12	subtype	147	76	2	2	14	modeled
+MonoMac.11	subtype	431	173	9	9	47	modeled
+MonoMac.13	subtype	501	139	8	6	48	modeled
+MonoMac.14	subtype	52	26	2	2	9	modeled
+MonoMac.16	subtype	107	28	3	3	15	modeled
+MonoMac.15	subtype	76	33	3	1	13	modeled
+MonoMac.17	subtype	28	8	0	0	0	fewer than 15 in any stratum
+T.02	subtype	1013	261	24	19	121	modeled
+T.03	subtype	793	224	17	16	93	modeled
+T.04	subtype	869	255	20	19	91	modeled
+T.06	subtype	779	283	14	10	81	modeled
+T.01	subtype	767	99	22	16	91	modeled
+T.07	subtype	736	253	13	12	75	modeled
+T.05	subtype	951	253	19	17	85	modeled
+T.09	subtype	919	154	22	18	88	modeled
+T.08	subtype	495	97	15	10	80	modeled
+T.10	subtype	499	115	14	10	69	modeled
+T.13	subtype	409	152	8	8	34	modeled
+T.14	subtype	286	110	5	5	22	modeled
+T.12	subtype	278	80	5	5	17	modeled
+T.15	subtype	228	52	6	6	26	modeled
+T.16	subtype	1	1	0	0	0	fewer than 15 in any stratum
+T.17	subtype	1	1	0	0	0	fewer than 15 in any stratum
+NK.01	subtype	324	95	8	8	37	modeled
+NK.06	subtype	404	229	7	7	28	modeled
+NK.05	subtype	424	185	7	7	21	modeled
+NK.04	subtype	173	26	5	5	19	modeled
+NK.02	subtype	160	26	3	3	12	modeled
+NK.08	subtype	387	162	8	8	38	modeled
+NK.07	subtype	172	27	6	6	22	modeled
+NK.09	subtype	73	19	1	1	3	modeled
+NK.10	subtype	50	18	1	1	3	modeled
+NK.11	subtype	12	3	0	0	0	fewer than 15 in any stratum
+NK.14	subtype	81	54	1	1	4	modeled
+NK.12	subtype	53	14	0	0	0	fewer than 15 in any stratum
+NK.18	subtype	62	62	1	1	7	modeled
+NK.17	subtype	14	7	0	0	0	fewer than 15 in any stratum
+NK.16	subtype	75	55	2	2	4	modeled
+B.01	subtype	558	164	13	11	63	modeled
+B.04	subtype	441	160	9	5	49	modeled
+B.05	subtype	639	197	14	10	77	modeled
+B.06	subtype	548	225	6	5	26	modeled
+B.02	subtype	648	213	13	11	57	modeled
+B.03	subtype	245	41	3	3	12	modeled
+B.10	subtype	282	212	2	2	6	modeled
+B.08	subtype	193	46	6	6	24	modeled
+B.11	subtype	156	70	2	2	4	modeled
+B.13	subtype	36	8	0	0	0	fewer than 15 in any stratum
+B.16	subtype	1	1	0	0	0	fewer than 15 in any stratum
+B.12	subtype	9	7	0	0	0	fewer than 15 in any stratum
+B.15	subtype	0	0	0	0	0	no eligible donor aggregates
+B.14	subtype	9	9	0	0	0	fewer than 15 in any stratum
+Plasma.02	subtype	159	40	5	4	25	modeled
+Plasma.01	subtype	424	118	9	6	55	modeled
+Plasma.04	subtype	462	236	6	3	41	modeled
+Plasma.03	subtype	123	36	1	1	8	modeled
+Plasma.06	subtype	51	27	1	1	7	modeled
+Plasma.07	subtype	281	84	5	4	26	modeled
+Plasma.09	subtype	66	22	1	1	5	modeled
+Plasma.08	subtype	99	40	1	1	7	modeled
+Plasma.05	subtype	69	16	1	1	3	modeled
+Plasma.10	subtype	50	16	1	1	4	modeled
+Plasma.13	subtype	59	19	1	1	4	modeled
+Plasma.11	subtype	14	11	0	0	0	fewer than 15 in any stratum
+Plasma.14	subtype	23	13	0	0	0	fewer than 15 in any stratum
+Mural.01	subtype	129	23	3	3	13	modeled
+Mural.02	subtype	101	14	0	0	0	fewer than 15 in any stratum
+Mural.03	subtype	63	14	0	0	0	fewer than 15 in any stratum
+Mural.05	subtype	61	14	0	0	0	fewer than 15 in any stratum
+Mural.12	subtype	397	254	2	2	10	modeled
+Mural.06	subtype	95	15	2	2	8	modeled
+Mural.07	subtype	109	29	4	4	21	modeled
+Mural.08	subtype	36	28	1	1	7	modeled
+Mural.09	subtype	44	20	1	1	4	modeled
+Mural.10	subtype	17	8	0	0	0	fewer than 15 in any stratum
+Mural.13	subtype	14	6	0	0	0	fewer than 15 in any stratum
+Mural.14	subtype	24	24	1	1	5	modeled
+Endothelial.02	subtype	205	40	4	4	20	modeled
+Endothelial.04	subtype	113	18	2	2	7	modeled
+Endothelial.07	subtype	213	39	4	4	17	modeled
+Endothelial.12	subtype	414	257	2	2	15	modeled
+Endothelial.08	subtype	125	24	3	3	10	modeled
+Endothelial.09	subtype	123	34	3	3	17	modeled
+Endothelial.13	subtype	42	42	1	1	6	modeled
+Endothelial.18	subtype	8	5	0	0	0	fewer than 15 in any stratum
+Endothelial.15	subtype	24	24	1	1	5	modeled
+Endothelial.20	subtype	14	14	0	0	0	fewer than 15 in any stratum
+Neutrophil.02	subtype	2	1	0	0	0	fewer than 15 in any stratum
+Neutrophil.01	subtype	15	6	0	0	0	fewer than 15 in any stratum
+Neutrophil.03	subtype	29	13	0	0	0	fewer than 15 in any stratum
+Neutrophil.04	subtype	2	1	0	0	0	fewer than 15 in any stratum
+Neutrophil.07	subtype	12	4	0	0	0	fewer than 15 in any stratum
+Neutrophil.05	subtype	1	1	0	0	0	fewer than 15 in any stratum
+Neutrophil.06	subtype	0	0	0	0	0	no eligible donor aggregates
+Neutrophil.08	subtype	0	0	0	0	0	no eligible donor aggregates
+Neutrophil.09	subtype	1	1	0	0	0	fewer than 15 in any stratum
+Stellate.01	subtype	8	8	0	0	0	fewer than 15 in any stratum
+Stellate.03	subtype	0	0	0	0	0	no eligible donor aggregates
+Stellate.04	subtype	0	0	0	0	0	no eligible donor aggregates
+Stellate.05	subtype	0	0	0	0	0	no eligible donor aggregates
+Stellate.06	subtype	0	0	0	0	0	no eligible donor aggregates
+Stellate.07	subtype	0	0	0	0	0	no eligible donor aggregates
+Stellate.08	subtype	0	0	0	0	0	no eligible donor aggregates
+Stellate.09	subtype	0	0	0	0	0	no eligible donor aggregates
+Stellate.12	subtype	0	0	0	0	0	no eligible donor aggregates
+Hepatocyte.01	subtype	42	42	1	1	8	modeled
+Hepatocyte.04	subtype	2	2	0	0	0	fewer than 15 in any stratum
+Hepatocyte.05	subtype	0	0	0	0	0	no eligible donor aggregates
+Hepatocyte.06	subtype	0	0	0	0	0	no eligible donor aggregates
+Hepatocyte.07	subtype	2	2	0	0	0	fewer than 15 in any stratum
+Hepatocyte.08	subtype	1	1	0	0	0	fewer than 15 in any stratum
+Hepatocyte.14	subtype	0	0	0	0	0	no eligible donor aggregates
+Hepatocyte.10	subtype	30	30	1	1	8	modeled
+Adipocyte.01	subtype	0	0	0	0	0	no eligible donor aggregates
+Adipocyte.02	subtype	0	0	0	0	0	no eligible donor aggregates
+Adipocyte.04	subtype	0	0	0	0	0	no eligible donor aggregates
+Adipocyte.03	subtype	0	0	0	0	0	no eligible donor aggregates
+Adipocyte.07	subtype	0	0	0	0	0	no eligible donor aggregates
+Adipocyte.05	subtype	0	0	0	0	0	no eligible donor aggregates
+Adipocyte.08	subtype	0	0	0	0	0	no eligible donor aggregates
+Adipocyte.09	subtype	0	0	0	0	0	no eligible donor aggregates
+DC.01	subtype	394	197	5	5	24	modeled
+DC.02	subtype	66	20	1	1	3	modeled
+DC.05	subtype	157	28	4	4	11	modeled
+DC.04	subtype	75	12	0	0	0	fewer than 15 in any stratum
+DC.03	subtype	41	9	0	0	0	fewer than 15 in any stratum
+DC.08	subtype	249	91	4	4	19	modeled
+DC.07	subtype	6	6	0	0	0	fewer than 15 in any stratum
+Oligodendrocyte.04	subtype	803	662	2	2	14	modeled
+Oligodendrocyte.02	subtype	628	537	2	2	6	modeled
+Oligodendrocyte.05	subtype	100	89	1	1	3	modeled
+Oligodendrocyte.06	subtype	8	5	0	0	0	fewer than 15 in any stratum
+Oligodendrocyte.09	subtype	10	8	0	0	0	fewer than 15 in any stratum
+Oligodendrocyte.08	subtype	0	0	0	0	0	no eligible donor aggregates
+Melanocyte.01	subtype	14	9	0	0	0	fewer than 15 in any stratum
+Melanocyte.02	subtype	15	13	0	0	0	fewer than 15 in any stratum
+Melanocyte.03	subtype	30	19	1	1	2	modeled
+Melanocyte.04	subtype	13	13	0	0	0	fewer than 15 in any stratum
+Melanocyte.05	subtype	1	1	0	0	0	fewer than 15 in any stratum
+Melanocyte.06	subtype	0	0	0	0	0	no eligible donor aggregates
+OPC.01	subtype	679	542	2	2	16	modeled
+OPC.03	subtype	599	476	2	2	13	modeled
+OPC.02	subtype	574	443	2	2	9	modeled
+OPC.04	subtype	132	119	1	1	8	modeled
+OPC.05	subtype	44	39	1	1	8	modeled
+ILC.01	subtype	15	9	0	0	0	fewer than 15 in any stratum
+ILC.02	subtype	46	17	1	1	3	modeled
+ILC.03	subtype	6	6	0	0	0	fewer than 15 in any stratum
+ILC.04	subtype	1	1	0	0	0	fewer than 15 in any stratum
+ILC.05	subtype	0	0	0	0	0	no eligible donor aggregates
+Astrocyte.01	subtype	272	213	2	2	7	modeled
+Astrocyte.04	subtype	317	300	2	2	11	modeled
+Astrocyte.02	subtype	618	534	2	2	15	modeled
+Astrocyte.08	subtype	0	0	0	0	0	no eligible donor aggregates
+Odontoblast.01	subtype	0	0	0	0	0	no eligible donor aggregates
+Odontoblast.02	subtype	0	0	0	0	0	no eligible donor aggregates
+Odontoblast.03	subtype	0	0	0	0	0	no eligible donor aggregates
+Odontoblast.04	subtype	0	0	0	0	0	no eligible donor aggregates
+Microglia.01	subtype	737	584	2	2	14	modeled
+Microglia.02	subtype	151	86	2	2	4	modeled
+Microglia.05	subtype	32	20	1	1	3	modeled
+Eosinophil.01	subtype	0	0	0	0	0	no eligible donor aggregates
+Eosinophil.02	subtype	0	0	0	0	0	no eligible donor aggregates
+Eosinophil.03	subtype	0	0	0	0	0	no eligible donor aggregates
+HSPC.01	subtype	0	0	0	0	0	no eligible donor aggregates
+HSPC.02	subtype	15	11	0	0	0	fewer than 15 in any stratum
+HSPC.03	subtype	0	0	0	0	0	no eligible donor aggregates
+Mast.01	subtype	213	21	5	4	15	modeled
+Mast.03	subtype	59	18	1	1	2	modeled
+Platelet.01	subtype	75	20	2	2	6	modeled
+Platelet.03	subtype	76	24	3	3	8	modeled
+Erythroid.02	subtype	15	6	0	0	0	fewer than 15 in any stratum
+Erythroid.01	subtype	17	6	0	0	0	fewer than 15 in any stratum
+Chondrocyte.02	subtype	6	4	0	0	0	fewer than 15 in any stratum
+Chondrocyte.01	subtype	2	2	0	0	0	fewer than 15 in any stratum
+Mesothelial.01	subtype	0	0	0	0	0	no eligible donor aggregates
+Mesothelial.02	subtype	16	9	0	0	0	fewer than 15 in any stratum
+Basophil.02	subtype	76	73	1	1	2	modeled
+Basophil.01	subtype	41	40	1	1	2	modeled
+Cholangiocyte.01	subtype	25	25	1	1	4	modeled
+Cholangiocyte.02	subtype	2	2	0	0	0	fewer than 15 in any stratum
+Glia.02	subtype	43	23	1	1	5	modeled
+Glia.05	subtype	0	0	0	0	0	no eligible donor aggregates
+Cardiomyocyte.03	subtype	20	20	1	1	5	modeled
+Adipocyte	lineage	0	0	0	0	0	no eligible donor aggregates
+Astrocyte	lineage	830	699	2	2	20	modeled
+B	lineage	1373	258	29	24	182	modeled
+Basophil	lineage	87	82	1	1	3	modeled
+Cardiomyocyte	lineage	20	20	1	1	5	modeled
+Cholangiocyte	lineage	25	25	1	1	5	modeled
+Chondrocyte	lineage	6	4	0	0	0	fewer than 15 in any stratum
+DC	lineage	854	238	17	14	111	modeled
+Endothelial	lineage	948	258	20	18	118	modeled
+Eosinophil	lineage	0	0	0	0	0	no eligible donor aggregates
+Epithelial	lineage	1169	274	26	19	203	modeled
+Erythroid	lineage	28	6	0	0	0	fewer than 15 in any stratum
+Fibroblast	lineage	766	82	24	19	138	modeled
+Glia	lineage	43	23	1	1	5	modeled
+HSPC	lineage	18	13	0	0	0	fewer than 15 in any stratum
+Hepatocyte	lineage	46	46	1	1	12	modeled
+ILC	lineage	77	22	1	1	5	modeled
+Mast	lineage	254	27	8	6	35	modeled
+Melanocyte	lineage	68	20	2	2	8	modeled
+Mesothelial	lineage	18	11	0	0	0	fewer than 15 in any stratum
+Microglia	lineage	778	620	2	2	22	modeled
+MonoMac	lineage	1924	261	43	35	302	modeled
+Mural	lineage	835	316	13	13	66	modeled
+NK	lineage	986	254	21	19	131	modeled
+Neuron	lineage	938	746	2	2	24	modeled
+Neutrophil	lineage	60	13	0	0	0	fewer than 15 in any stratum
+OPC	lineage	929	746	2	2	24	modeled
+Odontoblast	lineage	0	0	0	0	0	no eligible donor aggregates
+Oligodendrocyte	lineage	864	717	2	2	24	modeled
+Plasma	lineage	920	260	18	15	105	modeled
+Platelet	lineage	111	25	4	4	17	modeled
+Stellate	lineage	8	8	0	0	0	fewer than 15 in any stratum
+T	lineage	1795	287	44	35	295	modeled

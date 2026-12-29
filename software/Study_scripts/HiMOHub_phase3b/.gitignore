@@ -1,0 +1,12 @@
+*
+!*/
+!*.py
+!*.R
+!*.cpp
+!*.sh
+!*.cjs
+!.gitignore
+!/README.md
+!/multi/platforms.sha256
+!/scripts/cohorts.tsv
+!/scripts/frozen_panel.tsv

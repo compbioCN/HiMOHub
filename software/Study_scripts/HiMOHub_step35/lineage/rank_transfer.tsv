@@ -1,0 +1,53 @@
+exclusions	analysis	source	block	region	study_labels	fit_sources	programs	rho
+Anatomy	All eligible	5bd01deb-01e	sc_101c4ce63c4e82c72605	Skin	06.01|06.02	27	71	0.83219315895
+Anatomy and registry labels	All eligible	5bd01deb-01e	sc_101c4ce63c4e82c72605	Skin	06.01|06.02	27	71	0.83219315895
+Anatomy	All eligible	GSE309906	sc_36537cc5c9098a28b357	Blood	01.01	20	67	0.73006624631
+Anatomy and registry labels	All eligible	GSE309906	sc_36537cc5c9098a28b357	Blood	01.01	19	67	0.72954744992
+Anatomy	All eligible	GSE298578	sc_3d36d8088798d0c441c8	Blood	01.02	20	75	0.82847795164
+Anatomy and registry labels	All eligible	GSE298578	sc_3d36d8088798d0c441c8	Blood	01.02	20	75	0.82847795164
+Anatomy	All eligible	2b81ecc4-6ee	sc_5a6ce9e0fb6e412c30d8	Endometrium	07.05	30	73	0.9303652968
+Anatomy and registry labels	All eligible	2b81ecc4-6ee	sc_5a6ce9e0fb6e412c30d8	Endometrium	07.05	30	73	0.9303652968
+Anatomy	All eligible	GSE231993	sc_61a7d25077a0399663af	Gut	02.02	26	64	0.88173076923
+Anatomy and registry labels	All eligible	GSE231993	sc_61a7d25077a0399663af	Gut	02.02	26	64	0.88173076923
+Anatomy	All eligible	GSE194078	sc_6ed9303db2997702c93b	Blood	04.01	20	74	0.81737134395
+Anatomy and registry labels	All eligible	GSE194078	sc_6ed9303db2997702c93b	Blood	04.01	19	74	0.80961125509
+Anatomy	All eligible	GSE296117	sc_7d0e9a24d7db65726aa1	Synovium or synovial fluid	01.01	30	56	0.8990430622
+Anatomy and registry labels	All eligible	GSE296117	sc_7d0e9a24d7db65726aa1	Synovium or synovial fluid	01.01	29	56	0.9000683527
+Anatomy	All eligible	56bbabcb-396	sc_9e4900927a0ff81fc752	Gut	02.02	26	72	0.85757926555
+Anatomy and registry labels	All eligible	56bbabcb-396	sc_9e4900927a0ff81fc752	Gut	02.02	26	72	0.85757926555
+Anatomy	All eligible	GSE175453	sc_a8fef895a1ee82e492ed	Blood	09.01	20	61	0.81977789529
+Anatomy and registry labels	All eligible	GSE175453	sc_a8fef895a1ee82e492ed	Blood	09.01	20	61	0.81977789529
+Anatomy	All eligible	8e47ed12-c65	sc_b3b29be9786932c28c16	Gut	02.01	26	68	0.86971790663
+Anatomy and registry labels	All eligible	8e47ed12-c65	sc_b3b29be9786932c28c16	Gut	02.01	26	68	0.86971790663
+Anatomy	All eligible	GSE163314	sc_c5c6bf4244a8bc0222fc	Blood	02.01	20	68	0.8065427339
+Anatomy and registry labels	All eligible	GSE163314	sc_c5c6bf4244a8bc0222fc	Blood	02.01	16	68	0.7968087949
+Anatomy	All eligible	9bfecd44-e6b	sc_cb6789a1e9fd845ec26d	Gut	02.01|02.02	26	68	0.93873344276
+Anatomy and registry labels	All eligible	9bfecd44-e6b	sc_cb6789a1e9fd845ec26d	Gut	02.01|02.02	26	68	0.93873344276
+Anatomy	All eligible	GSE307297	sc_dee9a204a0e3bbdb94ff	Respiratory	01.01	26	80	0.86075949367
+Anatomy and registry labels	All eligible	GSE307297	sc_dee9a204a0e3bbdb94ff	Respiratory	01.01	24	80	0.86005625879
+Anatomy	Disjoint, excluding S100 and IFN	5bd01deb-01e	sc_101c4ce63c4e82c72605	Skin	06.01|06.02	27	50	0.75394957983
+Anatomy and registry labels	Disjoint, excluding S100 and IFN	5bd01deb-01e	sc_101c4ce63c4e82c72605	Skin	06.01|06.02	27	50	0.75394957983
+Anatomy	Disjoint, excluding S100 and IFN	GSE309906	sc_36537cc5c9098a28b357	Blood	01.01	20	43	0.55315614618
+Anatomy and registry labels	Disjoint, excluding S100 and IFN	GSE309906	sc_36537cc5c9098a28b357	Blood	01.01	19	43	0.54137722742
+Anatomy	Disjoint, excluding S100 and IFN	GSE298578	sc_3d36d8088798d0c441c8	Blood	01.02	20	51	0.76714932127
+Anatomy and registry labels	Disjoint, excluding S100 and IFN	GSE298578	sc_3d36d8088798d0c441c8	Blood	01.02	20	51	0.76714932127
+Anatomy	Disjoint, excluding S100 and IFN	2b81ecc4-6ee	sc_5a6ce9e0fb6e412c30d8	Endometrium	07.05	30	52	0.93007769145
+Anatomy and registry labels	Disjoint, excluding S100 and IFN	2b81ecc4-6ee	sc_5a6ce9e0fb6e412c30d8	Endometrium	07.05	30	52	0.93007769145
+Anatomy	Disjoint, excluding S100 and IFN	GSE231993	sc_61a7d25077a0399663af	Gut	02.02	26	38	0.85403216982
+Anatomy and registry labels	Disjoint, excluding S100 and IFN	GSE231993	sc_61a7d25077a0399663af	Gut	02.02	26	38	0.85403216982
+Anatomy	Disjoint, excluding S100 and IFN	GSE194078	sc_6ed9303db2997702c93b	Blood	04.01	20	51	0.75058823529
+Anatomy and registry labels	Disjoint, excluding S100 and IFN	GSE194078	sc_6ed9303db2997702c93b	Blood	04.01	19	51	0.74407239819
+Anatomy	Disjoint, excluding S100 and IFN	GSE296117	sc_7d0e9a24d7db65726aa1	Synovium or synovial fluid	01.01	30	36	0.90810810811
+Anatomy and registry labels	Disjoint, excluding S100 and IFN	GSE296117	sc_7d0e9a24d7db65726aa1	Synovium or synovial fluid	01.01	29	36	0.90733590734
+Anatomy	Disjoint, excluding S100 and IFN	56bbabcb-396	sc_9e4900927a0ff81fc752	Gut	02.02	26	45	0.85797101449
+Anatomy and registry labels	Disjoint, excluding S100 and IFN	56bbabcb-396	sc_9e4900927a0ff81fc752	Gut	02.02	26	45	0.85797101449
+Anatomy	Disjoint, excluding S100 and IFN	GSE175453	sc_a8fef895a1ee82e492ed	Blood	09.01	20	40	0.76566604128
+Anatomy and registry labels	Disjoint, excluding S100 and IFN	GSE175453	sc_a8fef895a1ee82e492ed	Blood	09.01	20	40	0.76566604128
+Anatomy	Disjoint, excluding S100 and IFN	8e47ed12-c65	sc_b3b29be9786932c28c16	Gut	02.01	26	46	0.88393462843
+Anatomy and registry labels	Disjoint, excluding S100 and IFN	8e47ed12-c65	sc_b3b29be9786932c28c16	Gut	02.01	26	46	0.88393462843
+Anatomy	Disjoint, excluding S100 and IFN	GSE163314	sc_c5c6bf4244a8bc0222fc	Blood	02.01	20	43	0.76653578979
+Anatomy and registry labels	Disjoint, excluding S100 and IFN	GSE163314	sc_c5c6bf4244a8bc0222fc	Blood	02.01	16	43	0.77604953186
+Anatomy	Disjoint, excluding S100 and IFN	9bfecd44-e6b	sc_cb6789a1e9fd845ec26d	Gut	02.01|02.02	26	42	0.90956972693
+Anatomy and registry labels	Disjoint, excluding S100 and IFN	9bfecd44-e6b	sc_cb6789a1e9fd845ec26d	Gut	02.01|02.02	26	42	0.90956972693
+Anatomy	Disjoint, excluding S100 and IFN	GSE307297	sc_dee9a204a0e3bbdb94ff	Respiratory	01.01	26	58	0.79710234089
+Anatomy and registry labels	Disjoint, excluding S100 and IFN	GSE307297	sc_dee9a204a0e3bbdb94ff	Respiratory	01.01	24	58	0.79784059799

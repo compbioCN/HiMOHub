@@ -1,0 +1,117 @@
+.mxSplit,.mxTiles,.mxBrowse {
+  display: grid;
+  gap: 18px;
+  margin: 14px 0 24px;
+  align-items: start;
+}
+
+.mxSplit {
+  grid-template-columns: repeat(2,minmax(0,1fr));
+}
+
+.mxTiles {
+  grid-template-columns: repeat(auto-fit,minmax(min(337px,100%),1fr));
+}
+
+.mxSplit>div,.mxTiles>div,.mxBrowse>* {
+  min-width: 0;
+}
+
+.mxTiles>div {
+  max-width: 540px;
+}
+
+.mxTiles svg,.mxSplit svg {
+  max-width: 100%;
+  height: auto;
+}
+
+.mxGene {
+  display: inline-block;
+  padding: 0 6px 0 0;
+}
+
+.mxBrowse {
+  grid-template-columns: 210px minmax(0,1fr);
+  gap: 30px;
+}
+
+#mxIndex a {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 10px;
+  border-bottom: 1px solid #d4dfed;
+  color: #142850;
+  font-size: 15px;
+}
+
+#mxIndex a.on,#mxIndex a:hover {
+  color: white;
+  background: #204a78;
+  text-decoration: none;
+}
+
+.mxBrowse td {
+  vertical-align: top;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  min-width: 100px;
+  line-height: 1.4;
+}
+
+.mxBrowse summary {
+  color: #095b9b;
+  cursor: pointer;
+}
+
+.mxActions a {
+  display: block;
+  min-width: 109px;
+}
+
+.mxBrowse h2 {
+  margin: 0;
+}
+
+#mx31,#mx31 select {
+  max-width: 100%;
+}
+
+#mx31 label {
+  min-width: 0;
+  max-width: 100%;
+}
+
+#mx31 select[name=mxSource] {
+  width: min(560px,100%);
+}
+
+#mxRows button[data-row],#mxLoads a {
+  max-width: 290px;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  text-align: left;
+  color: #005599;
+  background: white;
+  padding: 4px;
+  border: 0;
+}
+
+#mxRows button[data-row]:hover {
+  text-decoration: underline;
+}
+
+@media(max-width:880px) {
+  .mxSplit,.mxBrowse {
+    grid-template-columns: 100%;
+  }
+  #mxIndex {
+    display: flex;
+    max-width: 100%;
+    overflow: auto;
+  }
+  #mxIndex a {
+    white-space: nowrap;
+    gap: 10px;
+  }
+}

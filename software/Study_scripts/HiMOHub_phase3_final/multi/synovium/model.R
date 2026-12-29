@@ -1,0 +1,60 @@
+suppressPackageStartupMessages({library(data.table);library(edgeR);library(limma)})
+setDTthreads(1)
+work=Sys.getenv("B2WORK")
+load=function(f)fread(file.path(work,paste0("GSE228953_",f,".txt.gz")),sep="\t",header=TRUE,na.strings=NULL,check.names=FALSE,data.table=FALSE)
+wr=function(d,p)fwrite(d,p,sep='\t',quote=FALSE,na='')
+src=fread(Sys.getenv('INPUT_SOURCES'),quote='',sep='\t')
+sourceid=src[filename=='GSE228953_raw_counts.txt.gz',file_id]
+wr(src[project=='GEO/GSE228953'],'source_files.tsv')
+d=load("clinical_metadata")
+md=fread('gsm.tsv',data.table=FALSE)
+stopifnot(!anyDuplicated(d[['Sample ID']]),!anyDuplicated(md$id),nrow(d)==18,setequal(d[['Sample ID']],md$id),length(sourceid)==1)
+d$id=d[['Sample ID']]
+md=md[match(d$id,md$id),]
+stopifnot(all(md$group==d$Cohort))
+d$case=as.numeric(d$Cohort=='RA')
+d$sex=md$sex
+d$gsm=md$gsm
+readmatrix=function(f){
+ z=read.delim(file.path(work,paste0("GSE228953_",f,".txt.gz")),row.names=1,check.names=FALSE)
+ stopifnot(setequal(colnames(z),d$id),!anyDuplicated(rownames(z)))
+ as.matrix(z[,d$id])
+}
+y=readmatrix("raw_counts");z=readmatrix("rlog_trnasformed_counts")
+stopifnot(identical(rownames(y),rownames(z)),all(y>=0),all(is.finite(y)),all(is.finite(z)),all(y==floor(y)))
+d$library=colSums(y)
+wr(d,'samples.tsv')
+ref=fread(file.path(Sys.getenv("HIMOHUB_PHASE2"),'design/gene_reference.tsv'),sep='\t',quote='',na.strings=NULL)
+ref=ref[!duplicated(EnsemblGeneID)&!duplicated(EnsemblGeneID,fromLast=TRUE)&EnsemblGeneID!='']
+gene=ref$Symbol[match(rownames(y),ref$EnsemblGeneID)]
+gene[is.na(gene)]=''
+keep=filterByExpr(DGEList(y),group=d$case)
+stat=function(X,Y,counts=TRUE){
+ stopifnot(qr(X)$rank==ncol(X))
+ if(counts){
+  z=calcNormFactors(DGEList(Y),method='TMM')
+  v=voom(z,X,plot=FALSE)
+  est=lmFit(v,X)
+  manual=sapply(seq_len(nrow(Y)),function(i)lm.wfit(X,v$E[i,],v$weights[i,])$coefficients[2])
+  stopifnot(max(abs(manual-est$coefficients[,2]))<1e-7)
+ }else est=lmFit(Y,X)
+ fit=eBayes(est,robust=TRUE)
+ effect=fit$coefficients[,2];se=fit$stdev.unscaled[,2]*sqrt(fit$s2.post)
+ ci=qt(.975,fit$df.total)*se
+ p=fit$p.value[,2];q=p.adjust(p,'BH')
+ stopifnot(all(is.finite(c(p,effect,ci,se,q))))
+ data.table(effect=effect,se=se,lo=effect-ci,hi=effect+ci,p=p,fdr=q)
+}
+primary=stat(model.matrix(~case,d),y[keep,])
+adj=stat(model.matrix(~case+DAS28,d),y[keep,])
+ok=which(!is.na(d$sex)&d$sex!='')
+stopifnot(length(ok)==17)
+sexadj=stat(model.matrix(~case+DAS28+sex,d[ok,]),y[keep,ok])
+rlog=stat(model.matrix(~case,d),z[keep,],FALSE)
+tag='GSE228953_RA_vs_PsA_synovium'
+ev=cbind(data.table(gene=gene[keep],feature=rownames(y)[keep],modality='bulk_RNA',project='GEO/GSE228953',disease_id='01.01',disease='类风湿关节炎',tissue='synovium',contrast=tag,unit='subject',n1=sum(d$case),n0=sum(1-d$case)),adj,data.table(scale='log2FC',grade='DAS28_adjusted_disease_comparator',file_id=sourceid))
+wr(ev,'evidence.tsv.gz')
+wr(data.table(feature=ev$feature,gene=ev$gene,unadjusted=primary$effect,unadjusted_q=primary$fdr,das28=adj$effect,das28_q=adj$fdr,das28_sex=sexadj$effect,das28_sex_q=sexadj$fdr,rlog=rlog$effect,rlog_q=rlog$fdr),'sensitivity.tsv.gz')
+wr(data.table(modality='bulk_RNA',disease_id='01.01',contrast=tag,n1=10,n0=8,n_tests=nrow(ev),n_BH05=sum(adj$fdr<.05),n_genes=uniqueN(ev$gene[ev$gene!='']),project='GEO/GSE228953',unit='subject',grade='DAS28_adjusted_disease_comparator'),'summary.tsv')
+wr(data.table(contrast=tag,project='GEO/GSE228953',disease_id='01.01',n1=10,n0=8,n_coef=3,residual_df=15,max_leverage=max(rowSums(qr.Q(qr(model.matrix(~case+DAS28,d)))^2)),description='RA vs PsA synovium. Bulk RNA-seq, DAS28-adjusted disease comparator. Sensitivities unadjusted, DAS28+sex or unadjusted source rlog.',source_key='GSE228953_raw_counts.txt.gz',n_input=nrow(y),n_test=sum(keep)),'contrasts.tsv')
+print(c(sum(keep),sum(primary$fdr<.05),sum(adj$fdr<.05),sum(sexadj$fdr<.05),sum(rlog$fdr<.05),cor(primary$effect,rlog$effect,method='spearman')))

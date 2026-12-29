@@ -1,0 +1,38 @@
+suppressPackageStartupMessages({library(edgeR);library(limma);library(data.table)})
+setDTthreads(1)
+d=fread('renal_design.tsv',colClasses=list(character='disease_id'))
+y=fread('renal_matrix.tsv.gz',check.names=FALSE)
+stopifnot(ncol(y)==485,!anyDuplicated(colnames(y)),all(y$ncell>=20))
+out=list()
+for(k in d[enough==1,id]){
+ v=y[id==k]
+ stopifnot(!anyDuplicated(v[,.(unit,glom)]))
+ if(d$region[k]=='glom_minus_peri'){
+  stopifnot(all(table(v$unit)==2))
+  design=model.matrix(~0+factor(unit)+glom+glom:case_indicator,v)
+ }else{
+  stopifnot(!anyDuplicated(v$unit))
+  design=model.matrix(~case_indicator,v)
+ }
+ j=ncol(design)
+ stopifnot(qr(design)$rank==j,nrow(design)-j>=3)
+ Y=t(as.matrix(v[,-(1:5)]))
+ stopifnot(min(colSums(Y))>=1000)
+ # Keep common panel expression in either group, and in either zone for the paired comparison.
+ good=filterByExpr(Y,group=interaction(v$case_indicator,v$glom,drop=TRUE))
+ if(sum(good)<10)next
+ obj=calcNormFactors(DGEList(Y[good,,drop=FALSE]),method='TMM')
+ a=voom(obj,design,plot=FALSE)
+ f=eBayes(lmFit(a,design),robust=TRUE)
+ beta=f$coefficients[,j];se=f$stdev.unscaled[,j]*sqrt(f$s2.post)
+ rad=qt(.975,f$df.total)*se
+ check=lm.wfit(design,a$E[1,],a$weights[1,])$coefficients[j]
+ stopifnot(all(is.finite(se)),abs(check-beta[1])<1e-7)
+ out[[length(out)+1]]=data.table(id=k,gene=rownames(a$E),effect=beta,se,lo=beta-rad,hi=beta+rad,p=f$p.value[,j])
+}
+res=merge(rbindlist(out),d,by='id')
+res[,q:=p.adjust(p,'BH'),by=run]
+res[,q_model:=p.adjust(p,'BH'),by=id]
+stopifnot(!anyDuplicated(res[,.(id,gene)]),!anyNA(res))
+fwrite(res,'renal_rna.tsv.gz',sep='\t',quote=FALSE)
+print(res[,.(n=.N,models=uniqueN(id),sig=sum(q<.05)),by=run])

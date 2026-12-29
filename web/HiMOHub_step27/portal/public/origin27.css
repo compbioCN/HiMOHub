@@ -1,0 +1,274 @@
+#view .prior27 {
+  margin: 7px 0 0;
+  padding: 7px 0 0;
+  border: 0;
+  border-top: 1px solid #c6d7e5;
+}
+
+#view .prior27 summary,#view .origin27 summary {
+  color: #103962;
+  font: 700 16px/1.4 Arial,sans-serif;
+  cursor: pointer;
+}
+
+#view .origin27 {
+  min-width: 0;
+  margin: 8px 0 12px;
+  padding: 12px;
+  border: 1px solid #b8ccdd;
+  background: #fff;
+  font: 16px/1.35 Arial,sans-serif;
+  color: #000;
+}
+
+#view .origin27 :is(input,button,select,th,td,label,p) {
+  font: inherit;
+  color: #000;
+}
+
+#view .origin27 .select27 {
+  display: grid;
+  grid-template-columns: 1fr 2fr .95fr 1.35fr;
+  gap: 12px;
+  margin: 14px 0 10px;
+}
+
+#view .select27 label {
+  min-width: 0;
+}
+
+#view .select27 :is(input,select) {
+  display: block;
+  border-radius: 2px;
+  height: 39px;
+  background: white;
+  border: 1px solid #7b95ac;
+  width: 100%;
+  min-width: 0;
+  margin-top: 3px;
+  padding: 5px;
+  text-overflow: ellipsis;
+}
+
+#view .origin27 .pair27 {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 16px;
+}
+
+#view .origin27 .nav27 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px 18px;
+  margin: 8px 0 12px;
+}
+
+#view .origin27 h3 {
+  font: 700 17px/1.35 Arial,sans-serif;
+  color: #000;
+  margin: 0 0 6px;
+}
+
+#view .scroll27 {
+  overflow: auto;
+  position: relative;
+  max-height: 338px;
+  border: 1px solid #c6d7e5;
+}
+
+#view .origin27 table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+#view .origin27 table :is(td,th) {
+  font-size: 15px;
+  line-height: 1.25;
+  padding: 7px 8px;
+  white-space: normal;
+  text-align: left;
+  vertical-align: middle;
+}
+
+#view .origin27 table th {
+  color: white;
+  font-weight: 600;
+  position: sticky;
+  top: 0;
+  background: #183f6d;
+}
+
+#view .origin27 table td {
+  border-bottom: 1px solid #e0e8f1;
+}
+
+#view .origin27 button {
+  font-size: 15px;
+  background: #fff;
+  padding: 5px 8px;
+  border-radius: 2px;
+  border: 1px solid #7e9bc1;
+  color: #113f6f;
+  cursor: pointer;
+  margin: 9px 0 0;
+}
+
+#view .origin27 table button {
+  border: 0;
+  margin: 0;
+  text-align: left;
+  color: #11477e;
+  line-height: 1.25;
+  font-weight: 700;
+  padding: 3px;
+}
+
+#view .origin27 button:is(:hover,:focus-visible) {
+  background: #e7f1ff;
+}
+
+#view .origin27 button:focus-visible {
+  outline: 2px solid #11477e;
+}
+
+#view .origin27 tr:has([aria-pressed=true]),#view .origin27 tr.chosen27 {
+  background: #edf5ff;
+}
+
+#view .origin27 button[aria-pressed=true] {
+  background: #164e88;
+  color: #fff;
+}
+
+#view .meter27 {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 9px;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+#view .meter27 span {
+  width: 62px;
+  height: 11px;
+  background: #eff2f7;
+  margin-right: auto;
+}
+
+#view .meter27 i {
+  display: block;
+  height: 100%;
+}
+
+#view .origin27 .class27 td:last-child {
+  overflow-wrap: anywhere;
+}
+
+#view .origin27 p {
+  margin-bottom: 0;
+}
+
+@media(max-width:1350px) {
+  #view .origin27 .pair27 {
+    grid-template-columns: minmax(0,1fr);
+  }
+  #view .origin27 .meter27 span {
+    width: 110px;
+  }
+}
+
+@media(max-width:1160px) {
+  #view .origin27 .select27 {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+}
+
+@media(max-width:680px) {
+  #view .origin27 .meter27 span {
+    display: none;
+  }
+  #view .origin27 .select27 {
+    grid-template-columns: minmax(0,1fr);
+    gap: 6px;
+  }
+  #view .origin27 {
+    padding: 8px;
+  }
+  #view .origin27 table :is(td,th) {
+    padding: 6px 4px;
+    font-size: 14px;
+  }
+}
+
+#view .origin27 .pairtest27 {
+  border-block: 1px solid #c6d7e5;
+  margin: 4px 0 14px;
+  padding: 8px 0;
+}
+
+#view .origin27 .pairtest27 article {
+  border: 0;
+  box-shadow: none;
+  background: white;
+  padding: 10px 0 0;
+  margin: 0;
+}
+
+#view .origin27 .pairtest27 select {
+  border: 1px solid #829ebc;
+  background: white;
+  margin-left: 5px;
+  padding: 4px;
+  max-width: 97%;
+}
+
+#view .origin27 .pairtest27 :is(td,th) {
+  white-space: nowrap;
+  text-align: right;
+}
+
+#view .origin27 .pairtest27 :is(td,th):is(:first-child,:nth-child(4)) {
+  text-align: left;
+}
+
+#view .origin27 .pairtest27 td:nth-child(4) {
+  border-left: 1px solid #d7e3ee;
+}
+
+#view .origin27 .pairtest27 td:is(:nth-child(3),:nth-child(6)) {
+  background: #f2f7fa;
+  font-weight: 600;
+}
+
+#view .origin27 .pairtest27 p {
+  margin: 7px 0;
+}
+
+#view .origin27 .pairtest27 span {
+  margin-left: 8px;
+}
+
+#view .origin27 .labelSub27 {
+  margin-top: 12px;
+}
+
+#view .origin27 .sub27 td:not(:first-child) {
+  width: 25%;
+  text-align: right;
+}
+
+#view .origin27 .sub27 th:not(:first-child) {
+  text-align: right;
+}
+
+#view .origin27 .sub27 td:first-child {
+  overflow-wrap: anywhere;
+}
+
+@media(max-width:680px) {
+  #view .origin27 .pairtest27 span {
+    display: block;
+    margin: 6px 0;
+  }
+}

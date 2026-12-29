@@ -1,0 +1,52 @@
+# The score universe is frozen jointly within each study for the two arms.
+Sys.setenv(LOAD_ONLY='1')
+source('scripts/models.R')
+changes=list()
+deall=list()
+for(g in c('201827','231692','80060','69967')){
+ z=plan[project==paste0('GEO/GSE',g)&role=='paired'&group0=='baseline']
+ stopifnot(nrow(z)==2)
+ zz=z[!grepl('placebo',group1,ignore.case=TRUE)]
+ tt=meta[contrast%in%z$contrast]
+ tab=load_input(g)
+ ii=as.integer(tt$col)
+ raw=as.matrix(tab[,..ii]);rownames(raw)=tab[[1]];colnames(raw)=tt$sample_id
+ stopifnot(is.numeric(raw),!anyDuplicated(colnames(raw)),!anyDuplicated(rownames(raw)))
+ raw=raw[rowSums(!is.finite(raw))==0,,drop=FALSE]
+ person=factor(paste(tt$contrast,tt$pair,sep='/'))
+ post=as.numeric(tt$arm=='case')
+ active=as.numeric(tt$contrast==zz$contrast)
+ stopifnot(all(table(person,post)==1),all(tapply(active,person,var)==0))
+ X=cbind(active_post=active*post,post=post,model.matrix(~0+person))
+ stopifnot(qr(X)$rank==ncol(X))
+ if(zz$assay=='array'){
+  mp=ar[platform==zz$platform];sy=mp$symbol[match(rownames(raw),mp$feature)]
+  hit=which(!is.na(sy));x=raw[hit,,drop=FALSE]
+  if(zz$transform=='log2(x+1)')x=log2(x+1)
+  exp=collapse(x,sy[hit]);exp=exp[rowVars(exp)>1e-12,,drop=FALSE]
+  obj=exp;sy=rownames(exp)
+ }else{
+  sy=ens$Symbol[match(sub('[.][0-9]+$','',rownames(raw)),ens$EnsemblGeneID)];sy[!uq(sy)]=NA_character_
+  y=DGEList(counts=raw)
+  keep=filterByExpr(y,group=interaction(active,post))
+  y=calcNormFactors(y[keep,,keep.lib.sizes=FALSE])
+  exp=cpm(y,log=TRUE,prior.count=2);sy=sy[keep]
+  obj=voom(y,X,plot=FALSE)
+ }
+ ok=which(!is.na(sy)&sy!='');ix=match(panel$symbol,sy[ok]);hit=which(!is.na(ix))
+ stopifnot(length(hit)>=71)
+ ranks=apply(exp[ok,,drop=FALSE],2,function(q)rank(q,ties.method='average')[ix[hit]])
+ score=100*colMeans(((ranks-.5)/length(ok)-.5)*panel$direction[hit])
+ delta=tapply(score*(2*post-1),person,sum)
+ tx=tapply(active,person,mean)==1
+ test=t.test(delta[tx],delta[!tx])
+ fit=eBayes(lmFit(obj,X),robust=TRUE,trend=zz$assay=='array')
+ cf=fit$coefficients[,1];ses=fit$stdev.unscaled[,1]*sqrt(fit$s2.post)
+ p=fit$p.value[,1];margin=ses*qt(.975,fit$df.total)
+ deall[[g]]=data.table(project=zz$project,active=zz$group1,feature=rownames(exp),symbol=sy,effect=cf,se=ses,lo=cf-margin,hi=cf+margin,p=p,fdr=p.adjust(p,'BH'))
+ changes[[g]]=data.table(project=zz$project,disease_id=zz$disease_id,tissue=zz$tissue,active=zz$group1,active_pairs=sum(tx),placebo_pairs=sum(!tx),active_change=mean(delta[tx]),placebo_change=mean(delta[!tx]),difference=mean(delta[tx])-mean(delta[!tx]),lo=test$conf.int[1],hi=test$conf.int[2],p=test$p.value,n_panel=length(hit),n_test=length(p),n_fdr=sum(p.adjust(p,'BH')<.05))
+}
+all=rbindlist(changes);all[,q:=p.adjust(p,"BH")]
+fwrite(all,'controlled_changes.tsv',sep='\t',quote=FALSE)
+fwrite(rbindlist(deall),'controlled_genes.tsv.gz',sep='\t',quote=FALSE)
+print(all)

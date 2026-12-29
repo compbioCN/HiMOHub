@@ -21,3 +21,11 @@ output/
 synthetic_scores.tsv
 software/Reference_mapping/ref51/centers51.npz
 software/Reference_mapping/ref51/reference51.json
+.venv-*/
+*.so
+*.o
+*.npy
+*.sqlite
+*.sqlite3
+*.db
+*.log

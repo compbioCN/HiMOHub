@@ -1,0 +1,13 @@
+suppressPackageStartupMessages(library(Matrix))
+k=commandArgs(TRUE)[1]
+f=function(x)file.path('.tmp',paste0(k,'.',x))
+x=readRDS(f('rds'))
+m=attr(x,'meta.data')
+z=attr(attr(x,'assays')[['RNA']],'counts')
+stopifnot(inherits(z,'dgCMatrix'),identical(colnames(z),rownames(m)),all(is.finite(z@x)),min(z@x)>=0,max(z@x)<2^31,all(z@x==trunc(z@x)))
+print(dim(z))
+print(summary(colSums(z)-m$nCount_RNA))
+fields=switch(k,ra=c('orig.ident','treatment','patient','drug','celltype'),skin=c('donor','STATUS','chem','order','spike','Ident2','scDblFinder.class'),nmo=c('orig.ident','anno2'))
+write.table(m[,c(fields,'nCount_RNA','nFeature_RNA'),drop=FALSE],f('meta'),sep='\t',quote=FALSE,row.names=FALSE)
+for(field in c('x','p','i'))writeBin(as.integer(attr(z,field)),f(field),endian='little')
+writeLines(rownames(z),f('gene'))

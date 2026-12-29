@@ -1,0 +1,22 @@
+/* Only browser-side protein analysis is available in this offline preview. */
+.hd #links, .hd #hamburger, .hd #open37, .tail, nav.switch51,
+a[href="/mapping"], a[href="/workspace/reference.json"] {
+  display: none !important;
+}
+.hd nav::after {
+  content: "Offline preview";
+  margin-left: auto;
+  color: white;
+  font-weight: 600;
+}
+#view .examples47 {
+  display: block;
+}
+#view .examples47::after {
+  content: "Choose Run to compare two independent groups of four samples. Inspect the volcano plot, open a feature profile or explore the heatmap. The example uses invented measurements.";
+  display: block;
+  margin: 16px 0 0;
+  max-width: 52ch;
+  font: 16px/1.6 Arial, sans-serif;
+  color: #132444;
+}

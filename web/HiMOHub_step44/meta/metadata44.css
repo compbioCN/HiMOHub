@@ -1,0 +1,118 @@
+.metadata44 {
+  display: grid;
+  grid-template-columns: minmax(0,1.7fr) minmax(310px,1fr);
+  align-items: start;
+  gap: 16px 32px;
+  margin: 13px 0 16px;
+  text-align: left;
+  color: #111;
+  font: 15px/1.46 Arial,sans-serif;
+  overflow-wrap: anywhere;
+}
+
+.metadata44 .title44 {
+  font-size: 18px;
+  line-height: 1.35;
+  font-weight: 700;
+}
+
+.metadata44 .study44 p {
+  max-width: none;
+  color: inherit;
+  font: inherit;
+  margin: 7px 0;
+}
+
+.metadata44 .design44 strong {
+  margin-right: 5px;
+}
+
+.metadata44 dl,.metadata44 dd,.metadata44 dt {
+  margin: 0;
+  padding: 0;
+}
+
+.metadata44 .counts44 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 28px;
+  margin: 10px 0 0;
+  border-top: 1px solid #bacbd9;
+  padding-top: 9px;
+}
+
+.metadata44 .counts44 dd {
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.metadata44 .counts44 dt {
+  font-size: 14px;
+}
+
+.metadata44 .records44 {
+  padding-left: 24px;
+  border-left: 1px solid #bacbd9;
+  font-size: 14px;
+  min-width: 0;
+}
+
+.metadata44 .records44 dt {
+  font-weight: bold;
+  font-size: 15px;
+}
+
+.metadata44 .records44 > div+div,.metadata44 .records44 details dl > div,.metadata44 .publication44+.publication44 {
+  margin-top: 9px;
+}
+
+.metadata44 .sources44 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 14px;
+  align-items: baseline;
+}
+
+.metadata44 .ref-title44 {
+  display: block;
+  margin: 2px 0 4px;
+}
+
+.metadata44 .sources44 a,.metadata44 .records44 a,.metadata44 .records44 summary {
+  color: #075e91;
+  font: inherit;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.metadata44 .records44 summary {
+  font-weight: 700;
+  text-decoration: none;
+  margin-top: 6px;
+}
+
+.metadata44 .sources44 a:hover,.metadata44 .records44 summary:hover {
+  color: #053354;
+}
+
+.metadata44 .records44 details[open] summary {
+  margin-bottom: 6px;
+}
+
+.metadata44 .study44 .note44 {
+  font-size: 14px;
+  margin-top: 6px;
+}
+
+@media(max-width:850px) {
+  .metadata44 {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .metadata44 .records44 {
+    border-left: none;
+    border-top: 1px solid #bacbd9;
+    padding: 10px 0 0;
+  }
+}
