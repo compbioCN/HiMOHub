@@ -1,0 +1,5 @@
+series	phase	endpoint	first	second	n	specimens	I_minus_B	low	high	p	q
+GSE68801	exploratory	Extent given age, sex, site and batch	IFN response	Vascular response	60	60	-0.0373805156393	-0.519889120321	0.445128089042	0.876761544497	0.876761544497
+GSE68801	exploratory	Extent given age, sex, site and batch	IFN response	Early response	60	60	-0.524023134544	-0.859497371829	-0.188548897258	0.00291520421195	0.0116608168478
+GSE68801	exploratory	Extent given age, sex, site and batch	Early response	Cytotoxicity	60	60	0.424918269028	-0.02613167431	0.875968212366	0.0642141523907	0.0856188698542
+GSE68801	exploratory	Extent given age, sex, site and batch	OSM / HBEGF	Cytotoxicity	60	60	0.459343405016	-0.000640610012118	0.919327420045	0.0503068028526	0.0856188698542

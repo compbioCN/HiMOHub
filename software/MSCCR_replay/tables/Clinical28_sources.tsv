@@ -1,0 +1,5 @@
+study	file	sha256	url
+GSE193677	GSE193677_MSCCR_Biopsy_counts.txt.gz	94c85e2f97b5151292cf52f0792011521f11c456b9d4d9d3cdb9722683a8ced3	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE193nnn/GSE193677/suppl/GSE193677_MSCCR_Biopsy_counts.txt.gz
+GSE193677	GSE193677_series_matrix.txt.gz	7b155e6b1c7d1c39343c06f39b1ca4cff8af2d6ea7e92ed2e057f42c49bac362	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE193nnn/GSE193677/matrix/GSE193677_series_matrix.txt.gz
+GSE186507	GSE186507_MSCCR_Blood_counts.txt.gz	737c891dfd36acb085ca3c80a4fd05b8829d13808dab4688da8f864d0bdd29ec	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE186nnn/GSE186507/suppl/GSE186507_MSCCR_Blood_counts.txt.gz
+GSE186507	GSE186507_series_matrix.txt.gz	a2888ede9c5184f80069becc7e68f77d31ac4174d95c625ee4310c0228e25df9	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE186nnn/GSE186507/matrix/GSE186507_series_matrix.txt.gz

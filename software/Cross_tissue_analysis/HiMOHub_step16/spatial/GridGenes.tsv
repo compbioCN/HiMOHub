@@ -1,0 +1,252 @@
+program	full_name	rank	gene
+Early	Immediate early inflammatory response	1	CXCL8
+Early	Immediate early inflammatory response	2	NR4A3
+Early	Immediate early inflammatory response	3	CCL3
+Early	Immediate early inflammatory response	4	IL1B
+Early	Immediate early inflammatory response	5	EGR1
+Early	Immediate early inflammatory response	6	CCL4
+Early	Immediate early inflammatory response	7	CCL4L2
+Early	Immediate early inflammatory response	8	ATF3
+Early	Immediate early inflammatory response	9	EGR3
+Early	Immediate early inflammatory response	10	NR4A1
+Early	Immediate early inflammatory response	11	CXCL2
+Early	Immediate early inflammatory response	12	CXCL3
+Early	Immediate early inflammatory response	13	CCL20
+Early	Immediate early inflammatory response	14	CXCL1
+Early	Immediate early inflammatory response	15	AREG
+Early	Immediate early inflammatory response	16	FOSB
+Early	Immediate early inflammatory response	17	FOS
+Early	Immediate early inflammatory response	18	G0S2
+Early	Immediate early inflammatory response	19	PTGS2
+Early	Immediate early inflammatory response	20	SERPINE1
+Early	Immediate early inflammatory response	21	SOCS3
+Early	Immediate early inflammatory response	22	IL1A
+Early	Immediate early inflammatory response	23	EGR2
+Early	Immediate early inflammatory response	24	CCL3L3
+Early	Immediate early inflammatory response	25	IL6
+Early	Immediate early inflammatory response	26	CCL2
+Early	Immediate early inflammatory response	27	FOSL1
+Early	Immediate early inflammatory response	28	CSF3
+Early	Immediate early inflammatory response	29	INHBA
+Early	Immediate early inflammatory response	30	RGS1
+Secretion	Intestinal epithelial secretion	1	APOA1
+Secretion	Intestinal epithelial secretion	2	TFF3
+Secretion	Intestinal epithelial secretion	3	ALDOB
+Secretion	Intestinal epithelial secretion	4	REG3A
+Secretion	Intestinal epithelial secretion	5	AGR2
+Secretion	Intestinal epithelial secretion	6	FABP6
+Secretion	Intestinal epithelial secretion	7	DEFA6
+Secretion	Intestinal epithelial secretion	8	REG1A
+Secretion	Intestinal epithelial secretion	9	LCN2
+Secretion	Intestinal epithelial secretion	10	DEFA5
+Secretion	Intestinal epithelial secretion	11	EPCAM
+Secretion	Intestinal epithelial secretion	12	SPINK4
+Secretion	Intestinal epithelial secretion	13	PIGR
+Secretion	Intestinal epithelial secretion	14	FABP2
+Secretion	Intestinal epithelial secretion	15	APOB
+Secretion	Intestinal epithelial secretion	16	GUCA2A
+Secretion	Intestinal epithelial secretion	17	KRT19
+Secretion	Intestinal epithelial secretion	18	PHGR1
+Secretion	Intestinal epithelial secretion	19	FABP1
+Secretion	Intestinal epithelial secretion	20	MUC2
+Secretion	Intestinal epithelial secretion	21	CLDN4
+Secretion	Intestinal epithelial secretion	22	APOA4
+Secretion	Intestinal epithelial secretion	23	PLA2G2A
+Secretion	Intestinal epithelial secretion	24	LYZ
+Secretion	Intestinal epithelial secretion	25	APOC3
+Secretion	Intestinal epithelial secretion	26	CLDN3
+Secretion	Intestinal epithelial secretion	27	LGALS4
+Secretion	Intestinal epithelial secretion	28	BPIFB2
+Secretion	Intestinal epithelial secretion	29	PRAP1
+Secretion	Intestinal epithelial secretion	30	ANPEP
+IFN	Interferon response	1	IFI44L
+IFN	Interferon response	2	IFI27
+IFN	Interferon response	3	CXCL10
+IFN	Interferon response	4	IFIT3
+IFN	Interferon response	5	USP18
+IFN	Interferon response	6	CMPK2
+IFN	Interferon response	7	RSAD2
+IFN	Interferon response	8	IFIT1
+IFN	Interferon response	9	CXCL9
+IFN	Interferon response	10	ETV7
+IFN	Interferon response	11	ANKRD22
+IFN	Interferon response	12	IFI44
+IFN	Interferon response	13	CXCL11
+IFN	Interferon response	14	IDO1
+IFN	Interferon response	15	OTOF
+IFN	Interferon response	16	LGALS3BP
+IFN	Interferon response	17	OAS3
+IFN	Interferon response	18	SERPING1
+IFN	Interferon response	19	HAPLN3
+IFN	Interferon response	20	OASL
+IFN	Interferon response	21	IFITM1
+IFN	Interferon response	22	UBD
+IFN	Interferon response	23	SIGLEC1
+IFN	Interferon response	24	OAS1
+IFN	Interferon response	25	CHIT1
+IFN	Interferon response	26	EPSTI1
+IFN	Interferon response	27	SPATS2L
+IFN	Interferon response	28	LAMP3
+IFN	Interferon response	29	GMPR
+IFN	Interferon response	30	GBP5
+Epi stress	Epithelial stress response	1	PI3
+Epi stress	Epithelial stress response	2	KRT6A
+Epi stress	Epithelial stress response	3	S100A9
+Epi stress	Epithelial stress response	4	S100A8
+Epi stress	Epithelial stress response	5	SERPINB4
+Epi stress	Epithelial stress response	6	SERPINB3
+Epi stress	Epithelial stress response	7	SPRR2A
+Epi stress	Epithelial stress response	8	MMP1
+Epi stress	Epithelial stress response	9	LTF
+Epi stress	Epithelial stress response	10	LY6D
+Epi stress	Epithelial stress response	11	BPIFB1
+Epi stress	Epithelial stress response	12	SPRR2D
+Epi stress	Epithelial stress response	13	SAA1
+Epi stress	Epithelial stress response	14	S100A2
+Epi stress	Epithelial stress response	15	S100A7
+Epi stress	Epithelial stress response	16	IL1B
+Epi stress	Epithelial stress response	17	LGALS7B
+Epi stress	Epithelial stress response	18	KRT5
+Epi stress	Epithelial stress response	19	MUC5B
+Epi stress	Epithelial stress response	20	SPRR2E
+Epi stress	Epithelial stress response	21	KRT16
+Epi stress	Epithelial stress response	22	SAA2
+Epi stress	Epithelial stress response	23	DSC3
+Epi stress	Epithelial stress response	24	DEFB4A
+Epi stress	Epithelial stress response	25	SPRR1A
+Epi stress	Epithelial stress response	26	SPRR2F
+Epi stress	Epithelial stress response	27	SPRR1B
+Epi stress	Epithelial stress response	28	IGFBP6
+Epi stress	Epithelial stress response	29	MSMB
+Epi stress	Epithelial stress response	30	SERPINA3
+S100	S100 inflammatory response	1	S100A12
+S100	S100 inflammatory response	2	VCAN
+S100	S100 inflammatory response	3	S100A8
+S100	S100 inflammatory response	4	S100A9
+S100	S100 inflammatory response	5	APOBEC3A
+S100	S100 inflammatory response	6	KCNJ15
+S100	S100 inflammatory response	7	LGALS2
+S100	S100 inflammatory response	8	SLC11A1
+S100	S100 inflammatory response	9	THBS1
+S100	S100 inflammatory response	10	CYP1B1
+S100	S100 inflammatory response	11	CD300E
+S100	S100 inflammatory response	12	IL1R2
+S100	S100 inflammatory response	13	MCTP2
+S100	S100 inflammatory response	14	CD14
+S100	S100 inflammatory response	15	CXCL8
+S100	S100 inflammatory response	16	AQP9
+S100	S100 inflammatory response	17	MCEMP1
+S100	S100 inflammatory response	18	FCN1
+S100	S100 inflammatory response	19	PROK2
+S100	S100 inflammatory response	20	TMEM176B
+S100	S100 inflammatory response	21	MME
+S100	S100 inflammatory response	22	STEAP4
+S100	S100 inflammatory response	23	LYZ
+S100	S100 inflammatory response	24	RNASE2
+S100	S100 inflammatory response	25	ANKRD22
+S100	S100 inflammatory response	26	FCGR3B
+S100	S100 inflammatory response	27	INHBA
+S100	S100 inflammatory response	28	CD36
+S100	S100 inflammatory response	29	ZBTB16
+Complement	Complement and matrix remodeling	1	COL1A2
+Complement	Complement and matrix remodeling	2	SPARCL1
+Complement	Complement and matrix remodeling	3	DCN
+Complement	Complement and matrix remodeling	4	LUM
+Complement	Complement and matrix remodeling	5	C1QB
+Complement	Complement and matrix remodeling	6	MGP
+Complement	Complement and matrix remodeling	7	C1QC
+Complement	Complement and matrix remodeling	8	SPARC
+Complement	Complement and matrix remodeling	9	COL3A1
+Complement	Complement and matrix remodeling	10	C1QA
+Complement	Complement and matrix remodeling	11	CLDN5
+Complement	Complement and matrix remodeling	12	SELENOP
+Complement	Complement and matrix remodeling	13	VWF
+Complement	Complement and matrix remodeling	14	RNASE1
+Complement	Complement and matrix remodeling	15	TIMP3
+Complement	Complement and matrix remodeling	16	APOE
+Complement	Complement and matrix remodeling	17	ACKR1
+Complement	Complement and matrix remodeling	18	CCL2
+Complement	Complement and matrix remodeling	19	RAMP2
+Complement	Complement and matrix remodeling	20	CXCL14
+Complement	Complement and matrix remodeling	21	ADAMDEC1
+Complement	Complement and matrix remodeling	22	RAMP3
+Complement	Complement and matrix remodeling	23	TYROBP
+Complement	Complement and matrix remodeling	24	CAV1
+Complement	Complement and matrix remodeling	25	ADIRF
+Complement	Complement and matrix remodeling	26	IGFBP7
+Complement	Complement and matrix remodeling	27	LYZ
+Complement	Complement and matrix remodeling	28	A2M
+Complement	Complement and matrix remodeling	29	FCN3
+Complement	Complement and matrix remodeling	30	IL1B
+Matrix	CHI3L1-associated matrix turnover	1	CHI3L1
+Matrix	CHI3L1-associated matrix turnover	2	MMP9
+Matrix	CHI3L1-associated matrix turnover	3	PTGDS
+Matrix	CHI3L1-associated matrix turnover	4	COL6A2
+Matrix	CHI3L1-associated matrix turnover	5	RARRES1
+Matrix	CHI3L1-associated matrix turnover	6	MMP7
+Matrix	CHI3L1-associated matrix turnover	7	CHIT1
+Matrix	CHI3L1-associated matrix turnover	8	COL6A1
+Matrix	CHI3L1-associated matrix turnover	9	IL22RA2
+Matrix	CHI3L1-associated matrix turnover	10	PLA2G2D
+Matrix	CHI3L1-associated matrix turnover	11	RARRES2
+Matrix	CHI3L1-associated matrix turnover	12	SPP1
+Matrix	CHI3L1-associated matrix turnover	13	NT5DC4
+Matrix	CHI3L1-associated matrix turnover	14	SPARC
+Matrix	CHI3L1-associated matrix turnover	15	TMEM119
+Matrix	CHI3L1-associated matrix turnover	16	LINC02244
+Matrix	CHI3L1-associated matrix turnover	17	SLC28A3
+Matrix	CHI3L1-associated matrix turnover	18	ATP6V0D2
+Matrix	CHI3L1-associated matrix turnover	19	CTSK
+Matrix	CHI3L1-associated matrix turnover	20	DCSTAMP
+Matrix	CHI3L1-associated matrix turnover	21	SEMA3A
+Matrix	CHI3L1-associated matrix turnover	22	LINC01857
+Matrix	CHI3L1-associated matrix turnover	23	TM4SF19
+Matrix	CHI3L1-associated matrix turnover	24	UBD
+Matrix	CHI3L1-associated matrix turnover	25	SIGLEC15
+Matrix	CHI3L1-associated matrix turnover	26	LINC01705
+Matrix	CHI3L1-associated matrix turnover	27	TIMP3
+Matrix	CHI3L1-associated matrix turnover	28	CETP
+Matrix	CHI3L1-associated matrix turnover	29	LINC02384
+Matrix	CHI3L1-associated matrix turnover	30	SULT1C2
+Stress	Cellular stress response	1	GADD45B
+Stress	Cellular stress response	2	FOS
+Stress	Cellular stress response	3	HSPA1A
+Stress	Cellular stress response	4	SOCS3
+Stress	Cellular stress response	5	KIAA0040
+Stress	Cellular stress response	6	HSPB1
+Stress	Cellular stress response	7	BAG3
+Stress	Cellular stress response	8	HELB
+Stress	Cellular stress response	9	ZFP36
+Stress	Cellular stress response	10	HSPE1-MOB4
+Stress	Cellular stress response	11	HSPA1B
+Stress	Cellular stress response	12	CHI3L1
+Stress	Cellular stress response	13	JUNB
+Stress	Cellular stress response	14	LFNG
+Stress	Cellular stress response	15	MGC4859
+Vascular	Vascular inflammatory response	1	ICAM1
+Vascular	Vascular inflammatory response	2	TNFAIP2
+Vascular	Vascular inflammatory response	3	BIRC3
+Vascular	Vascular inflammatory response	4	PLAUR
+Vascular	Vascular inflammatory response	5	SOCS3
+Vascular	Vascular inflammatory response	6	TNFAIP3
+OSM	OSM and HBEGF expression	1	G0S2
+OSM	OSM and HBEGF expression	2	CXCL8
+OSM	OSM and HBEGF expression	3	OSM
+OSM	OSM and HBEGF expression	4	HBEGF
+OSM	OSM and HBEGF expression	5	TMEM176A
+OSM	OSM and HBEGF expression	6	AREG
+Colonic	Colonic epithelial identity	1	CEACAM7
+Colonic	Colonic epithelial identity	2	MS4A12
+Colonic	Colonic epithelial identity	3	CEACAM5
+Colonic	Colonic epithelial identity	4	GCNT3
+Colonic	Colonic epithelial identity	5	GUCA2A
+Colonic	Colonic epithelial identity	6	GPA33
+Colonic	Colonic epithelial identity	7	TMPRSS2
+Colonic	Colonic epithelial identity	8	PLAC8
+Colonic	Colonic epithelial identity	9	KRT20
+IDO1	IL4I1 and IDO1 expression	1	LYZ
+IDO1	IL4I1 and IDO1 expression	2	MMP1
+IDO1	IL4I1 and IDO1 expression	3	IL4I1
+IDO1	IL4I1 and IDO1 expression	4	CCL22
+IDO1	IL4I1 and IDO1 expression	5	IDO1
+IDO1	IL4I1 and IDO1 expression	6	VMO1

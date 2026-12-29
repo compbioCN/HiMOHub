@@ -1,0 +1,60 @@
+cluster	lineage	name
+Epithelial.01	Epithelial	MUC5AC+ goblet cells
+Epithelial.02	Epithelial	KRT1+ spinous keratinocytes
+Epithelial.03	Epithelial	KRT6A+ keratin-rich reactive epithelial cells
+Epithelial.04	Epithelial	SFTPC+ type 2 alveolar cells
+Epithelial.07	Epithelial	KCNJ1+ thick ascending limb cells
+Epithelial.08	Epithelial	RSPH1+ ciliated cells
+Epithelial.09	Epithelial	TPH1+ enterochromaffin cells
+Epithelial.10	Epithelial	MUC2+ intestinal goblet cells
+Epithelial.11	Epithelial	FABP2+ absorptive enterocytes
+Epithelial.12	Epithelial	SLC34A1+ proximal tubule cells
+Epithelial.14	Epithelial	MKI67+ cycling keratin-rich reactive epithelial cells
+Epithelial.15	Epithelial	MX1+ interferon-high spinous keratinocytes
+Epithelial.16	Epithelial	SCGB2A1+ endometrial secretory cells
+Epithelial.17	Epithelial	SFTPB+ type 2 alveolar cells
+Epithelial.18	Epithelial	SI+ absorptive enterocytes
+Epithelial.19	Epithelial	STATH+ serous acinar cells
+Epithelial.20	Epithelial	KRT16+ keratin-rich reactive epithelial cells
+Epithelial.21	Epithelial	PGC+ gastric chief cells
+Epithelial.22	Epithelial	PAEP+ endometrial secretory cells
+Epithelial.23	Epithelial	SFTPC+ type 2 alveolar cells
+Epithelial.24	Epithelial	DCD+ sweat gland cells
+Epithelial.25	Epithelial	CAV1+ type 1 alveolar cells
+Epithelial.26	Epithelial	RSPH1+ ciliated cells
+Epithelial.28	Epithelial	KRT13+ suprabasal squamous cells
+Epithelial.29	Epithelial	CUBN+ proximal tubule cells
+Epithelial.30	Epithelial	POU2F3+ tuft cells
+MonoMac.01	MonoMac	VCAN+ classical monocytes
+MonoMac.02	MonoMac	FABP4+ alveolar macrophages
+MonoMac.03	MonoMac	FOLR2+ perivascular-like macrophages
+MonoMac.04	MonoMac	CXCL8+ inflammatory monocytes
+MonoMac.05	MonoMac	C1QA+ complement-rich macrophages
+MonoMac.06	MonoMac	CDKN1C+ nonclassical monocytes
+MonoMac.07	MonoMac	IFIT1+ interferon-high classical monocytes
+MonoMac.08	MonoMac	VCAN+ classical monocytes
+MonoMac.09	MonoMac	IL1B+ inflammatory monocytes
+MonoMac.10	MonoMac	PPARG+ alveolar macrophages
+MonoMac.11	MonoMac	FCN1+ classical monocytes
+MonoMac.12	MonoMac	PPARG+ alveolar macrophages
+MonoMac.13	MonoMac	LYVE1+ perivascular-like macrophages
+MonoMac.14	MonoMac	FABP4+ alveolar macrophages
+MonoMac.15	MonoMac	CXCL8+ inflammatory monocytes
+MonoMac.16	MonoMac	TOP2A+ cycling alveolar macrophages
+MonoMac.17	MonoMac	LYVE1+ perivascular-like macrophages
+T.01	T	CCR6+ memory-like CD4 T cells
+T.02	T	CCR7+ naive-like T cells
+T.03	T	LEF1+ naive-like T cells
+T.04	T	LTB+ memory-like CD4 T cells
+T.05	T	GZMK+ effector memory-like CD8 T cells
+T.06	T	LEF1+ naive-like T cells
+T.07	T	FGFBP2+ cytotoxic CD8 T cells
+T.08	T	TRDC+ gamma delta T cells
+T.09	T	FOXP3+ regulatory CD4 T cells
+T.10	T	FGFBP2+ cytotoxic CD8 T cells
+T.12	T	GZMH+ cytotoxic T cells
+T.13	T	SLC4A10+ MAIT-like cells
+T.14	T	IFIT1+ interferon-high naive-like T cells
+T.15	T	MKI67+ cycling cytotoxic CD8 T cells
+T.16	T	IL2RA+ regulatory T cells
+T.17	T	ZBTB16+ MAIT-like cells

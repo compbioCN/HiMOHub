@@ -1,0 +1,673 @@
+project	disease	site	n	first	second	term	branch	rho
+GEO/GSE206285	Ulcerative colitis	Colon	550	Early response	Cytotoxicity	bias	CA2 and PLVAP	0.2425824518
+GEO/GSE206285	Ulcerative colitis	Colon	550	Early response	Cytotoxicity	intensity	CA2 and PLVAP	-0.516952585
+GEO/GSE206285	Ulcerative colitis	Colon	550	Early response	Cytotoxicity	bias	Cytotoxic and CD1	-0.3071096674
+GEO/GSE206285	Ulcerative colitis	Colon	550	Early response	Cytotoxicity	intensity	Cytotoxic and CD1	0.3936190803
+GEO/GSE206285	Ulcerative colitis	Colon	550	Early response	Cytotoxicity	bias	Early stress	0.2924217631
+GEO/GSE206285	Ulcerative colitis	Colon	550	Early response	Cytotoxicity	intensity	Early stress	0.837784203
+GEO/GSE206285	Ulcerative colitis	Colon	550	Early response	Cytotoxicity	bias	ITLN2 and PDPN	-0.1919390027
+GEO/GSE206285	Ulcerative colitis	Colon	550	Early response	Cytotoxicity	intensity	ITLN2 and PDPN	0.1288589324
+GEO/GSE206285	Ulcerative colitis	Colon	550	Early response	Cytotoxicity	bias	S100 and complement	0.07696394488
+GEO/GSE206285	Ulcerative colitis	Colon	550	Early response	Cytotoxicity	intensity	S100 and complement	0.6012321363
+GEO/GSE206285	Ulcerative colitis	Colon	550	IFN response	Early response	bias	CA2 and PLVAP	0.1358929211
+GEO/GSE206285	Ulcerative colitis	Colon	550	IFN response	Early response	intensity	CA2 and PLVAP	-0.2744049342
+GEO/GSE206285	Ulcerative colitis	Colon	550	IFN response	Early response	bias	Cytotoxic and CD1	-0.0336030322
+GEO/GSE206285	Ulcerative colitis	Colon	550	IFN response	Early response	intensity	Cytotoxic and CD1	0.2098317019
+GEO/GSE206285	Ulcerative colitis	Colon	550	IFN response	Early response	bias	Early stress	-0.2923605277
+GEO/GSE206285	Ulcerative colitis	Colon	550	IFN response	Early response	intensity	Early stress	0.8369528013
+GEO/GSE206285	Ulcerative colitis	Colon	550	IFN response	Early response	bias	ITLN2 and PDPN	-0.1204320375
+GEO/GSE206285	Ulcerative colitis	Colon	550	IFN response	Early response	intensity	ITLN2 and PDPN	-0.07119462153
+GEO/GSE206285	Ulcerative colitis	Colon	550	IFN response	Early response	bias	S100 and complement	-0.2343395515
+GEO/GSE206285	Ulcerative colitis	Colon	550	IFN response	Early response	intensity	S100 and complement	0.4910136021
+GEO/GSE206285	Ulcerative colitis	Colon	550	IFN response	Vascular response	bias	CA2 and PLVAP	0.2802251067
+GEO/GSE206285	Ulcerative colitis	Colon	550	IFN response	Vascular response	intensity	CA2 and PLVAP	-0.3085537112
+GEO/GSE206285	Ulcerative colitis	Colon	550	IFN response	Vascular response	bias	Cytotoxic and CD1	-0.1427749393
+GEO/GSE206285	Ulcerative colitis	Colon	550	IFN response	Vascular response	intensity	Cytotoxic and CD1	0.2393348137
+GEO/GSE206285	Ulcerative colitis	Colon	550	IFN response	Vascular response	bias	Early stress	-0.4594037486
+GEO/GSE206285	Ulcerative colitis	Colon	550	IFN response	Vascular response	intensity	Early stress	0.6948742069
+GEO/GSE206285	Ulcerative colitis	Colon	550	IFN response	Vascular response	bias	ITLN2 and PDPN	-0.1219615512
+GEO/GSE206285	Ulcerative colitis	Colon	550	IFN response	Vascular response	intensity	ITLN2 and PDPN	-0.09030640222
+GEO/GSE206285	Ulcerative colitis	Colon	550	IFN response	Vascular response	bias	S100 and complement	-0.2911537078
+GEO/GSE206285	Ulcerative colitis	Colon	550	IFN response	Vascular response	intensity	S100 and complement	0.4551803838
+GEO/GSE206285	Ulcerative colitis	Colon	550	OSM / HBEGF	Cytotoxicity	bias	CA2 and PLVAP	0.3502901918
+GEO/GSE206285	Ulcerative colitis	Colon	550	OSM / HBEGF	Cytotoxicity	intensity	CA2 and PLVAP	-0.4562151821
+GEO/GSE206285	Ulcerative colitis	Colon	550	OSM / HBEGF	Cytotoxicity	bias	Cytotoxic and CD1	-0.3289815113
+GEO/GSE206285	Ulcerative colitis	Colon	550	OSM / HBEGF	Cytotoxicity	intensity	Cytotoxic and CD1	0.3958839954
+GEO/GSE206285	Ulcerative colitis	Colon	550	OSM / HBEGF	Cytotoxicity	bias	Early stress	0.2660830554
+GEO/GSE206285	Ulcerative colitis	Colon	550	OSM / HBEGF	Cytotoxicity	intensity	Early stress	0.8179839753
+GEO/GSE206285	Ulcerative colitis	Colon	550	OSM / HBEGF	Cytotoxicity	bias	ITLN2 and PDPN	-0.2324635423
+GEO/GSE206285	Ulcerative colitis	Colon	550	OSM / HBEGF	Cytotoxicity	intensity	ITLN2 and PDPN	0.1110548044
+GEO/GSE206285	Ulcerative colitis	Colon	550	OSM / HBEGF	Cytotoxicity	bias	S100 and complement	0.02594637578
+GEO/GSE206285	Ulcerative colitis	Colon	550	OSM / HBEGF	Cytotoxicity	intensity	S100 and complement	0.5935987046
+GEO/GSE185047	Lupus	Blood	177	Early response	Cytotoxicity	bias	CA2 and PLVAP	0.3593557937
+GEO/GSE185047	Lupus	Blood	177	Early response	Cytotoxicity	intensity	CA2 and PLVAP	0.1110286352
+GEO/GSE185047	Lupus	Blood	177	Early response	Cytotoxicity	bias	Cytotoxic and CD1	-0.2882091723
+GEO/GSE185047	Lupus	Blood	177	Early response	Cytotoxicity	intensity	Cytotoxic and CD1	0.145327297
+GEO/GSE185047	Lupus	Blood	177	Early response	Cytotoxicity	bias	Early stress	0.3417639064
+GEO/GSE185047	Lupus	Blood	177	Early response	Cytotoxicity	intensity	Early stress	0.1418496044
+GEO/GSE185047	Lupus	Blood	177	Early response	Cytotoxicity	bias	ITLN2 and PDPN	0.1037421444
+GEO/GSE185047	Lupus	Blood	177	Early response	Cytotoxicity	intensity	ITLN2 and PDPN	0.1267745538
+GEO/GSE185047	Lupus	Blood	177	Early response	Cytotoxicity	bias	S100 and complement	0.4805469954
+GEO/GSE185047	Lupus	Blood	177	Early response	Cytotoxicity	intensity	S100 and complement	0.1010413601
+GEO/GSE185047	Lupus	Blood	177	IFN response	Early response	bias	CA2 and PLVAP	-0.3297943249
+GEO/GSE185047	Lupus	Blood	177	IFN response	Early response	intensity	CA2 and PLVAP	0.2074713042
+GEO/GSE185047	Lupus	Blood	177	IFN response	Early response	bias	Cytotoxic and CD1	-0.08462240958
+GEO/GSE185047	Lupus	Blood	177	IFN response	Early response	intensity	Cytotoxic and CD1	-0.345938436
+GEO/GSE185047	Lupus	Blood	177	IFN response	Early response	bias	Early stress	-0.0363091013
+GEO/GSE185047	Lupus	Blood	177	IFN response	Early response	intensity	Early stress	0.4205021554
+GEO/GSE185047	Lupus	Blood	177	IFN response	Early response	bias	ITLN2 and PDPN	-0.2954177559
+GEO/GSE185047	Lupus	Blood	177	IFN response	Early response	intensity	ITLN2 and PDPN	0.009000450131
+GEO/GSE185047	Lupus	Blood	177	IFN response	Early response	bias	S100 and complement	-0.3290780111
+GEO/GSE185047	Lupus	Blood	177	IFN response	Early response	intensity	S100 and complement	0.3437353924
+GEO/GSE185047	Lupus	Blood	177	IFN response	Vascular response	bias	CA2 and PLVAP	-0.238790014
+GEO/GSE185047	Lupus	Blood	177	IFN response	Vascular response	intensity	CA2 and PLVAP	0.1797904295
+GEO/GSE185047	Lupus	Blood	177	IFN response	Vascular response	bias	Cytotoxic and CD1	-0.1276726511
+GEO/GSE185047	Lupus	Blood	177	IFN response	Vascular response	intensity	Cytotoxic and CD1	-0.3063637229
+GEO/GSE185047	Lupus	Blood	177	IFN response	Vascular response	bias	Early stress	-0.2146863801
+GEO/GSE185047	Lupus	Blood	177	IFN response	Vascular response	intensity	Early stress	0.6277592147
+GEO/GSE185047	Lupus	Blood	177	IFN response	Vascular response	bias	ITLN2 and PDPN	-0.2284499922
+GEO/GSE185047	Lupus	Blood	177	IFN response	Vascular response	intensity	ITLN2 and PDPN	-0.01917600111
+GEO/GSE185047	Lupus	Blood	177	IFN response	Vascular response	bias	S100 and complement	-0.2020329461
+GEO/GSE185047	Lupus	Blood	177	IFN response	Vascular response	intensity	S100 and complement	0.2949113589
+GEO/GSE185047	Lupus	Blood	177	OSM / HBEGF	Cytotoxicity	bias	CA2 and PLVAP	0.3156087152
+GEO/GSE185047	Lupus	Blood	177	OSM / HBEGF	Cytotoxicity	intensity	CA2 and PLVAP	0.03588926785
+GEO/GSE185047	Lupus	Blood	177	OSM / HBEGF	Cytotoxicity	bias	Cytotoxic and CD1	-0.239030228
+GEO/GSE185047	Lupus	Blood	177	OSM / HBEGF	Cytotoxicity	intensity	Cytotoxic and CD1	0.220170184
+GEO/GSE185047	Lupus	Blood	177	OSM / HBEGF	Cytotoxicity	bias	Early stress	0.4107031561
+GEO/GSE185047	Lupus	Blood	177	OSM / HBEGF	Cytotoxicity	intensity	Early stress	0.09155398972
+GEO/GSE185047	Lupus	Blood	177	OSM / HBEGF	Cytotoxicity	bias	ITLN2 and PDPN	0.09878205017
+GEO/GSE185047	Lupus	Blood	177	OSM / HBEGF	Cytotoxicity	intensity	ITLN2 and PDPN	0.1063477087
+GEO/GSE185047	Lupus	Blood	177	OSM / HBEGF	Cytotoxicity	bias	S100 and complement	0.4166825367
+GEO/GSE185047	Lupus	Blood	177	OSM / HBEGF	Cytotoxicity	intensity	S100 and complement	0.008325254064
+GEO/GSE112366	Crohn disease	Ileum	141	Early response	Cytotoxicity	bias	CA2 and PLVAP	0.5579904962
+GEO/GSE112366	Crohn disease	Ileum	141	Early response	Cytotoxicity	intensity	CA2 and PLVAP	0.1314910741
+GEO/GSE112366	Crohn disease	Ileum	141	Early response	Cytotoxicity	bias	Cytotoxic and CD1	-0.03413673531
+GEO/GSE112366	Crohn disease	Ileum	141	Early response	Cytotoxicity	intensity	Cytotoxic and CD1	0.6292649514
+GEO/GSE112366	Crohn disease	Ileum	141	Early response	Cytotoxicity	bias	Early stress	0.2844128601
+GEO/GSE112366	Crohn disease	Ileum	141	Early response	Cytotoxicity	intensity	Early stress	0.8473222313
+GEO/GSE112366	Crohn disease	Ileum	141	Early response	Cytotoxicity	bias	ITLN2 and PDPN	-0.1357763603
+GEO/GSE112366	Crohn disease	Ileum	141	Early response	Cytotoxicity	intensity	ITLN2 and PDPN	0.1876450191
+GEO/GSE112366	Crohn disease	Ileum	141	Early response	Cytotoxicity	bias	S100 and complement	0.1533327625
+GEO/GSE112366	Crohn disease	Ileum	141	Early response	Cytotoxicity	intensity	S100 and complement	0.72563894
+GEO/GSE112366	Crohn disease	Ileum	141	IFN response	Early response	bias	CA2 and PLVAP	0.03467614196
+GEO/GSE112366	Crohn disease	Ileum	141	IFN response	Early response	intensity	CA2 and PLVAP	0.4230874609
+GEO/GSE112366	Crohn disease	Ileum	141	IFN response	Early response	bias	Cytotoxic and CD1	-0.1299627553
+GEO/GSE112366	Crohn disease	Ileum	141	IFN response	Early response	intensity	Cytotoxic and CD1	0.5207371891
+GEO/GSE112366	Crohn disease	Ileum	141	IFN response	Early response	bias	Early stress	-0.1716126547
+GEO/GSE112366	Crohn disease	Ileum	141	IFN response	Early response	intensity	Early stress	0.8566077315
+GEO/GSE112366	Crohn disease	Ileum	141	IFN response	Early response	bias	ITLN2 and PDPN	-0.191724817
+GEO/GSE112366	Crohn disease	Ileum	141	IFN response	Early response	intensity	ITLN2 and PDPN	0.01949997859
+GEO/GSE112366	Crohn disease	Ileum	141	IFN response	Early response	bias	S100 and complement	-0.0498309003
+GEO/GSE112366	Crohn disease	Ileum	141	IFN response	Early response	intensity	S100 and complement	0.7309645105
+GEO/GSE112366	Crohn disease	Ileum	141	IFN response	Vascular response	bias	CA2 and PLVAP	0.1852476561
+GEO/GSE112366	Crohn disease	Ileum	141	IFN response	Vascular response	intensity	CA2 and PLVAP	0.3246329038
+GEO/GSE112366	Crohn disease	Ileum	141	IFN response	Vascular response	bias	Cytotoxic and CD1	-0.2442142215
+GEO/GSE112366	Crohn disease	Ileum	141	IFN response	Vascular response	intensity	Cytotoxic and CD1	0.5290466201
+GEO/GSE112366	Crohn disease	Ileum	141	IFN response	Vascular response	bias	Early stress	-0.3037544415
+GEO/GSE112366	Crohn disease	Ileum	141	IFN response	Vascular response	intensity	Early stress	0.7184896614
+GEO/GSE112366	Crohn disease	Ileum	141	IFN response	Vascular response	bias	ITLN2 and PDPN	-0.1491288154
+GEO/GSE112366	Crohn disease	Ileum	141	IFN response	Vascular response	intensity	ITLN2 and PDPN	-0.007226336744
+GEO/GSE112366	Crohn disease	Ileum	141	IFN response	Vascular response	bias	S100 and complement	-0.05934329381
+GEO/GSE112366	Crohn disease	Ileum	141	IFN response	Vascular response	intensity	S100 and complement	0.6832313027
+GEO/GSE112366	Crohn disease	Ileum	141	OSM / HBEGF	Cytotoxicity	bias	CA2 and PLVAP	0.4666124406
+GEO/GSE112366	Crohn disease	Ileum	141	OSM / HBEGF	Cytotoxicity	intensity	CA2 and PLVAP	0.08672460294
+GEO/GSE112366	Crohn disease	Ileum	141	OSM / HBEGF	Cytotoxicity	bias	Cytotoxic and CD1	-0.1755083694
+GEO/GSE112366	Crohn disease	Ileum	141	OSM / HBEGF	Cytotoxicity	intensity	Cytotoxic and CD1	0.5510809538
+GEO/GSE112366	Crohn disease	Ileum	141	OSM / HBEGF	Cytotoxicity	bias	Early stress	0.1541333105
+GEO/GSE112366	Crohn disease	Ileum	141	OSM / HBEGF	Cytotoxicity	intensity	Early stress	0.7846697205
+GEO/GSE112366	Crohn disease	Ileum	141	OSM / HBEGF	Cytotoxicity	bias	ITLN2 and PDPN	-0.2275140203
+GEO/GSE112366	Crohn disease	Ileum	141	OSM / HBEGF	Cytotoxicity	intensity	ITLN2 and PDPN	0.1086133824
+GEO/GSE112366	Crohn disease	Ileum	141	OSM / HBEGF	Cytotoxicity	bias	S100 and complement	-0.03364441971
+GEO/GSE112366	Crohn disease	Ileum	141	OSM / HBEGF	Cytotoxicity	intensity	S100 and complement	0.6290851492
+GEO/GSE76925	COPD	Lung	111	Early response	Cytotoxicity	bias	CA2 and PLVAP	-0.2445156195
+GEO/GSE76925	COPD	Lung	111	Early response	Cytotoxicity	intensity	CA2 and PLVAP	-0.1937170937
+GEO/GSE76925	COPD	Lung	111	Early response	Cytotoxicity	bias	Cytotoxic and CD1	-0.2471130221
+GEO/GSE76925	COPD	Lung	111	Early response	Cytotoxicity	intensity	Cytotoxic and CD1	0.3217005967
+GEO/GSE76925	COPD	Lung	111	Early response	Cytotoxicity	bias	Early stress	0.2106440856
+GEO/GSE76925	COPD	Lung	111	Early response	Cytotoxicity	intensity	Early stress	0.710047385
+GEO/GSE76925	COPD	Lung	111	Early response	Cytotoxicity	bias	ITLN2 and PDPN	-0.1527202527
+GEO/GSE76925	COPD	Lung	111	Early response	Cytotoxicity	intensity	ITLN2 and PDPN	0.01996314496
+GEO/GSE76925	COPD	Lung	111	Early response	Cytotoxicity	bias	S100 and complement	-0.2071604072
+GEO/GSE76925	COPD	Lung	111	Early response	Cytotoxicity	intensity	S100 and complement	0.3753861004
+GEO/GSE76925	COPD	Lung	111	IFN response	Early response	bias	CA2 and PLVAP	0.109020709
+GEO/GSE76925	COPD	Lung	111	IFN response	Early response	intensity	CA2 and PLVAP	-0.2651368901
+GEO/GSE76925	COPD	Lung	111	IFN response	Early response	bias	Cytotoxic and CD1	0.0710951211
+GEO/GSE76925	COPD	Lung	111	IFN response	Early response	intensity	Cytotoxic and CD1	0.1872499122
+GEO/GSE76925	COPD	Lung	111	IFN response	Early response	bias	Early stress	-0.2655317655
+GEO/GSE76925	COPD	Lung	111	IFN response	Early response	intensity	Early stress	0.6032379782
+GEO/GSE76925	COPD	Lung	111	IFN response	Early response	bias	ITLN2 and PDPN	0.07616707617
+GEO/GSE76925	COPD	Lung	111	IFN response	Early response	intensity	ITLN2 and PDPN	-0.004317304317
+GEO/GSE76925	COPD	Lung	111	IFN response	Early response	bias	S100 and complement	0.2253246753
+GEO/GSE76925	COPD	Lung	111	IFN response	Early response	intensity	S100 and complement	0.3714987715
+GEO/GSE76925	COPD	Lung	111	IFN response	Vascular response	bias	CA2 and PLVAP	0.1575114075
+GEO/GSE76925	COPD	Lung	111	IFN response	Vascular response	intensity	CA2 and PLVAP	-0.2356353106
+GEO/GSE76925	COPD	Lung	111	IFN response	Vascular response	bias	Cytotoxic and CD1	-0.06746226746
+GEO/GSE76925	COPD	Lung	111	IFN response	Vascular response	intensity	Cytotoxic and CD1	0.2431993682
+GEO/GSE76925	COPD	Lung	111	IFN response	Vascular response	bias	Early stress	-0.4668304668
+GEO/GSE76925	COPD	Lung	111	IFN response	Vascular response	intensity	Early stress	0.5042120042
+GEO/GSE76925	COPD	Lung	111	IFN response	Vascular response	bias	ITLN2 and PDPN	0.1122148122
+GEO/GSE76925	COPD	Lung	111	IFN response	Vascular response	intensity	ITLN2 and PDPN	-0.03335380835
+GEO/GSE76925	COPD	Lung	111	IFN response	Vascular response	bias	S100 and complement	0.2511144261
+GEO/GSE76925	COPD	Lung	111	IFN response	Vascular response	intensity	S100 and complement	0.3131098631
+GEO/GSE76925	COPD	Lung	111	OSM / HBEGF	Cytotoxicity	bias	CA2 and PLVAP	-0.2948929449
+GEO/GSE76925	COPD	Lung	111	OSM / HBEGF	Cytotoxicity	intensity	CA2 and PLVAP	-0.1732888733
+GEO/GSE76925	COPD	Lung	111	OSM / HBEGF	Cytotoxicity	bias	Cytotoxic and CD1	-0.2473148473
+GEO/GSE76925	COPD	Lung	111	OSM / HBEGF	Cytotoxicity	intensity	Cytotoxic and CD1	0.3166812917
+GEO/GSE76925	COPD	Lung	111	OSM / HBEGF	Cytotoxicity	bias	Early stress	0.2913039663
+GEO/GSE76925	COPD	Lung	111	OSM / HBEGF	Cytotoxicity	intensity	Early stress	0.6765005265
+GEO/GSE76925	COPD	Lung	111	OSM / HBEGF	Cytotoxicity	bias	ITLN2 and PDPN	-0.1606002106
+GEO/GSE76925	COPD	Lung	111	OSM / HBEGF	Cytotoxicity	intensity	ITLN2 and PDPN	0.04996489996
+GEO/GSE76925	COPD	Lung	111	OSM / HBEGF	Cytotoxicity	bias	S100 and complement	-0.1701649702
+GEO/GSE76925	COPD	Lung	111	OSM / HBEGF	Cytotoxicity	intensity	S100 and complement	0.4111969112
+GEO/GSE80060	Still disease	Blood	104	Early response	Cytotoxicity	bias	CA2 and PLVAP	0.6710231516
+GEO/GSE80060	Still disease	Blood	104	Early response	Cytotoxicity	intensity	CA2 and PLVAP	0.03662648032
+GEO/GSE80060	Still disease	Blood	104	Early response	Cytotoxicity	bias	Cytotoxic and CD1	-0.4423877094
+GEO/GSE80060	Still disease	Blood	104	Early response	Cytotoxicity	intensity	Cytotoxic and CD1	0.1761869199
+GEO/GSE80060	Still disease	Blood	104	Early response	Cytotoxicity	bias	Early stress	0.1788541556
+GEO/GSE80060	Still disease	Blood	104	Early response	Cytotoxicity	intensity	Early stress	0.3226074896
+GEO/GSE80060	Still disease	Blood	104	Early response	Cytotoxicity	bias	ITLN2 and PDPN	0.4657633629
+GEO/GSE80060	Still disease	Blood	104	Early response	Cytotoxicity	intensity	ITLN2 and PDPN	0.06043956044
+GEO/GSE80060	Still disease	Blood	104	Early response	Cytotoxicity	bias	S100 and complement	0.5045129628
+GEO/GSE80060	Still disease	Blood	104	Early response	Cytotoxicity	intensity	S100 and complement	0.03959244639
+GEO/GSE80060	Still disease	Blood	104	IFN response	Early response	bias	CA2 and PLVAP	-0.6040221914
+GEO/GSE80060	Still disease	Blood	104	IFN response	Early response	intensity	CA2 and PLVAP	0.3680678545
+GEO/GSE80060	Still disease	Blood	104	IFN response	Early response	bias	Cytotoxic and CD1	0.3965646004
+GEO/GSE80060	Still disease	Blood	104	IFN response	Early response	intensity	Cytotoxic and CD1	-0.1808919236
+GEO/GSE80060	Still disease	Blood	104	IFN response	Early response	bias	Early stress	0.09491091433
+GEO/GSE80060	Still disease	Blood	104	IFN response	Early response	intensity	Early stress	0.5023044916
+GEO/GSE80060	Still disease	Blood	104	IFN response	Early response	bias	ITLN2 and PDPN	-0.4315160568
+GEO/GSE80060	Still disease	Blood	104	IFN response	Early response	intensity	ITLN2 and PDPN	0.282118852
+GEO/GSE80060	Still disease	Blood	104	IFN response	Early response	bias	S100 and complement	-0.3995839112
+GEO/GSE80060	Still disease	Blood	104	IFN response	Early response	intensity	S100 and complement	0.351402966
+GEO/GSE80060	Still disease	Blood	104	IFN response	Vascular response	bias	CA2 and PLVAP	-0.1605782567
+GEO/GSE80060	Still disease	Blood	104	IFN response	Vascular response	intensity	CA2 and PLVAP	-0.1289981863
+GEO/GSE80060	Still disease	Blood	104	IFN response	Vascular response	bias	Cytotoxic and CD1	-0.08227888616
+GEO/GSE80060	Still disease	Blood	104	IFN response	Vascular response	intensity	Cytotoxic and CD1	0.2380987944
+GEO/GSE80060	Still disease	Blood	104	IFN response	Vascular response	bias	Early stress	-0.170212312
+GEO/GSE80060	Still disease	Blood	104	IFN response	Vascular response	intensity	Early stress	0.3256481383
+GEO/GSE80060	Still disease	Blood	104	IFN response	Vascular response	bias	ITLN2 and PDPN	-0.2288808279
+GEO/GSE80060	Still disease	Blood	104	IFN response	Vascular response	intensity	ITLN2 and PDPN	-0.05269390803
+GEO/GSE80060	Still disease	Blood	104	IFN response	Vascular response	bias	S100 and complement	-0.2080443828
+GEO/GSE80060	Still disease	Blood	104	IFN response	Vascular response	intensity	S100 and complement	0.02732316227
+GEO/GSE80060	Still disease	Blood	104	OSM / HBEGF	Cytotoxicity	bias	CA2 and PLVAP	0.6616024752
+GEO/GSE80060	Still disease	Blood	104	OSM / HBEGF	Cytotoxicity	intensity	CA2 and PLVAP	-0.02190333938
+GEO/GSE80060	Still disease	Blood	104	OSM / HBEGF	Cytotoxicity	bias	Cytotoxic and CD1	-0.2583271098
+GEO/GSE80060	Still disease	Blood	104	OSM / HBEGF	Cytotoxicity	intensity	Cytotoxic and CD1	0.380635869
+GEO/GSE80060	Still disease	Blood	104	OSM / HBEGF	Cytotoxicity	bias	Early stress	0.5429104876
+GEO/GSE80060	Still disease	Blood	104	OSM / HBEGF	Cytotoxicity	intensity	Early stress	0.3727195135
+GEO/GSE80060	Still disease	Blood	104	OSM / HBEGF	Cytotoxicity	bias	ITLN2 and PDPN	0.5198549024
+GEO/GSE80060	Still disease	Blood	104	OSM / HBEGF	Cytotoxicity	intensity	ITLN2 and PDPN	0.03747999573
+GEO/GSE80060	Still disease	Blood	104	OSM / HBEGF	Cytotoxicity	bias	S100 and complement	0.5611543796
+GEO/GSE80060	Still disease	Blood	104	OSM / HBEGF	Cytotoxicity	intensity	S100 and complement	0.005686546463
+GEO/GSE92415	Ulcerative colitis	Colon	87	Early response	Cytotoxicity	bias	CA2 and PLVAP	0.07942698841
+GEO/GSE92415	Ulcerative colitis	Colon	87	Early response	Cytotoxicity	intensity	CA2 and PLVAP	-0.5858059342
+GEO/GSE92415	Ulcerative colitis	Colon	87	Early response	Cytotoxicity	bias	Cytotoxic and CD1	-0.3558358242
+GEO/GSE92415	Ulcerative colitis	Colon	87	Early response	Cytotoxicity	intensity	Cytotoxic and CD1	0.5326602027
+GEO/GSE92415	Ulcerative colitis	Colon	87	Early response	Cytotoxicity	bias	Early stress	0.212801633
+GEO/GSE92415	Ulcerative colitis	Colon	87	Early response	Cytotoxicity	intensity	Early stress	0.8136254283
+GEO/GSE92415	Ulcerative colitis	Colon	87	Early response	Cytotoxicity	bias	ITLN2 and PDPN	-0.286287089
+GEO/GSE92415	Ulcerative colitis	Colon	87	Early response	Cytotoxicity	intensity	ITLN2 and PDPN	0.2319384705
+GEO/GSE92415	Ulcerative colitis	Colon	87	Early response	Cytotoxicity	bias	S100 and complement	-0.005868630167
+GEO/GSE92415	Ulcerative colitis	Colon	87	Early response	Cytotoxicity	intensity	S100 and complement	0.6800138514
+GEO/GSE92415	Ulcerative colitis	Colon	87	IFN response	Early response	bias	CA2 and PLVAP	0.2689728075
+GEO/GSE92415	Ulcerative colitis	Colon	87	IFN response	Early response	intensity	CA2 and PLVAP	-0.3351315885
+GEO/GSE92415	Ulcerative colitis	Colon	87	IFN response	Early response	bias	Cytotoxic and CD1	-0.009823576584
+GEO/GSE92415	Ulcerative colitis	Colon	87	IFN response	Early response	intensity	Cytotoxic and CD1	0.295308741
+GEO/GSE92415	Ulcerative colitis	Colon	87	IFN response	Early response	bias	Early stress	-0.2064226872
+GEO/GSE92415	Ulcerative colitis	Colon	87	IFN response	Early response	intensity	Early stress	0.8094700007
+GEO/GSE92415	Ulcerative colitis	Colon	87	IFN response	Early response	bias	ITLN2 and PDPN	-0.1416672742
+GEO/GSE92415	Ulcerative colitis	Colon	87	IFN response	Early response	intensity	ITLN2 and PDPN	-0.05977983524
+GEO/GSE92415	Ulcerative colitis	Colon	87	IFN response	Early response	bias	S100 and complement	-0.1723955675
+GEO/GSE92415	Ulcerative colitis	Colon	87	IFN response	Early response	intensity	S100 and complement	0.5504847999
+GEO/GSE92415	Ulcerative colitis	Colon	87	IFN response	Vascular response	bias	CA2 and PLVAP	0.313680105
+GEO/GSE92415	Ulcerative colitis	Colon	87	IFN response	Vascular response	intensity	CA2 and PLVAP	-0.2960377634
+GEO/GSE92415	Ulcerative colitis	Colon	87	IFN response	Vascular response	bias	Cytotoxic and CD1	-0.2006087337
+GEO/GSE92415	Ulcerative colitis	Colon	87	IFN response	Vascular response	intensity	Cytotoxic and CD1	0.3321608223
+GEO/GSE92415	Ulcerative colitis	Colon	87	IFN response	Vascular response	bias	Early stress	-0.4510461471
+GEO/GSE92415	Ulcerative colitis	Colon	87	IFN response	Vascular response	intensity	Early stress	0.6683312678
+GEO/GSE92415	Ulcerative colitis	Colon	87	IFN response	Vascular response	bias	ITLN2 and PDPN	-0.1329190056
+GEO/GSE92415	Ulcerative colitis	Colon	87	IFN response	Vascular response	intensity	ITLN2 and PDPN	-0.05474958081
+GEO/GSE92415	Ulcerative colitis	Colon	87	IFN response	Vascular response	bias	S100 and complement	-0.2037617555
+GEO/GSE92415	Ulcerative colitis	Colon	87	IFN response	Vascular response	intensity	S100 and complement	0.4839979587
+GEO/GSE92415	Ulcerative colitis	Colon	87	OSM / HBEGF	Cytotoxicity	bias	CA2 and PLVAP	0.2069147773
+GEO/GSE92415	Ulcerative colitis	Colon	87	OSM / HBEGF	Cytotoxicity	intensity	CA2 and PLVAP	-0.4745571189
+GEO/GSE92415	Ulcerative colitis	Colon	87	OSM / HBEGF	Cytotoxicity	bias	Cytotoxic and CD1	-0.3752460451
+GEO/GSE92415	Ulcerative colitis	Colon	87	OSM / HBEGF	Cytotoxicity	intensity	Cytotoxic and CD1	0.4999817744
+GEO/GSE92415	Ulcerative colitis	Colon	87	OSM / HBEGF	Cytotoxicity	bias	Early stress	0.2075344463
+GEO/GSE92415	Ulcerative colitis	Colon	87	OSM / HBEGF	Cytotoxicity	intensity	Early stress	0.8471604578
+GEO/GSE92415	Ulcerative colitis	Colon	87	OSM / HBEGF	Cytotoxicity	bias	ITLN2 and PDPN	-0.3515710432
+GEO/GSE92415	Ulcerative colitis	Colon	87	OSM / HBEGF	Cytotoxicity	intensity	ITLN2 and PDPN	0.1505248961
+GEO/GSE92415	Ulcerative colitis	Colon	87	OSM / HBEGF	Cytotoxicity	bias	S100 and complement	0.002387548298
+GEO/GSE92415	Ulcerative colitis	Colon	87	OSM / HBEGF	Cytotoxicity	intensity	S100 and complement	0.6846978202
+GEO/GSE121239	Lupus	PBMC	65	Early response	Cytotoxicity	bias	CA2 and PLVAP	0.5593094406
+GEO/GSE121239	Lupus	PBMC	65	Early response	Cytotoxicity	intensity	CA2 and PLVAP	0.01013986014
+GEO/GSE121239	Lupus	PBMC	65	Early response	Cytotoxicity	bias	Cytotoxic and CD1	-0.1595716783
+GEO/GSE121239	Lupus	PBMC	65	Early response	Cytotoxicity	intensity	Cytotoxic and CD1	0.2170017483
+GEO/GSE121239	Lupus	PBMC	65	Early response	Cytotoxicity	bias	Early stress	0.4563374126
+GEO/GSE121239	Lupus	PBMC	65	Early response	Cytotoxicity	intensity	Early stress	0.07998251748
+GEO/GSE121239	Lupus	PBMC	65	Early response	Cytotoxicity	bias	ITLN2 and PDPN	0.4183129371
+GEO/GSE121239	Lupus	PBMC	65	Early response	Cytotoxicity	intensity	ITLN2 and PDPN	0.08854895105
+GEO/GSE121239	Lupus	PBMC	65	Early response	Cytotoxicity	bias	S100 and complement	0.6684877622
+GEO/GSE121239	Lupus	PBMC	65	Early response	Cytotoxicity	intensity	S100 and complement	-0.1440122378
+GEO/GSE121239	Lupus	PBMC	65	IFN response	Early response	bias	CA2 and PLVAP	-0.4048951049
+GEO/GSE121239	Lupus	PBMC	65	IFN response	Early response	intensity	CA2 and PLVAP	0.2898601399
+GEO/GSE121239	Lupus	PBMC	65	IFN response	Early response	bias	Cytotoxic and CD1	-0.1188374126
+GEO/GSE121239	Lupus	PBMC	65	IFN response	Early response	intensity	Cytotoxic and CD1	-0.3057255245
+GEO/GSE121239	Lupus	PBMC	65	IFN response	Early response	bias	Early stress	-0.1708916084
+GEO/GSE121239	Lupus	PBMC	65	IFN response	Early response	intensity	Early stress	0.4335664336
+GEO/GSE121239	Lupus	PBMC	65	IFN response	Early response	bias	ITLN2 and PDPN	-0.4535839161
+GEO/GSE121239	Lupus	PBMC	65	IFN response	Early response	intensity	ITLN2 and PDPN	0.1484265734
+GEO/GSE121239	Lupus	PBMC	65	IFN response	Early response	bias	S100 and complement	-0.4890734266
+GEO/GSE121239	Lupus	PBMC	65	IFN response	Early response	intensity	S100 and complement	0.2606206294
+GEO/GSE121239	Lupus	PBMC	65	IFN response	Vascular response	bias	CA2 and PLVAP	-0.1416083916
+GEO/GSE121239	Lupus	PBMC	65	IFN response	Vascular response	intensity	CA2 and PLVAP	0.06551573427
+GEO/GSE121239	Lupus	PBMC	65	IFN response	Vascular response	bias	Cytotoxic and CD1	-0.05891608392
+GEO/GSE121239	Lupus	PBMC	65	IFN response	Vascular response	intensity	Cytotoxic and CD1	-0.4073426573
+GEO/GSE121239	Lupus	PBMC	65	IFN response	Vascular response	bias	Early stress	-0.1085227273
+GEO/GSE121239	Lupus	PBMC	65	IFN response	Vascular response	intensity	Early stress	0.5116258741
+GEO/GSE121239	Lupus	PBMC	65	IFN response	Vascular response	bias	ITLN2 and PDPN	-0.3691433566
+GEO/GSE121239	Lupus	PBMC	65	IFN response	Vascular response	intensity	ITLN2 and PDPN	0.04772727273
+GEO/GSE121239	Lupus	PBMC	65	IFN response	Vascular response	bias	S100 and complement	-0.3493006993
+GEO/GSE121239	Lupus	PBMC	65	IFN response	Vascular response	intensity	S100 and complement	0.1573426573
+GEO/GSE121239	Lupus	PBMC	65	OSM / HBEGF	Cytotoxicity	bias	CA2 and PLVAP	0.5076486014
+GEO/GSE121239	Lupus	PBMC	65	OSM / HBEGF	Cytotoxicity	intensity	CA2 and PLVAP	-0.01284965035
+GEO/GSE121239	Lupus	PBMC	65	OSM / HBEGF	Cytotoxicity	bias	Cytotoxic and CD1	-0.05887237762
+GEO/GSE121239	Lupus	PBMC	65	OSM / HBEGF	Cytotoxicity	intensity	Cytotoxic and CD1	0.342701049
+GEO/GSE121239	Lupus	PBMC	65	OSM / HBEGF	Cytotoxicity	bias	Early stress	0.4826486014
+GEO/GSE121239	Lupus	PBMC	65	OSM / HBEGF	Cytotoxicity	intensity	Early stress	0.01481643357
+GEO/GSE121239	Lupus	PBMC	65	OSM / HBEGF	Cytotoxicity	bias	ITLN2 and PDPN	0.4032342657
+GEO/GSE121239	Lupus	PBMC	65	OSM / HBEGF	Cytotoxicity	intensity	ITLN2 and PDPN	0.1558129371
+GEO/GSE121239	Lupus	PBMC	65	OSM / HBEGF	Cytotoxicity	bias	S100 and complement	0.6308566434
+GEO/GSE121239	Lupus	PBMC	65	OSM / HBEGF	Cytotoxicity	intensity	S100 and complement	-0.1167832168
+GEO/GSE55201	Psoriasis	Blood	44	Early response	Cytotoxicity	bias	CA2 and PLVAP	0.3375616631
+GEO/GSE55201	Psoriasis	Blood	44	Early response	Cytotoxicity	intensity	CA2 and PLVAP	-0.1360112755
+GEO/GSE55201	Psoriasis	Blood	44	Early response	Cytotoxicity	bias	Cytotoxic and CD1	-0.3660324172
+GEO/GSE55201	Psoriasis	Blood	44	Early response	Cytotoxicity	intensity	Cytotoxic and CD1	0.2721634954
+GEO/GSE55201	Psoriasis	Blood	44	Early response	Cytotoxicity	bias	Early stress	0.3244538407
+GEO/GSE55201	Psoriasis	Blood	44	Early response	Cytotoxicity	intensity	Early stress	0.2250880902
+GEO/GSE55201	Psoriasis	Blood	44	Early response	Cytotoxicity	bias	ITLN2 and PDPN	0.1152924595
+GEO/GSE55201	Psoriasis	Blood	44	Early response	Cytotoxicity	intensity	ITLN2 and PDPN	-0.1422128259
+GEO/GSE55201	Psoriasis	Blood	44	Early response	Cytotoxicity	bias	S100 and complement	0.3952078929
+GEO/GSE55201	Psoriasis	Blood	44	Early response	Cytotoxicity	intensity	S100 and complement	-0.02734319944
+GEO/GSE55201	Psoriasis	Blood	44	IFN response	Early response	bias	CA2 and PLVAP	-0.1338971106
+GEO/GSE55201	Psoriasis	Blood	44	IFN response	Early response	intensity	CA2 and PLVAP	0.1976039464
+GEO/GSE55201	Psoriasis	Blood	44	IFN response	Early response	bias	Cytotoxic and CD1	0.05412262156
+GEO/GSE55201	Psoriasis	Blood	44	IFN response	Early response	intensity	Cytotoxic and CD1	-0.04622973925
+GEO/GSE55201	Psoriasis	Blood	44	IFN response	Early response	bias	Early stress	-0.1145877378
+GEO/GSE55201	Psoriasis	Blood	44	IFN response	Early response	intensity	Early stress	0.5537702607
+GEO/GSE55201	Psoriasis	Blood	44	IFN response	Early response	bias	ITLN2 and PDPN	0.08217054264
+GEO/GSE55201	Psoriasis	Blood	44	IFN response	Early response	intensity	ITLN2 and PDPN	0.1477096547
+GEO/GSE55201	Psoriasis	Blood	44	IFN response	Early response	bias	S100 and complement	-0.2717406624
+GEO/GSE55201	Psoriasis	Blood	44	IFN response	Early response	intensity	S100 and complement	0.3529245948
+GEO/GSE55201	Psoriasis	Blood	44	IFN response	Vascular response	bias	CA2 and PLVAP	-0.1488372093
+GEO/GSE55201	Psoriasis	Blood	44	IFN response	Vascular response	intensity	CA2 and PLVAP	0.274136716
+GEO/GSE55201	Psoriasis	Blood	44	IFN response	Vascular response	bias	Cytotoxic and CD1	0.07794221283
+GEO/GSE55201	Psoriasis	Blood	44	IFN response	Vascular response	intensity	Cytotoxic and CD1	-0.03523608175
+GEO/GSE55201	Psoriasis	Blood	44	IFN response	Vascular response	bias	Early stress	-0.222832981
+GEO/GSE55201	Psoriasis	Blood	44	IFN response	Vascular response	intensity	Early stress	0.6060606061
+GEO/GSE55201	Psoriasis	Blood	44	IFN response	Vascular response	bias	ITLN2 and PDPN	0.1646229739
+GEO/GSE55201	Psoriasis	Blood	44	IFN response	Vascular response	intensity	ITLN2 and PDPN	0.2520084567
+GEO/GSE55201	Psoriasis	Blood	44	IFN response	Vascular response	bias	S100 and complement	-0.2692036646
+GEO/GSE55201	Psoriasis	Blood	44	IFN response	Vascular response	intensity	S100 and complement	0.3013389711
+GEO/GSE55201	Psoriasis	Blood	44	OSM / HBEGF	Cytotoxicity	bias	CA2 and PLVAP	0.3508104299
+GEO/GSE55201	Psoriasis	Blood	44	OSM / HBEGF	Cytotoxicity	intensity	CA2 and PLVAP	-0.1619450317
+GEO/GSE55201	Psoriasis	Blood	44	OSM / HBEGF	Cytotoxicity	bias	Cytotoxic and CD1	-0.3747709655
+GEO/GSE55201	Psoriasis	Blood	44	OSM / HBEGF	Cytotoxicity	intensity	Cytotoxic and CD1	0.1588442565
+GEO/GSE55201	Psoriasis	Blood	44	OSM / HBEGF	Cytotoxicity	bias	Early stress	0.4462297393
+GEO/GSE55201	Psoriasis	Blood	44	OSM / HBEGF	Cytotoxicity	intensity	Early stress	0.1985905567
+GEO/GSE55201	Psoriasis	Blood	44	OSM / HBEGF	Cytotoxicity	bias	ITLN2 and PDPN	0.2129668781
+GEO/GSE55201	Psoriasis	Blood	44	OSM / HBEGF	Cytotoxicity	intensity	ITLN2 and PDPN	-0.0778012685
+GEO/GSE55201	Psoriasis	Blood	44	OSM / HBEGF	Cytotoxicity	bias	S100 and complement	0.4025369979
+GEO/GSE55201	Psoriasis	Blood	44	OSM / HBEGF	Cytotoxicity	intensity	S100 and complement	0.08949964764
+GEO/GSE66407	Ulcerative colitis	Colon	43	Early response	Cytotoxicity	bias	CA2 and PLVAP	0.03246753247
+GEO/GSE66407	Ulcerative colitis	Colon	43	Early response	Cytotoxicity	intensity	CA2 and PLVAP	0.05829054666
+GEO/GSE66407	Ulcerative colitis	Colon	43	Early response	Cytotoxicity	bias	Cytotoxic and CD1	-0.07505285412
+GEO/GSE66407	Ulcerative colitis	Colon	43	Early response	Cytotoxicity	intensity	Cytotoxic and CD1	0.6976744186
+GEO/GSE66407	Ulcerative colitis	Colon	43	Early response	Cytotoxicity	bias	Early stress	0.02959830867
+GEO/GSE66407	Ulcerative colitis	Colon	43	Early response	Cytotoxicity	intensity	Early stress	0.891422531
+GEO/GSE66407	Ulcerative colitis	Colon	43	Early response	Cytotoxicity	bias	ITLN2 and PDPN	-0.1501057082
+GEO/GSE66407	Ulcerative colitis	Colon	43	Early response	Cytotoxicity	intensity	ITLN2 and PDPN	0.254756871
+GEO/GSE66407	Ulcerative colitis	Colon	43	Early response	Cytotoxicity	bias	S100 and complement	-0.06916339474
+GEO/GSE66407	Ulcerative colitis	Colon	43	Early response	Cytotoxicity	intensity	S100 and complement	0.8225611598
+GEO/GSE66407	Ulcerative colitis	Colon	43	IFN response	Early response	bias	CA2 and PLVAP	0.1140138931
+GEO/GSE66407	Ulcerative colitis	Colon	43	IFN response	Early response	intensity	CA2 and PLVAP	0.09996979764
+GEO/GSE66407	Ulcerative colitis	Colon	43	IFN response	Early response	bias	Cytotoxic and CD1	-0.02234974328
+GEO/GSE66407	Ulcerative colitis	Colon	43	IFN response	Early response	intensity	Cytotoxic and CD1	0.7366354576
+GEO/GSE66407	Ulcerative colitis	Colon	43	IFN response	Early response	bias	Early stress	-0.0308064029
+GEO/GSE66407	Ulcerative colitis	Colon	43	IFN response	Early response	intensity	Early stress	0.8997281788
+GEO/GSE66407	Ulcerative colitis	Colon	43	IFN response	Early response	bias	ITLN2 and PDPN	-0.2129266083
+GEO/GSE66407	Ulcerative colitis	Colon	43	IFN response	Early response	intensity	ITLN2 and PDPN	0.1630927212
+GEO/GSE66407	Ulcerative colitis	Colon	43	IFN response	Early response	bias	S100 and complement	-0.02114164905
+GEO/GSE66407	Ulcerative colitis	Colon	43	IFN response	Early response	intensity	S100 and complement	0.8370582905
+GEO/GSE66407	Ulcerative colitis	Colon	43	IFN response	Vascular response	bias	CA2 and PLVAP	0.07384475989
+GEO/GSE66407	Ulcerative colitis	Colon	43	IFN response	Vascular response	intensity	CA2 and PLVAP	0.1538810027
+GEO/GSE66407	Ulcerative colitis	Colon	43	IFN response	Vascular response	bias	Cytotoxic and CD1	-0.09181516158
+GEO/GSE66407	Ulcerative colitis	Colon	43	IFN response	Vascular response	intensity	Cytotoxic and CD1	0.6582603443
+GEO/GSE66407	Ulcerative colitis	Colon	43	IFN response	Vascular response	bias	Early stress	-0.3068559348
+GEO/GSE66407	Ulcerative colitis	Colon	43	IFN response	Vascular response	intensity	Early stress	0.707641196
+GEO/GSE66407	Ulcerative colitis	Colon	43	IFN response	Vascular response	bias	ITLN2 and PDPN	-0.1993355482
+GEO/GSE66407	Ulcerative colitis	Colon	43	IFN response	Vascular response	intensity	ITLN2 and PDPN	0.07384475989
+GEO/GSE66407	Ulcerative colitis	Colon	43	IFN response	Vascular response	bias	S100 and complement	-0.04968287526
+GEO/GSE66407	Ulcerative colitis	Colon	43	IFN response	Vascular response	intensity	S100 and complement	0.747961341
+GEO/GSE66407	Ulcerative colitis	Colon	43	OSM / HBEGF	Cytotoxicity	bias	CA2 and PLVAP	0.1170341287
+GEO/GSE66407	Ulcerative colitis	Colon	43	OSM / HBEGF	Cytotoxicity	intensity	CA2 and PLVAP	0.1452733313
+GEO/GSE66407	Ulcerative colitis	Colon	43	OSM / HBEGF	Cytotoxicity	bias	Cytotoxic and CD1	-0.1295681063
+GEO/GSE66407	Ulcerative colitis	Colon	43	OSM / HBEGF	Cytotoxicity	intensity	Cytotoxic and CD1	0.7099063727
+GEO/GSE66407	Ulcerative colitis	Colon	43	OSM / HBEGF	Cytotoxicity	bias	Early stress	0.03095741468
+GEO/GSE66407	Ulcerative colitis	Colon	43	OSM / HBEGF	Cytotoxicity	intensity	Early stress	0.9107520387
+GEO/GSE66407	Ulcerative colitis	Colon	43	OSM / HBEGF	Cytotoxicity	bias	ITLN2 and PDPN	-0.134551495
+GEO/GSE66407	Ulcerative colitis	Colon	43	OSM / HBEGF	Cytotoxicity	intensity	ITLN2 and PDPN	0.2654787073
+GEO/GSE66407	Ulcerative colitis	Colon	43	OSM / HBEGF	Cytotoxicity	bias	S100 and complement	-0.1553911205
+GEO/GSE66407	Ulcerative colitis	Colon	43	OSM / HBEGF	Cytotoxicity	intensity	S100 and complement	0.8198429477
+GEO/GSE142807	Dermatomyositis	Skin	36	Early response	Cytotoxicity	bias	CA2 and PLVAP	0.1086229086
+GEO/GSE142807	Dermatomyositis	Skin	36	Early response	Cytotoxicity	intensity	CA2 and PLVAP	0.05868725869
+GEO/GSE142807	Dermatomyositis	Skin	36	Early response	Cytotoxicity	bias	Cytotoxic and CD1	0.0833976834
+GEO/GSE142807	Dermatomyositis	Skin	36	Early response	Cytotoxicity	intensity	Cytotoxic and CD1	0.2535392535
+GEO/GSE142807	Dermatomyositis	Skin	36	Early response	Cytotoxicity	bias	Early stress	0.2478764479
+GEO/GSE142807	Dermatomyositis	Skin	36	Early response	Cytotoxicity	intensity	Early stress	0.748005148
+GEO/GSE142807	Dermatomyositis	Skin	36	Early response	Cytotoxicity	bias	ITLN2 and PDPN	-0.07284427284
+GEO/GSE142807	Dermatomyositis	Skin	36	Early response	Cytotoxicity	intensity	ITLN2 and PDPN	-0.1351351351
+GEO/GSE142807	Dermatomyositis	Skin	36	Early response	Cytotoxicity	bias	S100 and complement	-0.05585585586
+GEO/GSE142807	Dermatomyositis	Skin	36	Early response	Cytotoxicity	intensity	S100 and complement	0.1958815959
+GEO/GSE142807	Dermatomyositis	Skin	36	IFN response	Early response	bias	CA2 and PLVAP	-0.1698841699
+GEO/GSE142807	Dermatomyositis	Skin	36	IFN response	Early response	intensity	CA2 and PLVAP	-0.04555984556
+GEO/GSE142807	Dermatomyositis	Skin	36	IFN response	Early response	bias	Cytotoxic and CD1	-0.1907335907
+GEO/GSE142807	Dermatomyositis	Skin	36	IFN response	Early response	intensity	Cytotoxic and CD1	0.2092664093
+GEO/GSE142807	Dermatomyositis	Skin	36	IFN response	Early response	bias	Early stress	-0.1642213642
+GEO/GSE142807	Dermatomyositis	Skin	36	IFN response	Early response	intensity	Early stress	0.7837837838
+GEO/GSE142807	Dermatomyositis	Skin	36	IFN response	Early response	bias	ITLN2 and PDPN	0.2283140283
+GEO/GSE142807	Dermatomyositis	Skin	36	IFN response	Early response	intensity	ITLN2 and PDPN	-0.08030888031
+GEO/GSE142807	Dermatomyositis	Skin	36	IFN response	Early response	bias	S100 and complement	-0.05868725869
+GEO/GSE142807	Dermatomyositis	Skin	36	IFN response	Early response	intensity	S100 and complement	0.01981981982
+GEO/GSE142807	Dermatomyositis	Skin	36	IFN response	Vascular response	bias	CA2 and PLVAP	-0.1554697555
+GEO/GSE142807	Dermatomyositis	Skin	36	IFN response	Vascular response	intensity	CA2 and PLVAP	-0.1261261261
+GEO/GSE142807	Dermatomyositis	Skin	36	IFN response	Vascular response	bias	Cytotoxic and CD1	0.01338481338
+GEO/GSE142807	Dermatomyositis	Skin	36	IFN response	Vascular response	intensity	Cytotoxic and CD1	0.09703989704
+GEO/GSE142807	Dermatomyositis	Skin	36	IFN response	Vascular response	bias	Early stress	-0.1122265122
+GEO/GSE142807	Dermatomyositis	Skin	36	IFN response	Vascular response	intensity	Early stress	0.6458172458
+GEO/GSE142807	Dermatomyositis	Skin	36	IFN response	Vascular response	bias	ITLN2 and PDPN	0.1685971686
+GEO/GSE142807	Dermatomyositis	Skin	36	IFN response	Vascular response	intensity	ITLN2 and PDPN	-0.03886743887
+GEO/GSE142807	Dermatomyositis	Skin	36	IFN response	Vascular response	bias	S100 and complement	-0.07644787645
+GEO/GSE142807	Dermatomyositis	Skin	36	IFN response	Vascular response	intensity	S100 and complement	0.03268983269
+GEO/GSE142807	Dermatomyositis	Skin	36	OSM / HBEGF	Cytotoxicity	bias	CA2 and PLVAP	0.08005148005
+GEO/GSE142807	Dermatomyositis	Skin	36	OSM / HBEGF	Cytotoxicity	intensity	CA2 and PLVAP	0.05353925354
+GEO/GSE142807	Dermatomyositis	Skin	36	OSM / HBEGF	Cytotoxicity	bias	Cytotoxic and CD1	0.007207207207
+GEO/GSE142807	Dermatomyositis	Skin	36	OSM / HBEGF	Cytotoxicity	intensity	Cytotoxic and CD1	0.2648648649
+GEO/GSE142807	Dermatomyositis	Skin	36	OSM / HBEGF	Cytotoxicity	bias	Early stress	-0.04890604891
+GEO/GSE142807	Dermatomyositis	Skin	36	OSM / HBEGF	Cytotoxicity	intensity	Early stress	0.6221364221
+GEO/GSE142807	Dermatomyositis	Skin	36	OSM / HBEGF	Cytotoxicity	bias	ITLN2 and PDPN	-0.09086229086
+GEO/GSE142807	Dermatomyositis	Skin	36	OSM / HBEGF	Cytotoxicity	intensity	ITLN2 and PDPN	-0.1202059202
+GEO/GSE142807	Dermatomyositis	Skin	36	OSM / HBEGF	Cytotoxicity	bias	S100 and complement	-0.07207207207
+GEO/GSE142807	Dermatomyositis	Skin	36	OSM / HBEGF	Cytotoxicity	intensity	S100 and complement	0.2218790219
+GEO/GSE268958	Psoriasis	Skin	35	Early response	Cytotoxicity	bias	CA2 and PLVAP	0.1470588235
+GEO/GSE268958	Psoriasis	Skin	35	Early response	Cytotoxicity	intensity	CA2 and PLVAP	0.1120448179
+GEO/GSE268958	Psoriasis	Skin	35	Early response	Cytotoxicity	bias	Cytotoxic and CD1	-0.1380952381
+GEO/GSE268958	Psoriasis	Skin	35	Early response	Cytotoxicity	intensity	Cytotoxic and CD1	0.3719887955
+GEO/GSE268958	Psoriasis	Skin	35	Early response	Cytotoxicity	bias	Early stress	0.1268907563
+GEO/GSE268958	Psoriasis	Skin	35	Early response	Cytotoxicity	intensity	Early stress	0.7428571429
+GEO/GSE268958	Psoriasis	Skin	35	Early response	Cytotoxicity	bias	ITLN2 and PDPN	0.1179271709
+GEO/GSE268958	Psoriasis	Skin	35	Early response	Cytotoxicity	intensity	ITLN2 and PDPN	0.306162465
+GEO/GSE268958	Psoriasis	Skin	35	Early response	Cytotoxicity	bias	S100 and complement	0.137254902
+GEO/GSE268958	Psoriasis	Skin	35	Early response	Cytotoxicity	intensity	S100 and complement	0.4044817927
+GEO/GSE268958	Psoriasis	Skin	35	IFN response	Early response	bias	CA2 and PLVAP	0.0862745098
+GEO/GSE268958	Psoriasis	Skin	35	IFN response	Early response	intensity	CA2 and PLVAP	0.2042016807
+GEO/GSE268958	Psoriasis	Skin	35	IFN response	Early response	bias	Cytotoxic and CD1	-0.1156862745
+GEO/GSE268958	Psoriasis	Skin	35	IFN response	Early response	intensity	Cytotoxic and CD1	0.3170868347
+GEO/GSE268958	Psoriasis	Skin	35	IFN response	Early response	bias	Early stress	-0.1546218487
+GEO/GSE268958	Psoriasis	Skin	35	IFN response	Early response	intensity	Early stress	0.6966386555
+GEO/GSE268958	Psoriasis	Skin	35	IFN response	Early response	bias	ITLN2 and PDPN	-0.1411764706
+GEO/GSE268958	Psoriasis	Skin	35	IFN response	Early response	intensity	ITLN2 and PDPN	0.2577030812
+GEO/GSE268958	Psoriasis	Skin	35	IFN response	Early response	bias	S100 and complement	-0.237535014
+GEO/GSE268958	Psoriasis	Skin	35	IFN response	Early response	intensity	S100 and complement	0.3392156863
+GEO/GSE268958	Psoriasis	Skin	35	IFN response	Vascular response	bias	CA2 and PLVAP	-0.05462184874
+GEO/GSE268958	Psoriasis	Skin	35	IFN response	Vascular response	intensity	CA2 and PLVAP	0.219047619
+GEO/GSE268958	Psoriasis	Skin	35	IFN response	Vascular response	bias	Cytotoxic and CD1	-0.3246498599
+GEO/GSE268958	Psoriasis	Skin	35	IFN response	Vascular response	intensity	Cytotoxic and CD1	0.4117647059
+GEO/GSE268958	Psoriasis	Skin	35	IFN response	Vascular response	bias	Early stress	-0.3378151261
+GEO/GSE268958	Psoriasis	Skin	35	IFN response	Vascular response	intensity	Early stress	0.6207282913
+GEO/GSE268958	Psoriasis	Skin	35	IFN response	Vascular response	bias	ITLN2 and PDPN	-0.2397759104
+GEO/GSE268958	Psoriasis	Skin	35	IFN response	Vascular response	intensity	ITLN2 and PDPN	0.2733893557
+GEO/GSE268958	Psoriasis	Skin	35	IFN response	Vascular response	bias	S100 and complement	-0.1414565826
+GEO/GSE268958	Psoriasis	Skin	35	IFN response	Vascular response	intensity	S100 and complement	0.2854341737
+GEO/GSE268958	Psoriasis	Skin	35	OSM / HBEGF	Cytotoxicity	bias	CA2 and PLVAP	-0.08963585434
+GEO/GSE268958	Psoriasis	Skin	35	OSM / HBEGF	Cytotoxicity	intensity	CA2 and PLVAP	-0.04929971989
+GEO/GSE268958	Psoriasis	Skin	35	OSM / HBEGF	Cytotoxicity	bias	Cytotoxic and CD1	-0.3316526611
+GEO/GSE268958	Psoriasis	Skin	35	OSM / HBEGF	Cytotoxicity	intensity	Cytotoxic and CD1	0.2462184874
+GEO/GSE268958	Psoriasis	Skin	35	OSM / HBEGF	Cytotoxicity	bias	Early stress	0.09355742297
+GEO/GSE268958	Psoriasis	Skin	35	OSM / HBEGF	Cytotoxicity	intensity	Early stress	0.606162465
+GEO/GSE268958	Psoriasis	Skin	35	OSM / HBEGF	Cytotoxicity	bias	ITLN2 and PDPN	0.0350140056
+GEO/GSE268958	Psoriasis	Skin	35	OSM / HBEGF	Cytotoxicity	intensity	ITLN2 and PDPN	0.2014005602
+GEO/GSE268958	Psoriasis	Skin	35	OSM / HBEGF	Cytotoxicity	bias	S100 and complement	0.1403361345
+GEO/GSE268958	Psoriasis	Skin	35	OSM / HBEGF	Cytotoxicity	intensity	S100 and complement	0.4526610644
+GEO/GSE32591	Lupus nephritis	Glomerulus	32	Early response	Cytotoxicity	bias	CA2 and PLVAP	0.02236070381
+GEO/GSE32591	Lupus nephritis	Glomerulus	32	Early response	Cytotoxicity	intensity	CA2 and PLVAP	-0.06488269795
+GEO/GSE32591	Lupus nephritis	Glomerulus	32	Early response	Cytotoxicity	bias	Early stress	0.2657624633
+GEO/GSE32591	Lupus nephritis	Glomerulus	32	Early response	Cytotoxicity	intensity	Early stress	0.801686217
+GEO/GSE32591	Lupus nephritis	Glomerulus	32	Early response	Cytotoxicity	bias	ITLN2 and PDPN	-0.2430351906
+GEO/GSE32591	Lupus nephritis	Glomerulus	32	Early response	Cytotoxicity	intensity	ITLN2 and PDPN	0.09494134897
+GEO/GSE32591	Lupus nephritis	Glomerulus	32	Early response	Cytotoxicity	bias	S100 and complement	0.1000733138
+GEO/GSE32591	Lupus nephritis	Glomerulus	32	Early response	Cytotoxicity	intensity	S100 and complement	0.3324780059
+GEO/GSE32591	Lupus nephritis	Glomerulus	32	IFN response	Early response	bias	CA2 and PLVAP	-0.4849706745
+GEO/GSE32591	Lupus nephritis	Glomerulus	32	IFN response	Early response	intensity	CA2 and PLVAP	-0.3541055718
+GEO/GSE32591	Lupus nephritis	Glomerulus	32	IFN response	Early response	bias	Early stress	-0.409457478
+GEO/GSE32591	Lupus nephritis	Glomerulus	32	IFN response	Early response	intensity	Early stress	0.5502199413
+GEO/GSE32591	Lupus nephritis	Glomerulus	32	IFN response	Early response	bias	ITLN2 and PDPN	-0.2914222874
+GEO/GSE32591	Lupus nephritis	Glomerulus	32	IFN response	Early response	intensity	ITLN2 and PDPN	-0.1968475073
+GEO/GSE32591	Lupus nephritis	Glomerulus	32	IFN response	Early response	bias	S100 and complement	-0.04985337243
+GEO/GSE32591	Lupus nephritis	Glomerulus	32	IFN response	Early response	intensity	S100 and complement	0.2214076246
+GEO/GSE32591	Lupus nephritis	Glomerulus	32	IFN response	Vascular response	bias	CA2 and PLVAP	-0.2525659824
+GEO/GSE32591	Lupus nephritis	Glomerulus	32	IFN response	Vascular response	intensity	CA2 and PLVAP	-0.4563782991
+GEO/GSE32591	Lupus nephritis	Glomerulus	32	IFN response	Vascular response	bias	Early stress	-0.4486803519
+GEO/GSE32591	Lupus nephritis	Glomerulus	32	IFN response	Vascular response	intensity	Early stress	0.620601173
+GEO/GSE32591	Lupus nephritis	Glomerulus	32	IFN response	Vascular response	bias	ITLN2 and PDPN	-0.1356304985
+GEO/GSE32591	Lupus nephritis	Glomerulus	32	IFN response	Vascular response	intensity	ITLN2 and PDPN	-0.2576979472
+GEO/GSE32591	Lupus nephritis	Glomerulus	32	IFN response	Vascular response	bias	S100 and complement	-0.1348973607
+GEO/GSE32591	Lupus nephritis	Glomerulus	32	IFN response	Vascular response	intensity	S100 and complement	0.2884897361
+GEO/GSE32591	Lupus nephritis	Glomerulus	32	OSM / HBEGF	Cytotoxicity	bias	CA2 and PLVAP	0.07917888563
+GEO/GSE32591	Lupus nephritis	Glomerulus	32	OSM / HBEGF	Cytotoxicity	intensity	CA2 and PLVAP	-0.006231671554
+GEO/GSE32591	Lupus nephritis	Glomerulus	32	OSM / HBEGF	Cytotoxicity	bias	Early stress	-0.07917888563
+GEO/GSE32591	Lupus nephritis	Glomerulus	32	OSM / HBEGF	Cytotoxicity	intensity	Early stress	0.379398827
+GEO/GSE32591	Lupus nephritis	Glomerulus	32	OSM / HBEGF	Cytotoxicity	bias	ITLN2 and PDPN	-0.03958944282
+GEO/GSE32591	Lupus nephritis	Glomerulus	32	OSM / HBEGF	Cytotoxicity	intensity	ITLN2 and PDPN	0.2793255132
+GEO/GSE32591	Lupus nephritis	Glomerulus	32	OSM / HBEGF	Cytotoxicity	bias	S100 and complement	-0.2368035191
+GEO/GSE32591	Lupus nephritis	Glomerulus	32	OSM / HBEGF	Cytotoxicity	intensity	S100 and complement	-0.05095307918
+GEO/GSE93272	Rheumatoid arthritis	Blood	30	Early response	Cytotoxicity	bias	CA2 and PLVAP	0.1203559511
+GEO/GSE93272	Rheumatoid arthritis	Blood	30	Early response	Cytotoxicity	intensity	CA2 and PLVAP	0.1546162403
+GEO/GSE93272	Rheumatoid arthritis	Blood	30	Early response	Cytotoxicity	bias	Cytotoxic and CD1	-0.1470522803
+GEO/GSE93272	Rheumatoid arthritis	Blood	30	Early response	Cytotoxicity	intensity	Cytotoxic and CD1	0.3134593993
+GEO/GSE93272	Rheumatoid arthritis	Blood	30	Early response	Cytotoxicity	bias	Early stress	0.3971078977
+GEO/GSE93272	Rheumatoid arthritis	Blood	30	Early response	Cytotoxicity	intensity	Early stress	0.1461624027
+GEO/GSE93272	Rheumatoid arthritis	Blood	30	Early response	Cytotoxicity	bias	ITLN2 and PDPN	-0.0936596218
+GEO/GSE93272	Rheumatoid arthritis	Blood	30	Early response	Cytotoxicity	intensity	ITLN2 and PDPN	-0.04605116796
+GEO/GSE93272	Rheumatoid arthritis	Blood	30	Early response	Cytotoxicity	bias	S100 and complement	0.3423804227
+GEO/GSE93272	Rheumatoid arthritis	Blood	30	Early response	Cytotoxicity	intensity	S100 and complement	-0.2649610679
+GEO/GSE93272	Rheumatoid arthritis	Blood	30	IFN response	Early response	bias	CA2 and PLVAP	-0.0914349277
+GEO/GSE93272	Rheumatoid arthritis	Blood	30	IFN response	Early response	intensity	CA2 and PLVAP	0.2743047831
+GEO/GSE93272	Rheumatoid arthritis	Blood	30	IFN response	Early response	bias	Cytotoxic and CD1	-0.2355951057
+GEO/GSE93272	Rheumatoid arthritis	Blood	30	IFN response	Early response	intensity	Cytotoxic and CD1	-0.1225806452
+GEO/GSE93272	Rheumatoid arthritis	Blood	30	IFN response	Early response	bias	Early stress	0.01979977753
+GEO/GSE93272	Rheumatoid arthritis	Blood	30	IFN response	Early response	intensity	Early stress	0.3419354839
+GEO/GSE93272	Rheumatoid arthritis	Blood	30	IFN response	Early response	bias	ITLN2 and PDPN	-0.1968854283
+GEO/GSE93272	Rheumatoid arthritis	Blood	30	IFN response	Early response	intensity	ITLN2 and PDPN	-0.2876529477
+GEO/GSE93272	Rheumatoid arthritis	Blood	30	IFN response	Early response	bias	S100 and complement	-0.06473859844
+GEO/GSE93272	Rheumatoid arthritis	Blood	30	IFN response	Early response	intensity	S100 and complement	-0.04071190211
+GEO/GSE93272	Rheumatoid arthritis	Blood	30	IFN response	Vascular response	bias	CA2 and PLVAP	0.267185762
+GEO/GSE93272	Rheumatoid arthritis	Blood	30	IFN response	Vascular response	intensity	CA2 and PLVAP	0.05672969967
+GEO/GSE93272	Rheumatoid arthritis	Blood	30	IFN response	Vascular response	bias	Cytotoxic and CD1	-0.03047830923
+GEO/GSE93272	Rheumatoid arthritis	Blood	30	IFN response	Vascular response	intensity	Cytotoxic and CD1	-0.1283648498
+GEO/GSE93272	Rheumatoid arthritis	Blood	30	IFN response	Vascular response	bias	Early stress	0.08654060067
+GEO/GSE93272	Rheumatoid arthritis	Blood	30	IFN response	Vascular response	intensity	Early stress	0.4229143493
+GEO/GSE93272	Rheumatoid arthritis	Blood	30	IFN response	Vascular response	bias	ITLN2 and PDPN	-0.1915461624
+GEO/GSE93272	Rheumatoid arthritis	Blood	30	IFN response	Vascular response	intensity	ITLN2 and PDPN	-0.2200222469
+GEO/GSE93272	Rheumatoid arthritis	Blood	30	IFN response	Vascular response	bias	S100 and complement	-0.01223581758
+GEO/GSE93272	Rheumatoid arthritis	Blood	30	IFN response	Vascular response	intensity	S100 and complement	0.0553948832
+GEO/GSE93272	Rheumatoid arthritis	Blood	30	OSM / HBEGF	Cytotoxicity	bias	CA2 and PLVAP	0.0233592881
+GEO/GSE93272	Rheumatoid arthritis	Blood	30	OSM / HBEGF	Cytotoxicity	intensity	CA2 and PLVAP	-0.02024471635
+GEO/GSE93272	Rheumatoid arthritis	Blood	30	OSM / HBEGF	Cytotoxicity	bias	Cytotoxic and CD1	-0.2129032258
+GEO/GSE93272	Rheumatoid arthritis	Blood	30	OSM / HBEGF	Cytotoxicity	intensity	Cytotoxic and CD1	0.2226918799
+GEO/GSE93272	Rheumatoid arthritis	Blood	30	OSM / HBEGF	Cytotoxicity	bias	Early stress	0.3979977753
+GEO/GSE93272	Rheumatoid arthritis	Blood	30	OSM / HBEGF	Cytotoxicity	intensity	Early stress	0.29432703
+GEO/GSE93272	Rheumatoid arthritis	Blood	30	OSM / HBEGF	Cytotoxicity	bias	ITLN2 and PDPN	-0.1466073415
+GEO/GSE93272	Rheumatoid arthritis	Blood	30	OSM / HBEGF	Cytotoxicity	intensity	ITLN2 and PDPN	-0.1822024472
+GEO/GSE93272	Rheumatoid arthritis	Blood	30	OSM / HBEGF	Cytotoxicity	bias	S100 and complement	0.3428253615
+GEO/GSE93272	Rheumatoid arthritis	Blood	30	OSM / HBEGF	Cytotoxicity	intensity	S100 and complement	-0.3098998888
+GEO/GSE233900	Crohn disease	Ileum	20	Early response	Cytotoxicity	bias	CA2 and PLVAP	0.4406015038
+GEO/GSE233900	Crohn disease	Ileum	20	Early response	Cytotoxicity	intensity	CA2 and PLVAP	-0.1082706767
+GEO/GSE233900	Crohn disease	Ileum	20	Early response	Cytotoxicity	bias	Cytotoxic and CD1	-0.354887218
+GEO/GSE233900	Crohn disease	Ileum	20	Early response	Cytotoxicity	intensity	Cytotoxic and CD1	0.3488721805
+GEO/GSE233900	Crohn disease	Ileum	20	Early response	Cytotoxicity	bias	Early stress	0.3037593985
+GEO/GSE233900	Crohn disease	Ileum	20	Early response	Cytotoxicity	intensity	Early stress	0.845112782
+GEO/GSE233900	Crohn disease	Ileum	20	Early response	Cytotoxicity	bias	ITLN2 and PDPN	-0.3368421053
+GEO/GSE233900	Crohn disease	Ileum	20	Early response	Cytotoxicity	intensity	ITLN2 and PDPN	0.3684210526
+GEO/GSE233900	Crohn disease	Ileum	20	Early response	Cytotoxicity	bias	S100 and complement	0.3503759398
+GEO/GSE233900	Crohn disease	Ileum	20	Early response	Cytotoxicity	intensity	S100 and complement	0.4601503759
+GEO/GSE233900	Crohn disease	Ileum	20	IFN response	Early response	bias	CA2 and PLVAP	0.1473684211
+GEO/GSE233900	Crohn disease	Ileum	20	IFN response	Early response	intensity	CA2 and PLVAP	0.3172932331
+GEO/GSE233900	Crohn disease	Ileum	20	IFN response	Early response	bias	Cytotoxic and CD1	-0.1022556391
+GEO/GSE233900	Crohn disease	Ileum	20	IFN response	Early response	intensity	Cytotoxic and CD1	-0.1022556391
+GEO/GSE233900	Crohn disease	Ileum	20	IFN response	Early response	bias	Early stress	-0.02105263158
+GEO/GSE233900	Crohn disease	Ileum	20	IFN response	Early response	intensity	Early stress	0.845112782
+GEO/GSE233900	Crohn disease	Ileum	20	IFN response	Early response	bias	ITLN2 and PDPN	-0.05112781955
+GEO/GSE233900	Crohn disease	Ileum	20	IFN response	Early response	intensity	ITLN2 and PDPN	-0.0977443609
+GEO/GSE233900	Crohn disease	Ileum	20	IFN response	Early response	bias	S100 and complement	0.2436090226
+GEO/GSE233900	Crohn disease	Ileum	20	IFN response	Early response	intensity	S100 and complement	0.7007518797
+GEO/GSE233900	Crohn disease	Ileum	20	IFN response	Vascular response	bias	CA2 and PLVAP	0.2571428571
+GEO/GSE233900	Crohn disease	Ileum	20	IFN response	Vascular response	intensity	CA2 and PLVAP	0.2406015038
+GEO/GSE233900	Crohn disease	Ileum	20	IFN response	Vascular response	bias	Cytotoxic and CD1	-0.3413533835
+GEO/GSE233900	Crohn disease	Ileum	20	IFN response	Vascular response	intensity	Cytotoxic and CD1	0.009022556391
+GEO/GSE233900	Crohn disease	Ileum	20	IFN response	Vascular response	bias	Early stress	-0.1894736842
+GEO/GSE233900	Crohn disease	Ileum	20	IFN response	Vascular response	intensity	Early stress	0.8556390977
+GEO/GSE233900	Crohn disease	Ileum	20	IFN response	Vascular response	bias	ITLN2 and PDPN	-0.1488721805
+GEO/GSE233900	Crohn disease	Ileum	20	IFN response	Vascular response	intensity	ITLN2 and PDPN	0.05563909774
+GEO/GSE233900	Crohn disease	Ileum	20	IFN response	Vascular response	bias	S100 and complement	0.2165413534
+GEO/GSE233900	Crohn disease	Ileum	20	IFN response	Vascular response	intensity	S100 and complement	0.762406015
+GEO/GSE233900	Crohn disease	Ileum	20	OSM / HBEGF	Cytotoxicity	bias	CA2 and PLVAP	0.3744360902
+GEO/GSE233900	Crohn disease	Ileum	20	OSM / HBEGF	Cytotoxicity	intensity	CA2 and PLVAP	0.03308270677
+GEO/GSE233900	Crohn disease	Ileum	20	OSM / HBEGF	Cytotoxicity	bias	Cytotoxic and CD1	-0.6045112782
+GEO/GSE233900	Crohn disease	Ileum	20	OSM / HBEGF	Cytotoxicity	intensity	Cytotoxic and CD1	0.03157894737
+GEO/GSE233900	Crohn disease	Ileum	20	OSM / HBEGF	Cytotoxicity	bias	Early stress	0.01804511278
+GEO/GSE233900	Crohn disease	Ileum	20	OSM / HBEGF	Cytotoxicity	intensity	Early stress	0.7037593985
+GEO/GSE233900	Crohn disease	Ileum	20	OSM / HBEGF	Cytotoxicity	bias	ITLN2 and PDPN	-0.4661654135
+GEO/GSE233900	Crohn disease	Ileum	20	OSM / HBEGF	Cytotoxicity	intensity	ITLN2 and PDPN	0.1503759398
+GEO/GSE233900	Crohn disease	Ileum	20	OSM / HBEGF	Cytotoxicity	bias	S100 and complement	0.1278195489
+GEO/GSE233900	Crohn disease	Ileum	20	OSM / HBEGF	Cytotoxicity	intensity	S100 and complement	0.4135338346
+GEO/GSE79149	Hidradenitis	Blood	16	Early response	Cytotoxicity	bias	CA2 and PLVAP	0.4058823529
+GEO/GSE79149	Hidradenitis	Blood	16	Early response	Cytotoxicity	intensity	CA2 and PLVAP	-0.02058823529
+GEO/GSE79149	Hidradenitis	Blood	16	Early response	Cytotoxicity	bias	Cytotoxic and CD1	0.3676470588
+GEO/GSE79149	Hidradenitis	Blood	16	Early response	Cytotoxicity	intensity	Cytotoxic and CD1	-0.1
+GEO/GSE79149	Hidradenitis	Blood	16	Early response	Cytotoxicity	bias	Early stress	0.5352941176
+GEO/GSE79149	Hidradenitis	Blood	16	Early response	Cytotoxicity	intensity	Early stress	0.07058823529
+GEO/GSE79149	Hidradenitis	Blood	16	Early response	Cytotoxicity	bias	ITLN2 and PDPN	0.2441176471
+GEO/GSE79149	Hidradenitis	Blood	16	Early response	Cytotoxicity	intensity	ITLN2 and PDPN	0.3147058824
+GEO/GSE79149	Hidradenitis	Blood	16	Early response	Cytotoxicity	bias	S100 and complement	0.1823529412
+GEO/GSE79149	Hidradenitis	Blood	16	Early response	Cytotoxicity	intensity	S100 and complement	0.04411764706
+GEO/GSE79149	Hidradenitis	Blood	16	IFN response	Early response	bias	CA2 and PLVAP	-0.4352941176
+GEO/GSE79149	Hidradenitis	Blood	16	IFN response	Early response	intensity	CA2 and PLVAP	0.05294117647
+GEO/GSE79149	Hidradenitis	Blood	16	IFN response	Early response	bias	Cytotoxic and CD1	-0.1794117647
+GEO/GSE79149	Hidradenitis	Blood	16	IFN response	Early response	intensity	Cytotoxic and CD1	-0.35
+GEO/GSE79149	Hidradenitis	Blood	16	IFN response	Early response	bias	Early stress	-0.2176470588
+GEO/GSE79149	Hidradenitis	Blood	16	IFN response	Early response	intensity	Early stress	0.4852941176
+GEO/GSE79149	Hidradenitis	Blood	16	IFN response	Early response	bias	ITLN2 and PDPN	-0.06764705882
+GEO/GSE79149	Hidradenitis	Blood	16	IFN response	Early response	intensity	ITLN2 and PDPN	0.4617647059
+GEO/GSE79149	Hidradenitis	Blood	16	IFN response	Early response	bias	S100 and complement	-0.2323529412
+GEO/GSE79149	Hidradenitis	Blood	16	IFN response	Early response	intensity	S100 and complement	0.1147058824
+GEO/GSE79149	Hidradenitis	Blood	16	IFN response	Vascular response	bias	CA2 and PLVAP	-0.5705882353
+GEO/GSE79149	Hidradenitis	Blood	16	IFN response	Vascular response	intensity	CA2 and PLVAP	0.2352941176
+GEO/GSE79149	Hidradenitis	Blood	16	IFN response	Vascular response	bias	Cytotoxic and CD1	-0.2
+GEO/GSE79149	Hidradenitis	Blood	16	IFN response	Vascular response	intensity	Cytotoxic and CD1	-0.4264705882
+GEO/GSE79149	Hidradenitis	Blood	16	IFN response	Vascular response	bias	Early stress	-0.2735294118
+GEO/GSE79149	Hidradenitis	Blood	16	IFN response	Vascular response	intensity	Early stress	0.8147058824
+GEO/GSE79149	Hidradenitis	Blood	16	IFN response	Vascular response	bias	ITLN2 and PDPN	-0.05882352941
+GEO/GSE79149	Hidradenitis	Blood	16	IFN response	Vascular response	intensity	ITLN2 and PDPN	0.4058823529
+GEO/GSE79149	Hidradenitis	Blood	16	IFN response	Vascular response	bias	S100 and complement	-0.5294117647
+GEO/GSE79149	Hidradenitis	Blood	16	IFN response	Vascular response	intensity	S100 and complement	0.3529411765
+GEO/GSE79149	Hidradenitis	Blood	16	OSM / HBEGF	Cytotoxicity	bias	CA2 and PLVAP	0.6705882353
+GEO/GSE79149	Hidradenitis	Blood	16	OSM / HBEGF	Cytotoxicity	intensity	CA2 and PLVAP	0.1
+GEO/GSE79149	Hidradenitis	Blood	16	OSM / HBEGF	Cytotoxicity	bias	Cytotoxic and CD1	0.3705882353
+GEO/GSE79149	Hidradenitis	Blood	16	OSM / HBEGF	Cytotoxicity	intensity	Cytotoxic and CD1	-0.09411764706
+GEO/GSE79149	Hidradenitis	Blood	16	OSM / HBEGF	Cytotoxicity	bias	Early stress	0.8029411765
+GEO/GSE79149	Hidradenitis	Blood	16	OSM / HBEGF	Cytotoxicity	intensity	Early stress	0.1470588235
+GEO/GSE79149	Hidradenitis	Blood	16	OSM / HBEGF	Cytotoxicity	bias	ITLN2 and PDPN	0.3441176471
+GEO/GSE79149	Hidradenitis	Blood	16	OSM / HBEGF	Cytotoxicity	intensity	ITLN2 and PDPN	0.3235294118
+GEO/GSE79149	Hidradenitis	Blood	16	OSM / HBEGF	Cytotoxicity	bias	S100 and complement	0.5147058824
+GEO/GSE79149	Hidradenitis	Blood	16	OSM / HBEGF	Cytotoxicity	intensity	S100 and complement	0.3441176471
+GEO/GSE27536	COPD	Muscle	15	Early response	Cytotoxicity	bias	CA2 and PLVAP	0.1785714286
+GEO/GSE27536	COPD	Muscle	15	Early response	Cytotoxicity	intensity	CA2 and PLVAP	0.4785714286
+GEO/GSE27536	COPD	Muscle	15	Early response	Cytotoxicity	bias	Cytotoxic and CD1	0.3
+GEO/GSE27536	COPD	Muscle	15	Early response	Cytotoxicity	intensity	Cytotoxic and CD1	0.5571428571
+GEO/GSE27536	COPD	Muscle	15	Early response	Cytotoxicity	bias	Early stress	-0.15
+GEO/GSE27536	COPD	Muscle	15	Early response	Cytotoxicity	intensity	Early stress	0.4178571429
+GEO/GSE27536	COPD	Muscle	15	Early response	Cytotoxicity	bias	ITLN2 and PDPN	0.2107142857
+GEO/GSE27536	COPD	Muscle	15	Early response	Cytotoxicity	intensity	ITLN2 and PDPN	0.6678571429
+GEO/GSE27536	COPD	Muscle	15	Early response	Cytotoxicity	bias	S100 and complement	-0.2392857143
+GEO/GSE27536	COPD	Muscle	15	Early response	Cytotoxicity	intensity	S100 and complement	0.4035714286
+GEO/GSE27536	COPD	Muscle	15	IFN response	Early response	bias	CA2 and PLVAP	-0.125
+GEO/GSE27536	COPD	Muscle	15	IFN response	Early response	intensity	CA2 and PLVAP	0.4714285714
+GEO/GSE27536	COPD	Muscle	15	IFN response	Early response	bias	Cytotoxic and CD1	-0.2035714286
+GEO/GSE27536	COPD	Muscle	15	IFN response	Early response	intensity	Cytotoxic and CD1	0.4964285714
+GEO/GSE27536	COPD	Muscle	15	IFN response	Early response	bias	Early stress	-0.06428571429
+GEO/GSE27536	COPD	Muscle	15	IFN response	Early response	intensity	Early stress	0.1535714286
+GEO/GSE27536	COPD	Muscle	15	IFN response	Early response	bias	ITLN2 and PDPN	-0.4035714286
+GEO/GSE27536	COPD	Muscle	15	IFN response	Early response	intensity	ITLN2 and PDPN	0.2321428571
+GEO/GSE27536	COPD	Muscle	15	IFN response	Early response	bias	S100 and complement	0.2892857143
+GEO/GSE27536	COPD	Muscle	15	IFN response	Early response	intensity	S100 and complement	0.4214285714
+GEO/GSE27536	COPD	Muscle	15	IFN response	Vascular response	bias	CA2 and PLVAP	0.2107142857
+GEO/GSE27536	COPD	Muscle	15	IFN response	Vascular response	intensity	CA2 and PLVAP	0.2321428571
+GEO/GSE27536	COPD	Muscle	15	IFN response	Vascular response	bias	Cytotoxic and CD1	0.1428571429
+GEO/GSE27536	COPD	Muscle	15	IFN response	Vascular response	intensity	Cytotoxic and CD1	0.2928571429
+GEO/GSE27536	COPD	Muscle	15	IFN response	Vascular response	bias	Early stress	-0.1964285714
+GEO/GSE27536	COPD	Muscle	15	IFN response	Vascular response	intensity	Early stress	0.2
+GEO/GSE27536	COPD	Muscle	15	IFN response	Vascular response	bias	ITLN2 and PDPN	0.07857142857
+GEO/GSE27536	COPD	Muscle	15	IFN response	Vascular response	intensity	ITLN2 and PDPN	-0.1142857143
+GEO/GSE27536	COPD	Muscle	15	IFN response	Vascular response	bias	S100 and complement	0.05714285714
+GEO/GSE27536	COPD	Muscle	15	IFN response	Vascular response	intensity	S100 and complement	0.6928571429
+GEO/GSE27536	COPD	Muscle	15	OSM / HBEGF	Cytotoxicity	bias	CA2 and PLVAP	0.3035714286
+GEO/GSE27536	COPD	Muscle	15	OSM / HBEGF	Cytotoxicity	intensity	CA2 and PLVAP	0.5285714286
+GEO/GSE27536	COPD	Muscle	15	OSM / HBEGF	Cytotoxicity	bias	Cytotoxic and CD1	0.2071428571
+GEO/GSE27536	COPD	Muscle	15	OSM / HBEGF	Cytotoxicity	intensity	Cytotoxic and CD1	0.3535714286
+GEO/GSE27536	COPD	Muscle	15	OSM / HBEGF	Cytotoxicity	bias	Early stress	0.4642857143
+GEO/GSE27536	COPD	Muscle	15	OSM / HBEGF	Cytotoxicity	intensity	Early stress	0.85
+GEO/GSE27536	COPD	Muscle	15	OSM / HBEGF	Cytotoxicity	bias	ITLN2 and PDPN	-0.007142857143
+GEO/GSE27536	COPD	Muscle	15	OSM / HBEGF	Cytotoxicity	intensity	ITLN2 and PDPN	0.375
+GEO/GSE27536	COPD	Muscle	15	OSM / HBEGF	Cytotoxicity	bias	S100 and complement	0.003571428571
+GEO/GSE27536	COPD	Muscle	15	OSM / HBEGF	Cytotoxicity	intensity	S100 and complement	0.6428571429
+GEO/GSE64913	Asthma	Airway_epithelium	15	Early response	Cytotoxicity	bias	CA2 and PLVAP	-0.3571428571
+GEO/GSE64913	Asthma	Airway_epithelium	15	Early response	Cytotoxicity	intensity	CA2 and PLVAP	0.09642857143
+GEO/GSE64913	Asthma	Airway_epithelium	15	Early response	Cytotoxicity	bias	Cytotoxic and CD1	0.2285714286
+GEO/GSE64913	Asthma	Airway_epithelium	15	Early response	Cytotoxicity	intensity	Cytotoxic and CD1	0.55
+GEO/GSE64913	Asthma	Airway_epithelium	15	Early response	Cytotoxicity	bias	Early stress	0.2214285714
+GEO/GSE64913	Asthma	Airway_epithelium	15	Early response	Cytotoxicity	intensity	Early stress	0.7714285714
+GEO/GSE64913	Asthma	Airway_epithelium	15	Early response	Cytotoxicity	bias	ITLN2 and PDPN	-0.1428571429
+GEO/GSE64913	Asthma	Airway_epithelium	15	Early response	Cytotoxicity	intensity	ITLN2 and PDPN	0.03214285714
+GEO/GSE64913	Asthma	Airway_epithelium	15	Early response	Cytotoxicity	bias	S100 and complement	-0.1178571429
+GEO/GSE64913	Asthma	Airway_epithelium	15	Early response	Cytotoxicity	intensity	S100 and complement	0.6285714286
+GEO/GSE64913	Asthma	Airway_epithelium	15	IFN response	Early response	bias	CA2 and PLVAP	0.1821428571
+GEO/GSE64913	Asthma	Airway_epithelium	15	IFN response	Early response	intensity	CA2 and PLVAP	-0.2321428571
+GEO/GSE64913	Asthma	Airway_epithelium	15	IFN response	Early response	bias	Cytotoxic and CD1	-0.6571428571
+GEO/GSE64913	Asthma	Airway_epithelium	15	IFN response	Early response	intensity	Cytotoxic and CD1	0.03571428571
+GEO/GSE64913	Asthma	Airway_epithelium	15	IFN response	Early response	bias	Early stress	-0.5964285714
+GEO/GSE64913	Asthma	Airway_epithelium	15	IFN response	Early response	intensity	Early stress	0.4285714286
+GEO/GSE64913	Asthma	Airway_epithelium	15	IFN response	Early response	bias	ITLN2 and PDPN	-0.1464285714
+GEO/GSE64913	Asthma	Airway_epithelium	15	IFN response	Early response	intensity	ITLN2 and PDPN	-0.2607142857
+GEO/GSE64913	Asthma	Airway_epithelium	15	IFN response	Early response	bias	S100 and complement	-0.07142857143
+GEO/GSE64913	Asthma	Airway_epithelium	15	IFN response	Early response	intensity	S100 and complement	0.5178571429
+GEO/GSE64913	Asthma	Airway_epithelium	15	IFN response	Vascular response	bias	CA2 and PLVAP	-0.01785714286
+GEO/GSE64913	Asthma	Airway_epithelium	15	IFN response	Vascular response	intensity	CA2 and PLVAP	-0.175
+GEO/GSE64913	Asthma	Airway_epithelium	15	IFN response	Vascular response	bias	Cytotoxic and CD1	-0.7214285714
+GEO/GSE64913	Asthma	Airway_epithelium	15	IFN response	Vascular response	intensity	Cytotoxic and CD1	-0.1714285714
+GEO/GSE64913	Asthma	Airway_epithelium	15	IFN response	Vascular response	bias	Early stress	-0.6642857143
+GEO/GSE64913	Asthma	Airway_epithelium	15	IFN response	Vascular response	intensity	Early stress	-0.025
+GEO/GSE64913	Asthma	Airway_epithelium	15	IFN response	Vascular response	bias	ITLN2 and PDPN	-0.2392857143
+GEO/GSE64913	Asthma	Airway_epithelium	15	IFN response	Vascular response	intensity	ITLN2 and PDPN	-0.3642857143
+GEO/GSE64913	Asthma	Airway_epithelium	15	IFN response	Vascular response	bias	S100 and complement	-0.2571428571
+GEO/GSE64913	Asthma	Airway_epithelium	15	IFN response	Vascular response	intensity	S100 and complement	0.5392857143
+GEO/GSE64913	Asthma	Airway_epithelium	15	OSM / HBEGF	Cytotoxicity	bias	CA2 and PLVAP	-0.6571428571
+GEO/GSE64913	Asthma	Airway_epithelium	15	OSM / HBEGF	Cytotoxicity	intensity	CA2 and PLVAP	0.007142857143
+GEO/GSE64913	Asthma	Airway_epithelium	15	OSM / HBEGF	Cytotoxicity	bias	Cytotoxic and CD1	0.1178571429
+GEO/GSE64913	Asthma	Airway_epithelium	15	OSM / HBEGF	Cytotoxicity	intensity	Cytotoxic and CD1	0.2821428571
+GEO/GSE64913	Asthma	Airway_epithelium	15	OSM / HBEGF	Cytotoxicity	bias	Early stress	0.3392857143
+GEO/GSE64913	Asthma	Airway_epithelium	15	OSM / HBEGF	Cytotoxicity	intensity	Early stress	0.5928571429
+GEO/GSE64913	Asthma	Airway_epithelium	15	OSM / HBEGF	Cytotoxicity	bias	ITLN2 and PDPN	-0.2642857143
+GEO/GSE64913	Asthma	Airway_epithelium	15	OSM / HBEGF	Cytotoxicity	intensity	ITLN2 and PDPN	0.1285714286
+GEO/GSE64913	Asthma	Airway_epithelium	15	OSM / HBEGF	Cytotoxicity	bias	S100 and complement	-0.1571428571
+GEO/GSE64913	Asthma	Airway_epithelium	15	OSM / HBEGF	Cytotoxicity	intensity	S100 and complement	0.4392857143

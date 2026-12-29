@@ -1,0 +1,49 @@
+series	phase	endpoint	first	second	group	samples	intensity	bias
+GSE249451	descriptive	Kidney graft	IFN response	Vascular response	Acute dysfunction no rejection	42	0.0760842680417	-0.324420383262
+GSE249451	descriptive	Kidney graft	IFN response	Vascular response	Clinical acute rejection	23	1.32853316395	0.195658280111
+GSE249451	descriptive	Kidney graft	IFN response	Vascular response	Subclinical acute rejection	51	0.267789586045	0.074509851644
+GSE249451	descriptive	Kidney graft	IFN response	Vascular response	Well Functioning Transplant	174	-0.272465924809	0.0306063978196
+GSE249451	descriptive	Kidney graft	IFN response	Early response	Acute dysfunction no rejection	42	0.0862244512781	-0.241387168347
+GSE249451	descriptive	Kidney graft	IFN response	Early response	Clinical acute rejection	23	1.14778874587	0.603080935222
+GSE249451	descriptive	Kidney graft	IFN response	Early response	Subclinical acute rejection	51	0.229728835398	0.14967499768
+GSE249451	descriptive	Kidney graft	IFN response	Early response	Well Functioning Transplant	174	-0.239866314449	-0.0653219846046
+GSE249451	descriptive	Kidney graft	Early response	Cytotoxicity	Acute dysfunction no rejection	42	0.0852198348464	0.259161230239
+GSE249451	descriptive	Kidney graft	Early response	Cytotoxicity	Clinical acute rejection	23	1.06142572311	-0.587074607781
+GSE249451	descriptive	Kidney graft	Early response	Cytotoxicity	Subclinical acute rejection	51	0.360083075885	-0.383249334929
+GSE249451	descriptive	Kidney graft	Early response	Cytotoxicity	Well Functioning Transplant	174	-0.266415296352	0.127377358565
+GSE249451	descriptive	Kidney graft	OSM / HBEGF	Cytotoxicity	Acute dysfunction no rejection	42	0.103931561846	0.203435547714
+GSE249451	descriptive	Kidney graft	OSM / HBEGF	Cytotoxicity	Clinical acute rejection	23	0.691479127226	-1.02800433171
+GSE249451	descriptive	Kidney graft	OSM / HBEGF	Cytotoxicity	Subclinical acute rejection	51	0.210555379928	-0.515343138626
+GSE249451	descriptive	Kidney graft	OSM / HBEGF	Cytotoxicity	Well Functioning Transplant	174	-0.17820385	0.237829348823
+GSE249451	descriptive	Whole blood	IFN response	Vascular response	Acute dysfunction no rejection	41	0.145816211254	-0.110525073913
+GSE249451	descriptive	Whole blood	IFN response	Vascular response	Clinical acute rejection	22	0.380004582997	0.0416672999292
+GSE249451	descriptive	Whole blood	IFN response	Vascular response	Subclinical acute rejection	50	0.105275157686	-0.224155637455
+GSE249451	descriptive	Whole blood	IFN response	Vascular response	Well Functioning Transplant	170	-0.115307784539	0.0871919370868
+GSE249451	descriptive	Whole blood	IFN response	Early response	Acute dysfunction no rejection	41	-0.215448474616	0.347693416641
+GSE249451	descriptive	Whole blood	IFN response	Early response	Clinical acute rejection	22	0.00531190539597	0.516325912845
+GSE249451	descriptive	Whole blood	IFN response	Early response	Subclinical acute rejection	50	-0.118549642676	0.055835384139
+GSE249451	descriptive	Whole blood	IFN response	Early response	Well Functioning Transplant	170	0.0861412216136	-0.167096290422
+GSE249451	descriptive	Whole blood	Early response	Cytotoxicity	Acute dysfunction no rejection	41	-0.255293594128	-0.289350493659
+GSE249451	descriptive	Whole blood	Early response	Cytotoxicity	Clinical acute rejection	22	-0.174940181511	-0.259927031272
+GSE249451	descriptive	Whole blood	Early response	Cytotoxicity	Subclinical acute rejection	50	0.0796117172092	-0.213003595905
+GSE249451	descriptive	Whole blood	Early response	Cytotoxicity	Well Functioning Transplant	170	0.0607949146589	0.166070263078
+GSE249451	descriptive	Whole blood	OSM / HBEGF	Cytotoxicity	Acute dysfunction no rejection	41	-0.250004508459	-0.264008308893
+GSE249451	descriptive	Whole blood	OSM / HBEGF	Cytotoxicity	Clinical acute rejection	22	-0.299270933169	-0.321914426498
+GSE249451	descriptive	Whole blood	OSM / HBEGF	Cytotoxicity	Subclinical acute rejection	50	0.0169338785092	-0.249765567031
+GSE249451	descriptive	Whole blood	OSM / HBEGF	Cytotoxicity	Well Functioning Transplant	170	0.0940438320653	0.178792567053
+GSE36059	descriptive	Kidney histology	IFN response	Vascular response	ABMR	51	0.431225666409	0.126488315941
+GSE36059	descriptive	Kidney histology	IFN response	Vascular response	Mixed	13	0.596932379685	0.0726790517938
+GSE36059	descriptive	Kidney histology	IFN response	Vascular response	Others	188	-0.322888078154	-0.0629449519576
+GSE36059	descriptive	Kidney histology	IFN response	Vascular response	TCMR	20	1.54751643851	0.221895959084
+GSE36059	descriptive	Kidney histology	IFN response	Early response	ABMR	51	0.477648390794	0.0627368351813
+GSE36059	descriptive	Kidney histology	IFN response	Early response	Mixed	13	0.451781134096	0.385809215352
+GSE36059	descriptive	Kidney histology	IFN response	Early response	Others	188	-0.297946769482	-0.130289686031
+GSE36059	descriptive	Kidney histology	IFN response	Early response	TCMR	20	1.28903849944	0.813968129003
+GSE36059	descriptive	Kidney histology	Early response	Cytotoxicity	ABMR	51	0.460245844834	-0.0648327325185
+GSE36059	descriptive	Kidney histology	Early response	Cytotoxicity	Mixed	13	0.557485980294	-0.681759947097
+GSE36059	descriptive	Kidney histology	Early response	Cytotoxicity	Others	188	-0.281410745212	0.131019661701
+GSE36059	descriptive	Kidney histology	Early response	Cytotoxicity	TCMR	20	1.10926821347	-0.623117386456
+GSE36059	descriptive	Kidney histology	OSM / HBEGF	Cytotoxicity	ABMR	51	0.361311575094	-0.259774787503
+GSE36059	descriptive	Kidney histology	OSM / HBEGF	Cytotoxicity	Mixed	13	0.481553493891	-0.660529627097
+GSE36059	descriptive	Kidney histology	OSM / HBEGF	Cytotoxicity	Others	188	-0.186014417173	0.25836771888
+GSE36059	descriptive	Kidney histology	OSM / HBEGF	Cytotoxicity	TCMR	20	0.514181233907	-1.33688659173

@@ -1,0 +1,52 @@
+Current figure	Earlier release	Earlier file or analysis key	Title	Source workbook
+Figure 1	38	Fig1	A reference atlas of human inflammation across tissues and molecular assays	Fig1.xlsx
+Figure 2	38	Fig2	Transcriptional programs across cell classes and their recurrence in inflamed tissues	Fig2.xlsx
+Figure 3	38	Fig3	Cell populations with recurrent interferon and S100 responses across diseases	Fig3.xlsx
+Figure 4	40	Shared	Cross-lineage coordination of joint intensity and relative bias in inflammatory responses	Fig4.xlsx
+Figure 5	38	Fig7	Reconstruction of tissue differences from cell subtype proportions	Fig5.xlsx
+Figure 6	40	Reversal	An IL1R2-associated program reverses its ranking across myeloid lineages in blood and tissue	Fig6.xlsx
+Figure 7	40	Spatial	Spatial clustering of coordinated programs and their association with fibroblast markers	Fig7.xlsx
+Figure 8	40	Regional	Joint intensity and relative bias in regional injury, circulating responses and clinical outcomes	Fig8.xlsx
+Extended Data Fig. 1	38	EDFig1	Lineage markers in cells and nuclei	EDFig1.xlsx
+Extended Data Fig. 2	38	EDFig2	Evidence for 85 expression programs	EDFig2.xlsx
+Extended Data Fig. 3	38	Fig4	Coordination of transcriptional programs across cell lineages	EDFig3.xlsx
+Extended Data Fig. 4	38	Fig5	Continuous scores capture variation in program expression across diseases	EDFig4.xlsx
+Extended Data Fig. 5	38	Fig6	Relative expression of programs in myeloid cells and T cells across tissues	EDFig5.xlsx
+Extended Data Fig. 6	38	EDFig5	Lineage differences in synovial chromatin accessibility and genetic associations in inflammatory bowel disease	EDFig6.xlsx
+Extended Data Fig. 7	38	Fig8	Shared changes in skin and gut proteins and paired measurements of serum proteins and intestinal RNA	EDFig7.xlsx
+Extended Data Fig. 8	40	Blood	Intestinal and blood RNA differ in their associations with local inflammatory activity	EDFig8.xlsx
+Extended Data Fig. 9	38	EDFig8	Microscopic intestinal activity during endoscopic remission	EDFig9.xlsx
+Extended Data Fig. 10	38	EDFig10	Tracing the S100 response from cell populations to clinical samples in HiMOHub	EDFig10.xlsx
+Supplementary Fig. 1	38	SupFig1	Tissue responses across sequencing and microarray studies	SupFig1.xlsx
+Supplementary Fig. 2	38	SupFig2	Expression changes that recur within defined cell populations	SupFig2.xlsx
+Supplementary Fig. 3	38	SupFig3	A circulating IFN axis and concurrent lupus serology	SupFig3.xlsx
+Supplementary Fig. 4	38	SupFig4	Lineage distribution and coordination of interferon and S100 responses	SupFig4.xlsx
+Supplementary Fig. 5	38	SupFig5	Cellular contributions to tissue expression across 85 programs	SupFig5.xlsx
+Supplementary Fig. 6	38	SupFig6	Changes in epithelial stress and cytotoxicity during skin treatment	SupFig6.xlsx
+Supplementary Fig. 7	38	SupFig7	Spatial concordance of interferon responses in lesional and reference skin	SupFig7.xlsx
+Supplementary Fig. 8	38	SupFig8	CXCL10 in T cell and myeloid neighborhoods near epithelium and fibroblasts	SupFig8.xlsx
+Supplementary Fig. 9	38	SupFig9	Transcriptional targets, susceptibility loci and local chemokine expression in the intestine	SupFig9.xlsx
+Supplementary Fig. 10	38	SupFig10	Epithelial defense and gland expression during tissue recovery	SupFig10.xlsx
+Supplementary Fig. 11	38	SupFig11	Regional intestinal injury and paired blood expression of IFN and S100 programs	SupFig11.xlsx
+Supplementary Fig. 12	38	SupFig12	Paired blood and cerebrospinal fluid myeloid profiles	SupFig12.xlsx
+Supplementary Fig. 13	38	SupFig13	Regional RNA and paired blood measurements in bowel and airway cohorts	SupFig13.xlsx
+Supplementary Fig. 14	38	SupFig14	Mucosal RNA, matched serum proteins and rectal DNA methylation	SupFig14.xlsx
+Supplementary Fig. 15	38	SupFig15	Regional specificity of mucosal RNA in inflammatory bowel disease	SupFig15.xlsx
+Supplementary Fig. 16	38	SupFig16	External evaluation of tissue scores and within-person variation in S100A8/A9	SupFig16.xlsx
+Supplementary Fig. 17	38	SupFig17	Peripheral measurements and the number of sampled biopsies	SupFig17.xlsx
+Supplementary Fig. 18	38	SupFig18	Prior local activity and subsequent involvement at a scheduled visit	SupFig18.xlsx
+Supplementary Fig. 19	38	SupFig19	Tool selection and execution across tasks	SupFig19.xlsx
+Supplementary Fig. 20	38	SupFig20	Variation in program expression across gut, lung and skin	SupFig20.xlsx
+Supplementary Fig. 21	38	SupFig21	The cellular sources of inflammatory RNA differ across tissues	SupFig21.xlsx
+Supplementary Fig. 22	38	SupFig22	Epithelial and myeloid RNA changes during secukinumab treatment	SupFig22.xlsx
+Supplementary Fig. 23	38	SupFig23	Lung proteomics distinguishes S100 program members with opposing changes	SupFig23.xlsx
+Supplementary Fig. 24	38	SupFig24	Recurrent changes in circulating proteins and metabolites across inflammatory diseases	SupFig24.xlsx
+Supplementary Fig. 25	38	SupFig25	Metabolic gene expression in intestinal tissue and metabolite profiles in independent blood studies	SupFig25.xlsx
+Supplementary Fig. 26	38	EDFig3	Replication of cross-lineage correlations and their resolution within subtypes	SupFig26.xlsx
+Supplementary Fig. 27	38	EDFig4	Clinical associations of continuous expression scores	SupFig27.xlsx
+Supplementary Fig. 28	38	EDFig6	Spatial associations of inflammatory programs and immune marker fluorescence	SupFig28.xlsx
+Supplementary Fig. 29	38	EDFig7	Regional pathology and tissue–blood correspondence in inflammatory bowel disease	SupFig29.xlsx
+Supplementary Fig. 30	38	EDFig9	Mucosal gene expression over 52 weeks in ulcerative colitis	SupFig30.xlsx
+Supplementary Fig. 31	40	C1Q	Contribution of C1QB and C1QC to the spatial association between an IL1R2-associated program and fibroblast markers	SupFig31.xlsx
+Supplementary Fig. 32	40	MapA	Expression and evidence across 85 atlas programs, first part	SupFig32.xlsx
+Supplementary Fig. 33	40	MapB	Expression and evidence across 85 atlas programs, second part	SupFig33.xlsx

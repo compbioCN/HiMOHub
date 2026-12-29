@@ -1,0 +1,3152 @@
+registration	assay	diseases	status
+HI00001	sc/snRNA	Axial spondyloarthritis	Named atlas
+HI00002	sc/snRNA	Rheumatoid arthritis	Named atlas
+HI00003	sc/snRNA	Systemic lupus erythematosus | ANCA-associated vasculitis | Lupus nephritis	Named atlas
+HI00004	sc/snRNA	Endometriosis	Named atlas
+HI00005	sc/snRNA	Rheumatoid arthritis	Named atlas
+HI00006	sc/snRNA	Rheumatoid arthritis	Named atlas
+HI00007	sc/snRNA	Psoriatic arthritis	Named atlas
+HI00008	sc/snRNA	Crohn disease	Overlapping study
+HI00009	sc/snRNA	Crohn disease	Overlapping study
+HI00010	sc/snRNA	Rheumatoid arthritis	Named atlas
+HI00011	sc/snRNA	Hidradenitis suppurativa	Named atlas
+HI00012	sc/snRNA	Ulcerative colitis	Named atlas
+HI00013	sc/snRNA	Rheumatoid arthritis	Named atlas
+HI00014	sc/snRNA	Psoriatic arthritis	Named atlas
+HI00015	sc/snRNA	Myocarditis	Secondary data only
+HI00016	sc/snRNA	Primary biliary cholangitis	Named atlas
+HI00017	sc/snRNA	Myocarditis	Secondary data only
+HI00018	sc/snRNA	Crohn disease | Celiac disease	Secondary data only
+HI00019	sc/snRNA	Multiple sclerosis | Atherosclerosis	Secondary data only
+HI00020	sc/snRNA	Crohn disease	Named atlas
+HI00021	sc/snRNA	Crohn disease	Named atlas
+HI00022	sc/snRNA	Primary biliary cholangitis	Named atlas
+HI00023	sc/snRNA	Crohn disease | Ulcerative colitis | Celiac disease	Named atlas
+HI00024	sc/snRNA	Crohn disease | Ulcerative colitis	Secondary data only
+HI00025	sc/snRNA	COPD	Named atlas
+HI00026	sc/snRNA	COPD	Outside disease scope
+HI00027	sc/snRNA	Rheumatoid arthritis	Secondary data only
+HI00028	sc/snRNA	COPD	Secondary data only
+HI00029	sc/snRNA	Systemic lupus erythematosus	Named atlas
+HI00030	sc/snRNA	COPD	Secondary data only
+HI00031	sc/snRNA	Crohn disease | Ulcerative colitis	Secondary data only
+HI00032	sc/snRNA	Cystic fibrosis	Named atlas
+HI00033	sc/snRNA	COPD	Named atlas
+HI00034	sc/snRNA	Multiple sclerosis	Named atlas
+HI00035	sc/snRNA	Rheumatoid arthritis | Systemic lupus erythematosus | Sjögren syndrome | Systemic sclerosis | Lupus nephritis	Secondary data only
+HI00036	sc/snRNA	Rheumatoid arthritis | Systemic lupus erythematosus | Sjögren syndrome | Systemic sclerosis | Lupus nephritis	Named atlas
+HI00037	sc/snRNA	Crohn disease | Ulcerative colitis	Secondary data only
+HI00038	sc/snRNA	Atherosclerosis	Secondary data only
+HI00039	sc/snRNA	COPD	Named atlas
+HI00040	sc/snRNA	Crohn disease	Named atlas
+HI00041	sc/snRNA	Ulcerative colitis	Named atlas
+HI00042	sc/snRNA	Atherosclerosis	Named atlas
+HI00043	sc/snRNA	Crohn disease	Named atlas
+HI00044	sc/snRNA	Crohn disease	Named atlas
+HI00045	sc/snRNA	Crohn disease	Named atlas
+HI00046	sc/snRNA	Crohn disease	Secondary data only
+HI00047	sc/snRNA	Atherosclerosis	Named atlas
+HI00048	sc/snRNA	Ulcerative colitis	Secondary data only
+HI00049	sc/snRNA	Rheumatoid arthritis	Named atlas
+HI00050	sc/snRNA	Crohn disease | Ulcerative colitis	Secondary data only
+HI00051	sc/snRNA	Crohn disease	Outside disease scope
+HI00052	sc/snRNA	Crohn disease	Named atlas
+HI00053	sc/snRNA	COPD	Named atlas
+HI00054	sc/snRNA	Rheumatoid arthritis | Systemic lupus erythematosus | Sjögren syndrome | Systemic sclerosis | Lupus nephritis	Secondary data only
+HI00055	sc/snRNA	Crohn disease | Ulcerative colitis	Named atlas
+HI00056	sc/snRNA	Crohn disease | Ulcerative colitis	Secondary data only
+HI00057	sc/snRNA	COPD | Rhinitis	Named atlas
+HI00058	sc/snRNA	Periodontitis | Gingivitis	Named atlas
+HI00059	sc/snRNA	Polymyositis | Dermatomyositis	Named atlas
+HI00060	sc/snRNA	Alzheimer disease	Named atlas
+HI00061	sc/snRNA	Crohn disease	Named atlas
+HI00062	sc/snRNA	Myocarditis	Secondary data only
+HI00063	sc/snRNA	Myocarditis	Secondary data only
+HI00064	sc/snRNA	Atopic dermatitis	Named atlas
+HI00065	sc/snRNA	COPD	Named atlas
+HI00066	sc/snRNA	Psoriasis	Named atlas
+HI00067	sc/snRNA	Pulpitis	Named atlas
+HI00068	sc/snRNA	Rheumatoid arthritis	Named atlas
+HI00069	sc/snRNA	Multiple sclerosis	Named atlas
+HI00070	sc/snRNA	Crohn disease | Ulcerative colitis	Secondary data only
+HI00071	sc/snRNA	Myocarditis	Secondary data only
+HI00072	sc/snRNA	Sjögren syndrome	Named atlas
+HI00073	sc/snRNA	Multiple sclerosis	Named atlas
+HI00074	sc/snRNA	Crohn disease | Ulcerative colitis	Secondary data only
+HI00075	sc/snRNA	Rheumatoid arthritis | Systemic lupus erythematosus | Sjögren syndrome | Systemic sclerosis | Lupus nephritis	Named atlas
+HI00076	sc/snRNA	Crohn disease | Ulcerative colitis	Secondary data only
+HI00077	sc/snRNA	Rheumatoid arthritis | Systemic lupus erythematosus | Sjögren syndrome | Systemic sclerosis | Lupus nephritis	Named atlas
+HI00078	sc/snRNA	Crohn disease	Named atlas
+HI00079	sc/snRNA	Myocarditis	Named atlas
+HI00080	sc/snRNA	Endometriosis	File structure unresolved
+HI00081	sc/snRNA	Systemic sclerosis	Named atlas
+HI00082	sc/snRNA	NMOSD	Named atlas
+HI00083	sc/snRNA	Rheumatoid arthritis	Expression scale unresolved
+HI00084	sc/snRNA	Ulcerative colitis	Named atlas
+HI00085	sc/snRNA	Ulcerative colitis	Named atlas
+HI00086	sc/snRNA	Multiple sclerosis	Named atlas
+HI00087	sc/snRNA	IgA nephropathy	Outside disease scope
+HI00088	sc/snRNA	Multiple sclerosis	Expression scale unresolved
+HI00089	sc/snRNA	Multiple sclerosis	Named atlas
+HI00090	sc/snRNA	Metabolic steatohepatitis	Named atlas
+HI00091	sc/snRNA	Multiple sclerosis | NMOSD	Named atlas
+HI00092	sc/snRNA	Chronic gastritis	Named atlas
+HI00093	sc/snRNA	Crohn disease	Ineligible assay or material
+HI00094	sc/snRNA	COPD	Named atlas
+HI00095	sc/snRNA	Systemic lupus erythematosus	Overlapping study
+HI00096	sc/snRNA	Multiple sclerosis	Named atlas
+HI00097	sc/snRNA	Psoriasis	Ineligible assay or material
+HI00098	sc/snRNA	Asthma	Expression scale unresolved
+HI00099	sc/snRNA	Asthma	Named atlas
+HI00100	sc/snRNA	Atopic dermatitis	Named atlas
+HI00101	sc/snRNA	Atherosclerosis	Outside disease scope
+HI00102	sc/snRNA	Ulcerative colitis	Expression scale unresolved
+HI00103	sc/snRNA	Psoriasis | Acne vulgaris	Named atlas
+HI00104	sc/snRNA	Psoriasis	Named atlas
+HI00105	sc/snRNA	Periodontitis	Named atlas
+HI00106	sc/snRNA	Ulcerative colitis	Ineligible assay or material
+HI00107	sc/snRNA	Ulcerative colitis	Outside disease scope
+HI00108	sc/snRNA	Atopic dermatitis	Named atlas
+HI00109	sc/snRNA	Hidradenitis suppurativa	Named atlas
+HI00110	sc/snRNA	Hidradenitis suppurativa	Named atlas
+HI00111	sc/snRNA	Rhinosinusitis	Named atlas
+HI00112	sc/snRNA	Crohn disease | Ulcerative colitis	Named atlas
+HI00113	sc/snRNA	Sjögren syndrome	Named atlas
+HI00114	sc/snRNA	Crohn disease	Named atlas
+HI00115	sc/snRNA	Atopic dermatitis	Named atlas
+HI00116	sc/snRNA	Rheumatoid arthritis	Named atlas
+HI00117	sc/snRNA	Systemic sclerosis	Named atlas
+HI00118	sc/snRNA	Atherosclerosis	Named atlas
+HI00119	sc/snRNA	Metabolic steatohepatitis	Named atlas
+HI00120	sc/snRNA	Sjögren syndrome	Ineligible assay or material
+HI00121	sc/snRNA	Psoriatic arthritis	Named atlas
+HI00122	sc/snRNA	Atopic dermatitis	Named atlas
+HI00123	sc/snRNA	Psoriasis	Overlapping study
+HI00124	sc/snRNA	Ulcerative colitis	Expression scale unresolved
+HI00125	sc/snRNA	Systemic lupus erythematosus	File structure unresolved
+HI00126	sc/snRNA	Systemic lupus erythematosus	Named atlas
+HI00127	sc/snRNA	Sepsis	Ineligible assay or material
+HI00128	sc/snRNA	Crohn disease	Named atlas
+HI00129	sc/snRNA	Periodontitis	Named atlas
+HI00130	sc/snRNA	Asthma	Cell calling needed
+HI00131	sc/snRNA	Periodontitis	Named atlas
+HI00132	sc/snRNA	Crohn disease	Named atlas
+HI00133	sc/snRNA	Chronic pancreatitis	Named atlas
+HI00134	sc/snRNA	COPD	Cell calling needed
+HI00135	sc/snRNA	Sepsis	Named atlas
+HI00136	sc/snRNA	COPD	Named atlas
+HI00137	sc/snRNA	Crohn disease	Named atlas
+HI00138	sc/snRNA	Metabolic steatohepatitis	Named atlas
+HI00139	sc/snRNA	Periodontitis	Named atlas
+HI00140	sc/snRNA	IgA nephropathy	Named atlas
+HI00141	sc/snRNA	COPD	Named atlas
+HI00142	sc/snRNA	Sepsis	Outside disease scope
+HI00143	sc/snRNA	Psoriasis	Named atlas
+HI00144	sc/snRNA	COPD	Named atlas
+HI00145	sc/snRNA	Periodontitis	Named atlas
+HI00146	sc/snRNA	Sepsis	Named atlas
+HI00147	sc/snRNA	Interstitial cystitis	Cell calling needed
+HI00148	sc/snRNA	Acne vulgaris	Named atlas
+HI00149	sc/snRNA	Hidradenitis suppurativa	Named atlas
+HI00150	sc/snRNA	Rhinosinusitis	File structure unresolved
+HI00151	sc/snRNA	Rhinosinusitis	Cell calling needed
+HI00152	sc/snRNA	Multiple sclerosis	Named atlas
+HI00153	sc/snRNA	Systemic lupus erythematosus	Named atlas
+HI00154	sc/snRNA	Rhinitis	Outside disease scope
+HI00155	sc/snRNA	Multiple sclerosis	Named atlas
+HI00156	sc/snRNA	Atopic dermatitis	Named atlas
+HI00157	sc/snRNA	Apical periodontitis	Named atlas
+HI00158	sc/snRNA	Ulcerative colitis	Named atlas
+HI00159	sc/snRNA	Psoriasis	Overlapping study
+HI00160	sc/snRNA	COPD	Expression scale unresolved
+HI00161	sc/snRNA	Crohn disease	Named atlas
+HI00162	sc/snRNA	Rheumatoid arthritis	Named atlas
+HI00163	sc/snRNA	COPD	Outside disease scope
+HI00164	sc/snRNA	Celiac disease | Atopic dermatitis	Named atlas
+HI00165	sc/snRNA	Multiple sclerosis	Named atlas
+HI00166	sc/snRNA	Multiple sclerosis	Named atlas
+HI00167	sc/snRNA	Celiac disease	Named atlas
+HI00168	sc/snRNA	Rheumatoid arthritis	Named atlas
+HI00169	sc/snRNA	Rhinosinusitis	Named atlas
+HI00170	sc/snRNA	COPD	Named atlas
+HI00171	sc/snRNA	Apical periodontitis	Named atlas
+HI00172	sc/snRNA	Psoriasis	Named atlas
+HI00173	sc/snRNA	Crohn disease	Named atlas
+HI00174	sc/snRNA	Rheumatoid arthritis	File structure unresolved
+HI00175	sc/snRNA	Metabolic steatohepatitis	Named atlas
+HI00176	sc/snRNA	Atopic dermatitis	Overlapping study
+HI00177	sc/snRNA	Rheumatoid arthritis | Psoriatic arthritis	Ineligible assay or material
+HI00178	sc/snRNA	Psoriasis	Outside disease scope
+HI00179	sc/snRNA	Periodontitis	Named atlas
+HI00180	sc/snRNA	Still disease | Macrophage activation syndrome	Named atlas
+HI00181	sc/snRNA	Rheumatoid arthritis	Named atlas
+HI00182	sc/snRNA	Systemic sclerosis	Named atlas
+HI00183	sc/snRNA	Crohn disease	Named atlas
+HI00184	sc/snRNA	Systemic sclerosis	Named atlas
+HI00185	sc/snRNA	Hidradenitis suppurativa	Cell calling needed
+HI00186	sc/snRNA	Metabolic steatohepatitis	Named atlas
+HI00187	sc/snRNA	Atopic dermatitis	Named atlas
+HI00188	sc/snRNA	Systemic sclerosis	Named atlas
+HI00189	sc/snRNA	Endometriosis	Named atlas
+HI00190	sc/snRNA	Crohn disease | Ulcerative colitis	Cell calling needed
+HI00191	sc/snRNA	Autoimmune hepatitis	Named atlas
+HI00192	sc/snRNA	Rheumatoid arthritis	Named atlas
+HI00193	sc/snRNA	Metabolic steatohepatitis	Named atlas
+HI00194	sc/snRNA	Gout	Named atlas
+HI00195	sc/snRNA	Sepsis	Named atlas
+HI00196	sc/snRNA	Psoriasis | Hidradenitis suppurativa	Named atlas
+HI00197	sc/snRNA	Psoriasis	Named atlas
+HI00198	sc/snRNA	COPD	Named atlas
+HI00199	sc/snRNA	Parkinson disease	Named atlas
+HI00200	sc/snRNA	Crohn disease	Named atlas
+HI00201	sc/snRNA	Hidradenitis suppurativa	Named atlas
+HI00202	sc/snRNA	Crohn disease	Named atlas
+HI00203	sc/snRNA	COPD	Cell calling needed
+HI00204	sc/snRNA	Asthma	Named atlas
+HI00205	sc/snRNA	Multiple sclerosis	Named atlas
+HI00206	sc/snRNA	Multiple sclerosis	Named atlas
+HI00207	sc/snRNA	Atopic dermatitis	Named atlas
+HI00208	sc/snRNA	Psoriasis	Named atlas
+HI00209	sc/snRNA	Sepsis	Named atlas
+HI00210	sc/snRNA	Endometriosis	Named atlas
+HI00211	sc/snRNA	Vitiligo	Named atlas
+HI00212	sc/snRNA	Ulcerative colitis	Named atlas
+HI00213	sc/snRNA	COPD	Outside disease scope
+HI00214	sc/snRNA	Idiopathic pulmonary fibrosis	Named atlas
+HI00215	sc/snRNA	Atherosclerosis	Named atlas
+HI00216	sc/snRNA	Multiple sclerosis	Named atlas
+HI00217	sc/snRNA	Crohn disease	Outside disease scope
+HI00218	sc/snRNA	Rheumatoid arthritis	Named atlas
+HI00219	sc/snRNA	Systemic lupus erythematosus	Ineligible assay or material
+HI00220	sc/snRNA	Rhinosinusitis	Named atlas
+HI00221	sc/snRNA	Sepsis	Named atlas
+HI00222	sc/snRNA	Systemic sclerosis	Named atlas
+HI00223	sc/snRNA	Crohn disease	Named atlas
+HI00224	sc/snRNA	Ulcerative colitis	Named atlas
+HI00225	sc/snRNA	Periodontitis	Named atlas
+HI00226	sc/snRNA	Systemic sclerosis	Named atlas
+HI00227	sc/snRNA	Crohn disease | Ulcerative colitis	Named atlas
+HI00228	sc/snRNA	Psoriasis	Named atlas
+HI00229	sc/snRNA	Asthma | COPD	Named atlas
+HI00230	sc/snRNA	COPD	Named atlas
+HI00231	sc/snRNA	Multiple sclerosis	Ineligible assay or material
+HI00232	sc/snRNA	Hidradenitis suppurativa	Named atlas
+HI00233	sc/snRNA	Hidradenitis suppurativa	Named atlas
+HI00234	sc/snRNA	Systemic lupus erythematosus	Ineligible assay or material
+HI00235	sc/snRNA	Sjögren syndrome	Named atlas
+HI00236	sc/snRNA	Psoriasis	Matrix unresolved
+HI00237	sc/snRNA	Atherosclerosis	Named atlas
+HI00238	sc/snRNA	Atherosclerosis	Named atlas
+HI00239	sc/snRNA	Rheumatoid arthritis	Named atlas
+HI00240	sc/snRNA	Rhinitis	Named atlas
+HI00241	sc/snRNA	Oral submucous fibrosis	Named atlas
+HI00242	sc/snRNA	Endometriosis	Named atlas
+HI00243	sc/snRNA	Atopic dermatitis	Matrix unresolved
+HI00244	sc/snRNA	Endometriosis	File structure unresolved
+HI00245	sc/snRNA	Crohn disease	Named atlas
+HI00246	sc/snRNA	Rheumatoid arthritis | Systemic lupus erythematosus	Named atlas
+HI00247	sc/snRNA	Gingivitis	Named atlas
+HI00248	sc/snRNA	Metabolic steatohepatitis	Named atlas
+HI00249	sc/snRNA	Sepsis	Named atlas
+HI00250	sc/snRNA	Crohn disease | Ulcerative colitis	Named atlas
+HI00251	sc/snRNA	COPD	Named atlas
+HI00252	sc/snRNA	Systemic lupus erythematosus	Named atlas
+HI00253	sc/snRNA	COPD	Named atlas
+HI00254	sc/snRNA	IgA nephropathy	Named atlas
+HI00255	sc/snRNA	Peri-implantitis	Named atlas
+HI00256	sc/snRNA	Hidradenitis suppurativa	Cell calling needed
+HI00257	sc/snRNA	Hidradenitis suppurativa	Named atlas
+HI00258	sc/snRNA	Crohn disease	Named atlas
+HI00259	sc/snRNA	Sepsis	Named atlas
+HI00260	sc/snRNA	Rhinosinusitis	Named atlas
+HI00261	sc/snRNA	Asthma	Named atlas
+HI00262	sc/snRNA	Celiac disease	Named atlas
+HI00263	sc/snRNA	Crohn disease	Named atlas
+HI00264	sc/snRNA	Axial spondyloarthritis	Named atlas
+HI00265	sc/snRNA	Psoriasis	Named atlas
+HI00266	sc/snRNA	Crohn disease	Named atlas
+HI00267	sc/snRNA	COPD	Named atlas
+HI00268	sc/snRNA	Sjögren syndrome	Named atlas
+HI00269	sc/snRNA	Rheumatoid arthritis	Named atlas
+HI00270	sc/snRNA	Pulpitis	Named atlas
+HI00271	sc/snRNA	Crohn disease	Named atlas
+HI00272	sc/snRNA	Crohn disease | Ulcerative colitis	Named atlas
+HI00273	sc/snRNA	Celiac disease	Named atlas
+HI00274	sc/snRNA	Multiple sclerosis	Matrix unresolved
+HI00275	sc/snRNA	Periodontitis	Named atlas
+HI00276	sc/snRNA	IgA nephropathy	Cell calling needed
+HI00277	sc/snRNA	Crohn disease	Named atlas
+HI00278	sc/snRNA	Axial spondyloarthritis	File structure unresolved
+HI00279	sc/snRNA	Crohn disease	Named atlas
+HI00280	sc/snRNA	Systemic sclerosis	Ineligible assay or material
+HI00281	sc/snRNA	Systemic sclerosis	Named atlas
+HI00282	sc/snRNA	Systemic sclerosis	Named atlas
+HI00283	sc/snRNA	Endometriosis	Ineligible assay or material
+HI00284	sc/snRNA	Periodontitis	Named atlas
+HI00285	sc/snRNA	Sepsis	Ineligible assay or material
+HI00286	sc/snRNA	Psoriasis | Hidradenitis suppurativa	Named atlas
+HI00287	sc/snRNA	Rheumatoid arthritis	Named atlas
+HI00288	sc/snRNA	Periodontitis	Cell calling needed
+HI00289	sc/snRNA	COPD	Named atlas
+HI00290	sc/snRNA	Systemic lupus erythematosus	Named atlas
+HI00291	sc/snRNA	Vitiligo	Named atlas
+HI00292	sc/snRNA	Rheumatoid arthritis	Named atlas
+HI00293	sc/snRNA	Periodontitis	Named atlas
+HI00294	sc/snRNA	Periodontitis	Named atlas
+HI00295	sc/snRNA	Crohn disease	Named atlas
+HI00296	sc/snRNA	COPD	Named atlas
+HI00297	sc/snRNA	COPD	Cell calling needed
+HI00298	sc/snRNA	ANCA-associated vasculitis	Named atlas
+HI00299	sc/snRNA	Systemic sclerosis	Named atlas
+HI00300	sc/snRNA	Multiple sclerosis	Named atlas
+HI00301	sc/snRNA	Crohn disease	Named atlas
+HI00302	sc/snRNA	Atopic dermatitis	Named atlas
+HI00303	sc/snRNA	Rheumatoid arthritis	Named atlas
+HI00304	sc/snRNA	Sepsis	Named atlas
+HI00305	sc/snRNA	Crohn disease	Named atlas
+HI00306	sc/snRNA	Rheumatoid arthritis	Named atlas
+HI00307	sc/snRNA	Multiple sclerosis	Named atlas
+HI00308	sc/snRNA	Systemic sclerosis	Named atlas
+HI00309	sc/snRNA	Systemic sclerosis	Named atlas
+HI00310	sc/snRNA	Multiple sclerosis	Named atlas
+HI00311	sc/snRNA	Multiple sclerosis	Named atlas
+HI00312	sc/snRNA	Asthma	Named atlas
+HI00313	sc/snRNA	Myocarditis	Named atlas
+HI00314	sc/snRNA	Celiac disease	Named atlas
+HI00315	sc/snRNA	Sepsis	Named atlas
+HI00316	sc/snRNA	Atopic dermatitis	Named atlas
+HI00317	sc/snRNA	Dermatomyositis	Named atlas
+HI00318	sc/snRNA	Atherosclerosis	Named atlas
+HI00319	sc/snRNA	Atherosclerosis	Named atlas
+HI00320	sc/snRNA	Psoriasis	Named atlas
+HI00321	sc/snRNA	Psoriasis	Named atlas
+HI00322	sc/snRNA	Sepsis	Named atlas
+HI00323	sc/snRNA	Type 2 diabetes | Obesity	Named atlas
+HI00324	sc/snRNA	Multiple sclerosis	Named atlas
+HI00325	sc/snRNA	IgA nephropathy	Named atlas
+HI00326	sc/snRNA	Psoriatic arthritis	Named atlas
+HI00327	sc/snRNA	Rheumatoid arthritis	Named atlas
+HI00328	sc/snRNA	Multiple sclerosis	Ineligible assay or material
+HI00329	sc/snRNA	Ulcerative colitis	Matrix unresolved
+HI00330	sc/snRNA	Multiple sclerosis	Overlapping study
+HI00331	sc/snRNA	Atopic dermatitis	Overlapping study
+HI00332	sc/snRNA	Periodontitis	Overlapping study
+HI00333	sc/snRNA	Endometriosis	Named atlas
+HI00334	sc/snRNA	Rheumatoid arthritis | Multiple sclerosis | Psoriasis	Outside disease scope
+HI00335	sc/snRNA	Systemic lupus erythematosus | Lupus nephritis	Named atlas
+HI00336	sc/snRNA	Asthma	File structure unresolved
+HI00337	sc/snRNA	Multiple sclerosis	File structure unresolved
+HI00338	sc/snRNA	Atopic dermatitis	Overlapping study
+HI00339	sc/snRNA	COPD	Ineligible assay or material
+HI00340	sc/snRNA	Systemic sclerosis	Named atlas
+HI00341	sc/snRNA	Crohn disease	Matrix unresolved
+HI00342	sc/snRNA	Periodontitis	Overlapping study
+HI00343	sc/snRNA	Crohn disease	Cell calling needed
+HI00344	sc/snRNA	Crohn disease	Overlapping study
+HI00345	sc/snRNA	NMOSD	Outside disease scope
+HI00346	sc/snRNA	Atherosclerosis	File structure unresolved
+HI00347	sc/snRNA	Psoriasis | Atopic dermatitis	Named atlas
+HI00348	sc/snRNA	COPD	Overlapping study
+HI00349	sc/snRNA	Periodontitis	Overlapping study
+HI00350	sc/snRNA	COPD	Matrix unresolved
+HI00351	sc/snRNA	Systemic sclerosis	Named atlas
+HI00352	sc/snRNA	COPD	Overlapping study
+HI00353	sc/snRNA	Asthma | Rhinosinusitis	Named atlas
+HI00354	sc/snRNA	Psoriasis	Overlapping study
+HI00355	sc/snRNA	Crohn disease	Overlapping study
+HI00356	sc/snRNA	Chronic pancreatitis	File structure unresolved
+HI00357	sc/snRNA	Psoriasis | Atopic dermatitis	Expression scale unresolved
+HI00358	sc/snRNA	COPD	Named atlas
+HI00359	sc/snRNA	COPD	Overlapping study
+HI00360	sc/snRNA	Primary biliary cholangitis	File structure unresolved
+HI00361	sc/snRNA	Chronic pancreatitis	Overlapping study
+HI00362	sc/snRNA	Psoriasis | Atopic dermatitis	File structure unresolved
+HI00363	sc/snRNA	Ulcerative colitis	Overlapping study
+HI00364	sc/snRNA	Crohn disease	Matrix unresolved
+HI00365	sc/snRNA	Ulcerative colitis	Matrix unresolved
+HI00366	sc/snRNA	Sepsis	Named atlas
+HI00367	sc/snRNA	Multiple sclerosis	File structure unresolved
+HI00368	sc/snRNA	Apical periodontitis	Overlapping study
+HI00369	sc/snRNA	Multiple sclerosis	Overlapping study
+HI00370	sc/snRNA	Systemic sclerosis | Polymyositis	Named atlas
+HI00371	sc/snRNA	Gingivitis	Outside disease scope
+HI00372	sc/snRNA	COPD	Named atlas
+HI00373	sc/snRNA	Periodontitis	Overlapping study
+HI00374	sc/snRNA	Metabolic steatohepatitis | Asthma | COPD | Atherosclerosis | Psoriasis | Sepsis	Outside disease scope
+HI00375	sc/snRNA	Crohn disease	Expression scale unresolved
+HI00376	sc/snRNA	COPD	Overlapping study
+HI00377	sc/snRNA	Ulcerative colitis	Overlapping study
+HI00378	sc/snRNA	Endometriosis	Named atlas
+HI00379	sc/snRNA	Crohn disease	Overlapping study
+HI00380	Bulk RNA	Psoriasis	Bulk expression
+HI00381	Bulk RNA	Systemic lupus erythematosus | Sjögren syndrome	Bulk expression
+HI00382	Bulk RNA	Crohn disease	Bulk expression
+HI00383	Bulk RNA	Systemic lupus erythematosus	Bulk expression
+HI00384	Bulk RNA	Asthma	Bulk expression
+HI00385	Bulk RNA	ANCA-associated vasculitis	Bulk expression
+HI00386	Bulk RNA	Psoriasis	Bulk expression
+HI00387	Bulk RNA	Asthma	Bulk expression
+HI00388	Bulk RNA	Sepsis	Bulk expression
+HI00389	Bulk RNA	Crohn disease	Bulk expression
+HI00390	Bulk RNA	Systemic lupus erythematosus	Bulk expression
+HI00391	Bulk RNA	COPD	Bulk expression
+HI00392	Bulk RNA	Atherosclerosis	Bulk expression
+HI00393	Bulk RNA	Rheumatoid arthritis | Systemic lupus erythematosus | Sjögren syndrome | Systemic sclerosis | Polymyositis | Dermatomyositis | Behçet disease | Still disease | ANCA-associated vasculitis	Bulk expression
+HI00394	Bulk RNA	COPD	Bulk expression
+HI00395	Bulk RNA	Ulcerative colitis	Bulk expression
+HI00396	Bulk RNA	Sepsis	Bulk expression
+HI00397	Bulk RNA	Asthma	Bulk expression
+HI00398	Bulk RNA	Crohn disease	Bulk expression
+HI00399	Bulk RNA	Asthma	Bulk expression
+HI00400	Bulk RNA	Periodontitis	Bulk expression
+HI00401	Bulk RNA	Systemic lupus erythematosus	Bulk expression
+HI00402	Bulk RNA	Ulcerative colitis	Bulk expression
+HI00403	Bulk RNA	Rheumatoid arthritis	Bulk expression
+HI00404	Bulk RNA	Rheumatoid arthritis	Bulk expression
+HI00405	Bulk RNA	Crohn disease | Ulcerative colitis	Bulk expression
+HI00406	Bulk RNA	Vitiligo	Bulk expression
+HI00407	Bulk RNA	Metabolic steatohepatitis	Bulk expression
+HI00408	Bulk RNA	Sepsis	Bulk expression
+HI00409	Bulk RNA	Multiple sclerosis	Bulk expression
+HI00410	Bulk RNA	Asthma	Bulk expression
+HI00411	Bulk RNA	COPD	Bulk expression
+HI00412	Bulk RNA	Asthma | Rhinitis	Bulk expression
+HI00413	Bulk RNA	Atopic dermatitis	Bulk expression
+HI00414	Bulk RNA	Asthma	Bulk expression
+HI00415	Bulk RNA	Asthma	Bulk expression
+HI00416	Bulk RNA	Psoriasis	Bulk expression
+HI00417	Bulk RNA	COPD	Bulk expression
+HI00418	Bulk RNA	Psoriasis	Bulk expression
+HI00419	Bulk RNA	Rheumatoid arthritis	Bulk expression
+HI00420	Bulk RNA	Systemic lupus erythematosus	Bulk expression
+HI00421	Bulk RNA	Crohn disease | Ulcerative colitis	Bulk expression
+HI00422	Bulk RNA	Rheumatoid arthritis	Bulk expression
+HI00423	Bulk RNA	Psoriasis	Bulk expression
+HI00424	Bulk RNA	Hidradenitis suppurativa	Bulk expression
+HI00425	Bulk RNA	Metabolic steatohepatitis	Bulk expression
+HI00426	Bulk RNA	Crohn disease	Bulk expression
+HI00427	Bulk RNA	Psoriasis	Bulk expression
+HI00428	Bulk RNA	Crohn disease	Bulk expression
+HI00429	Bulk RNA	Atherosclerosis	Bulk expression
+HI00430	Bulk RNA	Myocarditis	Bulk expression
+HI00431	Bulk RNA	Psoriasis | Atopic dermatitis	Bulk expression
+HI00432	Bulk RNA	Hidradenitis suppurativa	Bulk expression
+HI00433	Bulk RNA	Rheumatoid arthritis	Bulk expression
+HI00434	Bulk RNA	Rheumatoid arthritis	Bulk expression
+HI00435	Bulk RNA	Crohn disease | Ulcerative colitis	Bulk expression
+HI00436	Bulk RNA	Multiple sclerosis	Bulk expression
+HI00437	Bulk RNA	COPD	Bulk expression
+HI00438	Bulk RNA	Atopic dermatitis	Bulk expression
+HI00439	Bulk RNA	Crohn disease	Bulk expression
+HI00440	Bulk RNA	Asthma	Bulk expression
+HI00441	Bulk RNA	Ulcerative colitis	Bulk expression
+HI00442	Bulk RNA	Rheumatoid arthritis	Bulk expression
+HI00443	Bulk RNA	ANCA-associated vasculitis	Bulk expression
+HI00444	Bulk RNA	Rheumatoid arthritis	Source only
+HI00445	Bulk RNA	Ulcerative colitis	Bulk expression
+HI00446	Bulk RNA	Endometriosis	Bulk expression
+HI00447	Bulk RNA	Systemic sclerosis	Bulk expression
+HI00448	Bulk RNA	Systemic lupus erythematosus	Bulk expression
+HI00449	Bulk RNA	Asthma	Bulk expression
+HI00450	Bulk RNA	Endometriosis	Bulk expression
+HI00451	Bulk RNA	Asthma	Bulk expression
+HI00452	Bulk RNA	Crohn disease | Ulcerative colitis	Bulk expression
+HI00453	Bulk RNA	Metabolic steatohepatitis	Bulk expression
+HI00454	Bulk RNA	Multiple sclerosis	Bulk expression
+HI00455	Bulk RNA	Multiple sclerosis	Bulk expression
+HI00456	Bulk RNA	Crohn disease	Bulk expression
+HI00457	Bulk RNA	Multiple sclerosis	Bulk expression
+HI00458	Bulk RNA	Crohn disease	Bulk expression
+HI00459	Bulk RNA	Psoriasis	Bulk expression
+HI00460	Bulk RNA	Atopic dermatitis	Bulk expression
+HI00461	Bulk RNA	Atopic dermatitis	Bulk expression
+HI00462	Bulk RNA	Rheumatoid arthritis	Bulk expression
+HI00463	Bulk RNA	Systemic sclerosis	Bulk expression
+HI00464	Bulk RNA	Dermatomyositis	Bulk expression
+HI00465	Bulk RNA	Rheumatoid arthritis	Bulk expression
+HI00466	Bulk RNA	Crohn disease	Bulk expression
+HI00467	Bulk RNA	ANCA-associated vasculitis	Bulk expression
+HI00468	Bulk RNA	Rheumatoid arthritis	Bulk expression
+HI00469	Bulk RNA	Celiac disease	Bulk expression
+HI00470	Bulk RNA	Macrophage activation syndrome	Bulk expression
+HI00471	Bulk RNA	Systemic lupus erythematosus	Bulk expression
+HI00472	Bulk RNA	Psoriasis	Bulk expression
+HI00473	Bulk RNA	Vitiligo	Bulk expression
+HI00474	Bulk RNA	Crohn disease	Bulk expression
+HI00475	Bulk RNA	Rheumatoid arthritis	Bulk expression
+HI00476	Bulk RNA	Ulcerative colitis	Companion data
+HI00477	Bulk RNA	COPD	Bulk expression
+HI00478	Bulk RNA	Chronic gastritis	Bulk expression
+HI00479	Bulk RNA	Axial spondyloarthritis	Bulk expression
+HI00480	Bulk RNA	Endometriosis	Bulk expression
+HI00481	Bulk RNA	Endometriosis	Bulk expression
+HI00482	Bulk RNA	Psoriasis | Atopic dermatitis	Bulk expression
+HI00483	Bulk RNA	Gout | Primary biliary cholangitis | Metabolic steatohepatitis | Asthma | Rhinitis | Atherosclerosis	Bulk expression
+HI00484	Bulk RNA	Sjögren syndrome	Bulk expression
+HI00485	Bulk RNA	Rheumatoid arthritis	Bulk expression
+HI00486	Bulk RNA	Rheumatoid arthritis	Bulk expression
+HI00487	Bulk RNA	Crohn disease | Ulcerative colitis	Bulk expression
+HI00488	Bulk RNA	Crohn disease	Bulk expression
+HI00489	Bulk RNA	Rheumatoid arthritis	Bulk expression
+HI00490	Bulk RNA	Atopic dermatitis	Bulk expression
+HI00491	Bulk RNA	Systemic sclerosis	Bulk expression
+HI00492	Bulk RNA	Crohn disease | Ulcerative colitis	Bulk expression
+HI00493	Bulk RNA	Asthma	Bulk expression
+HI00494	Bulk RNA	Multiple sclerosis	Bulk expression
+HI00495	Bulk RNA	Sjögren syndrome	Bulk expression
+HI00496	Bulk RNA	Rheumatoid arthritis	Bulk expression
+HI00497	Bulk RNA	Crohn disease	Bulk expression
+HI00498	Bulk RNA	Asthma	Bulk expression
+HI00499	Bulk RNA	Atopic dermatitis	Bulk expression
+HI00500	Bulk RNA	Crohn disease	Bulk expression
+HI00501	Bulk RNA	Crohn disease	Bulk expression
+HI00502	Bulk RNA	Sepsis	Bulk expression
+HI00503	Bulk RNA	Sjögren syndrome	Bulk expression
+HI00504	Bulk RNA	Systemic lupus erythematosus	Bulk expression
+HI00505	Bulk RNA	Behçet disease	Bulk expression
+HI00506	Bulk RNA	Ulcerative colitis	Bulk expression
+HI00507	Bulk RNA	COPD	Bulk expression
+HI00508	Bulk RNA	Metabolic steatohepatitis	Bulk expression
+HI00509	Bulk RNA	Endometriosis	Bulk expression
+HI00510	Bulk RNA	Ulcerative colitis	Bulk expression
+HI00511	Bulk RNA	Psoriasis	Bulk expression
+HI00512	Bulk RNA	Crohn disease	Bulk expression
+HI00513	Bulk RNA	Psoriasis	Bulk expression
+HI00514	Bulk RNA	Sjögren syndrome	Bulk expression
+HI00515	Bulk RNA	Multiple sclerosis	Bulk expression
+HI00516	Bulk RNA	Crohn disease | Ulcerative colitis	Bulk expression
+HI00517	Bulk RNA	Periodontitis | Gingivitis	Bulk expression
+HI00518	Bulk RNA	Metabolic steatohepatitis	Bulk expression
+HI00519	Bulk RNA	Multiple sclerosis	Bulk expression
+HI00520	Bulk RNA	Asthma	Bulk expression
+HI00521	Bulk RNA	Crohn disease	Bulk expression
+HI00522	Bulk RNA	Asthma | COPD	Bulk expression
+HI00523	Bulk RNA	Systemic lupus erythematosus | IgA nephropathy | Lupus nephritis	Bulk expression
+HI00524	Bulk RNA	Systemic lupus erythematosus	Bulk expression
+HI00525	Bulk RNA	Systemic lupus erythematosus	Bulk expression
+HI00526	Bulk RNA	Psoriasis | Atopic dermatitis	Bulk expression
+HI00527	Bulk RNA	Ulcerative colitis	Bulk expression
+HI00528	Bulk RNA	Psoriasis	Bulk expression
+HI00529	Bulk RNA	Psoriasis	Bulk expression
+HI00530	Bulk RNA	Psoriatic arthritis	Bulk expression
+HI00531	Bulk RNA	Sepsis	Bulk expression
+HI00532	Bulk RNA	Systemic sclerosis	Bulk expression
+HI00533	Bulk RNA	Axial spondyloarthritis	Bulk expression
+HI00534	Bulk RNA	Asthma	Bulk expression
+HI00535	Bulk RNA	Crohn disease	Bulk expression
+HI00536	Bulk RNA	Asthma	Bulk expression
+HI00537	Bulk RNA	Rheumatoid arthritis	Bulk expression
+HI00538	Bulk RNA	Multiple sclerosis	Bulk expression
+HI00539	Bulk RNA	COPD	Bulk expression
+HI00540	Bulk RNA	Atopic dermatitis	Bulk expression
+HI00541	Bulk RNA	Asthma	Bulk expression
+HI00542	Bulk RNA	Asthma	Bulk expression
+HI00543	Bulk RNA	Metabolic steatohepatitis	Bulk expression
+HI00544	Bulk RNA	Sepsis	Bulk expression
+HI00545	Bulk RNA	Celiac disease	Bulk expression
+HI00546	Bulk RNA	Sepsis	Bulk expression
+HI00547	Bulk RNA	Systemic sclerosis	Bulk expression
+HI00548	Bulk RNA	Crohn disease | Ulcerative colitis	Bulk expression
+HI00549	Bulk RNA	Rheumatoid arthritis	Bulk expression
+HI00550	Bulk RNA	Hidradenitis suppurativa	Bulk expression
+HI00551	Bulk RNA	Rhinosinusitis	Bulk expression
+HI00552	Bulk RNA	Pemphigus	Bulk expression
+HI00553	Bulk RNA	Crohn disease	Bulk expression
+HI00554	Bulk RNA	Crohn disease	Bulk expression
+HI00555	Bulk RNA	Sjögren syndrome	Bulk expression
+HI00556	Bulk RNA	Sjögren syndrome	Bulk expression
+HI00557	Bulk RNA	Acute pancreatitis	Bulk expression
+HI00558	Bulk RNA	Rheumatoid arthritis	Bulk expression
+HI00559	Bulk RNA	Asthma	Bulk expression
+HI00560	Bulk RNA	Systemic sclerosis	Bulk expression
+HI00561	Bulk RNA	Sepsis	Bulk expression
+HI00562	Bulk RNA	Pulpitis	Bulk expression
+HI00563	Bulk RNA	Rheumatoid arthritis	Bulk expression
+HI00564	Bulk RNA	Behçet disease	Bulk expression
+HI00565	Bulk RNA	Still disease	Bulk expression
+HI00566	Bulk RNA	Rheumatoid arthritis	Bulk expression
+HI00567	Bulk RNA	Rhinosinusitis	Bulk expression
+HI00568	Bulk RNA	Atopic dermatitis	Bulk expression
+HI00569	Bulk RNA	Rheumatoid arthritis	Bulk expression
+HI00570	Bulk RNA	COPD	Bulk expression
+HI00571	Bulk RNA	Rheumatoid arthritis	Bulk expression
+HI00572	Bulk RNA	Atherosclerosis	Bulk expression
+HI00573	Bulk RNA	Rheumatoid arthritis	Bulk expression
+HI00574	Bulk RNA	Psoriasis	Bulk expression
+HI00575	Bulk RNA	Psoriasis	Bulk expression
+HI00576	Bulk RNA	Asthma	Published contrasts
+HI00577	Bulk RNA	Oral lichen planus	Bulk expression
+HI00578	Bulk RNA	Psoriatic arthritis	Bulk expression
+HI00579	Bulk RNA	Rheumatoid arthritis	Bulk expression
+HI00580	Bulk RNA	Axial spondyloarthritis	Bulk expression
+HI00581	Bulk RNA	Rheumatoid arthritis	Bulk expression
+HI00582	Bulk RNA	Autoimmune hepatitis	Bulk expression
+HI00583	Bulk RNA	Asthma	Bulk expression
+HI00584	Bulk RNA	Asthma	Bulk expression
+HI00585	Bulk RNA	Crohn disease	Bulk expression
+HI00586	Bulk RNA	Atopic dermatitis	Bulk expression
+HI00587	Bulk RNA	Sepsis	Bulk expression
+HI00588	Bulk RNA	Sepsis	Bulk expression
+HI00589	Bulk RNA	Sepsis	Bulk expression
+HI00590	Bulk RNA	Axial spondyloarthritis	Bulk expression
+HI00591	Bulk RNA	Endometriosis	Bulk expression
+HI00592	Bulk RNA	Rheumatoid arthritis	Bulk expression
+HI00593	Bulk RNA	Multiple sclerosis	Bulk expression
+HI00594	Bulk RNA	Crohn disease	Bulk expression
+HI00595	Bulk RNA	Multiple sclerosis	Bulk expression
+HI00596	Bulk RNA	Rheumatoid arthritis	Bulk expression
+HI00597	Bulk RNA	Crohn disease	Bulk expression
+HI00598	Bulk RNA	Dermatomyositis	Bulk expression
+HI00599	Bulk RNA	Crohn disease	Bulk expression
+HI00600	Bulk RNA	Axial spondyloarthritis	Bulk expression
+HI00601	Bulk RNA	Psoriasis | Atopic dermatitis	Bulk expression
+HI00602	Bulk RNA	Periodontitis | Peri-implantitis	Bulk expression
+HI00603	Bulk RNA	Peri-implantitis	Bulk expression
+HI00604	Bulk RNA	Ulcerative colitis	Bulk expression
+HI00605	Bulk RNA	Rheumatoid arthritis	Bulk expression
+HI00606	Bulk RNA	Atherosclerosis	Bulk expression
+HI00607	Bulk RNA	Systemic lupus erythematosus	Bulk expression
+HI00608	Bulk RNA	Crohn disease	Bulk expression
+HI00609	Bulk RNA	Crohn disease | Ulcerative colitis	Bulk expression
+HI00610	Bulk RNA	Systemic lupus erythematosus	Bulk expression
+HI00611	Bulk RNA	Crohn disease	Bulk expression
+HI00612	Bulk RNA	Crohn disease	Bulk expression
+HI00613	Bulk RNA	Atopic dermatitis	Bulk expression
+HI00614	Bulk RNA	Crohn disease	Bulk expression
+HI00615	Bulk RNA	Systemic sclerosis	Bulk expression
+HI00616	Bulk RNA	Systemic sclerosis	Bulk expression
+HI00617	Bulk RNA	Systemic sclerosis	Bulk expression
+HI00618	Bulk RNA	Endometriosis	Bulk expression
+HI00619	Bulk RNA	Sepsis	Bulk expression
+HI00620	Bulk RNA	Crohn disease	Bulk expression
+HI00621	Bulk RNA	Apical periodontitis	Bulk expression
+HI00622	Bulk RNA	Psoriasis	Bulk expression
+HI00623	Bulk RNA	Sepsis	Bulk expression
+HI00624	Bulk RNA	Atopic dermatitis	Bulk expression
+HI00625	Bulk RNA	Interstitial cystitis	Bulk expression
+HI00626	Bulk RNA	Metabolic steatohepatitis	Bulk expression
+HI00627	Bulk RNA	Asthma	Bulk expression
+HI00628	Bulk RNA	COPD	Bulk expression
+HI00629	Bulk RNA	Sepsis	Bulk expression
+HI00630	Bulk RNA	Periodontitis	Bulk expression
+HI00631	Bulk RNA	Atopic dermatitis	Bulk expression
+HI00632	Bulk RNA	Axial spondyloarthritis	Bulk expression
+HI00633	Bulk RNA	Metabolic steatohepatitis	Bulk expression
+HI00634	Bulk RNA	Hidradenitis suppurativa	Bulk expression
+HI00635	Bulk RNA	Multiple sclerosis	Bulk expression
+HI00636	Bulk RNA	Rheumatoid arthritis	Bulk expression
+HI00637	Bulk RNA	Multiple sclerosis	Bulk expression
+HI00638	Bulk RNA	Systemic lupus erythematosus	Bulk expression
+HI00639	Bulk RNA	Rheumatoid arthritis	Bulk expression
+HI00640	Bulk RNA	Sepsis	Bulk expression
+HI00641	Bulk RNA	Metabolic steatohepatitis	Bulk expression
+HI00642	Bulk RNA	Psoriasis	Bulk expression
+HI00643	Bulk RNA	Crohn disease	Bulk expression
+HI00644	Bulk RNA	Rheumatoid arthritis	Bulk expression
+HI00645	Bulk RNA	NMOSD	Bulk expression
+HI00646	Bulk RNA	Celiac disease	Bulk expression
+HI00647	Bulk RNA	Periodontitis	Bulk expression
+HI00648	Bulk RNA	Metabolic steatohepatitis	Bulk expression
+HI00649	Bulk RNA	Psoriasis	Bulk expression
+HI00650	Bulk RNA	Rheumatoid arthritis	Bulk expression
+HI00651	Bulk RNA	Rheumatoid arthritis	Bulk expression
+HI00652	Bulk RNA	Acute pancreatitis	Bulk expression
+HI00653	Bulk RNA	Crohn disease | Ulcerative colitis	Bulk expression
+HI00654	Bulk RNA	Systemic lupus erythematosus	Bulk expression
+HI00655	Bulk RNA	Endometriosis	Bulk expression
+HI00656	Bulk RNA	Rheumatoid arthritis | Psoriatic arthritis	Bulk expression
+HI00657	Bulk RNA	Metabolic steatohepatitis	Bulk expression
+HI00658	Bulk RNA	Sepsis	Bulk expression
+HI00659	Bulk RNA	Rheumatoid arthritis	Bulk expression
+HI00660	Bulk RNA	Multiple sclerosis	Bulk expression
+HI00661	Bulk RNA	Rhinitis	Bulk expression
+HI00662	Bulk RNA	Endometriosis	Bulk expression
+HI00663	Bulk RNA	Rheumatoid arthritis	Bulk expression
+HI00664	Bulk RNA	Atopic dermatitis	Bulk expression
+HI00665	Bulk RNA	Psoriasis	Bulk expression
+HI00666	Bulk RNA	Rheumatoid arthritis	Bulk expression
+HI00667	Bulk RNA	Multiple sclerosis	Bulk expression
+HI00668	Bulk RNA	Rheumatoid arthritis	Bulk expression
+HI00669	Bulk RNA	Rheumatoid arthritis	Bulk expression
+HI00670	Bulk RNA	Metabolic steatohepatitis	Bulk expression
+HI00671	Bulk RNA	Sepsis	Bulk expression
+HI00672	Bulk RNA	Psoriasis	Bulk expression
+HI00673	Bulk RNA	Ulcerative colitis	Bulk expression
+HI00674	Bulk RNA	Pemphigus	Bulk expression
+HI00675	Bulk RNA	Axial spondyloarthritis	Bulk expression
+HI00676	Bulk RNA	Rheumatoid arthritis	Bulk expression
+HI00677	Bulk RNA	Asthma	Bulk expression
+HI00678	Bulk RNA	Asthma	Bulk expression
+HI00679	Bulk RNA	COPD	Bulk expression
+HI00680	Bulk RNA	COPD	Bulk expression
+HI00681	Bulk RNA	COPD	Bulk expression
+HI00682	Bulk RNA	Sepsis	Bulk expression
+HI00683	Bulk RNA	Psoriasis	Bulk expression
+HI00684	Bulk RNA	Systemic sclerosis	Bulk expression
+HI00685	Bulk RNA	Oral lichen planus	Bulk expression
+HI00686	Bulk RNA	Ulcerative colitis	Bulk expression
+HI00687	Bulk RNA	Psoriasis | Atopic dermatitis	Bulk expression
+HI00688	Bulk RNA	COPD	Bulk expression
+HI00689	Bulk RNA	Systemic sclerosis | Psoriasis	Bulk expression
+HI00690	Bulk RNA	Rheumatoid arthritis | Sjögren syndrome	Companion data
+HI00691	Bulk RNA	Endometriosis	Bulk expression
+HI00692	Bulk RNA	Rheumatoid arthritis	Bulk expression
+HI00693	Bulk RNA	Crohn disease	Bulk expression
+HI00694	Bulk RNA	Rheumatoid arthritis	Bulk expression
+HI00695	Bulk RNA	Psoriasis	Source only
+HI00696	Bulk RNA	IgA nephropathy	Bulk expression
+HI00697	Bulk RNA	Crohn disease | Ulcerative colitis	Bulk expression
+HI00698	Bulk RNA	Rheumatoid arthritis	Bulk expression
+HI00699	Bulk RNA	Systemic sclerosis	Bulk expression
+HI00700	Bulk RNA	Systemic lupus erythematosus	Bulk expression
+HI00701	Bulk RNA	Rheumatoid arthritis | Systemic lupus erythematosus | Sjögren syndrome	Bulk expression
+HI00702	Bulk RNA	Rheumatoid arthritis	Bulk expression
+HI00703	Bulk RNA	Dermatomyositis	Bulk expression
+HI00704	Bulk RNA	Rhinitis	Bulk expression
+HI00705	Bulk RNA	Rhinosinusitis	Bulk expression
+HI00706	Bulk RNA	Ulcerative colitis	Bulk expression
+HI00707	Bulk RNA	Sepsis	Bulk expression
+HI00708	Bulk RNA	Periodontitis	Bulk expression
+HI00709	Bulk RNA	Asthma	Bulk expression
+HI00710	Bulk RNA	Asthma	Bulk expression
+HI00711	Bulk RNA	Rhinosinusitis	Bulk expression
+HI00712	Bulk RNA	Asthma	Bulk expression
+HI00713	Bulk RNA	Asthma	Bulk expression
+HI00714	Bulk RNA	COPD	Bulk expression
+HI00715	Bulk RNA	Macrophage activation syndrome	Bulk expression
+HI00716	Bulk RNA	Asthma	Bulk expression
+HI00717	Bulk RNA	Multiple sclerosis	Bulk expression
+HI00718	Bulk RNA	Asthma	Bulk expression
+HI00719	Bulk RNA	Periodontitis	Bulk expression
+HI00720	Bulk RNA	Sepsis	Bulk expression
+HI00721	Bulk RNA	COPD	Bulk expression
+HI00722	Bulk RNA	Asthma	Bulk expression
+HI00723	Bulk RNA	Oral lichen planus	Bulk expression
+HI00724	Bulk RNA	Rhinosinusitis	Bulk expression
+HI00725	Bulk RNA	Guillain–Barré syndrome	Bulk expression
+HI00726	Bulk RNA	Asthma | Rhinitis	Bulk expression
+HI00727	Bulk RNA	Multiple sclerosis	Bulk expression
+HI00728	Bulk RNA	Psoriasis	Bulk expression
+HI00729	Bulk RNA	COPD	Bulk expression
+HI00730	Bulk RNA	COPD	Bulk expression
+HI00731	Bulk RNA	Rheumatoid arthritis	Bulk expression
+HI00732	Bulk RNA	Systemic lupus erythematosus	Bulk expression
+HI00733	Bulk RNA	Periodontitis	Bulk expression
+HI00734	Bulk RNA	Ulcerative colitis	Bulk expression
+HI00735	Bulk RNA	Crohn disease	Bulk expression
+HI00736	Bulk RNA	Sepsis	Bulk expression
+HI00737	Bulk RNA	COPD	Bulk expression
+HI00738	Bulk RNA	Asthma	Bulk expression
+HI00739	Bulk RNA	Rheumatoid arthritis	Bulk expression
+HI00740	Bulk RNA	Psoriasis	Bulk expression
+HI00741	Bulk RNA	Chronic pancreatitis | Multiple sclerosis | Atherosclerosis	Bulk expression
+HI00742	Bulk RNA	Asthma	Bulk expression
+HI00743	Bulk RNA	Rheumatoid arthritis	Bulk expression
+HI00744	Bulk RNA	Behçet disease	Bulk expression
+HI00745	Bulk RNA	Asthma	Bulk expression
+HI00746	Bulk RNA	Asthma	Bulk expression
+HI00747	Bulk RNA	Rheumatoid arthritis	Bulk expression
+HI00748	Bulk RNA	Systemic lupus erythematosus	Bulk expression
+HI00749	Bulk RNA	Systemic lupus erythematosus	Bulk expression
+HI00750	Bulk RNA	Lupus nephritis	Bulk expression
+HI00751	Microarray	Atherosclerosis	QC or annotation only
+HI00752	Microarray	Chronic gastritis	QC or annotation only
+HI00753	Microarray	Polymyositis | Dermatomyositis	QC or annotation only
+HI00754	Microarray	Still disease	QC or annotation only
+HI00755	Microarray	Rheumatoid arthritis	Bulk expression
+HI00756	Microarray	Hidradenitis suppurativa	Bulk expression
+HI00757	Microarray	Behçet disease	Bulk expression
+HI00758	Microarray	Primary biliary cholangitis	Bulk expression
+HI00759	Microarray	Atherosclerosis	Bulk expression
+HI00760	Microarray	Psoriatic arthritis	Bulk expression
+HI00761	Microarray	Sepsis	Bulk expression
+HI00762	Microarray	Sepsis	Bulk expression
+HI00763	Microarray	Asthma	Bulk expression
+HI00764	Microarray	Multiple sclerosis	Bulk expression
+HI00765	Microarray	COPD	Bulk expression
+HI00766	Microarray	Multiple sclerosis	Bulk expression
+HI00767	Microarray	Psoriasis	Bulk expression
+HI00768	Microarray	COPD	Bulk expression
+HI00769	Microarray	COPD	Bulk expression
+HI00770	Microarray	Atopic dermatitis	QC or annotation only
+HI00771	Microarray	Chronic pancreatitis	QC or annotation only
+HI00772	Microarray	COPD	Bulk expression
+HI00773	Microarray	Dermatomyositis | COPD | Sepsis	Bulk expression
+HI00774	Microarray	Dermatomyositis	Bulk expression
+HI00775	Microarray	COPD	Bulk expression
+HI00776	Microarray	Sepsis	Bulk expression
+HI00777	Microarray	COPD	Bulk expression
+HI00778	Microarray	Rheumatoid arthritis | Axial spondyloarthritis | Psoriatic arthritis	Bulk expression
+HI00779	Microarray	Rheumatoid arthritis	Bulk expression
+HI00780	Microarray	Crohn disease	Bulk expression
+HI00781	Microarray	Crohn disease	Bulk expression
+HI00782	Microarray	Atherosclerosis	Bulk expression
+HI00783	Microarray	Ulcerative colitis	Bulk expression
+HI00784	Microarray	Crohn disease	Bulk expression
+HI00785	Microarray	Crohn disease | Ulcerative colitis	Bulk expression
+HI00786	Microarray	Psoriasis	Bulk expression
+HI00787	Microarray	Multiple sclerosis	Bulk expression
+HI00788	Microarray	Multiple sclerosis	Bulk expression
+HI00789	Microarray	Asthma	Bulk expression
+HI00790	Microarray	COPD	Bulk expression
+HI00791	Microarray	Systemic lupus erythematosus	Bulk expression
+HI00792	Microarray	Periodontitis	Bulk expression
+HI00793	Microarray	Still disease	Bulk expression
+HI00794	Microarray	Systemic lupus erythematosus	Bulk expression
+HI00795	Microarray	Rhinosinusitis	Bulk expression
+HI00796	Microarray	IgA nephropathy	Bulk expression
+HI00797	Microarray	Asthma	Bulk expression
+HI00798	Microarray	Sepsis	Bulk expression
+HI00799	Microarray	Systemic lupus erythematosus | ANCA-associated vasculitis | IgA nephropathy	Bulk expression
+HI00800	Microarray	Systemic lupus erythematosus | ANCA-associated vasculitis | IgA nephropathy	Bulk expression
+HI00801	Microarray	Rheumatoid arthritis	Bulk expression
+HI00802	Microarray	ANCA-associated vasculitis	Bulk expression
+HI00803	Microarray	Psoriasis	Bulk expression
+HI00804	Microarray	Periodontitis	Bulk expression
+HI00805	Microarray	Ulcerative colitis	Bulk expression
+HI00806	Microarray	Systemic sclerosis	Bulk expression
+HI00807	Microarray	Chronic gastritis	Bulk expression
+HI00808	Microarray	Metabolic steatohepatitis	Bulk expression
+HI00809	Microarray	Sepsis	Bulk expression
+HI00810	Microarray	Psoriasis	Bulk expression
+HI00811	Microarray	Rheumatoid arthritis	Bulk expression
+HI00812	Microarray	COPD	Bulk expression
+HI00813	Microarray	Endometriosis	Bulk expression
+HI00814	Microarray	Ulcerative colitis	Bulk expression
+HI00815	Microarray	Crohn disease	Bulk expression
+HI00816	Microarray	Multiple sclerosis	Bulk expression
+HI00817	Microarray	ANCA-associated vasculitis	Bulk expression
+HI00818	Microarray	ANCA-associated vasculitis	Bulk expression
+HI00819	Microarray	COPD	Bulk expression
+HI00820	Microarray	COPD	Bulk expression
+HI00821	Microarray	Asthma	Bulk expression
+HI00822	Microarray	Psoriasis	Bulk expression
+HI00823	Microarray	Asthma	Bulk expression
+HI00824	Microarray	Rheumatoid arthritis	Bulk expression
+HI00825	Microarray	Multiple sclerosis	Bulk expression
+HI00826	Microarray	Systemic lupus erythematosus	Bulk expression
+HI00827	Microarray	Crohn disease	Bulk expression
+HI00828	Microarray	Systemic lupus erythematosus	Bulk expression
+HI00829	Microarray	Asthma	Bulk expression
+HI00830	Microarray	Atopic dermatitis	Bulk expression
+HI00831	Microarray	Atopic dermatitis	Bulk expression
+HI00832	Microarray	Atherosclerosis	Bulk expression
+HI00833	Microarray	Crohn disease	Bulk expression
+HI00834	Microarray	Rheumatoid arthritis	Bulk expression
+HI00835	Microarray	Celiac disease	Bulk expression
+HI00836	Microarray	COPD	Bulk expression
+HI00837	Microarray	Asthma | COPD	Bulk expression
+HI00838	Microarray	Crohn disease	Bulk expression
+HI00839	Microarray	Rheumatoid arthritis	Bulk expression
+HI00840	Microarray	COPD	Bulk expression
+HI00841	Microarray	Systemic lupus erythematosus | Lupus nephritis	Bulk expression
+HI00842	Microarray	Psoriasis	Bulk expression
+HI00843	Microarray	Celiac disease	Bulk expression
+HI00844	Microarray	Crohn disease	Bulk expression
+HI00845	Microarray	Crohn disease	Bulk expression
+HI00846	Microarray	Ulcerative colitis	Bulk expression
+HI00847	Microarray	Asthma	Bulk expression
+HI00848	Microarray	Celiac disease	Bulk expression
+HI00849	Microarray	Crohn disease	Bulk expression
+HI00850	Microarray	IgA nephropathy	Bulk expression
+HI00851	Microarray	Chronic gastritis	Bulk expression
+HI00852	Microarray	Atopic dermatitis	Bulk expression
+HI00853	Microarray	IgA nephropathy	Bulk expression
+HI00854	Microarray	Multiple sclerosis	Bulk expression
+HI00855	Microarray	Endometriosis	Bulk expression
+HI00856	Microarray	Psoriasis	Bulk expression
+HI00857	Microarray	Interstitial cystitis	Bulk expression
+HI00858	Microarray	COPD	Bulk expression
+HI00859	Microarray	Systemic sclerosis	Bulk expression
+HI00860	Microarray	Multiple sclerosis	Bulk expression
+HI00861	Microarray	Rhinitis	Bulk expression
+HI00862	Microarray	Rheumatoid arthritis	Bulk expression
+HI00863	Microarray	COPD	Bulk expression
+HI00864	Microarray	ANCA-associated vasculitis	Bulk expression
+HI00865	Microarray	COPD	Bulk expression
+HI00866	Microarray	Crohn disease | Ulcerative colitis | Primary biliary cholangitis	Bulk expression
+HI00867	Microarray	Endometriosis	Bulk expression
+HI00868	Microarray	Rheumatoid arthritis	Bulk expression
+HI00869	Microarray	Rheumatoid arthritis	Bulk expression
+HI00870	Microarray	Atopic dermatitis	Bulk expression
+HI00871	Microarray	Systemic lupus erythematosus	Bulk expression
+HI00872	Microarray	Sepsis	Bulk expression
+HI00873	Microarray	Sepsis	Bulk expression
+HI00874	Microarray	Rheumatoid arthritis	Bulk expression
+HI00875	Microarray	COPD	Bulk expression
+HI00876	Microarray	Crohn disease | Ulcerative colitis | Asthma | Rhinitis | Atherosclerosis | Psoriasis | Atopic dermatitis	Bulk expression
+HI00877	Microarray	COPD	Bulk expression
+HI00878	Microarray	Sepsis	Bulk expression
+HI00879	Microarray	Sepsis	Bulk expression
+HI00880	Microarray	Systemic lupus erythematosus	Bulk expression
+HI00881	Microarray	Asthma	Bulk expression
+HI00882	Microarray	Atopic dermatitis	Bulk expression
+HI00883	Microarray	Atopic dermatitis	Bulk expression
+HI00884	Microarray	Periodontitis	Bulk expression
+HI00885	Microarray	Atherosclerosis	Bulk expression
+HI00886	Microarray	IgA nephropathy	Bulk expression
+HI00887	Microarray	Crohn disease | Ulcerative colitis	Bulk expression
+HI00888	Microarray	Sepsis	Bulk expression
+HI00889	Microarray	Systemic lupus erythematosus	Bulk expression
+HI00890	Microarray	Metabolic steatohepatitis	Bulk expression
+HI00891	Microarray	Rheumatoid arthritis	Bulk expression
+HI00892	Microarray	Endometriosis	Bulk expression
+HI00893	Microarray	Sjögren syndrome	Bulk expression
+HI00894	Microarray	Dermatomyositis	Bulk expression
+HI00895	Microarray	Polymyositis | Dermatomyositis	Bulk expression
+HI00896	Microarray	Hidradenitis suppurativa	Bulk expression
+HI00897	Microarray	COPD	Bulk expression
+HI00898	Microarray	Sepsis	Bulk expression
+HI00899	Microarray	Rheumatoid arthritis	Bulk expression
+HI00900	Microarray	Multiple sclerosis	Bulk expression
+HI00901	Microarray	Chronic pancreatitis	Bulk expression
+HI00902	Microarray	Systemic sclerosis	Bulk expression
+HI00903	Microarray	Multiple sclerosis	Bulk expression
+HI00904	Microarray	Multiple sclerosis	Bulk expression
+HI00905	Microarray	Sepsis	Bulk expression
+HI00906	Microarray	Asthma	Bulk expression
+HI00907	Microarray	Sepsis	Bulk expression
+HI00908	Microarray	Rheumatoid arthritis	Bulk expression
+HI00909	Microarray	Ulcerative colitis	Bulk expression
+HI00910	Microarray	Axial spondyloarthritis	Bulk expression
+HI00911	Microarray	Systemic sclerosis	Bulk expression
+HI00912	Microarray	Sepsis	Bulk expression
+HI00913	Microarray	Sepsis	Bulk expression
+HI00914	Microarray	Asthma	Bulk expression
+HI00915	Microarray	Pemphigus	Bulk expression
+HI00916	Microarray	Multiple sclerosis	Bulk expression
+HI00917	Microarray	Sjögren syndrome	Bulk expression
+HI00918	Microarray	Multiple sclerosis	Bulk expression
+HI00919	Microarray	Endometriosis	Bulk expression
+HI00920	Microarray	Atopic dermatitis	Bulk expression
+HI00921	Microarray	Hidradenitis suppurativa	Bulk expression
+HI00922	Microarray	Psoriasis	Bulk expression
+HI00923	Microarray	Psoriasis	Bulk expression
+HI00924	Microarray	Asthma	Bulk expression
+HI00925	Microarray	Sepsis	Bulk expression
+HI00926	Microarray	Sepsis	Bulk expression
+HI00927	Microarray	Sepsis	Bulk expression
+HI00928	Microarray	Asthma	Bulk expression
+HI00929	Microarray	COPD	Bulk expression
+HI00930	Microarray	Rheumatoid arthritis	Bulk expression
+HI00931	Microarray	COPD	Bulk expression
+HI00932	Microarray	Sepsis	Bulk expression
+HI00933	Microarray	Rheumatoid arthritis	Bulk expression
+HI00934	Microarray	COPD	Bulk expression
+HI00935	Microarray	Systemic sclerosis	Bulk expression
+HI00936	Microarray	Sjögren syndrome	Bulk expression
+HI00937	Microarray	Atopic dermatitis	Bulk expression
+HI00938	Microarray	Multiple sclerosis	Bulk expression
+HI00939	Microarray	Asthma | Rhinitis	Bulk expression
+HI00940	Microarray	Asthma | Rhinitis	Bulk expression
+HI00941	Microarray	Psoriasis	Bulk expression
+HI00942	Microarray	Sepsis	Bulk expression
+HI00943	Microarray	Rheumatoid arthritis	Bulk expression
+HI00944	Microarray	Rheumatoid arthritis	Bulk expression
+HI00945	Microarray	Sepsis	Bulk expression
+HI00946	Microarray	Sepsis	Bulk expression
+HI00947	Microarray	Dermatomyositis	Bulk expression
+HI00948	Microarray	Sjögren syndrome	Bulk expression
+HI00949	Microarray	Asthma	Bulk expression
+HI00950	Microarray	Chronic pancreatitis	Bulk expression
+HI00951	Microarray	Systemic lupus erythematosus	Bulk expression
+HI00952	Microarray	Crohn disease	Bulk expression
+HI00953	Microarray	Ulcerative colitis	Bulk expression
+HI00954	Microarray	Asthma	Bulk expression
+HI00955	Microarray	Psoriasis	Bulk expression
+HI00956	Microarray	Endometriosis	Bulk expression
+HI00957	Microarray	Ulcerative colitis	Bulk expression
+HI00958	Microarray	Systemic sclerosis	Bulk expression
+HI00959	Microarray	Atopic dermatitis	Bulk expression
+HI00960	Microarray	Asthma	Bulk expression
+HI00961	Microarray	COPD	Bulk expression
+HI00962	Microarray	Hidradenitis suppurativa	Bulk expression
+HI00963	Microarray	Asthma	Bulk expression
+HI00964	Microarray	Asthma	Bulk expression
+HI00965	Microarray	IgA nephropathy	Bulk expression
+HI00966	Microarray	Asthma | COPD	Bulk expression
+HI00967	Microarray	Crohn disease | Ulcerative colitis	Bulk expression
+HI00968	Microarray	COPD	Bulk expression
+HI00969	Microarray	COPD	Bulk expression
+HI00970	Microarray	Multiple sclerosis	Bulk expression
+HI00971	Microarray	Psoriasis	Bulk expression
+HI00972	Microarray	Sepsis	Bulk expression
+HI00973	Microarray	Atopic dermatitis	Bulk expression
+HI00974	Microarray	COPD	Bulk expression
+HI00975	Microarray	Multiple sclerosis	Bulk expression
+HI00976	Microarray	IgA nephropathy	Bulk expression
+HI00977	Microarray	Multiple sclerosis	Bulk expression
+HI00978	Microarray	Rheumatoid arthritis	Bulk expression
+HI00979	Microarray	Psoriasis | Atopic dermatitis	Bulk expression
+HI00980	Microarray	Rheumatoid arthritis	Bulk expression
+HI00981	Microarray	Rheumatoid arthritis	Bulk expression
+HI00982	Microarray	Rheumatoid arthritis	Bulk expression
+HI00983	Microarray	Systemic lupus erythematosus	Bulk expression
+HI00984	Microarray	Rheumatoid arthritis	Bulk expression
+HI00985	Microarray	Rheumatoid arthritis	Bulk expression
+HI00986	Microarray	Rheumatoid arthritis	Bulk expression
+HI00987	Microarray	Sepsis	Bulk expression
+HI00988	Microarray	Periodontitis	Bulk expression
+HI00989	Microarray	Multiple sclerosis	Bulk expression
+HI00990	Microarray	Crohn disease | Ulcerative colitis	Bulk expression
+HI00991	Microarray	Crohn disease | Ulcerative colitis	Bulk expression
+HI00992	Microarray	Rhinitis	Bulk expression
+HI00993	Microarray	Autoimmune hepatitis | Primary biliary cholangitis | Metabolic steatohepatitis	Bulk expression
+HI00994	Microarray	Psoriasis	Bulk expression
+HI00995	Microarray	Periodontitis	Bulk expression
+HI00996	Microarray	Psoriasis | Atopic dermatitis	Bulk expression
+HI00997	Microarray	Psoriasis	Bulk expression
+HI00998	Microarray	Still disease	Bulk expression
+HI00999	Microarray	Multiple sclerosis	Bulk expression
+HI01000	Microarray	Asthma	Bulk expression
+HI01001	Microarray	Psoriasis	Bulk expression
+HI01002	Microarray	Asthma	Bulk expression
+HI01003	Microarray	Sepsis	Bulk expression
+HI01004	Microarray	Sepsis	Bulk expression
+HI01005	Microarray	Psoriasis	Bulk expression
+HI01006	Microarray	Crohn disease | Ulcerative colitis	Bulk expression
+HI01007	Microarray	COPD	Bulk expression
+HI01008	Microarray	Multiple sclerosis	Bulk expression
+HI01009	Microarray	Crohn disease	Bulk expression
+HI01010	Microarray	Behçet disease	Bulk expression
+HI01011	Microarray	Chronic pancreatitis	Bulk expression
+HI01012	Microarray	Rheumatoid arthritis	Bulk expression
+HI01013	Microarray	Systemic sclerosis	Bulk expression
+HI01014	Microarray	Multiple sclerosis	Bulk expression
+HI01015	Microarray	Multiple sclerosis	Bulk expression
+HI01016	Microarray	Atopic dermatitis	Bulk expression
+HI01017	Microarray	Metabolic steatohepatitis	Bulk expression
+HI01018	Microarray	Endometriosis	Bulk expression
+HI01019	Microarray	Sjögren syndrome	Bulk expression
+HI01020	Microarray	Crohn disease	Bulk expression
+HI01021	Microarray	Rheumatoid arthritis	Bulk expression
+HI01022	Microarray	Sjögren syndrome	Bulk expression
+HI01023	Microarray	Rheumatoid arthritis | Systemic lupus erythematosus | Still disease	Bulk expression
+HI01024	Microarray	Psoriasis	Bulk expression
+HI01025	Microarray	Peri-implantitis	Bulk expression
+HI01026	Microarray	COPD	Bulk expression
+HI01027	Microarray	Systemic sclerosis	Bulk expression
+HI01028	Microarray	Asthma	Bulk expression
+HI01029	Microarray	Crohn disease | Ulcerative colitis	Bulk expression
+HI01030	Microarray	IgA nephropathy	Bulk expression
+HI01031	Microarray	IgA nephropathy	Bulk expression
+HI01032	Microarray	Systemic sclerosis	Bulk expression
+HI01033	Microarray	Asthma	Bulk expression
+HI01034	Microarray	Myocarditis	Bulk expression
+HI01035	Microarray	Psoriasis | Atopic dermatitis	Bulk expression
+HI01036	Microarray	Asthma	Bulk expression
+HI01037	Microarray	Psoriasis	Bulk expression
+HI01038	Microarray	Asthma | Rhinitis	Bulk expression
+HI01039	Microarray	ANCA-associated vasculitis	Bulk expression
+HI01040	Microarray	Systemic lupus erythematosus	Bulk expression
+HI01041	Microarray	Asthma	Bulk expression
+HI01042	Microarray	Psoriasis | Atopic dermatitis	Bulk expression
+HI01043	Microarray	Psoriasis	Bulk expression
+HI01044	Microarray	Crohn disease	Bulk expression
+HI01045	Microarray	Axial spondyloarthritis	Bulk expression
+HI01046	Microarray	ANCA-associated vasculitis	Bulk expression
+HI01047	Microarray	Multiple sclerosis	Companion data
+HI01048	Microarray	Multiple sclerosis	Bulk expression
+HI01049	Microarray	Multiple sclerosis	Bulk expression
+HI01050	Microarray	Asthma | Rhinitis	Bulk expression
+HI01051	Microarray	Multiple sclerosis	Bulk expression
+HI01052	Microarray	Psoriasis	Bulk expression
+HI01053	Microarray	Psoriasis	Bulk expression
+HI01054	Microarray	COPD	Bulk expression
+HI01055	Microarray	Rhinosinusitis	Bulk expression
+HI01056	Microarray	Rheumatoid arthritis	Bulk expression
+HI01057	Microarray	Asthma	Bulk expression
+HI01058	Microarray	Systemic lupus erythematosus | Lupus nephritis	Bulk expression
+HI01059	Microarray	Atherosclerosis	Bulk expression
+HI01060	Microarray	Psoriasis	Bulk expression
+HI01061	Microarray	Endometriosis	Bulk expression
+HI01062	Microarray	COPD	Bulk expression
+HI01063	Microarray	Psoriasis	Bulk expression
+HI01064	Microarray	Asthma	Bulk expression
+HI01065	Microarray	Polymyositis | Dermatomyositis	Bulk expression
+HI01066	Microarray	Metabolic steatohepatitis	Bulk expression
+HI01067	Microarray	Vitiligo	Bulk expression
+HI01068	Microarray	Rheumatoid arthritis	Bulk expression
+HI01069	Microarray	Ulcerative colitis	Bulk expression
+HI01070	Microarray	Crohn disease	Bulk expression
+HI01071	Microarray	Systemic sclerosis	Bulk expression
+HI01072	Microarray	Asthma	Bulk expression
+HI01073	Microarray	Systemic lupus erythematosus	Bulk expression
+HI01074	Microarray	Crohn disease	Bulk expression
+HI01075	Microarray	Crohn disease	Bulk expression
+HI01076	Microarray	Behçet disease	Bulk expression
+HI01077	Microarray	COPD	Bulk expression
+HI01078	Microarray	Asthma	Bulk expression
+HI01079	Microarray	Ulcerative colitis	Bulk expression
+HI01080	Microarray	COPD	Bulk expression
+HI01081	Microarray	Chronic pancreatitis	Bulk expression
+HI01082	Microarray	Hidradenitis suppurativa	Bulk expression
+HI01083	Microarray	Asthma	Bulk expression
+HI01084	Microarray	Multiple sclerosis	Bulk expression
+HI01085	Microarray	Rheumatoid arthritis	Bulk expression
+HI01086	Microarray	Systemic lupus erythematosus	Bulk expression
+HI01087	Microarray	COPD	Bulk expression
+HI01088	Microarray	Asthma	Bulk expression
+HI01089	Microarray	Periodontitis	Bulk expression
+HI01090	Microarray	Multiple sclerosis	Bulk expression
+HI01091	Microarray	Rheumatoid arthritis	Bulk expression
+HI01092	Microarray	Asthma	Bulk expression
+HI01093	Microarray	Behçet disease	Bulk expression
+HI01094	Microarray	Ulcerative colitis	Bulk expression
+HI01095	Microarray	Psoriasis	Bulk expression
+HI01096	Microarray	Multiple sclerosis	Bulk expression
+HI01097	Microarray	Psoriasis	Bulk expression
+HI01098	Microarray	Sjögren syndrome	Bulk expression
+HI01099	Microarray	Multiple sclerosis	Bulk expression
+HI01100	Microarray	Endometriosis	Bulk expression
+HI01101	Microarray	Asthma | Rhinitis | Rhinosinusitis	Bulk expression
+HI01102	Microarray	Multiple sclerosis	Bulk expression
+HI01103	Microarray	Periodontitis	Bulk expression
+HI01104	Microarray	Ulcerative colitis	Bulk expression
+HI01105	Microarray	Sepsis	Bulk expression
+HI01106	Microarray	Rheumatoid arthritis	Bulk expression
+HI01107	Microarray	Systemic sclerosis	Bulk expression
+HI01108	Microarray	Multiple sclerosis	Bulk expression
+HI01109	Microarray	Crohn disease	Bulk expression
+HI01110	Microarray	Crohn disease | Ulcerative colitis	Bulk expression
+HI01111	Microarray	Sepsis	Bulk expression
+HI01112	Microarray	Multiple sclerosis	Bulk expression
+HI01113	Microarray	Rheumatoid arthritis	Bulk expression
+HI01114	Microarray	Asthma	Bulk expression
+HI01115	Microarray	Metabolic steatohepatitis	Bulk expression
+HI01116	Microarray	Systemic sclerosis	Bulk expression
+HI01117	Microarray	Axial spondyloarthritis	Bulk expression
+HI01118	Microarray	Asthma	Bulk expression
+HI01119	Microarray	Ulcerative colitis	Bulk expression
+HI01120	Microarray	Ulcerative colitis	Bulk expression
+HI01121	Microarray	Ulcerative colitis	Bulk expression
+HI01122	Microarray	COPD	Bulk expression
+HI01123	Microarray	Multiple sclerosis	Bulk expression
+HI01124	Microarray	Multiple sclerosis	Bulk expression
+HI01125	Microarray	IgA nephropathy	Bulk expression
+HI01126	Microarray	Metabolic steatohepatitis	Bulk expression
+HI01127	Microarray	Crohn disease	Bulk expression
+HI01128	Microarray	Sepsis	Bulk expression
+HI01129	Microarray	Sepsis	Bulk expression
+HI01130	Microarray	Multiple sclerosis	Bulk expression
+HI01131	Microarray	Polymyositis | Dermatomyositis	Bulk expression
+HI01132	Microarray	Multiple sclerosis	Bulk expression
+HI01133	Microarray	Asthma	Bulk expression
+HI01134	Microarray	Asthma | Rhinitis	Bulk expression
+HI01135	Microarray	Multiple sclerosis	Bulk expression
+HI01136	Microarray	Asthma	Bulk expression
+HI01137	Microarray	Psoriasis	Bulk expression
+HI01138	Microarray	Rheumatoid arthritis	Bulk expression
+HI01139	Microarray	Systemic lupus erythematosus	Bulk expression
+HI01140	Microarray	Systemic sclerosis	Bulk expression
+HI01141	Microarray	COPD	Bulk expression
+HI01142	Microarray	COPD	Bulk expression
+HI01143	Microarray	COPD	Bulk expression
+HI01144	Microarray	IgA nephropathy	Bulk expression
+HI01145	Microarray	Rheumatoid arthritis	Bulk expression
+HI01146	Microarray	Asthma	Bulk expression
+HI01147	Microarray	Periodontitis	Bulk expression
+HI01148	Microarray	Psoriasis | Atopic dermatitis | Hidradenitis suppurativa	Bulk expression
+HI01149	Microarray	Asthma	Bulk expression
+HI01150	Microarray	Sepsis	Bulk expression
+HI01151	Microarray	Asthma	Bulk expression
+HI01152	Microarray	Asthma	Bulk expression
+HI01153	Microarray	Atherosclerosis	Bulk expression
+HI01154	Microarray	COPD	Bulk expression
+HI01155	Microarray	Sepsis	Bulk expression
+HI01156	Microarray	Sepsis	Bulk expression
+HI01157	Microarray	Rheumatoid arthritis	Bulk expression
+HI01158	Microarray	Asthma	Bulk expression
+HI01159	Microarray	ANCA-associated vasculitis	Bulk expression
+HI01160	Microarray	Rheumatoid arthritis	Bulk expression
+HI01161	Microarray	Systemic lupus erythematosus	Bulk expression
+HI01162	Microarray	Asthma	Bulk expression
+HI01163	Microarray	Multiple sclerosis	Bulk expression
+HI01164	Microarray	Psoriasis	Bulk expression
+HI01165	Microarray	Atopic dermatitis	Bulk expression
+HI01166	Microarray	Psoriasis	Bulk expression
+HI01167	Microarray	Guillain–Barré syndrome	Bulk expression
+HI01168	Microarray	Rheumatoid arthritis	Bulk expression
+HI01169	Microarray	Endometriosis	Bulk expression
+HI01170	Microarray	Rheumatoid arthritis	Bulk expression
+HI01171	Microarray	Asthma	Bulk expression
+HI01172	Microarray	Systemic lupus erythematosus	Bulk expression
+HI01173	Microarray	Atopic dermatitis	Bulk expression
+HI01174	Microarray	COPD	Bulk expression
+HI01175	Microarray	Lupus nephritis	Bulk expression
+HI01176	Microarray	Multiple sclerosis	Bulk expression
+HI01177	Microarray	Sepsis	Bulk expression
+HI01178	Microarray	Multiple sclerosis	Bulk expression
+HI01179	Microarray	Multiple sclerosis	Bulk expression
+HI01180	Microarray	Dermatomyositis	Bulk expression
+HI01181	Microarray	Rheumatoid arthritis	Bulk expression
+HI01182	Microarray	Systemic sclerosis	Bulk expression
+HI01183	Microarray	Crohn disease | Ulcerative colitis	Bulk expression
+HI01184	Microarray	Peri-implantitis	Bulk expression
+HI01185	Microarray	Psoriasis	Bulk expression
+HI01186	Microarray	Rheumatoid arthritis	Bulk expression
+HI01187	Microarray	IgA nephropathy	Bulk expression
+HI01188	Microarray	IgA nephropathy	Bulk expression
+HI01189	Microarray	Asthma	Bulk expression
+HI01190	Microarray	Asthma	Bulk expression
+HI01191	Microarray	Rheumatoid arthritis | Systemic lupus erythematosus	Bulk expression
+HI01192	Microarray	Crohn disease | Ulcerative colitis	Bulk expression
+HI01193	Microarray	Rhinosinusitis	Bulk expression
+HI01194	Microarray	Metabolic steatohepatitis	Bulk expression
+HI01195	Microarray	Rheumatoid arthritis	Bulk expression
+HI01196	Microarray	COPD	Bulk expression
+HI01197	Microarray	Recurrent aphthous stomatitis	Bulk expression
+HI01198	Microarray	Ulcerative colitis	Bulk expression
+HI01199	Microarray	Atherosclerosis	Bulk expression
+HI01200	Microarray	Macrophage activation syndrome	Bulk expression
+HI01201	Microarray	IgA nephropathy	Bulk expression
+HI01202	Microarray	Systemic lupus erythematosus	Bulk expression
+HI01203	Microarray	Multiple sclerosis	Bulk expression
+HI01204	Microarray	Multiple sclerosis	Bulk expression
+HI01205	Microarray	COPD	Bulk expression
+HI01206	Microarray	Atherosclerosis	Bulk expression
+HI01207	Microarray	Endometriosis	Bulk expression
+HI01208	Microarray	Multiple sclerosis	Bulk expression
+HI01209	Microarray	Rheumatoid arthritis	Bulk expression
+HI01210	Microarray	Rheumatoid arthritis	Bulk expression
+HI01211	Microarray	Oral lichen planus	Bulk expression
+HI01212	Microarray	Systemic sclerosis	Bulk expression
+HI01213	Microarray	Systemic lupus erythematosus	Bulk expression
+HI01214	Microarray	Rheumatoid arthritis | Axial spondyloarthritis	Bulk expression
+HI01215	Microarray	Polymyositis | Dermatomyositis	Bulk expression
+HI01216	Microarray	Psoriasis	Bulk expression
+HI01217	Microarray	Psoriasis	Bulk expression
+HI01218	Microarray	Sjögren syndrome	Bulk expression
+HI01219	Microarray	Rheumatoid arthritis	Bulk expression
+HI01220	Microarray	Sjögren syndrome	Bulk expression
+HI01221	Microarray	Asthma	Bulk expression
+HI01222	Microarray	Asthma	Bulk expression
+HI01223	Microarray	Asthma	Bulk expression
+HI01224	Microarray	Atherosclerosis	Bulk expression
+HI01225	Microarray	Asthma	Bulk expression
+HI01226	Microarray	Psoriasis	Bulk expression
+HI01227	Microarray	Psoriasis	Bulk expression
+HI01228	Microarray	Multiple sclerosis	Bulk expression
+HI01229	Microarray	Multiple sclerosis	Bulk expression
+HI01230	Microarray	Multiple sclerosis	Bulk expression
+HI01231	Microarray	Multiple sclerosis	Bulk expression
+HI01232	Microarray	Asthma	Bulk expression
+HI01233	Microarray	Asthma	Bulk expression
+HI01234	Microarray	Asthma	Bulk expression
+HI01235	Microarray	COPD	Bulk expression
+HI01236	Microarray	Rheumatoid arthritis | Crohn disease	Bulk expression
+HI01237	Microarray	Rheumatoid arthritis	Bulk expression
+HI01238	Microarray	Multiple sclerosis	Bulk expression
+HI01239	Microarray	Rheumatoid arthritis	Bulk expression
+HI01240	Microarray	Ulcerative colitis	Bulk expression
+HI01241	Microarray	Asthma	Bulk expression
+HI01242	Microarray	Atherosclerosis	Bulk expression
+HI01243	Microarray	Rhinitis	Bulk expression
+HI01244	Microarray	Periodontitis	Bulk expression
+HI01245	Microarray	Multiple sclerosis	Bulk expression
+HI01246	Microarray	Asthma	Bulk expression
+HI01247	Microarray	Asthma | Rhinitis	Bulk expression
+HI01248	Microarray	Rhinitis	Bulk expression
+HI01249	Microarray	Rhinitis	Bulk expression
+HI01250	Microarray	Multiple sclerosis	Bulk expression
+HI01251	Microarray	Systemic sclerosis	Bulk expression
+HI01252	Microarray	Systemic sclerosis	Bulk expression
+HI01253	Microarray	Systemic sclerosis	Bulk expression
+HI01254	Microarray	Asthma	Bulk expression
+HI01255	Microarray	Atherosclerosis	Bulk expression
+HI01256	Microarray	Systemic lupus erythematosus	Bulk expression
+HI01257	Microarray	Systemic sclerosis	Bulk expression
+HI01258	Microarray	Rheumatoid arthritis	Bulk expression
+HI01259	Microarray	Rheumatoid arthritis	Bulk expression
+HI01260	Microarray	Systemic lupus erythematosus	Bulk expression
+HI01261	Microarray	Asthma	Bulk expression
+HI01262	Microarray	Asthma | Rhinitis	Bulk expression
+HI01263	Microarray	Dermatomyositis	Bulk expression
+HI01264	Microarray	Multiple sclerosis	Bulk expression
+HI01265	Microarray	Ulcerative colitis	Bulk expression
+HI01266	Microarray	Crohn disease | Ulcerative colitis	Bulk expression
+HI01267	Microarray	Systemic lupus erythematosus	Bulk expression
+HI01268	Microarray	Systemic lupus erythematosus	Bulk expression
+HI01269	Microarray	Sepsis	Bulk expression
+HI01270	Microarray	IgA nephropathy	Bulk expression
+HI01271	Microarray	Endometriosis	Bulk expression
+HI01272	Microarray	COPD	Bulk expression
+HI01273	Microarray	Psoriasis	Bulk expression
+HI01274	Microarray	Psoriasis	Bulk expression
+HI01275	Microarray	Ulcerative colitis	Bulk expression
+HI01276	Microarray	Sepsis	Bulk expression
+HI01277	Microarray	Polymyositis | Dermatomyositis	Bulk expression
+HI01278	Microarray	Sjögren syndrome	Bulk expression
+HI01279	Microarray	Metabolic steatohepatitis	Bulk expression
+HI01280	Microarray	Crohn disease | Ulcerative colitis	Bulk expression
+HI01281	Microarray	Rheumatoid arthritis	Bulk expression
+HI01282	Microarray	Ulcerative colitis	Bulk expression
+HI01283	Microarray	Dermatomyositis	Bulk expression
+HI01284	Microarray	Rhinitis	Bulk expression
+HI01285	Microarray	Systemic lupus erythematosus	Bulk expression
+HI01286	Microarray	IgA nephropathy	Bulk expression
+HI01287	Microarray	COPD	Bulk expression
+HI01288	Microarray	Ulcerative colitis	Bulk expression
+HI01289	Microarray	Endometriosis	Bulk expression
+HI01290	Microarray	Sjögren syndrome	Bulk expression
+HI01291	Microarray	Asthma | Rhinitis	Bulk expression
+HI01292	Microarray	Ulcerative colitis	Bulk expression
+HI01293	Microarray	Endometriosis	Bulk expression
+HI01294	Microarray	Oral lichen planus	Bulk expression
+HI01295	Microarray	Multiple sclerosis	Bulk expression
+HI01296	Microarray	Psoriasis	Bulk expression
+HI01297	Microarray	Vitiligo	Bulk expression
+HI01298	Microarray	Ulcerative colitis	Bulk expression
+HI01299	Microarray	Psoriasis	Bulk expression
+HI01300	Microarray	Psoriasis	Bulk expression
+HI01301	Microarray	Dermatomyositis	Bulk expression
+HI01302	Microarray	Acne vulgaris	Bulk expression
+HI01303	Microarray	Pemphigus	Bulk expression
+HI01304	Microarray	Sepsis	Bulk expression
+HI01305	Microarray	Asthma	Bulk expression
+HI01306	Microarray	COPD	Bulk expression
+HI01307	Microarray	Psoriasis	Bulk expression
+HI01308	Microarray	Rheumatoid arthritis	Bulk expression
+HI01309	Microarray	Systemic lupus erythematosus	Bulk expression
+HI01310	Microarray	Rheumatoid arthritis	Bulk expression
+HI01311	Microarray	Rheumatoid arthritis	Bulk expression
+HI01312	Microarray	Rheumatoid arthritis	Bulk expression
+HI01313	Microarray	Chronic gastritis	Bulk expression
+HI01314	Microarray	COPD	Bulk expression
+HI01315	Microarray	Systemic sclerosis	Bulk expression
+HI01316	Microarray	COPD	Bulk expression
+HI01317	Microarray	Rheumatoid arthritis	Bulk expression
+HI01318	Microarray	Atopic dermatitis	Bulk expression
+HI01319	Microarray	COPD	Bulk expression
+HI01320	Microarray	COPD	Bulk expression
+HI01321	Microarray	Still disease	Bulk expression
+HI01322	Microarray	Psoriasis	Bulk expression
+HI01323	Microarray	Rheumatoid arthritis | Psoriatic arthritis | Psoriasis	Bulk expression
+HI01324	Microarray	Interstitial cystitis	Bulk expression
+HI01325	Microarray	Peri-implantitis	Bulk expression
+HI01326	Microarray	Sepsis	Bulk expression
+HI01327	Microarray	Endometriosis	Bulk expression
+HI01328	Microarray	Systemic sclerosis	Bulk expression
+HI01329	Microarray	Psoriasis	Bulk expression
+HI01330	Microarray	Endometriosis	Bulk expression
+HI01331	Microarray	ANCA-associated vasculitis	Bulk expression
+HI01332	Microarray	Multiple sclerosis	Bulk expression
+HI01333	Microarray	Asthma	Bulk expression
+HI01334	Microarray	IgA nephropathy	Bulk expression
+HI01335	Microarray	Asthma	Bulk expression
+HI01336	Microarray	Metabolic steatohepatitis	Bulk expression
+HI01337	Microarray	Crohn disease | Ulcerative colitis	Bulk expression
+HI01338	Microarray	Rheumatoid arthritis	Bulk expression
+HI01339	Microarray	Atopic dermatitis	Bulk expression
+HI01340	Microarray	COPD	Bulk expression
+HI01341	Microarray	Rhinitis	Bulk expression
+HI01342	Microarray	Atopic dermatitis	Bulk expression
+HI01343	Microarray	Multiple sclerosis	Bulk expression
+HI01344	Microarray	Metabolic steatohepatitis	Bulk expression
+HI01345	Microarray	Systemic lupus erythematosus	Bulk expression
+HI01346	Microarray	Systemic lupus erythematosus | Lupus nephritis	Bulk expression
+HI01347	Microarray	Metabolic steatohepatitis	Bulk expression
+HI01348	Microarray	Asthma	Bulk expression
+HI01349	Microarray	Endometriosis	Bulk expression
+HI01350	Microarray	Systemic sclerosis	Bulk expression
+HI01351	Microarray	Rheumatoid arthritis	Bulk expression
+HI01352	Microarray	COPD	Bulk expression
+HI01353	Microarray	Acne vulgaris	Bulk expression
+HI01354	Microarray	Asthma	Bulk expression
+HI01355	Microarray	Rheumatoid arthritis	Bulk expression
+HI01356	Microarray	Ulcerative colitis	Bulk expression
+HI01357	Microarray	Asthma	Bulk expression
+HI01358	Microarray	Asthma	Bulk expression
+HI01359	Microarray	Systemic sclerosis	Bulk expression
+HI01360	Microarray	Sepsis	Bulk expression
+HI01361	Microarray	Systemic sclerosis	Bulk expression
+HI01362	Microarray	Asthma	Bulk expression
+HI01363	Microarray	Psoriasis	Bulk expression
+HI01364	Microarray	Rheumatoid arthritis	Bulk expression
+HI01365	Microarray	Sepsis	Bulk expression
+HI01366	Microarray	Systemic sclerosis	Bulk expression
+HI01367	Microarray	Crohn disease | Ulcerative colitis	Bulk expression
+HI01368	Microarray	Crohn disease	Bulk expression
+HI01369	Microarray	Metabolic steatohepatitis	Bulk expression
+HI01370	Microarray	Dermatomyositis	Bulk expression
+HI01371	Microarray	Sepsis	Bulk expression
+HI01372	Microarray	Multiple sclerosis	Bulk expression
+HI01373	Microarray	Crohn disease | Ulcerative colitis	Bulk expression
+HI01374	Microarray	Asthma	Bulk expression
+HI01375	Microarray	Periodontitis	Bulk expression
+HI01376	Microarray	Sepsis	Bulk expression
+HI01377	Microarray	Psoriasis	Bulk expression
+HI01378	Microarray	Ulcerative colitis	Bulk expression
+HI01379	Microarray	Rheumatoid arthritis	Bulk expression
+HI01380	Microarray	Psoriasis	Bulk expression
+HI01381	Microarray	Psoriasis	Bulk expression
+HI01382	Microarray	Psoriasis	Bulk expression
+HI01383	Microarray	Psoriasis	Bulk expression
+HI01384	Microarray	Sepsis	Bulk expression
+HI01385	Microarray	Systemic lupus erythematosus | IgA nephropathy | Lupus nephritis	Bulk expression
+HI01386	Microarray	Asthma	Bulk expression
+HI01387	Microarray	Sepsis	Bulk expression
+HI01388	Microarray	Sepsis	Bulk expression
+HI01389	Microarray	Crohn disease	Bulk expression
+HI01390	Microarray	COPD	Bulk expression
+HI01391	Microarray	Psoriasis	Bulk expression
+HI01392	Microarray	Sepsis	Bulk expression
+HI01393	Microarray	Behçet disease	Bulk expression
+HI01394	Microarray	Crohn disease	Bulk expression
+HI01395	Microarray	Rhinosinusitis	Bulk expression
+HI01396	Microarray	COPD	Bulk expression
+HI01397	Microarray	Rheumatoid arthritis	Bulk expression
+HI01398	Microarray	Chronic pancreatitis	Bulk expression
+HI01399	Microarray	Psoriasis	Bulk expression
+HI01400	Microarray	Rheumatoid arthritis	Bulk expression
+HI01401	Microarray	Systemic lupus erythematosus | ANCA-associated vasculitis | IgA nephropathy	Bulk expression
+HI01402	Microarray	Celiac disease	Bulk expression
+HI01403	Microarray	Systemic lupus erythematosus | Lupus nephritis	Bulk expression
+HI01404	Microarray	Systemic lupus erythematosus	Bulk expression
+HI01405	Microarray	Crohn disease	Bulk expression
+HI01406	Microarray	Asthma	Bulk expression
+HI01407	Microarray	Multiple sclerosis	Bulk expression
+HI01408	Microarray	Systemic sclerosis	Bulk expression
+HI01409	Microarray	Axial spondyloarthritis	Bulk expression
+HI01410	Microarray	Rheumatoid arthritis	Bulk expression
+HI01411	Microarray	IgA nephropathy	Bulk expression
+HI01412	Microarray	Asthma	Bulk expression
+HI01413	Microarray	Rheumatoid arthritis	Bulk expression
+HI01414	Microarray	Sepsis	Bulk expression
+HI01415	Microarray	Ulcerative colitis	Bulk expression
+HI01416	Microarray	Asthma	Bulk expression
+HI01417	Microarray	Crohn disease | Ulcerative colitis	Bulk expression
+HI01418	Microarray	Endometriosis	Bulk expression
+HI01419	Microarray	Psoriasis | Atopic dermatitis	Bulk expression
+HI01420	Microarray	Asthma	Bulk expression
+HI01421	Microarray	Asthma	Bulk expression
+HI01422	Microarray	Asthma	Bulk expression
+HI01423	Microarray	Still disease	Bulk expression
+HI01424	Microarray	Rheumatoid arthritis	Bulk expression
+HI01425	Microarray	Systemic sclerosis	Bulk expression
+HI01426	Microarray	Systemic sclerosis	Bulk expression
+HI01427	Microarray	Systemic sclerosis	Bulk expression
+HI01428	Microarray	Systemic sclerosis	Bulk expression
+HI01429	Microarray	COPD	Bulk expression
+HI01430	Microarray	Rheumatoid arthritis	Bulk expression
+HI01431	Microarray	COPD	Bulk expression
+HI01432	Microarray	Mucous membrane pemphigoid	Bulk expression
+HI01433	Microarray	Pulpitis	Bulk expression
+HI01434	Microarray	Still disease	Bulk expression
+HI01435	Microarray	Rheumatoid arthritis	Bulk expression
+HI01436	Microarray	Psoriasis	Bulk expression
+HI01437	Microarray	Systemic lupus erythematosus	Bulk expression
+HI01438	Microarray	Multiple sclerosis	Bulk expression
+HI01439	Microarray	Endometriosis	Bulk expression
+HI01440	Microarray	Asthma	Bulk expression
+HI01441	Microarray	Hidradenitis suppurativa	Bulk expression
+HI01442	Microarray	Psoriasis	Bulk expression
+HI01443	Microarray	Periodontitis	Bulk expression
+HI01444	Microarray	Sepsis	Bulk expression
+HI01445	Microarray	Vitiligo	Bulk expression
+HI01446	Microarray	Still disease	Bulk expression
+HI01447	Microarray	Sepsis	Bulk expression
+HI01448	Microarray	Rheumatoid arthritis	Bulk expression
+HI01449	Microarray	Sjögren syndrome	Bulk expression
+HI01450	Microarray	Systemic sclerosis	Published contrasts
+HI01451	Microarray	Sepsis	Bulk expression
+HI01452	Microarray	Multiple sclerosis	Bulk expression
+HI01453	Microarray	Systemic sclerosis	Bulk expression
+HI01454	Microarray	Systemic lupus erythematosus | Lupus nephritis	Bulk expression
+HI01455	Microarray	Sepsis	Bulk expression
+HI01456	Microarray	Chronic gastritis	Bulk expression
+HI01457	Microarray	Crohn disease	Bulk expression
+HI01458	Microarray	Metabolic steatohepatitis	Bulk expression
+HI01459	Microarray	Sjögren syndrome	Bulk expression
+HI01460	Microarray	Psoriasis	Bulk expression
+HI01461	Microarray	Still disease	Bulk expression
+HI01462	Microarray	Multiple sclerosis	Bulk expression
+HI01463	Microarray	Crohn disease	Bulk expression
+HI01464	Microarray	Sjögren syndrome	Bulk expression
+HI01465	Microarray	Asthma	Bulk expression
+HI01466	Microarray	COPD	Bulk expression
+HI01467	Microarray	COPD	Bulk expression
+HI01468	Microarray	Systemic sclerosis	Bulk expression
+HI01469	Microarray	Ulcerative colitis	Bulk expression
+HI01470	Microarray	Ulcerative colitis	Bulk expression
+HI01471	Microarray	Celiac disease	Bulk expression
+HI01472	Microarray	Systemic lupus erythematosus	Bulk expression
+HI01473	Microarray	Systemic lupus erythematosus	Bulk expression
+HI01474	Microarray	Systemic lupus erythematosus	Bulk expression
+HI01475	Microarray	Sepsis	Bulk expression
+HI01476	Microarray	Metabolic steatohepatitis	Bulk expression
+HI01477	Microarray	Asthma | Rhinitis	Bulk expression
+HI01478	Microarray	Pemphigus	Bulk expression
+HI01479	Microarray	COPD	Bulk expression
+HI01480	Microarray	Rheumatoid arthritis	Bulk expression
+HI01481	Microarray	Crohn disease	Bulk expression
+HI01482	Microarray	Vitiligo	Bulk expression
+HI01483	Microarray	Chronic pancreatitis	Bulk expression
+HI01484	Microarray	Ulcerative colitis	Bulk expression
+HI01485	Microarray	Primary biliary cholangitis	Bulk expression
+HI01486	Microarray	Rheumatoid arthritis	Bulk expression
+HI01487	Microarray	Sjögren syndrome	Bulk expression
+HI01488	Microarray	Rheumatoid arthritis | Systemic lupus erythematosus | Systemic sclerosis	Bulk expression
+HI01489	Microarray	Rheumatoid arthritis	Bulk expression
+HI01490	Microarray	IgA nephropathy	Bulk expression
+HI01491	Microarray	Endometriosis	Bulk expression
+HI01492	Microarray	Sjögren syndrome	Bulk expression
+HI01493	Microarray	Crohn disease | Ulcerative colitis	Bulk expression
+HI01494	Microarray	Systemic lupus erythematosus	Bulk expression
+HI01495	Microarray	COPD	Bulk expression
+HI01496	Microarray	Systemic sclerosis	Bulk expression
+HI01497	Microarray	Crohn disease	Bulk expression
+HI01498	Microarray	Atopic dermatitis	Bulk expression
+HI01499	Microarray	Polymyositis | Dermatomyositis	Bulk expression
+HI01500	Microarray	Crohn disease | Ulcerative colitis	Bulk expression
+HI01501	Microarray	Sepsis	Bulk expression
+HI01502	Microarray	Metabolic steatohepatitis	Bulk expression
+HI01503	Microarray	Sjögren syndrome	Bulk expression
+HI01504	Microarray	Rheumatoid arthritis	Bulk expression
+HI01505	Microarray	Myocarditis	Bulk expression
+HI01506	Microarray	Systemic lupus erythematosus | IgA nephropathy	Bulk expression
+HI01507	Microarray	Systemic lupus erythematosus | IgA nephropathy	Bulk expression
+HI01508	Microarray	Sepsis	Bulk expression
+HI01509	Microarray	Systemic lupus erythematosus	Bulk expression
+HI01510	Microarray	Atherosclerosis	Bulk expression
+HI01511	Small RNA	Chronic pancreatitis	Feature matrix
+HI01512	Small RNA	Multiple sclerosis	QC or annotation only
+HI01513	Small RNA	Rheumatoid arthritis	Feature matrix
+HI01514	Small RNA	Systemic sclerosis	Feature matrix
+HI01515	Small RNA	Systemic sclerosis	Feature matrix
+HI01516	Small RNA	Systemic lupus erythematosus	Feature matrix
+HI01517	Small RNA	Rheumatoid arthritis	Feature matrix
+HI01518	Small RNA	Sepsis	Feature matrix
+HI01519	Small RNA	Crohn disease	Feature matrix
+HI01520	Small RNA	COPD	Feature matrix
+HI01521	Small RNA	Ulcerative colitis	Feature matrix
+HI01522	Small RNA	Chronic pancreatitis	Feature matrix
+HI01523	Small RNA	Psoriasis	Feature matrix
+HI01524	Small RNA	Asthma	Feature matrix
+HI01525	Small RNA	Endometriosis	Feature matrix
+HI01526	Small RNA	Periodontitis	Summary features
+HI01527	Small RNA	Endometriosis	Feature matrix
+HI01528	Small RNA	Polymyositis | Dermatomyositis	Feature matrix
+HI01529	Small RNA	Chronic pancreatitis	Feature matrix
+HI01530	Small RNA	Chronic pancreatitis	Feature matrix
+HI01531	Small RNA	Psoriasis	Feature matrix
+HI01532	Small RNA	Ulcerative colitis	QC or annotation only
+HI01533	Small RNA	Systemic sclerosis	Feature matrix
+HI01534	Small RNA	Autoimmune hepatitis	Feature matrix
+HI01535	Small RNA	Asthma	Feature matrix
+HI01536	Small RNA	Psoriasis	Feature matrix
+HI01537	Small RNA	Behçet disease	Feature matrix
+HI01538	Small RNA	Rheumatoid arthritis	Feature matrix
+HI01539	Small RNA	Sepsis	Feature matrix
+HI01540	Small RNA	Atherosclerosis	Feature matrix
+HI01541	Small RNA	Asthma	Feature matrix
+HI01542	Small RNA	Endometriosis	Feature matrix
+HI01543	Small RNA	Asthma	Feature matrix
+HI01544	Small RNA	Multiple sclerosis	Feature matrix
+HI01545	Small RNA	Multiple sclerosis	Feature matrix
+HI01546	Small RNA	IgA nephropathy	Feature matrix
+HI01547	Small RNA	Atherosclerosis	Feature matrix
+HI01548	Small RNA	Psoriasis | Atopic dermatitis	Feature matrix
+HI01549	Small RNA	Asthma	Feature matrix
+HI01550	Small RNA	Psoriasis	Feature matrix
+HI01551	Small RNA	Rheumatoid arthritis	Feature matrix
+HI01552	Small RNA	Acute pancreatitis	Feature matrix
+HI01553	Small RNA	Multiple sclerosis	Feature matrix
+HI01554	Small RNA	Chronic pancreatitis	Feature matrix
+HI01555	Small RNA	Sepsis	Feature matrix
+HI01556	Small RNA	Psoriasis | Atopic dermatitis	Feature matrix
+HI01557	Small RNA	Crohn disease	Feature matrix
+HI01558	Small RNA	Multiple sclerosis	Feature matrix
+HI01559	Small RNA	Atherosclerosis	Feature matrix
+HI01560	Small RNA	Systemic lupus erythematosus | Lupus nephritis	Feature matrix
+HI01561	Small RNA	Psoriasis	Feature matrix
+HI01562	Small RNA	Sepsis	Feature matrix
+HI01563	Small RNA	Metabolic steatohepatitis	Feature matrix
+HI01564	Small RNA	Endometriosis	Feature matrix
+HI01565	Small RNA	Vitiligo	Feature matrix
+HI01566	Small RNA	Atherosclerosis	Feature matrix
+HI01567	Small RNA	Atherosclerosis	Feature matrix
+HI01568	Small RNA	COPD	Feature matrix
+HI01569	Small RNA	Psoriasis	Feature matrix
+HI01570	Small RNA	Metabolic steatohepatitis	Feature matrix
+HI01571	Small RNA	Multiple sclerosis	Feature matrix
+HI01572	Small RNA	Psoriasis	Feature matrix
+HI01573	Small RNA	Multiple sclerosis	Feature matrix
+HI01574	Small RNA	Atopic dermatitis	Feature matrix
+HI01575	Small RNA	Rheumatoid arthritis	Feature matrix
+HI01576	Small RNA	Endometriosis	Feature matrix
+HI01577	Small RNA	Crohn disease	Feature matrix
+HI01578	Small RNA	Endometriosis	Feature matrix
+HI01579	Small RNA	Asthma	Feature matrix
+HI01580	Small RNA	Systemic sclerosis	Feature matrix
+HI01581	Small RNA	Chronic pancreatitis	Feature matrix
+HI01582	Small RNA	Atherosclerosis	Feature matrix
+HI01583	Small RNA	Sepsis	Feature matrix
+HI01584	Small RNA	Chronic pancreatitis	Feature matrix
+HI01585	Small RNA	Chronic gastritis	Feature matrix
+HI01586	Small RNA	Primary biliary cholangitis	Feature matrix
+HI01587	Small RNA	Sepsis	Feature matrix
+HI01588	Small RNA	COPD	Feature matrix
+HI01589	Small RNA	Asthma	Feature matrix
+HI01590	Small RNA	IgA nephropathy	Feature matrix
+HI01591	Small RNA	Sepsis	Feature matrix
+HI01592	Small RNA	Rheumatoid arthritis	Feature matrix
+HI01593	Small RNA	Asthma	Feature matrix
+HI01594	Small RNA	Endometriosis	Feature matrix
+HI01595	Small RNA	Endometriosis	Feature matrix
+HI01596	Small RNA	Endometriosis	Feature matrix
+HI01597	Small RNA	Systemic lupus erythematosus	Feature matrix
+HI01598	Small RNA	Crohn disease	Feature matrix
+HI01599	Small RNA	Multiple sclerosis	Feature matrix
+HI01600	Small RNA	Endometriosis	Feature matrix
+HI01601	Small RNA	Rheumatoid arthritis	Feature matrix
+HI01602	Small RNA	Psoriasis	Feature matrix
+HI01603	Small RNA	Rheumatoid arthritis	Feature matrix
+HI01604	Small RNA	Multiple sclerosis	Feature matrix
+HI01605	Small RNA	Rheumatoid arthritis | Systemic sclerosis	Feature matrix
+HI01606	Small RNA	Sepsis	Companion data
+HI01607	Small RNA	Crohn disease | Ulcerative colitis	Feature matrix
+HI01608	Small RNA	Sepsis	Feature matrix
+HI01609	Small RNA	Sepsis	Feature matrix
+HI01610	Small RNA	Multiple sclerosis	Companion data
+HI01611	Small RNA	Systemic sclerosis	Feature matrix
+HI01612	Small RNA	Sepsis	Feature matrix
+HI01613	Small RNA	COPD | Multiple sclerosis | Periodontitis	Feature matrix
+HI01614	Small RNA	Rheumatoid arthritis	Feature matrix
+HI01615	Small RNA	Ulcerative colitis	Feature matrix
+HI01616	Small RNA	Rhinosinusitis	Feature matrix
+HI01617	Small RNA	Gout	Feature matrix
+HI01618	Small RNA	Periodontitis	Feature matrix
+HI01619	Small RNA	Sepsis	Feature matrix
+HI01620	Small RNA	Sepsis	Feature matrix
+HI01621	Small RNA	Chronic gastritis	Feature matrix
+HI01622	Small RNA	Rheumatoid arthritis	Feature matrix
+HI01623	Small RNA	Asthma	Feature matrix
+HI01624	Small RNA	Oral lichen planus	Feature matrix
+HI01625	Small RNA	Multiple sclerosis	Feature matrix
+HI01626	Small RNA	Systemic lupus erythematosus | Lupus nephritis	Feature matrix
+HI01627	Small RNA	Ulcerative colitis	Feature matrix
+HI01628	Small RNA	Multiple sclerosis	Feature matrix
+HI01629	Small RNA	Multiple sclerosis	Feature matrix
+HI01630	Small RNA	Ulcerative colitis	Feature matrix
+HI01631	Small RNA	Metabolic steatohepatitis	Feature matrix
+HI01632	Small RNA	Dermatomyositis	Feature matrix
+HI01633	Small RNA	COPD	Feature matrix
+HI01634	Small RNA	Rheumatoid arthritis	Feature matrix
+HI01635	Small RNA	Crohn disease | Ulcerative colitis	Feature matrix
+HI01636	Small RNA	Periodontitis	Feature matrix
+HI01637	Small RNA	COPD	Feature matrix
+HI01638	Small RNA	Periodontitis	Feature matrix
+HI01639	Small RNA	Metabolic steatohepatitis	Feature matrix
+HI01640	Small RNA	COPD | Multiple sclerosis | Psoriasis | Periodontitis	Feature matrix
+HI01641	Small RNA	Rheumatoid arthritis	Feature matrix
+HI01642	Small RNA	IgA nephropathy	Feature matrix
+HI01643	Small RNA	Asthma	Feature matrix
+HI01644	Small RNA	Crohn disease	Feature matrix
+HI01645	Small RNA	Ulcerative colitis	Feature matrix
+HI01646	Small RNA	Oral lichen planus	Feature matrix
+HI01647	Small RNA	Oral lichen planus	Feature matrix
+HI01648	Small RNA	Crohn disease	Feature matrix
+HI01649	Small RNA	Autoimmune hepatitis	Feature matrix
+HI01650	Small RNA	Crohn disease | Ulcerative colitis	Feature matrix
+HI01651	Small RNA	COPD	Feature matrix
+HI01652	Small RNA	Multiple sclerosis	Feature matrix
+HI01653	Small RNA	Multiple sclerosis	Feature matrix
+HI01654	Small RNA	Endometriosis	Feature matrix
+HI01655	Small RNA	Systemic lupus erythematosus	Feature matrix
+HI01656	Small RNA	Asthma	Feature matrix
+HI01657	Small RNA	Systemic lupus erythematosus	Feature matrix
+HI01658	Small RNA	Systemic sclerosis	Feature matrix
+HI01659	Small RNA	Ulcerative colitis	Feature matrix
+HI01660	Small RNA	Multiple sclerosis	Feature matrix
+HI01661	Small RNA	Periodontitis	Feature matrix
+HI01662	Small RNA	Rheumatoid arthritis	Feature matrix
+HI01663	Small RNA	Primary biliary cholangitis	Feature matrix
+HI01664	Small RNA	Polymyositis | Dermatomyositis	Feature matrix
+HI01665	Small RNA	Sepsis	Feature matrix
+HI01666	Small RNA	Polymyositis | Dermatomyositis	Feature matrix
+HI01667	Other ncRNA	Periodontitis	Feature matrix
+HI01668	Other ncRNA	Periodontitis	Feature matrix
+HI01669	Targeted RNA	Apical periodontitis	Feature matrix
+HI01670	Targeted RNA	Sepsis	Feature matrix
+HI01671	Targeted RNA	Periodontitis	Feature matrix
+HI01672	Targeted RNA	Systemic lupus erythematosus	Feature matrix
+HI01673	Targeted RNA	Asthma	Feature matrix
+HI01674	Targeted RNA	Endometriosis	Feature matrix
+HI01675	Targeted RNA	Endometriosis	Feature matrix
+HI01676	Targeted RNA	Endometriosis	Feature matrix
+HI01677	Targeted RNA	Sepsis	Feature matrix
+HI01678	Targeted RNA	Systemic sclerosis	Feature matrix
+HI01679	Targeted RNA	Systemic sclerosis	Feature matrix
+HI01680	Targeted RNA	Rheumatoid arthritis	Feature matrix
+HI01681	Targeted RNA	Multiple sclerosis	Feature matrix
+HI01682	Targeted RNA	Multiple sclerosis	Feature matrix
+HI01683	Targeted RNA	Asthma	Feature matrix
+HI01684	Targeted RNA	Celiac disease	Feature matrix
+HI01685	Targeted RNA	Atopic dermatitis	Feature matrix
+HI01686	Targeted RNA	Atopic dermatitis	Feature matrix
+HI01687	Targeted RNA	Rheumatoid arthritis	Feature matrix
+HI01688	Targeted RNA	Rheumatoid arthritis	Feature matrix
+HI01689	Targeted RNA	Psoriasis	Feature matrix
+HI01690	Targeted RNA	Celiac disease	Feature matrix
+HI01691	Targeted RNA	Celiac disease	Feature matrix
+HI01692	Targeted RNA	Celiac disease	Feature matrix
+HI01693	Targeted RNA	Celiac disease	Feature matrix
+HI01694	Targeted RNA	Celiac disease	Feature matrix
+HI01695	Targeted RNA	Celiac disease	Feature matrix
+HI01696	Targeted RNA	Rheumatoid arthritis	Feature matrix
+HI01697	Targeted RNA	Periodontitis	Feature matrix
+HI01698	Spatial RNA	Endometriosis	Spatial maps
+HI01699	Spatial RNA	Psoriatic arthritis	Regions or summary matrices
+HI01700	Spatial RNA	Ulcerative colitis	Spatial maps
+HI01701	Spatial RNA	Hidradenitis suppurativa	Spatial maps
+HI01702	Spatial RNA	Psoriasis | Atopic dermatitis	Spatial maps
+HI01703	Spatial RNA	Sjögren syndrome	Spatial maps
+HI01704	Spatial RNA	Sjögren syndrome	Spatial maps
+HI01705	Spatial RNA	Sjögren syndrome	Spatial maps
+HI01706	Spatial RNA	Sjögren syndrome	Spatial maps
+HI01707	Spatial RNA	Sjögren syndrome	Spatial maps
+HI01708	Spatial RNA	Sjögren syndrome	Spatial maps
+HI01709	Spatial RNA	Sjögren syndrome	Spatial maps
+HI01710	Spatial RNA	Sjögren syndrome	Spatial maps
+HI01711	Spatial RNA	Sjögren syndrome	Spatial maps
+HI01712	Spatial RNA	Sjögren syndrome	Spatial maps
+HI01713	Spatial RNA	Sjögren syndrome	Spatial maps
+HI01714	Spatial RNA	Multiple sclerosis	Spatial maps
+HI01715	Spatial RNA	Systemic lupus erythematosus	Regions or summary matrices
+HI01716	Spatial RNA	Ulcerative colitis	Regions or summary matrices
+HI01717	Spatial RNA	Psoriatic arthritis | Psoriasis	Spatial maps
+HI01718	Spatial RNA	Psoriasis | Atopic dermatitis	Spatial maps
+HI01719	Spatial RNA	Periodontitis	Spatial maps
+HI01720	Spatial RNA	Multiple sclerosis	Regions or summary matrices
+HI01721	Spatial RNA	Psoriasis	Spatial maps
+HI01722	Spatial RNA	Rheumatoid arthritis | Psoriatic arthritis	Regions or summary matrices
+HI01723	Spatial RNA	Psoriatic arthritis	Spatial maps
+HI01724	Spatial RNA	Rheumatoid arthritis	Spatial maps
+HI01725	Spatial RNA	Crohn disease | Ulcerative colitis	Spatial maps
+HI01726	Spatial RNA	Rhinosinusitis	Regions or summary matrices
+HI01727	Spatial RNA	COPD	Regions or summary matrices
+HI01728	Spatial RNA	Hidradenitis suppurativa	Spatial maps
+HI01729	Spatial RNA	Celiac disease	Spatial maps
+HI01730	Spatial RNA	Metabolic steatohepatitis	Regions or summary matrices
+HI01731	Spatial RNA	Endometriosis	Regions or summary matrices
+HI01732	Spatial RNA	Systemic lupus erythematosus | Lupus nephritis	Regions or summary matrices
+HI01733	Spatial RNA	Multiple sclerosis	Regions or summary matrices
+HI01734	Spatial RNA	IgA nephropathy	Spatial maps
+HI01735	Spatial RNA	Hidradenitis suppurativa	Regions or summary matrices
+HI01736	Spatial RNA	Endometriosis	Regions or summary matrices
+HI01737	Spatial RNA	Crohn disease	Spatial maps
+HI01738	Spatial RNA	Multiple sclerosis	Spatial maps
+HI01739	Spatial RNA	Atherosclerosis	Spatial maps
+HI01740	Spatial RNA	Multiple sclerosis	Regions or summary matrices
+HI01741	Spatial RNA	Ulcerative colitis	Spatial maps
+HI01742	Spatial RNA	Crohn disease	Spatial maps
+HI01743	Spatial RNA	Dermatomyositis	Spatial maps
+HI01744	Spatial RNA	Endometriosis	Spatial maps
+HI01745	Spatial RNA	COPD	Regions or summary matrices
+HI01746	Spatial RNA	Psoriasis | Hidradenitis suppurativa	Regions or summary matrices
+HI01747	Spatial RNA	Systemic lupus erythematosus | ANCA-associated vasculitis | Lupus nephritis | Anti-GBM disease	Spatial maps
+HI01748	Spatial RNA	Periodontitis	Spatial maps
+HI01749	Spatial RNA	Crohn disease	Spatial maps
+HI01750	Spatial RNA	Ulcerative colitis	Spatial maps
+HI01751	Spatial RNA	Crohn disease	Spatial maps
+HI01752	Spatial RNA	Peri-implantitis	Dissociated
+HI01753	Spatial RNA	COPD	Spatial maps
+HI01754	Spatial RNA	IgA nephropathy	Regions or summary matrices
+HI01755	Spatial RNA	COPD	Spatial maps
+HI01756	Spatial RNA	Psoriasis	Spatial maps
+HI01757	Spatial RNA	Myocarditis	Regions or summary matrices
+HI01758	Spatial RNA	COPD	Spatial maps
+HI01759	Spatial RNA	Vitiligo	Spatial maps
+HI01760	Spatial RNA	Psoriasis	Regions or summary matrices
+HI01761	Spatial RNA	Celiac disease	Spatial maps
+HI01762	Spatial RNA	Asthma	Regions or summary matrices
+HI01763	Spatial RNA	Atopic dermatitis	Spatial maps
+HI01764	Spatial RNA	Ulcerative colitis	Spatial maps
+HI01765	Spatial RNA	Rheumatoid arthritis	Spatial maps
+HI01766	Spatial RNA	Rheumatoid arthritis	Spatial maps
+HI01767	Spatial RNA	Psoriatic arthritis	Spatial maps
+HI01768	Spatial RNA	COPD	Spatial maps
+HI01769	Spatial RNA	Metabolic steatohepatitis	Spatial maps
+HI01770	Spatial RNA	Multiple sclerosis	Spatial maps
+HI01771	Spatial RNA	Endometriosis	Mirror
+HI01772	Spatial RNA	Periodontitis	Mirror
+HI01773	Spatial RNA	Rheumatoid arthritis	Loupe only
+HI01774	Spatial protein	Psoriasis | Atopic dermatitis	Linked RNA only
+HI01775	Histology	Hidradenitis suppurativa	Feature matrix
+HI01776	Histology	Ulcerative colitis	Feature matrix
+HI01777	Protein panel	Rheumatoid arthritis	Feature matrix
+HI01778	Protein panel	IgA nephropathy	Feature matrix
+HI01779	Protein panel	COPD	Feature matrix
+HI01780	Protein panel	Rheumatoid arthritis	Feature matrix
+HI01781	Protein panel	Asthma	Feature matrix
+HI01782	Protein panel	Still disease	Feature matrix
+HI01783	Protein panel	Asthma | Rhinitis	Feature matrix
+HI01784	Protein panel	Multiple sclerosis	Feature matrix
+HI01785	Protein panel	Systemic lupus erythematosus	Feature matrix
+HI01786	Protein panel	Rheumatoid arthritis | Systemic lupus erythematosus	Feature matrix
+HI01787	Protein panel	Multiple sclerosis	Feature matrix
+HI01788	Protein panel	Crohn disease | Ulcerative colitis	Feature matrix
+HI01789	Protein panel	Rheumatoid arthritis	Feature matrix
+HI01790	Protein panel	Rheumatoid arthritis	Feature matrix
+HI01791	Protein panel	Systemic lupus erythematosus	Feature matrix
+HI01792	Protein panel	Multiple sclerosis	Feature matrix
+HI01793	Protein panel	Multiple sclerosis	Feature matrix
+HI01794	Protein panel	Multiple sclerosis	Feature matrix
+HI01795	Protein panel	Crohn disease | Ulcerative colitis	Feature matrix
+HI01796	Protein panel	Rheumatoid arthritis	Feature matrix
+HI01797	Protein panel	Multiple sclerosis	Feature matrix
+HI01798	Protein panel	Systemic lupus erythematosus | Still disease | Macrophage activation syndrome	Feature matrix
+HI01799	Proteomics	Behçet disease | Still disease	Feature matrix
+HI01800	Proteomics	Rhinosinusitis	Feature matrix
+HI01801	Proteomics	Chronic pancreatitis	Feature matrix
+HI01802	Proteomics	Interstitial cystitis	Feature matrix
+HI01803	Proteomics	Atopic dermatitis	Summary features
+HI01804	Proteomics	Periodontitis	Feature matrix
+HI01805	Proteomics	Axial spondyloarthritis	Feature matrix
+HI01806	Proteomics	Recurrent aphthous stomatitis	Feature matrix
+HI01807	Proteomics	Sjögren syndrome	Feature matrix
+HI01808	Proteomics	Polymyositis | Dermatomyositis	Feature matrix
+HI01809	Proteomics	Autoimmune hepatitis | Primary biliary cholangitis	Feature matrix
+HI01810	Proteomics	Periodontitis	Feature matrix
+HI01811	Proteomics	ANCA-associated vasculitis	Feature matrix
+HI01812	Proteomics	Periodontitis	Feature matrix
+HI01813	Proteomics	Rheumatoid arthritis	Feature matrix
+HI01814	Proteomics	Behçet disease	Feature matrix
+HI01815	Proteomics	Celiac disease	Feature matrix
+HI01816	Proteomics	Hidradenitis suppurativa	Feature matrix
+HI01817	Proteomics	Acute pancreatitis | Sepsis	Summary features
+HI01818	Proteomics	Vitiligo	Feature matrix
+HI01819	Proteomics	Pulpitis	Feature matrix
+HI01820	Proteomics	Sepsis	QC or annotation only
+HI01821	Proteomics	COPD	Feature matrix
+HI01822	CITE / AbSeq	Multiple sclerosis	QC or annotation only
+HI01823	CITE / AbSeq	Ulcerative colitis	QC or annotation only
+HI01824	CITE / AbSeq	Multiple sclerosis	QC or annotation only
+HI01825	CITE / AbSeq	Periodontitis	QC or annotation only
+HI01826	CITE / AbSeq	Rheumatoid arthritis	QC or annotation only
+HI01827	CITE / AbSeq	Multiple sclerosis	QC or annotation only
+HI01828	CITE / AbSeq	Multiple sclerosis	Result tables
+HI01829	CITE / AbSeq	Rheumatoid arthritis	Result tables
+HI01830	Flow	Behçet disease | Still disease	Feature matrix
+HI01831	Flow	Multiple sclerosis	Companion data
+HI01832	CyTOF	Systemic lupus erythematosus | Lupus nephritis	Result tables
+HI01833	CyTOF	Sepsis	QC or annotation only
+HI01834	TCR / BCR	Multiple sclerosis	Feature matrix
+HI01835	TCR / BCR	Sjögren syndrome	Feature matrix
+HI01836	TCR / BCR	Systemic sclerosis	Feature matrix
+HI01837	TCR / BCR	Multiple sclerosis	Companion data
+HI01838	TCR / BCR	Multiple sclerosis	Feature matrix
+HI01839	TCR / BCR	Rheumatoid arthritis	Feature matrix
+HI01840	DNA methylation	Primary biliary cholangitis	Feature matrix
+HI01841	DNA methylation	Atherosclerosis	Feature matrix
+HI01842	DNA methylation	Multiple sclerosis	Feature matrix
+HI01843	DNA methylation	Crohn disease	Feature matrix
+HI01844	DNA methylation	Multiple sclerosis	Feature matrix
+HI01845	DNA methylation	Asthma	Feature matrix
+HI01846	DNA methylation	Asthma	Feature matrix
+HI01847	DNA methylation	Multiple sclerosis	Feature matrix
+HI01848	DNA methylation	Atherosclerosis	Feature matrix
+HI01849	DNA methylation	Asthma	Feature matrix
+HI01850	DNA methylation	Systemic lupus erythematosus	Feature matrix
+HI01851	DNA methylation	COPD	Feature matrix
+HI01852	DNA methylation	Rheumatoid arthritis	Feature matrix
+HI01853	DNA methylation	Multiple sclerosis	Feature matrix
+HI01854	DNA methylation	Crohn disease	Feature matrix
+HI01855	DNA methylation	Rheumatoid arthritis	Feature matrix
+HI01856	DNA methylation	Psoriasis	Feature matrix
+HI01857	DNA methylation	Systemic sclerosis	Feature matrix
+HI01858	DNA methylation	Systemic lupus erythematosus	Feature matrix
+HI01859	DNA methylation	Systemic lupus erythematosus	Feature matrix
+HI01860	DNA methylation	COPD	Feature matrix
+HI01861	DNA methylation	Celiac disease	Feature matrix
+HI01862	DNA methylation	Multiple sclerosis	Feature matrix
+HI01863	DNA methylation	Rheumatoid arthritis	Feature matrix
+HI01864	DNA methylation	Systemic lupus erythematosus	Feature matrix
+HI01865	DNA methylation	Endometriosis	Feature matrix
+HI01866	DNA methylation	Multiple sclerosis	Feature matrix
+HI01867	DNA methylation	Rheumatoid arthritis	Feature matrix
+HI01868	DNA methylation	Endometriosis	Feature matrix
+HI01869	DNA methylation	Rheumatoid arthritis	Feature matrix
+HI01870	DNA methylation	Rheumatoid arthritis	Feature matrix
+HI01871	DNA methylation	Crohn disease	Feature matrix
+HI01872	DNA methylation	Rheumatoid arthritis	Feature matrix
+HI01873	DNA methylation	Rheumatoid arthritis	Feature matrix
+HI01874	DNA methylation	Asthma	Feature matrix
+HI01875	DNA methylation	Crohn disease	Feature matrix
+HI01876	DNA methylation	Rheumatoid arthritis	Feature matrix
+HI01877	DNA methylation	Systemic sclerosis	Feature matrix
+HI01878	DNA methylation	Sjögren syndrome	Feature matrix
+HI01879	DNA methylation	Asthma	Feature matrix
+HI01880	DNA methylation	Asthma | COPD	Feature matrix
+HI01881	DNA methylation	Multiple sclerosis	Feature matrix
+HI01882	DNA methylation	Atherosclerosis	Feature matrix
+HI01883	DNA methylation	Multiple sclerosis	Feature matrix
+HI01884	DNA methylation	Psoriasis	Feature matrix
+HI01885	DNA methylation	IgA nephropathy	Feature matrix
+HI01886	DNA methylation	Atopic dermatitis	Feature matrix
+HI01887	DNA methylation	Atherosclerosis	Feature matrix
+HI01888	DNA methylation	Sepsis	Feature matrix
+HI01889	DNA methylation	Asthma	Feature matrix
+HI01890	DNA methylation	Asthma	Feature matrix
+HI01891	DNA methylation	Rheumatoid arthritis	Feature matrix
+HI01892	DNA methylation	Multiple sclerosis	Feature matrix
+HI01893	DNA methylation	Sjögren syndrome	Feature matrix
+HI01894	DNA methylation	Periodontitis | Gingivitis	Feature matrix
+HI01895	DNA methylation	Multiple sclerosis	Feature matrix
+HI01896	DNA methylation	Rheumatoid arthritis	Feature matrix
+HI01897	DNA methylation	Systemic sclerosis	Feature matrix
+HI01898	DNA methylation	Rheumatoid arthritis	Feature matrix
+HI01899	DNA methylation	Axial spondyloarthritis	Feature matrix
+HI01900	DNA methylation	Systemic lupus erythematosus	Feature matrix
+HI01901	DNA methylation	Myocarditis	Feature matrix
+HI01902	DNA methylation	Psoriatic arthritis | Psoriasis	Feature matrix
+HI01903	DNA methylation	Ulcerative colitis	Feature matrix
+HI01904	DNA methylation	Rheumatoid arthritis	Feature matrix
+HI01905	DNA methylation	Rheumatoid arthritis	Feature matrix
+HI01906	DNA methylation	Rheumatoid arthritis | Systemic lupus erythematosus | Dermatomyositis	Feature matrix
+HI01907	DNA methylation	Systemic sclerosis	Feature matrix
+HI01908	DNA methylation	Systemic lupus erythematosus	Feature matrix
+HI01909	DNA methylation	Asthma	Feature matrix
+HI01910	DNA methylation	Psoriatic arthritis | Psoriasis	Feature matrix
+HI01911	DNA methylation	Asthma	Feature matrix
+HI01912	DNA methylation	Systemic lupus erythematosus	Feature matrix
+HI01913	DNA methylation	Chronic gastritis	Feature matrix
+HI01914	DNA methylation	Crohn disease	Feature matrix
+HI01915	DNA methylation	Multiple sclerosis	Feature matrix
+HI01916	DNA methylation	Endometriosis	Feature matrix
+HI01917	DNA methylation	Still disease | Sepsis	Feature matrix
+HI01918	DNA methylation	Multiple sclerosis	Feature matrix
+HI01919	DNA methylation	Psoriatic arthritis | Psoriasis	Feature matrix
+HI01920	DNA methylation	Metabolic steatohepatitis	Feature matrix
+HI01921	DNA methylation	Multiple sclerosis	Feature matrix
+HI01922	DNA methylation	Sepsis	Feature matrix
+HI01923	DNA methylation	Asthma	Feature matrix
+HI01924	DNA methylation	Multiple sclerosis	Feature matrix
+HI01925	DNA methylation	Periodontitis	Feature matrix
+HI01926	DNA methylation	COPD	Feature matrix
+HI01927	DNA methylation	Systemic lupus erythematosus	Feature matrix
+HI01928	DNA methylation	Ulcerative colitis	Feature matrix
+HI01929	DNA methylation	Systemic sclerosis | Atherosclerosis	Feature matrix
+HI01930	DNA methylation	Sepsis	Feature matrix
+HI01931	DNA methylation	Psoriasis	Feature matrix
+HI01932	DNA methylation	Asthma	Summary features
+HI01933	DNA methylation	Psoriasis	Feature matrix
+HI01934	DNA methylation	Crohn disease | Ulcerative colitis	Feature matrix
+HI01935	DNA methylation	Crohn disease | Ulcerative colitis	Feature matrix
+HI01936	DNA methylation	Psoriasis | Atopic dermatitis	Feature matrix
+HI01937	DNA methylation	Sepsis	Feature matrix
+HI01938	DNA methylation	Asthma	Feature matrix
+HI01939	DNA methylation	Ulcerative colitis	Feature matrix
+HI01940	DNA methylation	Multiple sclerosis | Atherosclerosis | Sepsis	Feature matrix
+HI01941	DNA methylation	Asthma	Feature matrix
+HI01942	DNA methylation	Rheumatoid arthritis	Feature matrix
+HI01943	DNA methylation	Crohn disease | Ulcerative colitis	Feature matrix
+HI01944	DNA methylation	Asthma	Feature matrix
+HI01945	DNA methylation	Multiple sclerosis	Feature matrix
+HI01946	DNA methylation	Atherosclerosis	Feature matrix
+HI01947	DNA methylation	Rheumatoid arthritis	Feature matrix
+HI01948	DNA methylation	Atherosclerosis	Feature matrix
+HI01949	DNA methylation	Rheumatoid arthritis	Feature matrix
+HI01950	DNA methylation	Endometriosis	Feature matrix
+HI01951	DNA methylation	Metabolic steatohepatitis	Feature matrix
+HI01952	DNA methylation	Endometriosis	Feature matrix
+HI01953	DNA methylation	Asthma	Feature matrix
+HI01954	DNA methylation	Periodontitis	Feature matrix
+HI01955	DNA methylation	COPD	Feature matrix
+HI01956	DNA methylation	Asthma	Feature matrix
+HI01957	DNA methylation	Endometriosis	Feature matrix
+HI01958	DNA methylation	Systemic lupus erythematosus	Feature matrix
+HI01959	DNA methylation	Systemic lupus erythematosus	Feature matrix
+HI01960	DNA methylation	Asthma	Feature matrix
+HI01961	DNA methylation	Periodontitis	Feature matrix
+HI01962	DNA methylation	Periodontitis	Feature matrix
+HI01963	DNA methylation	Metabolic steatohepatitis	Feature matrix
+HI01964	DNA methylation	Metabolic steatohepatitis	Feature matrix
+HI01965	DNA methylation	Metabolic steatohepatitis	Feature matrix
+HI01966	DNA methylation	Atherosclerosis	Feature matrix
+HI01967	DNA methylation	Psoriasis	Feature matrix
+HI01968	DNA methylation	COPD	Feature matrix
+HI01969	DNA methylation	Asthma	Feature matrix
+HI01970	DNA methylation	IgA nephropathy	Feature matrix
+HI01971	DNA methylation	Rheumatoid arthritis	Feature matrix
+HI01972	DNA methylation	Psoriasis	Feature matrix
+HI01973	DNA methylation	Endometriosis	Feature matrix
+HI01974	DNA methylation	Sjögren syndrome	Feature matrix
+HI01975	DNA methylation	Systemic lupus erythematosus	Feature matrix
+HI01976	DNA methylation	Rheumatoid arthritis	Feature matrix
+HI01977	DNA methylation	Systemic lupus erythematosus	Feature matrix
+HI01978	DNA methylation	Crohn disease	Feature matrix
+HI01979	DNA methylation	Systemic lupus erythematosus | Lupus nephritis	Feature matrix
+HI01980	DNA methylation	Celiac disease	Feature matrix
+HI01981	DNA methylation	Systemic lupus erythematosus	Feature matrix
+HI01982	DNA methylation	Asthma	Feature matrix
+HI01983	DNA methylation	Asthma	Feature matrix
+HI01984	DNA methylation	Rheumatoid arthritis	Feature matrix
+HI01985	DNA methylation	COPD	Feature matrix
+HI01986	DNA methylation	Crohn disease	Feature matrix
+HI01987	ATAC	Rheumatoid arthritis	Feature matrix
+HI01988	ATAC	Systemic lupus erythematosus	Feature matrix
+HI01989	ATAC	Rheumatoid arthritis	Feature matrix
+HI01990	ATAC	Rheumatoid arthritis	Feature matrix
+HI01991	ATAC	Axial spondyloarthritis	Feature matrix
+HI01992	ATAC	Systemic lupus erythematosus	Feature matrix
+HI01993	ATAC	Atopic dermatitis	Feature matrix
+HI01994	ATAC	Rheumatoid arthritis	Feature matrix
+HI01995	ATAC	Atopic dermatitis	Source only
+HI01996	ATAC	Multiple sclerosis	QC or annotation only
+HI01997	ATAC	Rheumatoid arthritis	Result tables
+HI01998	ATAC	Atopic dermatitis	Feature matrix
+HI01999	ATAC	Systemic lupus erythematosus	Feature matrix
+HI02000	ATAC	Crohn disease	Feature matrix
+HI02001	ATAC	Psoriatic arthritis	Feature matrix
+HI02002	ATAC	COPD	Feature matrix
+HI02003	ATAC	COPD	Feature matrix
+HI02004	ATAC	Crohn disease	QC or annotation only
+HI02005	ChIP	Rheumatoid arthritis	Feature matrix
+HI02006	ChIP	Rheumatoid arthritis	Feature matrix
+HI02007	ChIP	Rheumatoid arthritis	Feature matrix
+HI02008	ChIP	Rheumatoid arthritis	Feature matrix
+HI02009	ChIP	Axial spondyloarthritis	Feature matrix
+HI02010	ChIP	Psoriasis	Feature matrix
+HI02011	ChIP	Multiple sclerosis	Feature matrix
+HI02012	ChIP	Multiple sclerosis	Feature matrix
+HI02013	ChIP	Multiple sclerosis	Feature matrix
+HI02014	ChIP	Multiple sclerosis	Feature matrix
+HI02015	ChIP	Multiple sclerosis	Feature matrix
+HI02016	ChIP	Multiple sclerosis	Feature matrix
+HI02017	ChIP	Multiple sclerosis	Feature matrix
+HI02018	ChIP	Multiple sclerosis	Feature matrix
+HI02019	ChIP	Multiple sclerosis	Feature matrix
+HI02020	ChIP	Multiple sclerosis	Feature matrix
+HI02021	ChIP	Multiple sclerosis	Feature matrix
+HI02022	ChIP	Multiple sclerosis	Feature matrix
+HI02023	ChIP	Multiple sclerosis	Feature matrix
+HI02024	ChIP	Multiple sclerosis	Feature matrix
+HI02025	ChIP	Multiple sclerosis	Feature matrix
+HI02026	ChIP	Multiple sclerosis	Feature matrix
+HI02027	ChIP	Multiple sclerosis	Feature matrix
+HI02028	ChIP	Multiple sclerosis	Feature matrix
+HI02029	ChIP	Multiple sclerosis	Feature matrix
+HI02030	ChIP	Multiple sclerosis	Feature matrix
+HI02031	ChIP	Multiple sclerosis	Feature matrix
+HI02032	ChIP	Multiple sclerosis	Feature matrix
+HI02033	ChIP	Multiple sclerosis	Feature matrix
+HI02034	ChIP	Multiple sclerosis	Feature matrix
+HI02035	ChIP	Multiple sclerosis	Feature matrix
+HI02036	ChIP	Multiple sclerosis	Feature matrix
+HI02037	ChIP	Multiple sclerosis	Feature matrix
+HI02038	ChIP	Multiple sclerosis	Feature matrix
+HI02039	ChIP	Multiple sclerosis	Feature matrix
+HI02040	ChIP	Multiple sclerosis	Feature matrix
+HI02041	ChIP	Multiple sclerosis	Feature matrix
+HI02042	ChIP	Multiple sclerosis	Feature matrix
+HI02043	ChIP	Multiple sclerosis	Feature matrix
+HI02044	ChIP	Multiple sclerosis	Feature matrix
+HI02045	ChIP	Multiple sclerosis	Feature matrix
+HI02046	ChIP	Multiple sclerosis	Feature matrix
+HI02047	ChIP	Multiple sclerosis	Feature matrix
+HI02048	ChIP	Multiple sclerosis	Feature matrix
+HI02049	ChIP	Multiple sclerosis	Feature matrix
+HI02050	ChIP	Multiple sclerosis	Feature matrix
+HI02051	ChIP	Multiple sclerosis	Feature matrix
+HI02052	ChIP	Multiple sclerosis	Feature matrix
+HI02053	ChIP	Multiple sclerosis	Feature matrix
+HI02054	ChIP	Multiple sclerosis	Feature matrix
+HI02055	ChIP	Multiple sclerosis	Feature matrix
+HI02056	ChIP	Multiple sclerosis	Feature matrix
+HI02057	ChIP	Multiple sclerosis	Feature matrix
+HI02058	ChIP	Multiple sclerosis	Feature matrix
+HI02059	ChIP	Multiple sclerosis	Feature matrix
+HI02060	ChIP	Multiple sclerosis	Feature matrix
+HI02061	ChIP	Multiple sclerosis	Feature matrix
+HI02062	ChIP	Multiple sclerosis	Feature matrix
+HI02063	ChIP	Multiple sclerosis	Feature matrix
+HI02064	ChIP	Multiple sclerosis	Feature matrix
+HI02065	ChIP	Multiple sclerosis	Feature matrix
+HI02066	ChIP	Multiple sclerosis	Feature matrix
+HI02067	ChIP	Multiple sclerosis	Feature matrix
+HI02068	ChIP	Multiple sclerosis	Feature matrix
+HI02069	ChIP	Multiple sclerosis	Feature matrix
+HI02070	ChIP	Multiple sclerosis	Feature matrix
+HI02071	ChIP	Multiple sclerosis	Feature matrix
+HI02072	ChIP	Multiple sclerosis	Feature matrix
+HI02073	ChIP	Multiple sclerosis	Feature matrix
+HI02074	ChIP	Multiple sclerosis	Feature matrix
+HI02075	ChIP	Multiple sclerosis	Feature matrix
+HI02076	ChIP	Multiple sclerosis	Feature matrix
+HI02077	ChIP	Multiple sclerosis	Feature matrix
+HI02078	ChIP	Multiple sclerosis	Feature matrix
+HI02079	ChIP	Multiple sclerosis	Feature matrix
+HI02080	ChIP	Multiple sclerosis	Feature matrix
+HI02081	ChIP	Multiple sclerosis	Feature matrix
+HI02082	ChIP	Multiple sclerosis	Feature matrix
+HI02083	ChIP	Multiple sclerosis	Feature matrix
+HI02084	ChIP	Multiple sclerosis	Feature matrix
+HI02085	ChIP	Multiple sclerosis	Feature matrix
+HI02086	ChIP	Multiple sclerosis	Feature matrix
+HI02087	ChIP	Multiple sclerosis	Feature matrix
+HI02088	ChIP	Multiple sclerosis	Feature matrix
+HI02089	ChIP	Multiple sclerosis	Feature matrix
+HI02090	ChIP	Multiple sclerosis	Feature matrix
+HI02091	ChIP	Multiple sclerosis	Feature matrix
+HI02092	ChIP	Multiple sclerosis	Feature matrix
+HI02093	ChIP	Multiple sclerosis	Feature matrix
+HI02094	ChIP	Multiple sclerosis	Feature matrix
+HI02095	ChIP	Multiple sclerosis	Feature matrix
+HI02096	ChIP	Multiple sclerosis	Feature matrix
+HI02097	ChIP	Multiple sclerosis	Feature matrix
+HI02098	ChIP	Multiple sclerosis	Feature matrix
+HI02099	ChIP	Multiple sclerosis	Feature matrix
+HI02100	ChIP	Multiple sclerosis	Feature matrix
+HI02101	ChIP	Multiple sclerosis	Feature matrix
+HI02102	ChIP	Multiple sclerosis	Feature matrix
+HI02103	ChIP	Multiple sclerosis	Feature matrix
+HI02104	ChIP	Multiple sclerosis	Feature matrix
+HI02105	ChIP	Multiple sclerosis	Feature matrix
+HI02106	ChIP	Multiple sclerosis	Feature matrix
+HI02107	ChIP	Multiple sclerosis	Feature matrix
+HI02108	ChIP	Multiple sclerosis	Feature matrix
+HI02109	ChIP	Multiple sclerosis	Feature matrix
+HI02110	ChIP	Multiple sclerosis	Feature matrix
+HI02111	ChIP	Multiple sclerosis	Feature matrix
+HI02112	ChIP	Multiple sclerosis	Feature matrix
+HI02113	ChIP	Multiple sclerosis	Feature matrix
+HI02114	ChIP	Multiple sclerosis	Feature matrix
+HI02115	ChIP	Multiple sclerosis	Feature matrix
+HI02116	ChIP	Multiple sclerosis	Feature matrix
+HI02117	ChIP	Multiple sclerosis	Feature matrix
+HI02118	ChIP	Multiple sclerosis	Feature matrix
+HI02119	ChIP	Multiple sclerosis	Feature matrix
+HI02120	ChIP	Multiple sclerosis	Feature matrix
+HI02121	ChIP	Multiple sclerosis	Feature matrix
+HI02122	ChIP	Multiple sclerosis	Feature matrix
+HI02123	ChIP	Multiple sclerosis	Feature matrix
+HI02124	ChIP	Multiple sclerosis	Feature matrix
+HI02125	ChIP	Multiple sclerosis	Feature matrix
+HI02126	ChIP	Multiple sclerosis	Feature matrix
+HI02127	ChIP	Multiple sclerosis	Feature matrix
+HI02128	ChIP	NMOSD | Periodontitis | Sepsis	Feature matrix
+HI02129	ChIP	Multiple sclerosis	Feature matrix
+HI02130	ChIP	Multiple sclerosis	Feature matrix
+HI02131	ChIP	Multiple sclerosis	Feature matrix
+HI02132	ChIP	Multiple sclerosis	Feature matrix
+HI02133	ChIP	Multiple sclerosis	Feature matrix
+HI02134	ChIP	Multiple sclerosis	Feature matrix
+HI02135	ChIP	Multiple sclerosis	Feature matrix
+HI02136	ChIP	Multiple sclerosis	Feature matrix
+HI02137	ChIP	Multiple sclerosis	Feature matrix
+HI02138	ChIP	Multiple sclerosis	Feature matrix
+HI02139	ChIP	Multiple sclerosis	Feature matrix
+HI02140	ChIP	Multiple sclerosis	Feature matrix
+HI02141	ChIP	Multiple sclerosis	Feature matrix
+HI02142	ChIP	Multiple sclerosis	Feature matrix
+HI02143	ChIP	Multiple sclerosis	Feature matrix
+HI02144	ChIP	Multiple sclerosis	Feature matrix
+HI02145	ChIP	Multiple sclerosis	Feature matrix
+HI02146	ChIP	Multiple sclerosis	Feature matrix
+HI02147	ChIP	Multiple sclerosis	Feature matrix
+HI02148	ChIP	Multiple sclerosis	Feature matrix
+HI02149	ChIP	Multiple sclerosis	Feature matrix
+HI02150	ChIP	Multiple sclerosis	Feature matrix
+HI02151	ChIP	Multiple sclerosis	Feature matrix
+HI02152	ChIP	Multiple sclerosis	Feature matrix
+HI02153	ChIP	Multiple sclerosis	Feature matrix
+HI02154	ChIP	Multiple sclerosis	Feature matrix
+HI02155	ChIP	Multiple sclerosis	Feature matrix
+HI02156	ChIP	Multiple sclerosis	Feature matrix
+HI02157	ChIP	Multiple sclerosis	Feature matrix
+HI02158	ChIP	Endometriosis	Feature matrix
+HI02159	ChIP	Systemic lupus erythematosus | Psoriasis	Feature matrix
+HI02160	ChIP	Rheumatoid arthritis	Feature matrix
+HI02161	ChIP	Rheumatoid arthritis	Feature matrix
+HI02162	ChIP	Dermatomyositis	Feature matrix
+HI02163	ChIP	Multiple sclerosis	Feature matrix
+HI02164	ChIP	Asthma	Summary features
+HI02165	GWAS	Type 2 diabetes	Result tables
+HI02166	GWAS	Celiac disease	Result tables
+HI02167	GWAS	Rheumatoid arthritis	Result tables
+HI02168	GWAS	Crohn disease	Summary features
+HI02169	GWAS	Multiple sclerosis	Result tables
+HI02170	GWAS	Obesity	Result tables
+HI02171	GWAS	Primary biliary cholangitis	Summary features
+HI02172	GWAS	Gout	Result tables
+HI02173	GWAS	Alzheimer disease	Result tables
+HI02174	GWAS	Rheumatoid arthritis	Result tables
+HI02175	GWAS	Ulcerative colitis	Summary features
+HI02176	GWAS	Crohn disease	Result tables
+HI02177	GWAS	Ulcerative colitis	Result tables
+HI02178	GWAS	Primary biliary cholangitis	Result tables
+HI02179	GWAS	Systemic lupus erythematosus	Result tables
+HI02180	GWAS	Multiple sclerosis	Result tables
+HI02181	GWAS	Crohn disease	Result tables
+HI02182	GWAS	Ulcerative colitis	Result tables
+HI02183	GWAS	Type 2 diabetes	Result tables
+HI02184	GWAS	Asthma	Result tables
+HI02185	GWAS	Type 2 diabetes	Result tables
+HI02186	GWAS	Celiac disease	Result tables
+HI02187	GWAS	Psoriasis	Result tables
+HI02188	GWAS	Still disease	Result tables
+HI02189	GWAS	Axial spondyloarthritis	Result tables
+HI02190	GWAS	Multiple sclerosis	Result tables
+HI02191	GWAS	Rheumatoid arthritis	Result tables
+HI02192	GWAS	Primary biliary cholangitis	Result tables
+HI02193	GWAS	Systemic lupus erythematosus	Result tables
+HI02194	GWAS	Type 2 diabetes	Result tables
+HI02195	GWAS	NMOSD	Result tables
+HI02196	GWAS	Acne vulgaris	Result tables
+HI02197	GWAS	Type 2 diabetes	Result tables
+HI02198	GWAS	Asthma	Result tables
+HI02199	GWAS	Type 2 diabetes	Result tables
+HI02200	GWAS	Type 2 diabetes	Result tables
+HI02201	GWAS	Type 2 diabetes	Result tables
+HI02202	GWAS	Type 2 diabetes	Result tables
+HI02203	GWAS	Parkinson disease	Result tables
+HI02204	GWAS	Parkinson disease	Result tables
+HI02205	GWAS	Idiopathic pulmonary fibrosis	Result tables
+HI02206	GWAS	Type 2 diabetes	Result tables
+HI02207	GWAS	Alzheimer disease	Summary features
+HI02208	GWAS	Parkinson disease	Summary features
+HI02209	GWAS	Type 2 diabetes	Summary features
+HI02210	GWAS	Asthma	Summary features
+HI02211	GWAS	Systemic lupus erythematosus	Result tables
+HI02212	GWAS	Type 2 diabetes	Result tables
+HI02213	GWAS	Type 2 diabetes	Result tables
+HI02214	GWAS	Type 2 diabetes	Result tables
+HI02215	GWAS	Parkinson disease	Summary features
+HI02216	GWAS	Sepsis	Result tables
+HI02217	GWAS	Type 2 diabetes	Result tables
+HI02218	GWAS	Systemic lupus erythematosus	Result tables
+HI02219	GWAS	Type 2 diabetes	Summary features
+HI02220	GWAS	Rheumatoid arthritis	Result tables
+HI02221	GWAS	Sjögren syndrome	Result tables
+HI02222	GWAS	Psoriasis	Result tables
+HI02223	GWAS	Asthma	Result tables
+HI02224	GWAS	Type 2 diabetes	Result tables
+HI02225	GWAS	Guillain–Barré syndrome	Result tables
+HI02226	GWAS	Rhinitis	Result tables
+HI02227	GWAS	Sjögren syndrome	Result tables
+HI02228	GWAS	Psoriasis	Result tables
+HI02229	GWAS	Asthma	Result tables
+HI02230	GWAS	Type 2 diabetes	Result tables
+HI02231	GWAS	Guillain–Barré syndrome	Result tables
+HI02232	GWAS	Rhinitis	Result tables
+HI02233	GWAS	Systemic lupus erythematosus	Result tables
+HI02234	GWAS	Asthma	Result tables
+HI02235	GWAS	Axial spondyloarthritis	Result tables
+HI02236	GWAS	Axial spondyloarthritis	Result tables
+HI02237	GWAS	Celiac disease	Result tables
+HI02238	GWAS	Celiac disease	Result tables
+HI02239	GWAS	Multiple sclerosis	Result tables
+HI02240	GWAS	Multiple sclerosis	Result tables
+HI02241	GWAS	Psoriatic arthritis	Result tables
+HI02242	GWAS	Psoriatic arthritis	Result tables
+HI02243	GWAS	Psoriasis	Result tables
+HI02244	GWAS	Psoriasis	Result tables
+HI02245	GWAS	Rheumatoid arthritis	Result tables
+HI02246	GWAS	Rheumatoid arthritis	Result tables
+HI02247	GWAS	Sjögren syndrome	Result tables
+HI02248	GWAS	Sjögren syndrome	Result tables
+HI02249	GWAS	Systemic lupus erythematosus	Result tables
+HI02250	GWAS	Systemic lupus erythematosus	Result tables
+HI02251	GWAS	COPD	Result tables
+HI02252	GWAS	COPD	Result tables
+HI02253	GWAS	COPD	Result tables
+HI02254	GWAS	COPD	Result tables
+HI02255	GWAS	Idiopathic pulmonary fibrosis	Result tables
+HI02256	GWAS	Atopic dermatitis	Result tables
+HI02257	GWAS	Autoimmune hepatitis	Result tables
+HI02258	GWAS	Acute pancreatitis	Result tables
+HI02259	GWAS	Rhinitis	Result tables
+HI02260	GWAS	Asthma	Result tables
+HI02261	GWAS	Behçet disease	Result tables
+HI02262	GWAS	COPD	Result tables
+HI02263	GWAS	Chronic pancreatitis	Result tables
+HI02264	GWAS	Rhinosinusitis	Result tables
+HI02265	GWAS	Chronic gastritis	Result tables
+HI02266	GWAS	Endometriosis	Result tables
+HI02267	GWAS	IgA nephropathy	Result tables
+HI02268	GWAS	Myocarditis	Result tables
+HI02269	GWAS	Polymyositis	Result tables
+HI02270	GWAS	Parkinson disease	Result tables
+HI02271	GWAS	Periodontitis	Result tables
+HI02272	GWAS	Psoriasis	Result tables
+HI02273	GWAS	Rheumatoid arthritis	Result tables
+HI02274	GWAS	Systemic lupus erythematosus	Result tables
+HI02275	GWAS	Sjögren syndrome	Result tables
+HI02276	GWAS	Type 2 diabetes	Result tables
+HI02277	GWAS	Ulcerative colitis	Result tables
+HI02278	GWAS	Atopic dermatitis	Result tables
+HI02279	GWAS	Autoimmune hepatitis	Result tables
+HI02280	GWAS	Acute pancreatitis	Result tables
+HI02281	GWAS	Rhinitis	Result tables
+HI02282	GWAS	Asthma	Result tables
+HI02283	GWAS	Behçet disease	Result tables
+HI02284	GWAS	COPD	Result tables
+HI02285	GWAS	Chronic pancreatitis	Result tables
+HI02286	GWAS	Rhinosinusitis	Result tables
+HI02287	GWAS	Chronic gastritis	Result tables
+HI02288	GWAS	Endometriosis	Result tables
+HI02289	GWAS	IgA nephropathy	Result tables
+HI02290	GWAS	Myocarditis	Result tables
+HI02291	GWAS	Polymyositis	Result tables
+HI02292	GWAS	Parkinson disease	Result tables
+HI02293	GWAS	Periodontitis	Result tables
+HI02294	GWAS	Psoriasis	Result tables
+HI02295	GWAS	Rheumatoid arthritis	Result tables
+HI02296	GWAS	Systemic lupus erythematosus	Result tables
+HI02297	GWAS	Sjögren syndrome	Result tables
+HI02298	GWAS	Type 2 diabetes	Result tables
+HI02299	GWAS	Ulcerative colitis	Result tables
+HI02300	GWAS	Psoriasis	Result tables
+HI02301	GWAS	Psoriasis	Result tables
+HI02302	GWAS	Psoriasis	Result tables
+HI02303	GWAS	Crohn disease	Result tables
+HI02304	GWAS	Ulcerative colitis	Result tables
+HI02305	GWAS	Type 2 diabetes	Result tables
+HI02306	GWAS	Type 2 diabetes	Result tables
+HI02307	GWAS	Type 2 diabetes	Result tables
+HI02308	GWAS	Type 2 diabetes	Result tables
+HI02309	GWAS	Type 2 diabetes	Result tables
+HI02310	GWAS	Type 2 diabetes	Result tables
+HI02311	GWAS	Alzheimer disease	Result tables
+HI02312	GWAS	Atopic dermatitis	Result tables
+HI02313	GWAS	Atopic dermatitis	Result tables
+HI02314	GWAS	Asthma	Result tables
+HI02315	GWAS	Type 2 diabetes	Result tables
+HI02316	GWAS	Asthma	Result tables
+HI02317	GWAS	Type 2 diabetes	Result tables
+HI02318	GWAS	Rhinitis	Result tables
+HI02319	GWAS	Rhinosinusitis	Result tables
+HI02320	GWAS	Psoriasis	Result tables
+HI02321	GWAS	Ulcerative colitis	Result tables
+HI02322	GWAS	Rheumatoid arthritis	Result tables
+HI02323	GWAS	Gout	Result tables
+HI02324	GWAS	Parkinson disease	Result tables
+HI02325	GWAS	Parkinson disease	Result tables
+HI02326	GWAS	Parkinson disease	Result tables
+HI02327	GWAS	Type 2 diabetes	Result tables
+HI02328	GWAS	Type 2 diabetes	Result tables
+HI02329	GWAS	Type 2 diabetes	Result tables
+HI02330	GWAS	Gout	Result tables
+HI02331	GWAS	Parkinson disease	Result tables
+HI02332	GWAS	Multiple sclerosis	Result tables
+HI02333	GWAS	Guillain–Barré syndrome	Result tables
+HI02334	GWAS	Atherosclerosis	Result tables
+HI02335	GWAS	Atherosclerosis	Result tables
+HI02336	GWAS	ANCA-associated vasculitis	Result tables
+HI02337	GWAS	Rhinosinusitis	Result tables
+HI02338	GWAS	Rhinosinusitis	Result tables
+HI02339	GWAS	Asthma	Result tables
+HI02340	GWAS	Asthma	Result tables
+HI02341	GWAS	COPD	Result tables
+HI02342	GWAS	Periodontitis	Result tables
+HI02343	GWAS	Periodontitis	Result tables
+HI02344	GWAS	Crohn disease	Result tables
+HI02345	GWAS	Ulcerative colitis	Result tables
+HI02346	GWAS	Ulcerative colitis	Result tables
+HI02347	GWAS	Celiac disease	Result tables
+HI02348	GWAS	Primary biliary cholangitis	Result tables
+HI02349	GWAS	Acute pancreatitis	Result tables
+HI02350	GWAS	Chronic pancreatitis	Result tables
+HI02351	GWAS	Prostatitis	Result tables
+HI02352	GWAS	Prostatitis	Result tables
+HI02353	GWAS	Asthma | Rhinitis | Atopic dermatitis	Result tables
+HI02354	GWAS	Asthma | Rhinitis | Atopic dermatitis	Result tables
+HI02355	GWAS	Asthma | Rhinitis | Atopic dermatitis	Result tables
+HI02356	GWAS	Asthma | Rhinitis | Atopic dermatitis	Result tables
+HI02357	GWAS	Asthma | Rhinitis | Atopic dermatitis	Result tables
+HI02358	GWAS	Asthma | Rhinitis | Atopic dermatitis	Result tables
+HI02359	GWAS	Endometriosis	Result tables
+HI02360	GWAS	Systemic lupus erythematosus	Result tables
+HI02361	GWAS	Psoriasis	Result tables
+HI02362	GWAS	Psoriatic arthritis	Result tables
+HI02363	GWAS	Psoriasis	Result tables
+HI02364	GWAS	Sjögren syndrome	Result tables
+HI02365	GWAS	Systemic sclerosis	Result tables
+HI02366	GWAS	Rheumatoid arthritis	Result tables
+HI02367	GWAS	Axial spondyloarthritis	Result tables
+HI02368	GWAS	Sepsis	Result tables
+HI02369	GWAS	Atopic dermatitis	Result tables
+HI02370	GWAS	Primary biliary cholangitis	Result tables
+HI02371	GWAS	Asthma	Result tables
+HI02372	GWAS	Asthma	Result tables
+HI02373	GWAS	COPD	Result tables
+HI02374	GWAS	COPD	Result tables
+HI02375	GWAS	Type 2 diabetes	Result tables
+HI02376	GWAS	Type 2 diabetes	Result tables
+HI02377	GWAS	Multiple sclerosis	Result tables
+HI02378	GWAS	Multiple sclerosis	Result tables
+HI02379	GWAS	Parkinson disease	Result tables
+HI02380	GWAS	Parkinson disease	Result tables
+HI02381	GWAS	Axial spondyloarthritis	Result tables
+HI02382	GWAS	Axial spondyloarthritis	Result tables
+HI02383	GWAS	Systemic lupus erythematosus	Result tables
+HI02384	GWAS	Rhinitis	Result tables
+HI02385	GWAS	Rhinitis	Result tables
+HI02386	GWAS	Endometriosis	Result tables
+HI02387	GWAS	Endometriosis	Result tables
+HI02388	GWAS	Rhinosinusitis	Result tables
+HI02389	GWAS	Rhinosinusitis	Result tables
+HI02390	GWAS	Psoriasis	Result tables
+HI02391	GWAS	Psoriasis	Result tables
+HI02392	GWAS	Celiac disease	Result tables
+HI02393	GWAS	Celiac disease	Result tables
+HI02394	GWAS	Crohn disease	Result tables
+HI02395	GWAS	Crohn disease	Result tables
+HI02396	GWAS	Ulcerative colitis	Result tables
+HI02397	GWAS	Ulcerative colitis	Result tables
+HI02398	GWAS	Rheumatoid arthritis	Result tables
+HI02399	GWAS	Rheumatoid arthritis	Result tables
+HI02400	GWAS	Gout	Result tables
+HI02401	GWAS	Gout	Result tables
+HI02402	GWAS	Psoriatic arthritis	Result tables
+HI02403	GWAS	Psoriatic arthritis	Result tables
+HI02404	GWAS	Parkinson disease	Result tables
+HI02405	GWAS	Parkinson disease	Result tables
+HI02406	GWAS	Parkinson disease	Result tables
+HI02407	GWAS	Celiac disease	Result tables
+HI02408	GWAS	Asthma	Result tables
+HI02409	GWAS	COPD	Result tables
+HI02410	GWAS	COPD	Result tables
+HI02411	GWAS	Asthma	Result tables
+HI02412	GWAS	Axial spondyloarthritis	Result tables
+HI02413	GWAS	Axial spondyloarthritis	Result tables
+HI02414	GWAS	Axial spondyloarthritis	Result tables
+HI02415	GWAS	Axial spondyloarthritis	Result tables
+HI02416	GWAS	Axial spondyloarthritis	Result tables
+HI02417	GWAS	Sepsis	Result tables
+HI02418	GWAS	Sepsis	Result tables
+HI02419	GWAS	Sepsis	Result tables
+HI02420	GWAS	Type 2 diabetes	Result tables
+HI02421	GWAS	Type 2 diabetes	Result tables
+HI02422	GWAS	Type 2 diabetes	Result tables
+HI02423	GWAS	Parkinson disease	Result tables
+HI02424	GWAS	Alzheimer disease	Result tables
+HI02425	GWAS	Multiple sclerosis	Result tables
+HI02426	GWAS	Atherosclerosis	Result tables
+HI02427	GWAS	Atherosclerosis	Result tables
+HI02428	GWAS	Atherosclerosis	Result tables
+HI02429	GWAS	Rhinosinusitis	Result tables
+HI02430	GWAS	Rhinitis	Result tables
+HI02431	GWAS	Rhinitis	Result tables
+HI02432	GWAS	Rhinitis	Result tables
+HI02433	GWAS	Rhinitis	Result tables
+HI02434	GWAS	Rhinitis	Result tables
+HI02435	GWAS	Rhinosinusitis	Result tables
+HI02436	GWAS	Rhinosinusitis	Result tables
+HI02437	GWAS	COPD	Result tables
+HI02438	GWAS	COPD	Result tables
+HI02439	GWAS	COPD	Result tables
+HI02440	GWAS	COPD	Result tables
+HI02441	GWAS	COPD	Result tables
+HI02442	GWAS	Asthma	Result tables
+HI02443	GWAS	Asthma	Result tables
+HI02444	GWAS	Asthma	Result tables
+HI02445	GWAS	Asthma	Result tables
+HI02446	GWAS	Asthma	Result tables
+HI02447	GWAS	Asthma	Result tables
+HI02448	GWAS	Periodontitis	Result tables
+HI02449	GWAS	Periodontitis	Result tables
+HI02450	GWAS	Chronic gastritis	Result tables
+HI02451	GWAS	Crohn disease	Result tables
+HI02452	GWAS	Crohn disease	Result tables
+HI02453	GWAS	Crohn disease	Result tables
+HI02454	GWAS	Ulcerative colitis	Result tables
+HI02455	GWAS	Ulcerative colitis	Result tables
+HI02456	GWAS	Acute pancreatitis	Result tables
+HI02457	GWAS	Acute pancreatitis	Result tables
+HI02458	GWAS	Chronic pancreatitis	Result tables
+HI02459	GWAS	Celiac disease	Result tables
+HI02460	GWAS	Atopic dermatitis	Result tables
+HI02461	GWAS	Psoriatic arthritis	Result tables
+HI02462	GWAS	Psoriasis	Result tables
+HI02463	GWAS	Psoriasis	Result tables
+HI02464	GWAS	Acne vulgaris	Result tables
+HI02465	GWAS	Rheumatoid arthritis	Result tables
+HI02466	GWAS	Rheumatoid arthritis	Result tables
+HI02467	GWAS	Rheumatoid arthritis	Result tables
+HI02468	GWAS	Rheumatoid arthritis	Result tables
+HI02469	GWAS	Rheumatoid arthritis	Result tables
+HI02470	GWAS	Rheumatoid arthritis	Result tables
+HI02471	GWAS	Rheumatoid arthritis	Result tables
+HI02472	GWAS	Gout	Result tables
+HI02473	GWAS	Gout	Result tables
+HI02474	GWAS	Gout	Result tables
+HI02475	GWAS	Sjögren syndrome	Result tables
+HI02476	GWAS	Prostatitis	Result tables
+HI02477	GWAS	Prostatitis	Result tables
+HI02478	GWAS	Endometriosis	Result tables
+HI02479	GWAS	Endometriosis	Result tables
+HI02480	GWAS	Endometriosis	Result tables
+HI02481	GWAS	Asthma	Result tables
+HI02482	GWAS	Asthma	Result tables
+HI02483	GWAS	Asthma	Result tables
+HI02484	GWAS	Atopic dermatitis	Result tables
+HI02485	GWAS	COPD	Result tables
+HI02486	GWAS	COPD	Result tables
+HI02487	GWAS	Crohn disease	Result tables
+HI02488	GWAS	Ulcerative colitis	Result tables
+HI02489	GWAS	Rheumatoid arthritis	Result tables
+HI02490	GWAS	Type 2 diabetes	Result tables
+HI02491	GWAS	Type 2 diabetes	Result tables
+HI02492	GWAS	Obesity	Result tables
+HI02493	GWAS	Type 2 diabetes	Result tables
+HI02494	GWAS	Type 2 diabetes	Result tables
+HI02495	GWAS	Obesity	Result tables
+HI02496	GWAS	Rhinitis	Result tables
+HI02497	GWAS	Rhinitis	Result tables
+HI02498	GWAS	Rhinitis	Result tables
+HI02499	GWAS	Rhinitis	Result tables
+HI02500	GWAS	Rhinitis	Result tables
+HI02501	GWAS	Asthma	Result tables
+HI02502	GWAS	Asthma	Result tables
+HI02503	GWAS	Asthma	Result tables
+HI02504	GWAS	Asthma	Result tables
+HI02505	GWAS	Asthma	Result tables
+HI02506	GWAS	Type 2 diabetes	Result tables
+HI02507	GWAS	Type 2 diabetes	Result tables
+HI02508	GWAS	Type 2 diabetes	Result tables
+HI02509	GWAS	Type 2 diabetes	Result tables
+HI02510	GWAS	Type 2 diabetes	Result tables
+HI02511	GWAS	Type 2 diabetes	Result tables
+HI02512	GWAS	Parkinson disease	Result tables
+HI02513	GWAS	Parkinson disease	Result tables
+HI02514	GWAS	Parkinson disease	Result tables
+HI02515	GWAS	Crohn disease	Result tables
+HI02516	GWAS	Gout	Result tables
+HI02517	GWAS	Rheumatoid arthritis	Result tables
+HI02518	GWAS	Prostatitis	Result tables
+HI02519	GWAS	Rheumatoid arthritis	Result tables
+HI02520	GWAS	Ulcerative colitis	Result tables
+HI02521	GWAS	Rheumatoid arthritis	Result tables
+HI02522	GWAS	Rheumatoid arthritis	Result tables
+HI02523	GWAS	Rheumatoid arthritis	Result tables
+HI02524	GWAS	Rheumatoid arthritis	Result tables
+HI02525	GWAS	Rheumatoid arthritis	Result tables
+HI02526	GWAS	Rheumatoid arthritis	Result tables
+HI02527	GWAS	Atopic dermatitis	Result tables
+HI02528	GWAS	Endometriosis	Result tables
+HI02529	GWAS	Psoriatic arthritis	Result tables
+HI02530	GWAS	Systemic lupus erythematosus	Result tables
+HI02531	GWAS	Systemic lupus erythematosus	Result tables
+HI02532	GWAS	COPD	Result tables
+HI02533	GWAS	Acne vulgaris	Result tables
+HI02534	GWAS	Acute pancreatitis	Result tables
+HI02535	GWAS	Endometriosis	Result tables
+HI02536	GWAS	Sepsis	Result tables
+HI02537	GWAS	Type 2 diabetes	Result tables
+HI02538	GWAS	Parkinson disease	Result tables
+HI02539	GWAS	Alzheimer disease	Result tables
+HI02540	GWAS	Alzheimer disease	Result tables
+HI02541	GWAS	Parkinson disease	Result tables
+HI02542	GWAS	Hidradenitis suppurativa	Result tables
+HI02543	GWAS	Sepsis	Result tables
+HI02544	GWAS	Sepsis	Result tables
+HI02545	GWAS	Sepsis	Result tables
+HI02546	GWAS	Gout	Result tables
+HI02547	GWAS	Rheumatoid arthritis	Result tables
+HI02548	GWAS	Gout	Result tables
+HI02549	GWAS	Rheumatoid arthritis	Result tables
+HI02550	GWAS	Type 2 diabetes	Result tables
+HI02551	GWAS	Type 2 diabetes	Result tables
+HI02552	GWAS	Type 2 diabetes	Result tables
+HI02553	GWAS	Type 2 diabetes	Result tables
+HI02554	GWAS	Atopic dermatitis	Result tables
+HI02555	GWAS	Asthma	Result tables
+HI02556	GWAS	Type 2 diabetes	Result tables
+HI02557	GWAS	Type 2 diabetes	Result tables
+HI02558	GWAS	Type 2 diabetes	Result tables
+HI02559	GWAS	Parkinson disease	Result tables
+HI02560	GWAS	Asthma	Result tables
+HI02561	GWAS	Asthma	Result tables
+HI02562	GWAS	Asthma	Result tables
+HI02563	GWAS	Asthma	Result tables
+HI02564	GWAS	Asthma	Result tables
+HI02565	GWAS	Asthma	Result tables
+HI02566	GWAS	Asthma	Result tables
+HI02567	GWAS	Asthma	Result tables
+HI02568	GWAS	COPD	Result tables
+HI02569	GWAS	COPD	Result tables
+HI02570	GWAS	COPD	Result tables
+HI02571	GWAS	COPD	Result tables
+HI02572	GWAS	COPD	Result tables
+HI02573	GWAS	COPD	Result tables
+HI02574	GWAS	COPD	Result tables
+HI02575	GWAS	Gout	Result tables
+HI02576	GWAS	Gout	Result tables
+HI02577	GWAS	Gout	Result tables
+HI02578	GWAS	Gout	Result tables
+HI02579	GWAS	Gout	Result tables
+HI02580	GWAS	Gout	Result tables
+HI02581	GWAS	Gout	Result tables
+HI02582	GWAS	Idiopathic pulmonary fibrosis	Result tables
+HI02583	GWAS	Idiopathic pulmonary fibrosis	Result tables
+HI02584	GWAS	Idiopathic pulmonary fibrosis	Result tables
+HI02585	GWAS	Idiopathic pulmonary fibrosis	Result tables
+HI02586	GWAS	Idiopathic pulmonary fibrosis	Result tables
+HI02587	GWAS	Idiopathic pulmonary fibrosis	Result tables
+HI02588	GWAS	Idiopathic pulmonary fibrosis	Result tables
+HI02589	GWAS	Gout	Result tables
+HI02590	GWAS	Gout	Result tables
+HI02591	GWAS	Gout	Result tables
+HI02592	GWAS	Gout	Result tables
+HI02593	GWAS	Gout	Result tables
+HI02594	GWAS	Gout	Result tables
+HI02595	GWAS	Gout	Result tables
+HI02596	GWAS	Gout	Result tables
+HI02597	GWAS	Gout	Result tables
+HI02598	GWAS	Gout	Result tables
+HI02599	GWAS	Gout	Result tables
+HI02600	GWAS	Atopic dermatitis	Result tables
+HI02601	GWAS	Gout	Result tables
+HI02602	GWAS	Sepsis	Result tables
+HI02603	GWAS	Type 2 diabetes	Result tables
+HI02604	GWAS	Gout	Result tables
+HI02605	GWAS	Gout	Result tables
+HI02606	GWAS	Alzheimer disease	Result tables
+HI02607	GWAS	Parkinson disease	Result tables
+HI02608	GWAS	Multiple sclerosis	Result tables
+HI02609	GWAS	Myocarditis	Result tables
+HI02610	GWAS	Atherosclerosis	Result tables
+HI02611	GWAS	Rhinosinusitis	Result tables
+HI02612	GWAS	Rhinosinusitis	Result tables
+HI02613	GWAS	Rhinosinusitis	Result tables
+HI02614	GWAS	Rhinitis	Result tables
+HI02615	GWAS	Asthma	Result tables
+HI02616	GWAS	Asthma	Result tables
+HI02617	GWAS	COPD	Result tables
+HI02618	GWAS	Gingivitis	Result tables
+HI02619	GWAS	Periodontitis	Result tables
+HI02620	GWAS	Periodontitis	Result tables
+HI02621	GWAS	Periodontitis	Result tables
+HI02622	GWAS	Ulcerative colitis	Result tables
+HI02623	GWAS	Ulcerative colitis	Result tables
+HI02624	GWAS	Celiac disease	Result tables
+HI02625	GWAS	Primary biliary cholangitis	Result tables
+HI02626	GWAS	Acute pancreatitis	Result tables
+HI02627	GWAS	Chronic pancreatitis	Result tables
+HI02628	GWAS	Endometriosis	Result tables
+HI02629	GWAS	Vitiligo	Result tables
+HI02630	GWAS	Vitiligo	Result tables
+HI02631	GWAS	Systemic lupus erythematosus	Result tables
+HI02632	GWAS	Psoriasis	Result tables
+HI02633	GWAS	Psoriasis	Result tables
+HI02634	GWAS	Psoriasis	Result tables
+HI02635	GWAS	Psoriatic arthritis	Result tables
+HI02636	GWAS	Acne vulgaris	Result tables
+HI02637	GWAS	Sjögren syndrome	Result tables
+HI02638	GWAS	Systemic sclerosis	Result tables
+HI02639	GWAS	Rheumatoid arthritis	Result tables
+HI02640	GWAS	Axial spondyloarthritis	Result tables
+HI02641	GWAS	Sepsis	Result tables
+HI02642	GWAS	Sepsis	Result tables
+HI02643	GWAS	Type 2 diabetes	Result tables
+HI02644	GWAS	Alzheimer disease	Result tables
+HI02645	GWAS	Alzheimer disease	Result tables
+HI02646	GWAS	Alzheimer disease	Result tables
+HI02647	GWAS	Alzheimer disease	Result tables
+HI02648	GWAS	Crohn disease	Result tables
+HI02649	GWAS	Crohn disease	Result tables
+HI02650	GWAS	Ulcerative colitis	Result tables
+HI02651	GWAS	Ulcerative colitis	Result tables
+HI02652	GWAS	Alzheimer disease	Result tables
+HI02653	GWAS	Alzheimer disease	Result tables
+HI02654	GWAS	Alzheimer disease	Result tables
+HI02655	GWAS	Alzheimer disease	Result tables
+HI02656	GWAS	Alzheimer disease	Result tables
+HI02657	GWAS	Alzheimer disease	Result tables
+HI02658	GWAS	Alzheimer disease	Result tables
+HI02659	GWAS	Alzheimer disease	Result tables
+HI02660	GWAS	Alzheimer disease	Result tables
+HI02661	GWAS	Alzheimer disease	Result tables
+HI02662	GWAS	Alzheimer disease	Result tables
+HI02663	GWAS	Sepsis	Result tables
+HI02664	GWAS	Sepsis	Result tables
+HI02665	GWAS	Sepsis	Result tables
+HI02666	GWAS	Endometriosis	Result tables
+HI02667	GWAS	Asthma	Result tables
+HI02668	GWAS	COPD	Result tables
+HI02669	GWAS	Celiac disease	Result tables
+HI02670	GWAS	Crohn disease	Result tables
+HI02671	GWAS	Atopic dermatitis	Result tables
+HI02672	GWAS	Gout	Result tables
+HI02673	GWAS	Psoriasis	Result tables
+HI02674	GWAS	Type 2 diabetes	Result tables
+HI02675	GWAS	Ulcerative colitis	Result tables
+HI02676	GWAS	Vitiligo	Result tables
+HI02677	GWAS	Psoriasis	Result tables
+HI02678	GWAS	Sepsis	Result tables
+HI02679	GWAS	Sepsis	Result tables
+HI02680	GWAS	Sepsis	Result tables
+HI02681	GWAS	Sepsis	Result tables
+HI02682	GWAS	Type 2 diabetes	Result tables
+HI02683	GWAS	Type 2 diabetes	Result tables
+HI02684	GWAS	Type 2 diabetes	Result tables
+HI02685	GWAS	Type 2 diabetes	Result tables
+HI02686	GWAS	Type 2 diabetes	Result tables
+HI02687	GWAS	Parkinson disease	Result tables
+HI02688	GWAS	Alzheimer disease	Result tables
+HI02689	GWAS	Multiple sclerosis	Result tables
+HI02690	GWAS	Atherosclerosis	Result tables
+HI02691	GWAS	Rhinosinusitis	Result tables
+HI02692	GWAS	Rhinosinusitis	Result tables
+HI02693	GWAS	Rhinosinusitis	Result tables
+HI02694	GWAS	Rhinitis	Result tables
+HI02695	GWAS	Rhinitis	Result tables
+HI02696	GWAS	Rhinitis	Result tables
+HI02697	GWAS	Rhinitis	Result tables
+HI02698	GWAS	Rhinitis	Result tables
+HI02699	GWAS	Rhinitis	Result tables
+HI02700	GWAS	Rhinosinusitis	Result tables
+HI02701	GWAS	Rhinosinusitis	Result tables
+HI02702	GWAS	COPD	Result tables
+HI02703	GWAS	COPD	Result tables
+HI02704	GWAS	COPD	Result tables
+HI02705	GWAS	Asthma	Result tables
+HI02706	GWAS	Asthma	Result tables
+HI02707	GWAS	Asthma	Result tables
+HI02708	GWAS	Asthma	Result tables
+HI02709	GWAS	Asthma	Result tables
+HI02710	GWAS	Crohn disease	Result tables
+HI02711	GWAS	Ulcerative colitis	Result tables
+HI02712	GWAS	Atopic dermatitis	Result tables
+HI02713	GWAS	Atopic dermatitis	Result tables
+HI02714	GWAS	Atopic dermatitis	Result tables
+HI02715	GWAS	Atopic dermatitis	Result tables
+HI02716	GWAS	Atopic dermatitis	Result tables
+HI02717	GWAS	Atopic dermatitis	Result tables
+HI02718	GWAS	Atopic dermatitis	Result tables
+HI02719	GWAS	Psoriasis	Result tables
+HI02720	GWAS	Psoriasis	Result tables
+HI02721	GWAS	Acne vulgaris	Result tables
+HI02722	GWAS	Vitiligo	Result tables
+HI02723	GWAS	Rheumatoid arthritis	Result tables
+HI02724	GWAS	Rheumatoid arthritis	Result tables
+HI02725	GWAS	Rheumatoid arthritis	Result tables
+HI02726	GWAS	Rheumatoid arthritis	Result tables
+HI02727	GWAS	Gout	Result tables
+HI02728	GWAS	Gout	Result tables
+HI02729	GWAS	Gout	Result tables
+HI02730	GWAS	Systemic lupus erythematosus	Result tables
+HI02731	GWAS	Dermatomyositis	Result tables
+HI02732	GWAS	Systemic sclerosis	Result tables
+HI02733	GWAS	Axial spondyloarthritis	Result tables
+HI02734	GWAS	Celiac disease	Result tables
+HI02735	GWAS	Asthma	Result tables
+HI02736	GWAS	Asthma	Result tables
+HI02737	GWAS	Psoriasis	Result tables
+HI02738	GWAS	Psoriasis	Result tables
+HI02739	GWAS	Crohn disease	Result tables
+HI02740	GWAS	Ulcerative colitis	Result tables
+HI02741	GWAS	Type 2 diabetes	Result tables
+HI02742	GWAS	Type 2 diabetes	Result tables
+HI02743	GWAS	Type 2 diabetes	Result tables
+HI02744	GWAS	Gout	Result tables
+HI02745	GWAS	Gout	Result tables
+HI02746	GWAS	Gout	Result tables
+HI02747	GWAS	Gout	Result tables
+HI02748	GWAS	Gout	Result tables
+HI02749	GWAS	Gout	Result tables
+HI02750	GWAS	Gout	Result tables
+HI02751	GWAS	Gout	Result tables
+HI02752	GWAS	Gout	Result tables
+HI02753	GWAS	Gout	Result tables
+HI02754	GWAS	Gout	Result tables
+HI02755	GWAS	Obesity	Result tables
+HI02756	GWAS	Obesity	Result tables
+HI02757	GWAS	Obesity	Result tables
+HI02758	GWAS	Parkinson disease	Result tables
+HI02759	GWAS	Multiple sclerosis	Result tables
+HI02760	GWAS	Atherosclerosis	Result tables
+HI02761	GWAS	Atherosclerosis	Result tables
+HI02762	GWAS	Atherosclerosis	Result tables
+HI02763	GWAS	Rhinosinusitis	Result tables
+HI02764	GWAS	Rhinitis	Result tables
+HI02765	GWAS	Asthma	Result tables
+HI02766	GWAS	Asthma	Result tables
+HI02767	GWAS	Asthma	Result tables
+HI02768	GWAS	COPD	Result tables
+HI02769	GWAS	COPD	Result tables
+HI02770	GWAS	COPD	Result tables
+HI02771	GWAS	Idiopathic pulmonary fibrosis	Result tables
+HI02772	GWAS	Ulcerative colitis	Result tables
+HI02773	GWAS	Acute pancreatitis	Result tables
+HI02774	GWAS	Chronic pancreatitis	Result tables
+HI02775	GWAS	Chronic pancreatitis	Result tables
+HI02776	GWAS	Prostatitis	Result tables
+HI02777	GWAS	Prostatitis	Result tables
+HI02778	GWAS	Vitiligo	Result tables
+HI02779	GWAS	Vitiligo	Result tables
+HI02780	GWAS	Systemic lupus erythematosus	Result tables
+HI02781	GWAS	Psoriasis	Result tables
+HI02782	GWAS	Psoriasis	Result tables
+HI02783	GWAS	Psoriasis	Result tables
+HI02784	GWAS	Psoriasis	Result tables
+HI02785	GWAS	Psoriasis	Result tables
+HI02786	GWAS	Psoriasis	Result tables
+HI02787	GWAS	Psoriatic arthritis	Result tables
+HI02788	GWAS	Acne vulgaris	Result tables
+HI02789	GWAS	Rheumatoid arthritis	Result tables
+HI02790	GWAS	Rheumatoid arthritis	Result tables
+HI02791	GWAS	Axial spondyloarthritis	Result tables
+HI02792	GWAS	Asthma	Result tables
+HI02793	GWAS	Gout	Result tables
+HI02794	GWAS	Gout	Result tables
+HI02795	GWAS	Gout	Result tables
+HI02796	GWAS	Gout	Result tables
+HI02797	GWAS	Gout	Result tables
+HI02798	GWAS	Gout	Result tables
+HI02799	GWAS	Gout	Result tables
+HI02800	GWAS	Asthma	Result tables
+HI02801	GWAS	Asthma	Result tables
+HI02802	GWAS	Asthma	Result tables
+HI02803	GWAS	Asthma	Result tables
+HI02804	GWAS	Asthma	Result tables
+HI02805	GWAS	Asthma	Result tables
+HI02806	GWAS	Asthma	Result tables
+HI02807	GWAS	Psoriasis	Result tables
+HI02808	GWAS	Psoriasis	Result tables
+HI02809	GWAS	Psoriasis	Result tables
+HI02810	GWAS	Psoriasis	Result tables
+HI02811	GWAS	Psoriasis	Result tables
+HI02812	GWAS	Celiac disease	Result tables
+HI02813	GWAS	Crohn disease	Result tables
+HI02814	GWAS	Ulcerative colitis	Result tables
+HI02815	GWAS	Ulcerative colitis	Result tables
+HI02816	GWAS	Asthma	Result tables
+HI02817	GWAS	Asthma	Result tables
+HI02818	GWAS	Asthma	Result tables
+HI02819	GWAS	Asthma	Result tables
+HI02820	GWAS	Asthma	Result tables
+HI02821	GWAS	Multiple sclerosis	Result tables
+HI02822	GWAS	Multiple sclerosis	Result tables
+HI02823	GWAS	Parkinson disease	Result tables
+HI02824	GWAS	Parkinson disease	Result tables
+HI02825	GWAS	Asthma	Result tables
+HI02826	GWAS	Sepsis	Result tables
+HI02827	GWAS	Sepsis	Result tables
+HI02828	GWAS	Sepsis	Result tables
+HI02829	GWAS	Type 2 diabetes	Result tables
+HI02830	GWAS	Parkinson disease	Result tables
+HI02831	GWAS	Parkinson disease	Result tables
+HI02832	GWAS	Multiple sclerosis	Result tables
+HI02833	GWAS	Atherosclerosis	Result tables
+HI02834	GWAS	Atherosclerosis	Result tables
+HI02835	GWAS	Atherosclerosis	Result tables
+HI02836	GWAS	Atherosclerosis	Result tables
+HI02837	GWAS	Atherosclerosis	Result tables
+HI02838	GWAS	Atherosclerosis	Result tables
+HI02839	GWAS	Atherosclerosis	Result tables
+HI02840	GWAS	Atherosclerosis	Result tables
+HI02841	GWAS	Rhinosinusitis	Result tables
+HI02842	GWAS	Rhinosinusitis	Result tables
+HI02843	GWAS	Rhinosinusitis	Result tables
+HI02844	GWAS	Rhinosinusitis	Result tables
+HI02845	GWAS	Rhinosinusitis	Result tables
+HI02846	GWAS	Rhinosinusitis	Result tables
+HI02847	GWAS	Rhinitis	Result tables
+HI02848	GWAS	Rhinitis	Result tables
+HI02849	GWAS	Rhinitis	Result tables
+HI02850	GWAS	Asthma	Result tables
+HI02851	GWAS	Asthma	Result tables
+HI02852	GWAS	Asthma	Result tables
+HI02853	GWAS	Asthma	Result tables
+HI02854	GWAS	COPD	Result tables
+HI02855	GWAS	COPD	Result tables
+HI02856	GWAS	COPD	Result tables
+HI02857	GWAS	Pulpitis	Result tables
+HI02858	GWAS	Pulpitis	Result tables
+HI02859	GWAS	Pulpitis	Result tables
+HI02860	GWAS	Gingivitis	Result tables
+HI02861	GWAS	Gingivitis	Result tables
+HI02862	GWAS	Gingivitis	Result tables
+HI02863	GWAS	Gingivitis	Result tables
+HI02864	GWAS	Periodontitis	Result tables
+HI02865	GWAS	Periodontitis	Result tables
+HI02866	GWAS	Periodontitis	Result tables
+HI02867	GWAS	Periodontitis	Result tables
+HI02868	GWAS	Periodontitis	Result tables
+HI02869	GWAS	Periodontitis	Result tables
+HI02870	GWAS	Periodontitis	Result tables
+HI02871	GWAS	Ulcerative colitis	Result tables
+HI02872	GWAS	Ulcerative colitis	Result tables
+HI02873	GWAS	Ulcerative colitis	Result tables
+HI02874	GWAS	Acute pancreatitis	Result tables
+HI02875	GWAS	Acute pancreatitis	Result tables
+HI02876	GWAS	Prostatitis	Result tables
+HI02877	GWAS	Prostatitis	Result tables
+HI02878	GWAS	Prostatitis	Result tables
+HI02879	GWAS	Prostatitis	Result tables
+HI02880	GWAS	Prostatitis	Result tables
+HI02881	GWAS	Prostatitis	Result tables
+HI02882	GWAS	Prostatitis	Result tables
+HI02883	GWAS	Prostatitis	Result tables
+HI02884	GWAS	Prostatitis	Result tables
+HI02885	GWAS	Endometriosis	Result tables
+HI02886	GWAS	Endometriosis	Result tables
+HI02887	GWAS	Vitiligo	Result tables
+HI02888	GWAS	Vitiligo	Result tables
+HI02889	GWAS	Vitiligo	Result tables
+HI02890	GWAS	Systemic lupus erythematosus	Result tables
+HI02891	GWAS	Psoriasis	Result tables
+HI02892	GWAS	Psoriasis	Result tables
+HI02893	GWAS	Psoriasis	Result tables
+HI02894	GWAS	Acne vulgaris	Result tables
+HI02895	GWAS	Acne vulgaris	Result tables
+HI02896	GWAS	Sjögren syndrome	Result tables
+HI02897	GWAS	Rheumatoid arthritis	Result tables
+HI02898	GWAS	Sepsis	Result tables
+HI02899	GWAS	Sepsis	Result tables
+HI02900	GWAS	Sepsis	Result tables
+HI02901	GWAS	Sepsis	Result tables
+HI02902	GWAS	Sepsis	Result tables
+HI02903	GWAS	Sepsis	Result tables
+HI02904	GWAS	Sepsis	Result tables
+HI02905	GWAS	Sepsis	Result tables
+HI02906	GWAS	Asthma	Result tables
+HI02907	GWAS	Asthma	Result tables
+HI02908	GWAS	Gout	Result tables
+HI02909	GWAS	Rheumatoid arthritis	Result tables
+HI02910	GWAS	Rheumatoid arthritis	Result tables
+HI02911	GWAS	Rheumatoid arthritis	Result tables
+HI02912	GWAS	Rheumatoid arthritis	Result tables
+HI02913	GWAS	Rheumatoid arthritis	Result tables
+HI02914	GWAS	Rheumatoid arthritis	Result tables
+HI02915	GWAS	Asthma	Result tables
+HI02916	GWAS	Asthma	Result tables
+HI02917	GWAS	Psoriasis	Result tables
+HI02918	GWAS	Psoriasis	Result tables
+HI02919	GWAS	Celiac disease	Result tables
+HI02920	GWAS	Crohn disease	Result tables
+HI02921	GWAS	Crohn disease	Result tables
+HI02922	GWAS	Ulcerative colitis	Result tables
+HI02923	GWAS	Ulcerative colitis	Result tables
+HI02924	GWAS	Asthma	Result tables
+HI02925	GWAS	Multiple sclerosis	Result tables
+HI02926	GWAS	Multiple sclerosis	Result tables
+HI02927	GWAS	Parkinson disease	Result tables
+HI02928	GWAS	Parkinson disease	Result tables
+HI02929	GWAS	Asthma	Result tables
+HI02930	GWAS	Type 2 diabetes	Result tables
+HI02931	GWAS	Gout	Result tables
+HI02932	GWAS	Gout	Result tables
+HI02933	GWAS	Gout	Result tables
+HI02934	GWAS	Obesity	Result tables
+HI02935	GWAS	Parkinson disease	Result tables
+HI02936	GWAS	Multiple sclerosis	Result tables
+HI02937	GWAS	Atherosclerosis	Result tables
+HI02938	GWAS	Atherosclerosis	Result tables
+HI02939	GWAS	Atherosclerosis	Result tables
+HI02940	GWAS	Atherosclerosis	Result tables
+HI02941	GWAS	Rhinosinusitis	Result tables
+HI02942	GWAS	Rhinosinusitis	Result tables
+HI02943	GWAS	Rhinitis	Result tables
+HI02944	GWAS	Asthma	Result tables
+HI02945	GWAS	Asthma	Result tables
+HI02946	GWAS	COPD	Result tables
+HI02947	GWAS	COPD	Result tables
+HI02948	GWAS	Idiopathic pulmonary fibrosis	Result tables
+HI02949	GWAS	Ulcerative colitis	Result tables
+HI02950	GWAS	Ulcerative colitis	Result tables
+HI02951	GWAS	Acute pancreatitis	Result tables
+HI02952	GWAS	Chronic pancreatitis	Result tables
+HI02953	GWAS	Prostatitis	Result tables
+HI02954	GWAS	Prostatitis	Result tables
+HI02955	GWAS	Prostatitis	Result tables
+HI02956	GWAS	Vitiligo	Result tables
+HI02957	GWAS	Vitiligo	Result tables
+HI02958	GWAS	Systemic lupus erythematosus	Result tables
+HI02959	GWAS	Psoriasis	Result tables
+HI02960	GWAS	Psoriatic arthritis	Result tables
+HI02961	GWAS	Psoriasis	Result tables
+HI02962	GWAS	Psoriasis	Result tables
+HI02963	GWAS	Acne vulgaris	Result tables
+HI02964	GWAS	Sjögren syndrome	Result tables
+HI02965	GWAS	Rheumatoid arthritis	Result tables
+HI02966	GWAS	Axial spondyloarthritis	Result tables
+HI02967	GWAS	Sepsis	Result tables
+HI02968	GWAS	Asthma	Result tables
+HI02969	GWAS	Gout	Result tables
+HI02970	GWAS	Gout	Result tables
+HI02971	GWAS	Rheumatoid arthritis	Result tables
+HI02972	GWAS	Rheumatoid arthritis	Result tables
+HI02973	GWAS	Gingivitis	Result tables
+HI02974	GWAS	Periodontitis	Result tables
+HI02975	GWAS	Pulpitis	Result tables
+HI02976	GWAS	Periodontitis	Result tables
+HI02977	GWAS	Prostatitis	Result tables
+HI02978	GWAS	Endometriosis	Result tables
+HI02979	GWAS	Sepsis	Result tables
+HI02980	GWAS	Sepsis	Result tables
+HI02981	GWAS	Sepsis	Result tables
+HI02982	GWAS	Rhinosinusitis	Result tables
+HI02983	GWAS	Asthma	Result tables
+HI02984	GWAS	Asthma	Result tables
+HI02985	GWAS	Hidradenitis suppurativa	Result tables
+HI02986	GWAS	Atopic dermatitis	Result tables
+HI02987	GWAS	Atopic dermatitis	Result tables
+HI02988	GWAS	Atopic dermatitis	Result tables
+HI02989	GWAS	Atopic dermatitis	Result tables
+HI02990	GWAS	Type 2 diabetes	Result tables
+HI02991	GWAS	Alzheimer disease	Result tables
+HI02992	GWAS	Alzheimer disease	Result tables
+HI02993	GWAS	Psoriasis	Result tables
+HI02994	GWAS	Hidradenitis suppurativa	Result tables
+HI02995	GWAS	Hidradenitis suppurativa	Result tables
+HI02996	GWAS	Hidradenitis suppurativa	Result tables
+HI02997	GWAS	Type 2 diabetes	Result tables
+HI02998	GWAS	Asthma | Rhinosinusitis	Result tables
+HI02999	GWAS	Asthma	Result tables
+HI03000	GWAS	Alzheimer disease	Result tables
+HI03001	GWAS	Alzheimer disease	Result tables
+HI03002	GWAS	Alzheimer disease	Result tables
+HI03003	GWAS	Alzheimer disease	Result tables
+HI03004	GWAS	Asthma	Result tables
+HI03005	GWAS	Asthma	Result tables
+HI03006	GWAS	Asthma	Result tables
+HI03007	GWAS	Asthma	Result tables
+HI03008	GWAS	COPD	Result tables
+HI03009	GWAS	COPD	Result tables
+HI03010	GWAS	COPD	Result tables
+HI03011	GWAS	Rheumatoid arthritis	Result tables
+HI03012	GWAS	Rheumatoid arthritis	Result tables
+HI03013	GWAS	Rheumatoid arthritis	Result tables
+HI03014	GWAS	Systemic lupus erythematosus	Result tables
+HI03015	GWAS	Systemic lupus erythematosus	Result tables
+HI03016	GWAS	Systemic lupus erythematosus	Result tables
+HI03017	GWAS	Type 2 diabetes	Result tables
+HI03018	GWAS	Type 2 diabetes	Result tables
+HI03019	GWAS	Type 2 diabetes	Result tables
+HI03020	GWAS	Psoriasis	Result tables
+HI03021	GWAS	Asthma	Result tables
+HI03022	GWAS	Asthma | Rhinitis | Atopic dermatitis	Result tables
+HI03023	GWAS	Asthma | Rhinitis | Atopic dermatitis	Result tables
+HI03024	GWAS	Type 2 diabetes	Result tables
+HI03025	GWAS	COPD	Result tables
+HI03026	GWAS	Asthma	Result tables
+HI03027	GWAS	Type 2 diabetes	Result tables
+HI03028	GWAS	COPD	Result tables
+HI03029	GWAS	Obesity	Result tables
+HI03030	GWAS	Asthma	Result tables
+HI03031	GWAS	Asthma | Rhinitis | Atopic dermatitis	Result tables
+HI03032	GWAS	Asthma | Rhinitis | Atopic dermatitis	Result tables
+HI03033	GWAS	Type 2 diabetes	Result tables
+HI03034	GWAS	COPD	Result tables
+HI03035	GWAS	Asthma	Result tables
+HI03036	GWAS	Type 2 diabetes	Result tables
+HI03037	GWAS	COPD	Result tables
+HI03038	GWAS	Obesity	Result tables
+HI03039	GWAS	Asthma	Result tables
+HI03040	GWAS	Asthma	Result tables
+HI03041	GWAS	Asthma	Result tables
+HI03042	GWAS	Asthma | Rhinitis | Atopic dermatitis	Result tables
+HI03043	GWAS	Asthma | Rhinitis | Atopic dermatitis	Result tables
+HI03044	GWAS	Type 2 diabetes	Result tables
+HI03045	GWAS	COPD	Result tables
+HI03046	GWAS	Type 2 diabetes	Result tables
+HI03047	GWAS	COPD	Result tables
+HI03048	GWAS	Obesity	Result tables
+HI03049	GWAS	Alzheimer disease	Result tables
+HI03050	GWAS	Alzheimer disease	Result tables
+HI03051	GWAS	Multiple sclerosis	Result tables
+HI03052	GWAS	Multiple sclerosis	Result tables
+HI03053	GWAS	Multiple sclerosis	Result tables
+HI03054	GWAS	Parkinson disease	Result tables
+HI03055	GWAS	Hidradenitis suppurativa	Result tables
+HI03056	GWAS	Sepsis	Result tables
+HI03057	GWAS	Rhinitis	Result tables
+HI03058	GWAS	Axial spondyloarthritis	Result tables
+HI03059	GWAS	Asthma	Result tables
+HI03060	GWAS	Rhinosinusitis	Result tables
+HI03061	GWAS	Celiac disease	Result tables
+HI03062	GWAS	COPD	Result tables
+HI03063	GWAS	Crohn disease	Result tables
+HI03064	GWAS	Type 2 diabetes	Result tables
+HI03065	GWAS	Endometriosis	Result tables
+HI03066	GWAS	Type 2 diabetes	Result tables
+HI03067	GWAS	Asthma	Result tables
+HI03068	GWAS	Gout	Result tables
+HI03069	GWAS	COPD	Result tables
+HI03070	GWAS	Idiopathic pulmonary fibrosis	Result tables
+HI03071	GWAS	COPD	Result tables
+HI03072	GWAS	Rheumatoid arthritis	Result tables
+HI03073	GWAS	Gout	Result tables
+HI03074	GWAS	Hidradenitis suppurativa	Result tables
+HI03075	GWAS	Atherosclerosis	Result tables
+HI03076	GWAS	Rhinosinusitis	Result tables
+HI03077	GWAS	Rhinitis	Result tables
+HI03078	GWAS	Rhinitis	Result tables
+HI03079	GWAS	Rhinosinusitis	Result tables
+HI03080	GWAS	COPD	Result tables
+HI03081	GWAS	Asthma	Result tables
+HI03082	GWAS	Crohn disease	Result tables
+HI03083	GWAS	Ulcerative colitis	Result tables
+HI03084	GWAS	Acute pancreatitis	Result tables
+HI03085	GWAS	Atopic dermatitis	Result tables
+HI03086	GWAS	Psoriasis	Result tables
+HI03087	GWAS	Acne vulgaris	Result tables
+HI03088	GWAS	Vitiligo	Result tables
+HI03089	GWAS	Rheumatoid arthritis	Result tables
+HI03090	GWAS	Rheumatoid arthritis	Result tables
+HI03091	GWAS	Psoriatic arthritis	Result tables
+HI03092	GWAS	Gout	Result tables
+HI03093	GWAS	Prostatitis	Result tables
+HI03094	GWAS	Endometriosis	Result tables
+HI03095	GWAS	Rhinosinusitis	Result tables
+HI03096	GWAS	Obesity	Result tables
+HI03097	GWAS	Psoriasis	Result tables
+HI03098	GWAS	Psoriatic arthritis	Result tables
+HI03099	GWAS	Rheumatoid arthritis	Result tables
+HI03100	GWAS	Sjögren syndrome	Result tables
+HI03101	GWAS	Type 2 diabetes	Result tables
+HI03102	GWAS	Ulcerative colitis	Result tables
+HI03103	GWAS	Vitiligo	Result tables
+HI03104	GWAS	Alzheimer disease	Result tables
+HI03105	GWAS	Alzheimer disease	Result tables
+HI03106	GWAS	Axial spondyloarthritis	Result tables
+HI03107	GWAS	Celiac disease	Result tables
+HI03108	GWAS	Idiopathic pulmonary fibrosis	Result tables
+HI03109	GWAS	Parkinson disease	Result tables
+HI03110	GWAS	Psoriatic arthritis	Result tables
+HI03111	GWAS	Hidradenitis suppurativa	Result tables
+HI03112	GWAS	Hidradenitis suppurativa	Result tables
+HI03113	GWAS	Periodontitis	Result tables
+HI03114	GWAS	Sjögren syndrome	Result tables
+HI03115	GWAS	COPD	Result tables
+HI03116	GWAS	Rheumatoid arthritis	Result tables
+HI03117	GWAS	Type 2 diabetes	Result tables
+HI03118	GWAS	Idiopathic pulmonary fibrosis	Result tables
+HI03119	GWAS	Rhinitis	Result tables
+HI03120	GWAS	Rhinitis	Result tables
+HI03121	eQTL	Crohn disease	Result tables
+HI03122	pQTL	Crohn disease | Ulcerative colitis	Result tables
+HI03123	pQTL	Crohn disease	Result tables
+HI03124	Metabolomics	Guillain–Barré syndrome	Feature matrix
+HI03125	Metabolomics	Periodontitis | Gingivitis	Feature matrix
+HI03126	Metabolomics	Periodontitis	QC or annotation only
+HI03127	Metabolomics	Prostatitis	Feature matrix
+HI03128	Metabolomics	Periodontitis	Feature matrix
+HI03129	Metabolomics	Primary biliary cholangitis	Feature matrix
+HI03130	Metabolomics	Crohn disease	Feature matrix
+HI03131	Metabolomics	Psoriatic arthritis | Psoriasis	Feature matrix
+HI03132	Metabolomics	Interstitial cystitis	Feature matrix
+HI03133	Metabolomics	Sepsis	Feature matrix
+HI03134	Metabolomics	Crohn disease | Ulcerative colitis	Feature matrix
+HI03135	Metabolomics	Interstitial cystitis	Feature matrix
+HI03136	Metabolomics	COPD	Feature matrix
+HI03137	Metabolomics	Rheumatoid arthritis	Feature matrix
+HI03138	Metabolomics	Systemic lupus erythematosus	Feature matrix
+HI03139	Metabolomics	Axial spondyloarthritis	Feature matrix
+HI03140	Metabolomics	Primary biliary cholangitis	Feature matrix
+HI03141	Metabolomics	IgA nephropathy	Feature matrix
+HI03142	Lipidomics	Periodontitis	Feature matrix
+HI03143	Lipidomics	Hidradenitis suppurativa	Feature matrix
+HI03144	Lipidomics	Hidradenitis suppurativa	Feature matrix
+HI03145	Lipidomics	Hidradenitis suppurativa	Feature matrix
+HI03146	16S	Metabolic steatohepatitis	Feature matrix
+HI03147	16S	Asthma	Feature matrix
+HI03148	16S	COPD	Feature matrix
+HI03149	16S	Rheumatoid arthritis	Feature matrix
+HI03150	HOMIM	Periodontitis	Feature matrix
+HI03151	HOMIM	Periodontitis	Feature matrix

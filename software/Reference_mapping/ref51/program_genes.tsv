@@ -1,0 +1,1371 @@
+program	theme	rank	gene
+Interferon response	Inflammation	1	IFI44L
+Interferon response	Inflammation	2	IFI27
+Interferon response	Inflammation	3	CXCL10
+Interferon response	Inflammation	4	IFIT3
+Interferon response	Inflammation	5	USP18
+Interferon response	Inflammation	6	CMPK2
+Interferon response	Inflammation	7	RSAD2
+Interferon response	Inflammation	8	IFIT1
+Interferon response	Inflammation	9	CXCL9
+Interferon response	Inflammation	10	ETV7
+Interferon response	Inflammation	11	ANKRD22
+Interferon response	Inflammation	12	IFI44
+Interferon response	Inflammation	13	CXCL11
+Interferon response	Inflammation	14	IDO1
+Interferon response	Inflammation	15	OTOF
+Interferon response	Inflammation	16	LGALS3BP
+Interferon response	Inflammation	17	OAS3
+Interferon response	Inflammation	18	SERPING1
+Interferon response	Inflammation	19	HAPLN3
+Interferon response	Inflammation	20	OASL
+Interferon response	Inflammation	21	IFITM1
+Interferon response	Inflammation	22	UBD
+Interferon response	Inflammation	23	SIGLEC1
+Interferon response	Inflammation	24	OAS1
+Interferon response	Inflammation	25	CHIT1
+Interferon response	Inflammation	26	EPSTI1
+Interferon response	Inflammation	27	SPATS2L
+Interferon response	Inflammation	28	LAMP3
+Interferon response	Inflammation	29	GMPR
+Interferon response	Inflammation	30	GBP5
+S100 inflammatory response	Inflammation	1	S100A12
+S100 inflammatory response	Inflammation	2	VCAN
+S100 inflammatory response	Inflammation	3	S100A8
+S100 inflammatory response	Inflammation	4	S100A9
+S100 inflammatory response	Inflammation	5	APOBEC3A
+S100 inflammatory response	Inflammation	6	KCNJ15
+S100 inflammatory response	Inflammation	7	LGALS2
+S100 inflammatory response	Inflammation	8	SLC11A1
+S100 inflammatory response	Inflammation	9	THBS1
+S100 inflammatory response	Inflammation	10	CYP1B1
+S100 inflammatory response	Inflammation	11	CD300E
+S100 inflammatory response	Inflammation	12	IL1R2
+S100 inflammatory response	Inflammation	13	MCTP2
+S100 inflammatory response	Inflammation	14	CD14
+S100 inflammatory response	Inflammation	15	CXCL8
+S100 inflammatory response	Inflammation	16	AQP9
+S100 inflammatory response	Inflammation	17	MCEMP1
+S100 inflammatory response	Inflammation	18	FCN1
+S100 inflammatory response	Inflammation	19	PROK2
+S100 inflammatory response	Inflammation	20	TMEM176B
+S100 inflammatory response	Inflammation	21	MME
+S100 inflammatory response	Inflammation	22	STEAP4
+S100 inflammatory response	Inflammation	23	LYZ
+S100 inflammatory response	Inflammation	24	RNASE2
+S100 inflammatory response	Inflammation	25	ANKRD22
+S100 inflammatory response	Inflammation	26	FCGR3B
+S100 inflammatory response	Inflammation	27	INHBA
+S100 inflammatory response	Inflammation	28	UTY
+S100 inflammatory response	Inflammation	29	CD36
+S100 inflammatory response	Inflammation	30	ZBTB16
+IL1R2-associated myeloid response	Inflammation	1	IL1R2
+IL1R2-associated myeloid response	Inflammation	2	ADAMTS2
+IL1R2-associated myeloid response	Inflammation	3	ALOX15B
+IL1R2-associated myeloid response	Inflammation	4	ZBTB16
+IL1R2-associated myeloid response	Inflammation	5	TPST1
+IL1R2-associated myeloid response	Inflammation	6	SRGAP1
+IL1R2-associated myeloid response	Inflammation	7	THBS1
+IL1R2-associated myeloid response	Inflammation	8	FLT3
+IL1R2-associated myeloid response	Inflammation	9	SLC1A3
+IL1R2-associated myeloid response	Inflammation	10	MFGE8
+IL1R2-associated myeloid response	Inflammation	11	AMPH
+IL1R2-associated myeloid response	Inflammation	12	AREG
+IL1R2-associated myeloid response	Inflammation	13	SH3PXD2B
+IL1R2-associated myeloid response	Inflammation	14	HPGD
+IL1R2-associated myeloid response	Inflammation	15	LPL
+IL1R2-associated myeloid response	Inflammation	16	SPRY1
+IL1R2-associated myeloid response	Inflammation	17	TMIGD3
+IL1R2-associated myeloid response	Inflammation	18	VSIG4
+IL1R2-associated myeloid response	Inflammation	19	DDIT4
+IL1R2-associated myeloid response	Inflammation	20	EBI3
+IL1R2-associated myeloid response	Inflammation	21	FMN1
+IL1R2-associated myeloid response	Inflammation	22	SH2D4A
+IL1R2-associated myeloid response	Inflammation	23	GPER1
+IL1R2-associated myeloid response	Inflammation	24	C1QB
+IL1R2-associated myeloid response	Inflammation	25	PKP2
+IL1R2-associated myeloid response	Inflammation	26	C1QC
+IL1R2-associated myeloid response	Inflammation	27	CH25H
+IL1R2-associated myeloid response	Inflammation	28	LINC02207
+IL1R2-associated myeloid response	Inflammation	29	KCNMA1
+IL1R2-associated myeloid response	Inflammation	30	LYVE1
+Complement and matrix remodeling	Stroma	1	COL1A2
+Complement and matrix remodeling	Stroma	2	SPARCL1
+Complement and matrix remodeling	Stroma	3	DCN
+Complement and matrix remodeling	Stroma	4	LUM
+Complement and matrix remodeling	Stroma	5	C1QB
+Complement and matrix remodeling	Stroma	6	MGP
+Complement and matrix remodeling	Stroma	7	C1QC
+Complement and matrix remodeling	Stroma	8	SPARC
+Complement and matrix remodeling	Stroma	9	COL3A1
+Complement and matrix remodeling	Stroma	10	C1QA
+Complement and matrix remodeling	Stroma	11	CLDN5
+Complement and matrix remodeling	Stroma	12	SELENOP
+Complement and matrix remodeling	Stroma	13	VWF
+Complement and matrix remodeling	Stroma	14	RNASE1
+Complement and matrix remodeling	Stroma	15	TIMP3
+Complement and matrix remodeling	Stroma	16	APOE
+Complement and matrix remodeling	Stroma	17	ACKR1
+Complement and matrix remodeling	Stroma	18	CCL2
+Complement and matrix remodeling	Stroma	19	RAMP2
+Complement and matrix remodeling	Stroma	20	CXCL14
+Complement and matrix remodeling	Stroma	21	ADAMDEC1
+Complement and matrix remodeling	Stroma	22	RAMP3
+Complement and matrix remodeling	Stroma	23	TYROBP
+Complement and matrix remodeling	Stroma	24	CAV1
+Complement and matrix remodeling	Stroma	25	ADIRF
+Complement and matrix remodeling	Stroma	26	IGFBP7
+Complement and matrix remodeling	Stroma	27	LYZ
+Complement and matrix remodeling	Stroma	28	A2M
+Complement and matrix remodeling	Stroma	29	FCN3
+Complement and matrix remodeling	Stroma	30	IL1B
+Immediate early inflammatory response	Inflammation	1	CXCL8
+Immediate early inflammatory response	Inflammation	2	NR4A3
+Immediate early inflammatory response	Inflammation	3	CCL3
+Immediate early inflammatory response	Inflammation	4	IL1B
+Immediate early inflammatory response	Inflammation	5	EGR1
+Immediate early inflammatory response	Inflammation	6	CCL4
+Immediate early inflammatory response	Inflammation	7	CCL4L2
+Immediate early inflammatory response	Inflammation	8	ATF3
+Immediate early inflammatory response	Inflammation	9	EGR3
+Immediate early inflammatory response	Inflammation	10	NR4A1
+Immediate early inflammatory response	Inflammation	11	CXCL2
+Immediate early inflammatory response	Inflammation	12	CXCL3
+Immediate early inflammatory response	Inflammation	13	CCL20
+Immediate early inflammatory response	Inflammation	14	CXCL1
+Immediate early inflammatory response	Inflammation	15	AREG
+Immediate early inflammatory response	Inflammation	16	FOSB
+Immediate early inflammatory response	Inflammation	17	FOS
+Immediate early inflammatory response	Inflammation	18	G0S2
+Immediate early inflammatory response	Inflammation	19	PTGS2
+Immediate early inflammatory response	Inflammation	20	SERPINE1
+Immediate early inflammatory response	Inflammation	21	SOCS3
+Immediate early inflammatory response	Inflammation	22	IL1A
+Immediate early inflammatory response	Inflammation	23	EGR2
+Immediate early inflammatory response	Inflammation	24	CCL3L3
+Immediate early inflammatory response	Inflammation	25	IL6
+Immediate early inflammatory response	Inflammation	26	CCL2
+Immediate early inflammatory response	Inflammation	27	FOSL1
+Immediate early inflammatory response	Inflammation	28	CSF3
+Immediate early inflammatory response	Inflammation	29	INHBA
+Immediate early inflammatory response	Inflammation	30	RGS1
+Mitotic cell cycle	Cell cycle	1	TOP2A
+Mitotic cell cycle	Cell cycle	2	MKI67
+Mitotic cell cycle	Cell cycle	3	RRM2
+Mitotic cell cycle	Cell cycle	4	UBE2C
+Mitotic cell cycle	Cell cycle	5	BIRC5
+Mitotic cell cycle	Cell cycle	6	ASPM
+Mitotic cell cycle	Cell cycle	7	TYMS
+Mitotic cell cycle	Cell cycle	8	GTSE1
+Mitotic cell cycle	Cell cycle	9	TPX2
+Mitotic cell cycle	Cell cycle	10	PCLAF
+Mitotic cell cycle	Cell cycle	11	HMMR
+Mitotic cell cycle	Cell cycle	12	CENPF
+Mitotic cell cycle	Cell cycle	13	FAM111B
+Mitotic cell cycle	Cell cycle	14	CCNA2
+Mitotic cell cycle	Cell cycle	15	TK1
+Mitotic cell cycle	Cell cycle	16	CDK1
+Mitotic cell cycle	Cell cycle	17	DLGAP5
+Mitotic cell cycle	Cell cycle	18	CDC20
+Mitotic cell cycle	Cell cycle	19	AURKB
+Mitotic cell cycle	Cell cycle	20	CCNB2
+Mitotic cell cycle	Cell cycle	21	PBK
+Mitotic cell cycle	Cell cycle	22	CDKN3
+Mitotic cell cycle	Cell cycle	23	ANLN
+Mitotic cell cycle	Cell cycle	24	DTL
+Mitotic cell cycle	Cell cycle	25	NUSAP1
+Mitotic cell cycle	Cell cycle	26	CEP55
+Mitotic cell cycle	Cell cycle	27	SPC25
+Mitotic cell cycle	Cell cycle	28	CLSPN
+Mitotic cell cycle	Cell cycle	29	DIAPH3
+Mitotic cell cycle	Cell cycle	30	PLK1
+Cytotoxic lymphocyte activity	Immunity	1	CD3D
+Cytotoxic lymphocyte activity	Immunity	2	GZMA
+Cytotoxic lymphocyte activity	Immunity	3	FGFBP2
+Cytotoxic lymphocyte activity	Immunity	4	GZMB
+Cytotoxic lymphocyte activity	Immunity	5	GZMH
+Cytotoxic lymphocyte activity	Immunity	6	TRBC1
+Cytotoxic lymphocyte activity	Immunity	7	PRSS23
+Cytotoxic lymphocyte activity	Immunity	8	CD3E
+Cytotoxic lymphocyte activity	Immunity	9	GZMK
+Cytotoxic lymphocyte activity	Immunity	10	CD3G
+Cytotoxic lymphocyte activity	Immunity	11	PRF1
+Cytotoxic lymphocyte activity	Immunity	12	CD7
+Cytotoxic lymphocyte activity	Immunity	13	KLRD1
+Cytotoxic lymphocyte activity	Immunity	14	FCRL6
+Cytotoxic lymphocyte activity	Immunity	15	GNLY
+Cytotoxic lymphocyte activity	Immunity	16	PROK2
+Cytotoxic lymphocyte activity	Immunity	17	ZNF683
+Cytotoxic lymphocyte activity	Immunity	18	CX3CR1
+Cytotoxic lymphocyte activity	Immunity	19	CCL5
+Cytotoxic lymphocyte activity	Immunity	20	IL7R
+Cytotoxic lymphocyte activity	Immunity	21	S1PR5
+Cytotoxic lymphocyte activity	Immunity	22	KLRB1
+Cytotoxic lymphocyte activity	Immunity	23	TRBC2
+Cytotoxic lymphocyte activity	Immunity	24	CD2
+Cytotoxic lymphocyte activity	Immunity	25	CD247
+Cytotoxic lymphocyte activity	Immunity	26	PDGFD
+Cytotoxic lymphocyte activity	Immunity	27	ADGRG1
+Cytotoxic lymphocyte activity	Immunity	28	CST7
+Cytotoxic lymphocyte activity	Immunity	29	LILRB1
+Cytotoxic lymphocyte activity	Immunity	30	IL32
+Lymphatic endothelial identity	Vascular	1	PDPN
+Lymphatic endothelial identity	Vascular	2	PROX1
+Lymphatic endothelial identity	Vascular	3	IGF1
+Lymphatic endothelial identity	Vascular	4	SEMA3D
+Lymphatic endothelial identity	Vascular	5	EFEMP1
+Lymphatic endothelial identity	Vascular	6	MRC1
+Lymphatic endothelial identity	Vascular	7	PARD6G
+Lymphatic endothelial identity	Vascular	8	RELN
+Lymphatic endothelial identity	Vascular	9	CCL21
+Lymphatic endothelial identity	Vascular	10	SCN3A
+Lymphatic endothelial identity	Vascular	11	EFNA5
+Lymphatic endothelial identity	Vascular	12	LYVE1
+Lymphatic endothelial identity	Vascular	13	DOCK5
+Lymphatic endothelial identity	Vascular	14	PIEZO2
+Lymphatic endothelial identity	Vascular	15	NR2F1
+CHI3L1-associated matrix turnover	Stroma	1	CHI3L1
+CHI3L1-associated matrix turnover	Stroma	2	MMP9
+CHI3L1-associated matrix turnover	Stroma	3	PTGDS
+CHI3L1-associated matrix turnover	Stroma	4	COL6A2
+CHI3L1-associated matrix turnover	Stroma	5	RARRES1
+CHI3L1-associated matrix turnover	Stroma	6	MMP7
+CHI3L1-associated matrix turnover	Stroma	7	CHIT1
+CHI3L1-associated matrix turnover	Stroma	8	COL6A1
+CHI3L1-associated matrix turnover	Stroma	9	IL22RA2
+CHI3L1-associated matrix turnover	Stroma	10	PLA2G2D
+CHI3L1-associated matrix turnover	Stroma	11	RARRES2
+CHI3L1-associated matrix turnover	Stroma	12	SPP1
+CHI3L1-associated matrix turnover	Stroma	13	NT5DC4
+CHI3L1-associated matrix turnover	Stroma	14	SPARC
+CHI3L1-associated matrix turnover	Stroma	15	TMEM119
+CHI3L1-associated matrix turnover	Stroma	16	LINC02244
+CHI3L1-associated matrix turnover	Stroma	17	SLC28A3
+CHI3L1-associated matrix turnover	Stroma	18	ATP6V0D2
+CHI3L1-associated matrix turnover	Stroma	19	CTSK
+CHI3L1-associated matrix turnover	Stroma	20	DCSTAMP
+CHI3L1-associated matrix turnover	Stroma	21	SEMA3A
+CHI3L1-associated matrix turnover	Stroma	22	LINC01857
+CHI3L1-associated matrix turnover	Stroma	23	TM4SF19
+CHI3L1-associated matrix turnover	Stroma	24	UBD
+CHI3L1-associated matrix turnover	Stroma	25	SIGLEC15
+CHI3L1-associated matrix turnover	Stroma	26	LINC01705
+CHI3L1-associated matrix turnover	Stroma	27	TIMP3
+CHI3L1-associated matrix turnover	Stroma	28	CETP
+CHI3L1-associated matrix turnover	Stroma	29	LINC02384
+CHI3L1-associated matrix turnover	Stroma	30	SULT1C2
+RFLNB-associated epithelial identity	Epithelium	1	RFLNB
+RFLNB-associated epithelial identity	Epithelium	2	TFEC
+RFLNB-associated epithelial identity	Epithelium	3	DNAJB13
+RFLNB-associated epithelial identity	Epithelium	4	FMO1
+RFLNB-associated epithelial identity	Epithelium	5	CLDN8
+RFLNB-associated epithelial identity	Epithelium	6	KHDRBS2
+RFLNB-associated epithelial identity	Epithelium	7	NAT8
+RFLNB-associated epithelial identity	Epithelium	8	NTS
+RFLNB-associated epithelial identity	Epithelium	9	OPCML
+RFLNB-associated epithelial identity	Epithelium	10	CD36
+RFLNB-associated epithelial identity	Epithelium	11	CNTFR
+RFLNB-associated epithelial identity	Epithelium	12	FOXD1
+RFLNB-associated epithelial identity	Epithelium	13	CUBN
+RFLNB-associated epithelial identity	Epithelium	14	LINC00278
+RFLNB-associated epithelial identity	Epithelium	15	APOA1
+RFLNB-associated epithelial identity	Epithelium	16	SULT2A1
+RFLNB-associated epithelial identity	Epithelium	17	APOC3
+RFLNB-associated epithelial identity	Epithelium	18	GUCA2B
+RFLNB-associated epithelial identity	Epithelium	19	CPO
+Immunoglobulin expression	Immunity	1	IGHG1
+Immunoglobulin expression	Immunity	2	IGHG3
+Immunoglobulin expression	Immunity	3	IGHA1
+Immunoglobulin expression	Immunity	4	IGHG4
+Immunoglobulin expression	Immunity	5	IGHG2
+Immunoglobulin expression	Immunity	6	JCHAIN
+Immunoglobulin expression	Immunity	7	IGHM
+Immunoglobulin expression	Immunity	8	IGHA2
+Immunoglobulin expression	Immunity	9	IGHGP
+Immunoglobulin expression	Immunity	10	DUOX2
+Immunoglobulin expression	Immunity	11	SFTPA1
+Immunoglobulin expression	Immunity	12	SFTPA2
+Immunoglobulin expression	Immunity	13	DUOXA2
+Immunoglobulin expression	Immunity	14	SFTPC
+Immunoglobulin expression	Immunity	15	NAPSA
+Immunoglobulin expression	Immunity	16	IGLL5
+Immunoglobulin expression	Immunity	17	SFTPB
+Immunoglobulin expression	Immunity	18	MKI67
+Immunoglobulin expression	Immunity	19	PGC
+Immunoglobulin expression	Immunity	20	HLA-DQA2
+Immunoglobulin expression	Immunity	21	SAA1
+Immunoglobulin expression	Immunity	22	PLA2G1B
+Immunoglobulin expression	Immunity	23	S100A8
+Immunoglobulin expression	Immunity	24	CXCL1
+Immunoglobulin expression	Immunity	25	MZB1
+Immunoglobulin expression	Immunity	26	IFI27
+Immunoglobulin expression	Immunity	27	HLA-DRB1
+Immunoglobulin expression	Immunity	28	LCN2
+Immunoglobulin expression	Immunity	29	PTP4A1
+Immunoglobulin expression	Immunity	30	S100A9
+Enteroendocrine secretion	Epithelium	1	PCSK1N
+Enteroendocrine secretion	Epithelium	2	CHGA
+Enteroendocrine secretion	Epithelium	3	TPH1
+Enteroendocrine secretion	Epithelium	4	PYY
+Enteroendocrine secretion	Epithelium	5	GCG
+Enteroendocrine secretion	Epithelium	6	CHGB
+Enteroendocrine secretion	Epithelium	7	NTS
+Enteroendocrine secretion	Epithelium	8	SCGN
+Enteroendocrine secretion	Epithelium	9	SCG2
+Enteroendocrine secretion	Epithelium	10	SLC38A11
+Enteroendocrine secretion	Epithelium	11	SCG5
+Enteroendocrine secretion	Epithelium	12	KCNB2
+Enteroendocrine secretion	Epithelium	13	CRYBA2
+Enteroendocrine secretion	Epithelium	14	TRPM3
+Enteroendocrine secretion	Epithelium	15	NPW
+Enteroendocrine secretion	Epithelium	16	ANK2
+Enteroendocrine secretion	Epithelium	17	CPE
+Enteroendocrine secretion	Epithelium	18	ADGRG4
+Enteroendocrine secretion	Epithelium	19	SCT
+Enteroendocrine secretion	Epithelium	20	CACNA1A
+Enteroendocrine secretion	Epithelium	21	IL33
+Enteroendocrine secretion	Epithelium	22	RIMS2
+Enteroendocrine secretion	Epithelium	23	CADPS
+Enteroendocrine secretion	Epithelium	24	SYT13
+Epithelial stress response	Epithelium	1	PI3
+Epithelial stress response	Epithelium	2	KRT6A
+Epithelial stress response	Epithelium	3	S100A9
+Epithelial stress response	Epithelium	4	S100A8
+Epithelial stress response	Epithelium	5	SERPINB4
+Epithelial stress response	Epithelium	6	SERPINB3
+Epithelial stress response	Epithelium	7	SPRR2A
+Epithelial stress response	Epithelium	8	MMP1
+Epithelial stress response	Epithelium	9	LTF
+Epithelial stress response	Epithelium	10	LY6D
+Epithelial stress response	Epithelium	11	BPIFB1
+Epithelial stress response	Epithelium	12	SPRR2D
+Epithelial stress response	Epithelium	13	SAA1
+Epithelial stress response	Epithelium	14	S100A2
+Epithelial stress response	Epithelium	15	S100A7
+Epithelial stress response	Epithelium	16	IL1B
+Epithelial stress response	Epithelium	17	LGALS7B
+Epithelial stress response	Epithelium	18	KRT5
+Epithelial stress response	Epithelium	19	MUC5B
+Epithelial stress response	Epithelium	20	SPRR2E
+Epithelial stress response	Epithelium	21	KRT16
+Epithelial stress response	Epithelium	22	SAA2
+Epithelial stress response	Epithelium	23	DSC3
+Epithelial stress response	Epithelium	24	DEFB4A
+Epithelial stress response	Epithelium	25	SPRR1A
+Epithelial stress response	Epithelium	26	SPRR2F
+Epithelial stress response	Epithelium	27	SPRR1B
+Epithelial stress response	Epithelium	28	IGFBP6
+Epithelial stress response	Epithelium	29	MSMB
+Epithelial stress response	Epithelium	30	SERPINA3
+L1TD1 and CA2 expression	Marker defined	1	L1TD1
+L1TD1 and CA2 expression	Marker defined	2	CA2
+L1TD1 and CA2 expression	Marker defined	3	NUPR1
+L1TD1 and CA2 expression	Marker defined	4	LDHB
+L1TD1 and CA2 expression	Marker defined	5	LINC01687
+L1TD1 and CA2 expression	Marker defined	6	MUC5B
+L1TD1 and CA2 expression	Marker defined	7	LEFTY1
+L1TD1 and CA2 expression	Marker defined	8	EDIL3
+L1TD1 and CA2 expression	Marker defined	9	RGS6
+L1TD1 and CA2 expression	Marker defined	10	SLIT2
+L1TD1 and CA2 expression	Marker defined	11	XACT
+L1TD1 and CA2 expression	Marker defined	12	WFDC2
+L1TD1 and CA2 expression	Marker defined	13	SLC4A10
+L1TD1 and CA2 expression	Marker defined	14	VSNL1
+L1TD1 and CA2 expression	Marker defined	15	RHBDL3
+L1TD1 and CA2 expression	Marker defined	16	RARRES2
+L1TD1 and CA2 expression	Marker defined	17	KLK11
+L1TD1 and CA2 expression	Marker defined	18	NXPE4
+L1TD1 and CA2 expression	Marker defined	19	ARSJ
+L1TD1 and CA2 expression	Marker defined	20	GXYLT2
+L1TD1 and CA2 expression	Marker defined	21	ST3GAL4
+Glandular secretion	Epithelium	1	SCGB1D2
+Glandular secretion	Epithelium	2	SCGB1B2P
+Glandular secretion	Epithelium	3	PIP
+Glandular secretion	Epithelium	4	DCD
+Glandular secretion	Epithelium	5	MMP7
+Glandular secretion	Epithelium	6	CDA
+Glandular secretion	Epithelium	7	IGFL2-AS1
+Glandular secretion	Epithelium	8	SCGB2A2
+Glandular secretion	Epithelium	9	SCGB2A1
+Glandular secretion	Epithelium	10	RUNX3
+Glandular secretion	Epithelium	11	TG
+Glandular secretion	Epithelium	12	MUCL1
+Glandular secretion	Epithelium	13	ATP6V1B1
+H2AC11-associated histone expression	Cell cycle	1	H2AC11
+H2AC11-associated histone expression	Cell cycle	2	H2BC9
+H2AC11-associated histone expression	Cell cycle	3	H3C12
+H2AC11-associated histone expression	Cell cycle	4	H2AC8
+H2AC11-associated histone expression	Cell cycle	5	H2BC11
+H2AC11-associated histone expression	Cell cycle	6	H2AC12
+H2AC11-associated histone expression	Cell cycle	7	H2BC7
+H2AC11-associated histone expression	Cell cycle	8	H2AC15
+H2AC11-associated histone expression	Cell cycle	9	CERNA2
+H2AC11-associated histone expression	Cell cycle	10	H1-3
+H2AC11-associated histone expression	Cell cycle	11	H2BC26
+H2AC11-associated histone expression	Cell cycle	12	CD69
+H2AC11-associated histone expression	Cell cycle	13	H2BC8
+H2AC11-associated histone expression	Cell cycle	14	HSPA1B
+H3C2-associated histone expression	Cell cycle	1	H3C2
+H3C2-associated histone expression	Cell cycle	2	H3C4
+H3C2-associated histone expression	Cell cycle	3	H2AC16
+H3C2-associated histone expression	Cell cycle	4	H1-5
+H3C2-associated histone expression	Cell cycle	5	H2AC11
+H3C2-associated histone expression	Cell cycle	6	H2AC12
+Cellular stress response	Cell stress	1	GADD45B
+Cellular stress response	Cell stress	2	FOS
+Cellular stress response	Cell stress	3	HSPA1A
+Cellular stress response	Cell stress	4	SOCS3
+Cellular stress response	Cell stress	5	KIAA0040
+Cellular stress response	Cell stress	6	HSPB1
+Cellular stress response	Cell stress	7	BAG3
+Cellular stress response	Cell stress	8	HELB
+Cellular stress response	Cell stress	9	ZFP36
+Cellular stress response	Cell stress	10	HSPE1-MOB4
+Cellular stress response	Cell stress	11	HSPA1B
+Cellular stress response	Cell stress	12	CHI3L1
+Cellular stress response	Cell stress	13	TSIX
+Cellular stress response	Cell stress	14	JUNB
+Cellular stress response	Cell stress	15	LFNG
+Cellular stress response	Cell stress	16	MGC4859
+Heat shock response	Cell stress	1	SERPINH1
+Heat shock response	Cell stress	2	HSPA1B
+Heat shock response	Cell stress	3	HSPA1A
+Heat shock response	Cell stress	4	ADM
+Heat shock response	Cell stress	5	EPS15-AS1
+Heat shock response	Cell stress	6	CD70
+Intestinal epithelial secretion	Epithelium	1	APOA1
+Intestinal epithelial secretion	Epithelium	2	TFF3
+Intestinal epithelial secretion	Epithelium	3	ALDOB
+Intestinal epithelial secretion	Epithelium	4	REG3A
+Intestinal epithelial secretion	Epithelium	5	AGR2
+Intestinal epithelial secretion	Epithelium	6	FABP6
+Intestinal epithelial secretion	Epithelium	7	DEFA6
+Intestinal epithelial secretion	Epithelium	8	REG1A
+Intestinal epithelial secretion	Epithelium	9	LCN2
+Intestinal epithelial secretion	Epithelium	10	DEFA5
+Intestinal epithelial secretion	Epithelium	11	EPCAM
+Intestinal epithelial secretion	Epithelium	12	SPINK4
+Intestinal epithelial secretion	Epithelium	13	PIGR
+Intestinal epithelial secretion	Epithelium	14	FABP2
+Intestinal epithelial secretion	Epithelium	15	APOB
+Intestinal epithelial secretion	Epithelium	16	GUCA2A
+Intestinal epithelial secretion	Epithelium	17	KRT19
+Intestinal epithelial secretion	Epithelium	18	PHGR1
+Intestinal epithelial secretion	Epithelium	19	FABP1
+Intestinal epithelial secretion	Epithelium	20	MUC2
+Intestinal epithelial secretion	Epithelium	21	CLDN4
+Intestinal epithelial secretion	Epithelium	22	APOA4
+Intestinal epithelial secretion	Epithelium	23	PLA2G2A
+Intestinal epithelial secretion	Epithelium	24	LYZ
+Intestinal epithelial secretion	Epithelium	25	APOC3
+Intestinal epithelial secretion	Epithelium	26	CLDN3
+Intestinal epithelial secretion	Epithelium	27	LGALS4
+Intestinal epithelial secretion	Epithelium	28	BPIFB2
+Intestinal epithelial secretion	Epithelium	29	PRAP1
+Intestinal epithelial secretion	Epithelium	30	ANPEP
+Epidermal cornification	Epithelium	1	FLG2
+Epidermal cornification	Epithelium	2	LCE2B
+Epidermal cornification	Epithelium	3	FLG
+Epidermal cornification	Epithelium	4	LCE1C
+Epidermal cornification	Epithelium	5	ASPRV1
+Epidermal cornification	Epithelium	6	CRCT1
+Epidermal cornification	Epithelium	7	CST6
+Epidermal cornification	Epithelium	8	KPRP
+Epidermal cornification	Epithelium	9	PSORS1C2
+Epidermal cornification	Epithelium	10	CDSN
+Epidermal cornification	Epithelium	11	C5orf46
+Epidermal cornification	Epithelium	12	LCE1B
+Epidermal cornification	Epithelium	13	LCE1E
+Epidermal cornification	Epithelium	14	LORICRIN
+Epidermal cornification	Epithelium	15	FAM25A
+Epidermal cornification	Epithelium	16	PEG10
+Epidermal cornification	Epithelium	17	AZGP1
+Epidermal cornification	Epithelium	18	RNASE7
+Epidermal cornification	Epithelium	19	SPRR2E
+Epidermal cornification	Epithelium	20	GSDMA
+Epidermal cornification	Epithelium	21	ELMOD1
+Epidermal cornification	Epithelium	22	KRT23
+Epidermal cornification	Epithelium	23	LCE2D
+Intestinal nutrient absorption	Epithelium	1	ENPP7
+Intestinal nutrient absorption	Epithelium	2	NPC1L1
+Intestinal nutrient absorption	Epithelium	3	GATA4
+Intestinal nutrient absorption	Epithelium	4	AQP10
+Intestinal nutrient absorption	Epithelium	5	LCT
+Intestinal nutrient absorption	Epithelium	6	ONECUT2
+Intestinal nutrient absorption	Epithelium	7	SLC2A12
+Intestinal nutrient absorption	Epithelium	8	HRH2
+Intestinal nutrient absorption	Epithelium	9	MLN
+Intestinal nutrient absorption	Epithelium	10	GIP
+Intestinal nutrient absorption	Epithelium	11	GC
+Intestinal nutrient absorption	Epithelium	12	GHRH
+Intestinal nutrient absorption	Epithelium	13	CCK
+Intestinal nutrient absorption	Epithelium	14	PLUT
+Intestinal nutrient absorption	Epithelium	15	ASAH2
+Intestinal nutrient absorption	Epithelium	16	LRRC4C
+Intestinal nutrient absorption	Epithelium	17	SLC46A1
+Intestinal nutrient absorption	Epithelium	18	ATP8B2
+Intestinal nutrient absorption	Epithelium	19	PITX1
+Intestinal nutrient absorption	Epithelium	20	OXT
+Intestinal nutrient absorption	Epithelium	21	PDX1
+Intestinal nutrient absorption	Epithelium	22	BEST4
+Tuft cell differentiation	Epithelium	1	RGS13
+Tuft cell differentiation	Epithelium	2	ITPRID1
+Tuft cell differentiation	Epithelium	3	BMX
+Tuft cell differentiation	Epithelium	4	SH2D6
+Tuft cell differentiation	Epithelium	5	PTGS1
+Tuft cell differentiation	Epithelium	6	POU2F3
+Tuft cell differentiation	Epithelium	7	HPGDS
+Tuft cell differentiation	Epithelium	8	DKK3
+Tuft cell differentiation	Epithelium	9	MATK
+Tuft cell differentiation	Epithelium	10	LINC01170
+Tuft cell differentiation	Epithelium	11	SH2D7
+Tuft cell differentiation	Epithelium	12	HTR3E
+Tuft cell differentiation	Epithelium	13	PIK3CG
+Tuft cell differentiation	Epithelium	14	FAT3
+Tuft cell differentiation	Epithelium	15	TRPM5
+Tuft cell differentiation	Epithelium	16	GNG13
+Tuft cell differentiation	Epithelium	17	ADAMTS18
+Tuft cell differentiation	Epithelium	18	HTR3C
+Tuft cell differentiation	Epithelium	19	PTPRT
+Tuft cell differentiation	Epithelium	20	AZGP1
+Tuft cell differentiation	Epithelium	21	DCLK2
+Tuft cell differentiation	Epithelium	22	PIK3R5
+Motile cilia assembly	Epithelium	1	TMEM190
+Motile cilia assembly	Epithelium	2	RSPH1
+Motile cilia assembly	Epithelium	3	DNAAF1
+Motile cilia assembly	Epithelium	4	MS4A8
+Motile cilia assembly	Epithelium	5	CIMIP1
+Motile cilia assembly	Epithelium	6	HOATZ
+Motile cilia assembly	Epithelium	7	LRRIQ1
+Motile cilia assembly	Epithelium	8	SPMIP6
+Motile cilia assembly	Epithelium	9	SPAG17
+Motile cilia assembly	Epithelium	10	CIBAR2
+Motile cilia assembly	Epithelium	11	CFAP157
+Motile cilia assembly	Epithelium	12	CHST9
+Motile cilia assembly	Epithelium	13	CFAP144
+Motile cilia assembly	Epithelium	14	CFAP43
+Motile cilia assembly	Epithelium	15	GSTA1
+Motile cilia assembly	Epithelium	16	SMIM22
+Colonic epithelial identity	Epithelium	1	CEACAM7
+Colonic epithelial identity	Epithelium	2	MS4A12
+Colonic epithelial identity	Epithelium	3	CEACAM5
+Colonic epithelial identity	Epithelium	4	GCNT3
+Colonic epithelial identity	Epithelium	5	GUCA2A
+Colonic epithelial identity	Epithelium	6	GPA33
+Colonic epithelial identity	Epithelium	7	TMPRSS2
+Colonic epithelial identity	Epithelium	8	PLAC8
+Colonic epithelial identity	Epithelium	9	KRT20
+Hair keratin expression	Epithelium	1	KRT32
+Hair keratin expression	Epithelium	2	KRT85
+Hair keratin expression	Epithelium	3	KRT35
+Hair keratin expression	Epithelium	4	LY6G6F-LY6G6D
+Hair keratin expression	Epithelium	5	PRR9
+Hair keratin expression	Epithelium	6	KRTAP11-1
+Hair keratin expression	Epithelium	7	EFHD1
+Hair keratin expression	Epithelium	8	S100A3
+Hair keratin expression	Epithelium	9	KRT25
+Hair keratin expression	Epithelium	10	KRT31
+Hair keratin expression	Epithelium	11	DNASE1L2
+Hair keratin expression	Epithelium	12	TESC
+Hair keratin expression	Epithelium	13	PI3
+CXCL13 and IL21 expression	Immunity	1	GNG4
+CXCL13 and IL21 expression	Immunity	2	CD200
+CXCL13 and IL21 expression	Immunity	3	KSR2
+CXCL13 and IL21 expression	Immunity	4	CXCL13
+CXCL13 and IL21 expression	Immunity	5	LINC01281
+CXCL13 and IL21 expression	Immunity	6	SCGB3A1
+CXCL13 and IL21 expression	Immunity	7	MXRA8
+CXCL13 and IL21 expression	Immunity	8	SFRP5
+CXCL13 and IL21 expression	Immunity	9	LINC01229
+CXCL13 and IL21 expression	Immunity	10	IL21
+CXCL13 and IL21 expression	Immunity	11	SELL
+CXCL13 and IL21 expression	Immunity	12	NRCAM
+CXCL13 and IL21 expression	Immunity	13	PVALB
+CXCL13 and IL21 expression	Immunity	14	S100B
+CXCL13 and IL21 expression	Immunity	15	CHGB
+CXCL13 and IL21 expression	Immunity	16	PTPN14
+CXCL13 and IL21 expression	Immunity	17	POU2AF1
+CXCL13 and IL21 expression	Immunity	18	LHFPL6
+CXCL13 and IL21 expression	Immunity	19	CYP7B1
+CXCL13 and IL21 expression	Immunity	20	LRRN3
+CXCL13 and IL21 expression	Immunity	21	DRAIC
+CXCL13 and IL21 expression	Immunity	22	ASCL2
+CXCL13 and IL21 expression	Immunity	23	ICA1
+CXCL13 and IL21 expression	Immunity	24	XXYLT1-AS2
+CXCL13 and IL21 expression	Immunity	25	HRH2
+CXCL13 and IL21 expression	Immunity	26	NT5E
+CXCL13 and IL21 expression	Immunity	27	CAV1
+CXCL13 and IL21 expression	Immunity	28	AK5
+CXCL13 and IL21 expression	Immunity	29	GSTM1
+CXCL13 and IL21 expression	Immunity	30	CXCR5
+Platelet granule expression	Immunity	1	PPBP
+Platelet granule expression	Immunity	2	TUBB1
+Platelet granule expression	Immunity	3	PF4
+Platelet granule expression	Immunity	4	MYL9
+Platelet granule expression	Immunity	5	GP9
+Platelet granule expression	Immunity	6	TREML1
+Platelet granule expression	Immunity	7	CAVIN2
+Platelet granule expression	Immunity	8	ITGA2B
+Platelet granule expression	Immunity	9	CLU
+Platelet granule expression	Immunity	10	SPARC
+Platelet granule expression	Immunity	11	NRGN
+Platelet granule expression	Immunity	12	ZFY
+Platelet granule expression	Immunity	13	PRKAR2B
+Platelet granule expression	Immunity	14	GP1BB
+Platelet granule expression	Immunity	15	PRKY
+Platelet granule expression	Immunity	16	GNG11
+Platelet granule expression	Immunity	17	PF4V1
+Platelet granule expression	Immunity	18	USP9Y
+Platelet granule expression	Immunity	19	CMTM5
+Platelet granule expression	Immunity	20	TMEM40
+Platelet granule expression	Immunity	21	UTY
+Platelet granule expression	Immunity	22	ALAS2
+Platelet granule expression	Immunity	23	LINC00278
+Platelet granule expression	Immunity	24	MPIG6B
+Platelet granule expression	Immunity	25	SNCA
+Platelet granule expression	Immunity	26	ITGB3
+Platelet granule expression	Immunity	27	RGS18
+Platelet granule expression	Immunity	28	F13A1
+Platelet granule expression	Immunity	29	TTTY14
+Platelet granule expression	Immunity	30	HBM
+Plasmacytoid dendritic cell identity	Immunity	1	SCT
+Plasmacytoid dendritic cell identity	Immunity	2	PTCRA
+Plasmacytoid dendritic cell identity	Immunity	3	LILRA4
+Plasmacytoid dendritic cell identity	Immunity	4	CLEC4C
+Plasmacytoid dendritic cell identity	Immunity	5	TCL1A
+Plasmacytoid dendritic cell identity	Immunity	6	PTGDS
+Plasmacytoid dendritic cell identity	Immunity	7	TSPAN13
+Plasmacytoid dendritic cell identity	Immunity	8	PLD4
+Plasmacytoid dendritic cell identity	Immunity	9	CLIC3
+Plasmacytoid dendritic cell identity	Immunity	10	TPM2
+Plasmacytoid dendritic cell identity	Immunity	11	GZMB
+Plasmacytoid dendritic cell identity	Immunity	12	DERL3
+Plasmacytoid dendritic cell identity	Immunity	13	SERPINF1
+Plasmacytoid dendritic cell identity	Immunity	14	MZB1
+Plasmacytoid dendritic cell identity	Immunity	15	PACSIN1
+Plasmacytoid dendritic cell identity	Immunity	16	IL3RA
+Plasmacytoid dendritic cell identity	Immunity	17	HLA-DQA2
+Plasmacytoid dendritic cell identity	Immunity	18	DNASE1L3
+Plasmacytoid dendritic cell identity	Immunity	19	MYBL2
+Plasmacytoid dendritic cell identity	Immunity	20	NIBAN3
+Plasmacytoid dendritic cell identity	Immunity	21	MAP1A
+Plasmacytoid dendritic cell identity	Immunity	22	LINC00996
+Plasmacytoid dendritic cell identity	Immunity	23	PTP4A1
+Plasmacytoid dendritic cell identity	Immunity	24	CHTF8
+Plasmacytoid dendritic cell identity	Immunity	25	THTPA
+Plasmacytoid dendritic cell identity	Immunity	26	SLC9A3
+Plasmacytoid dendritic cell identity	Immunity	27	FAM220A
+Plasmacytoid dendritic cell identity	Immunity	28	LRRC26
+Plasmacytoid dendritic cell identity	Immunity	29	ASIP
+Plasmacytoid dendritic cell identity	Immunity	30	RHEX
+ADAM12 and IL23R expression	Immunity	1	ADAM12
+ADAM12 and IL23R expression	Immunity	2	IL23R
+ADAM12 and IL23R expression	Immunity	3	ME1
+ADAM12 and IL23R expression	Immunity	4	LINC01644
+ADAM12 and IL23R expression	Immunity	5	SLC4A10
+ADAM12 and IL23R expression	Immunity	6	LTK
+ADAM12 and IL23R expression	Immunity	7	IL4I1
+ADAM12 and IL23R expression	Immunity	8	BANK1
+ADAM12 and IL23R expression	Immunity	9	SCART1
+ADAM12 and IL23R expression	Immunity	10	C1orf141
+ADAM12 and IL23R expression	Immunity	11	RORC
+ADAM12 and IL23R expression	Immunity	12	ABCA1
+ADAM12 and IL23R expression	Immunity	13	P2RY14
+ADAM12 and IL23R expression	Immunity	14	COL5A3
+ADAM12 and IL23R expression	Immunity	15	B3GALT2
+ADAM12 and IL23R expression	Immunity	16	BLK
+ADAM12 and IL23R expression	Immunity	17	CCR6
+ADAM12 and IL23R expression	Immunity	18	EDA
+ADAM12 and IL23R expression	Immunity	19	CCL20
+ADAM12 and IL23R expression	Immunity	20	SCRN1
+ADAM12 and IL23R expression	Immunity	21	SPRY1
+ADAM12 and IL23R expression	Immunity	22	ROR2
+ADAM12 and IL23R expression	Immunity	23	NTN4
+ADAM12 and IL23R expression	Immunity	24	COLQ
+ADAM12 and IL23R expression	Immunity	25	CXCR6
+CD1 antigen presentation	Immunity	1	LYPD2
+CD1 antigen presentation	Immunity	2	CD1C
+CD1 antigen presentation	Immunity	3	LGALS2
+CD1 antigen presentation	Immunity	4	CD1E
+CD1 antigen presentation	Immunity	5	MEG3
+CD1 antigen presentation	Immunity	6	FCER1A
+CD1 antigen presentation	Immunity	7	APOBEC3A
+CD1 antigen presentation	Immunity	8	PLD4
+CD1 antigen presentation	Immunity	9	ENHO
+CD1 antigen presentation	Immunity	10	PPP1R17
+CD1 antigen presentation	Immunity	11	CX3CR1
+CD1 antigen presentation	Immunity	12	UICLM
+CD1 antigen presentation	Immunity	13	IGSF21
+CD1 antigen presentation	Immunity	14	LINC02432
+CD1 antigen presentation	Immunity	15	CXCL9
+CD1 antigen presentation	Immunity	16	CXCL11
+CD1 antigen presentation	Immunity	17	CLEC10A
+CD1 antigen presentation	Immunity	18	IFITM1
+CD1 antigen presentation	Immunity	19	SEZ6L
+CD1 antigen presentation	Immunity	20	FCN1
+CD1 antigen presentation	Immunity	21	LINC02207
+CD1 antigen presentation	Immunity	22	RTN1
+CD1 antigen presentation	Immunity	23	SELL
+SLC4A10 and IL23R expression	Immunity	1	SLC4A10
+SLC4A10 and IL23R expression	Immunity	2	IL23R
+SLC4A10 and IL23R expression	Immunity	3	COL4A4
+SLC4A10 and IL23R expression	Immunity	4	PCDH9
+SLC4A10 and IL23R expression	Immunity	5	KIT
+SLC4A10 and IL23R expression	Immunity	6	CD300LF
+SLC4A10 and IL23R expression	Immunity	7	IL4I1
+SLC4A10 and IL23R expression	Immunity	8	AFF3
+SLC4A10 and IL23R expression	Immunity	9	TNFSF11
+SLC4A10 and IL23R expression	Immunity	10	LINC00299
+SLC4A10 and IL23R expression	Immunity	11	RORC
+TMIGD2 and LRRN3 expression	Immunity	1	TSHZ2
+TMIGD2 and LRRN3 expression	Immunity	2	TMIGD2
+TMIGD2 and LRRN3 expression	Immunity	3	LRRN3
+TMIGD2 and LRRN3 expression	Immunity	4	PRSS57
+TMIGD2 and LRRN3 expression	Immunity	5	SLC40A1
+TMIGD2 and LRRN3 expression	Immunity	6	FBLN7
+TMIGD2 and LRRN3 expression	Immunity	7	PI16
+TMIGD2 and LRRN3 expression	Immunity	8	SH2D1B
+TMIGD2 and LRRN3 expression	Immunity	9	CCR7
+TMIGD2 and LRRN3 expression	Immunity	10	IGFBP7
+TMIGD2 and LRRN3 expression	Immunity	11	NEFL
+TMIGD2 and LRRN3 expression	Immunity	12	TCEA3
+TMIGD2 and LRRN3 expression	Immunity	13	CATSPER1
+TMIGD2 and LRRN3 expression	Immunity	14	MDS2
+TMIGD2 and LRRN3 expression	Immunity	15	MAL
+TMIGD2 and LRRN3 expression	Immunity	16	ADTRP
+TMIGD2 and LRRN3 expression	Immunity	17	SIGLEC7
+TMIGD2 and LRRN3 expression	Immunity	18	HAPLN3
+FOLR2-associated macrophage identity	Immunity	1	C1QC
+FOLR2-associated macrophage identity	Immunity	2	MRC1
+FOLR2-associated macrophage identity	Immunity	3	F13A1
+FOLR2-associated macrophage identity	Immunity	4	FOLR2
+FOLR2-associated macrophage identity	Immunity	5	MS4A4A
+FOLR2-associated macrophage identity	Immunity	6	FCGR2A
+IL4I1 and IDO1 expression	Immunity	1	LYZ
+IL4I1 and IDO1 expression	Immunity	2	MMP1
+IL4I1 and IDO1 expression	Immunity	3	IL4I1
+IL4I1 and IDO1 expression	Immunity	4	CCL22
+IL4I1 and IDO1 expression	Immunity	5	IDO1
+IL4I1 and IDO1 expression	Immunity	6	VMO1
+IgG4 and IgE expression	Immunity	1	LRRC4C
+IgG4 and IgE expression	Immunity	2	IGHG4
+IgG4 and IgE expression	Immunity	3	IGHE
+IgG4 and IgE expression	Immunity	4	IGHEP1
+IgG4 and IgE expression	Immunity	5	TP63
+IgG4 and IgE expression	Immunity	6	LINC02161
+IgG4 and IgE expression	Immunity	7	LIN7A
+IgG4 and IgE expression	Immunity	8	MS4A1
+IgG4 and IgE expression	Immunity	9	C3orf70
+IgG4 and IgE expression	Immunity	10	TPRG1
+Scavenger receptor expression	Immunity	1	MSR1
+Scavenger receptor expression	Immunity	2	CD163
+Scavenger receptor expression	Immunity	3	MRC1
+Scavenger receptor expression	Immunity	4	MS4A7
+Scavenger receptor expression	Immunity	5	SPARCL1
+Scavenger receptor expression	Immunity	6	CXCL3
+CHI3L2-associated response	Inflammation	1	CHI3L2
+CHI3L2-associated response	Inflammation	2	ANXA1
+CHI3L2-associated response	Inflammation	3	GBP2
+CHI3L2-associated response	Inflammation	4	SPOCD1
+CHI3L2-associated response	Inflammation	5	NIBAN1
+CHI3L2-associated response	Inflammation	6	S100A10
+CHI3L2-associated response	Inflammation	7	CXCL2
+CHI3L2-associated response	Inflammation	8	SPHK1
+CHI3L2-associated response	Inflammation	9	GRHL3
+CHI3L2-associated response	Inflammation	10	GGT5
+OSM and HBEGF expression	Inflammation	1	G0S2
+OSM and HBEGF expression	Inflammation	2	CXCL8
+OSM and HBEGF expression	Inflammation	3	OSM
+OSM and HBEGF expression	Inflammation	4	HBEGF
+OSM and HBEGF expression	Inflammation	5	TMEM176A
+OSM and HBEGF expression	Inflammation	6	AREG
+CES1 and LAG3 expression	Marker defined	1	CES1
+CES1 and LAG3 expression	Marker defined	2	LAG3
+CES1 and LAG3 expression	Marker defined	3	TPRG1
+CES1 and LAG3 expression	Marker defined	4	LINC00944
+CES1 and LAG3 expression	Marker defined	5	MT1E
+CES1 and LAG3 expression	Marker defined	6	RAB11FIP5
+CES1 and LAG3 expression	Marker defined	7	PERP
+CES1 and LAG3 expression	Marker defined	8	MSC
+CES1 and LAG3 expression	Marker defined	9	CADM1
+CES1 and LAG3 expression	Marker defined	10	MCOLN2
+CES1 and LAG3 expression	Marker defined	11	HLA-DQA2
+CES1 and LAG3 expression	Marker defined	12	NINL
+CES1 and LAG3 expression	Marker defined	13	MVB12B
+CES1 and LAG3 expression	Marker defined	14	IGFBP3
+CES1 and LAG3 expression	Marker defined	15	PTMS
+CES1 and LAG3 expression	Marker defined	16	SGCB
+CES1 and LAG3 expression	Marker defined	17	VSTM2B
+CES1 and LAG3 expression	Marker defined	18	LINC01918
+CES1 and LAG3 expression	Marker defined	19	RTP5
+CES1 and LAG3 expression	Marker defined	20	LINC02446
+CES1 and LAG3 expression	Marker defined	21	MYO6
+CES1 and LAG3 expression	Marker defined	22	NECTIN1
+CES1 and LAG3 expression	Marker defined	23	ABCD2
+CES1 and LAG3 expression	Marker defined	24	S100B
+CES1 and LAG3 expression	Marker defined	25	NUAK1
+CES1 and LAG3 expression	Marker defined	26	NSG1
+CES1 and LAG3 expression	Marker defined	27	CSGALNACT1
+CES1 and LAG3 expression	Marker defined	28	DAPK2
+CES1 and LAG3 expression	Marker defined	29	GCSAM
+CES1 and LAG3 expression	Marker defined	30	RYR1
+HLA-DQA2 and FIBCD1 expression	Marker defined	1	HLA-DQA2
+HLA-DQA2 and FIBCD1 expression	Marker defined	2	FIBCD1
+HLA-DQA2 and FIBCD1 expression	Marker defined	3	LINC02345
+HLA-DQA2 and FIBCD1 expression	Marker defined	4	VMO1
+HLA-DQA2 and FIBCD1 expression	Marker defined	5	MEG3
+HLA-DQA2 and FIBCD1 expression	Marker defined	6	CYP4F22
+HLA-DQA2 and FIBCD1 expression	Marker defined	7	P2RY10
+HLA-DQA2 and FIBCD1 expression	Marker defined	8	IGFBP6
+HLA-DQA2 and FIBCD1 expression	Marker defined	9	GSTA4
+HLA-DQA2 and FIBCD1 expression	Marker defined	10	PPP1R17
+HLA-DQA2 and FIBCD1 expression	Marker defined	11	LYPD2
+HLA-DQA2 and FIBCD1 expression	Marker defined	12	SCGB3A1
+HLA-DQA2 and FIBCD1 expression	Marker defined	13	ACY3
+HLA-DQA2 and FIBCD1 expression	Marker defined	14	CEACAM3
+HLA-DQA2 and FIBCD1 expression	Marker defined	15	PTGDR2
+HLA-DQA2 and FIBCD1 expression	Marker defined	16	PALM
+HLA-DQA2 and FIBCD1 expression	Marker defined	17	CLCF1
+HLA-DQA2 and FIBCD1 expression	Marker defined	18	ZBTB7C
+HLA-DQA2 and FIBCD1 expression	Marker defined	19	HCAR3
+HLA-DQA2 and FIBCD1 expression	Marker defined	20	GPR174
+HLA-DQA2 and FIBCD1 expression	Marker defined	21	PTGES
+HLA-DQA2 and FIBCD1 expression	Marker defined	22	FCGR3B
+HLA-DQA2 and FIBCD1 expression	Marker defined	23	GPR20
+HLA-DQA2 and FIBCD1 expression	Marker defined	24	GPR153
+HLA-DQA2 and FIBCD1 expression	Marker defined	25	CKB
+HLA-DQA2 and FIBCD1 expression	Marker defined	26	ITLN1
+HLA-DQA2 and FIBCD1 expression	Marker defined	27	L1TD1
+HLA-DQA2 and FIBCD1 expression	Marker defined	28	FAM20A
+HLA-DQA2 and FIBCD1 expression	Marker defined	29	UTY
+HLA-DQA2 and FIBCD1 expression	Marker defined	30	LINC00954
+EEF1G and NME2 expression	Marker defined	1	EEF1G
+EEF1G and NME2 expression	Marker defined	2	NME2
+EEF1G and NME2 expression	Marker defined	3	MRPS24
+EEF1G and NME2 expression	Marker defined	4	ATP6V0C
+EEF1G and NME2 expression	Marker defined	5	TMEM35B
+EEF1G and NME2 expression	Marker defined	6	BOLA2
+EEF1G and NME2 expression	Marker defined	7	TRAPPC5
+EEF1G and NME2 expression	Marker defined	8	ZGPAT
+EEF1G and NME2 expression	Marker defined	9	SNX15
+EEF1G and NME2 expression	Marker defined	10	PTPRCAP
+EEF1G and NME2 expression	Marker defined	11	GSTM1
+EEF1G and NME2 expression	Marker defined	12	OVCA2
+EEF1G and NME2 expression	Marker defined	13	ADORA2A
+EEF1G and NME2 expression	Marker defined	14	PLSCR3
+EEF1G and NME2 expression	Marker defined	15	GET4
+EEF1G and NME2 expression	Marker defined	16	DBNDD2
+EEF1G and NME2 expression	Marker defined	17	SLX1B
+EEF1G and NME2 expression	Marker defined	18	LIME1
+EEF1G and NME2 expression	Marker defined	19	ARHGEF18
+EEF1G and NME2 expression	Marker defined	20	WBP1
+EEF1G and NME2 expression	Marker defined	21	GNG10
+EEF1G and NME2 expression	Marker defined	22	H2BC12
+EEF1G and NME2 expression	Marker defined	23	EDC4
+EEF1G and NME2 expression	Marker defined	24	KLRK1
+EEF1G and NME2 expression	Marker defined	25	TNFSF13
+EEF1G and NME2 expression	Marker defined	26	GPR25
+EEF1G and NME2 expression	Marker defined	27	UPK3BL1
+EEF1G and NME2 expression	Marker defined	28	IFITM1
+ALG13-AS1 and ZRANB2-AS1 expression	Marker defined	1	ALG13-AS1
+ALG13-AS1 and ZRANB2-AS1 expression	Marker defined	2	ZRANB2-AS1
+ALG13-AS1 and ZRANB2-AS1 expression	Marker defined	3	SLC3A1
+ALG13-AS1 and ZRANB2-AS1 expression	Marker defined	4	SELP
+ALG13-AS1 and ZRANB2-AS1 expression	Marker defined	5	DUXB
+ALG13-AS1 and ZRANB2-AS1 expression	Marker defined	6	CPHXL
+ALG13-AS1 and ZRANB2-AS1 expression	Marker defined	7	ZNF385D-AS2
+ALG13-AS1 and ZRANB2-AS1 expression	Marker defined	8	F5
+ALG13-AS1 and ZRANB2-AS1 expression	Marker defined	9	LINC01280
+ALG13-AS1 and ZRANB2-AS1 expression	Marker defined	10	TTC21B-AS1
+ALG13-AS1 and ZRANB2-AS1 expression	Marker defined	11	C1QTNF7
+ALG13-AS1 and ZRANB2-AS1 expression	Marker defined	12	LINC01287
+ALG13-AS1 and ZRANB2-AS1 expression	Marker defined	13	PRKCH-AS1
+ALG13-AS1 and ZRANB2-AS1 expression	Marker defined	14	CACNA2D1-AS1
+CPVL and NRG3 expression	Marker defined	1	CPVL
+CPVL and NRG3 expression	Marker defined	2	NRG3
+CPVL and NRG3 expression	Marker defined	3	SLC8A1-AS1
+CPVL and NRG3 expression	Marker defined	4	VWC2
+CPVL and NRG3 expression	Marker defined	5	NRXN1
+CPVL and NRG3 expression	Marker defined	6	NCAM1
+CPVL and NRG3 expression	Marker defined	7	DEFA5
+CPVL and NRG3 expression	Marker defined	8	ST3GAL6
+CPVL and NRG3 expression	Marker defined	9	COL13A1
+CPVL and NRG3 expression	Marker defined	10	CNTN1
+CPVL and NRG3 expression	Marker defined	11	CNTN5
+CPVL and NRG3 expression	Marker defined	12	FABP6
+CPVL and NRG3 expression	Marker defined	13	PDZRN4
+CPVL and NRG3 expression	Marker defined	14	DANT2
+CPVL and NRG3 expression	Marker defined	15	UTY
+CPVL and NRG3 expression	Marker defined	16	MIR99AHG
+CPVL and NRG3 expression	Marker defined	17	KYNU
+CPVL and NRG3 expression	Marker defined	18	ZNF385B
+CPVL and NRG3 expression	Marker defined	19	ZFY
+CPVL and NRG3 expression	Marker defined	20	SLC8A1
+CPVL and NRG3 expression	Marker defined	21	MYO3B
+CPVL and NRG3 expression	Marker defined	22	FOXP2
+CPVL and NRG3 expression	Marker defined	23	CCR9
+CPVL and NRG3 expression	Marker defined	24	USP9Y
+CST6 and PDLIM3 expression	Marker defined	1	CST6
+CST6 and PDLIM3 expression	Marker defined	2	PDLIM3
+CST6 and PDLIM3 expression	Marker defined	3	KLF4
+CST6 and PDLIM3 expression	Marker defined	4	CPVL
+CST6 and PDLIM3 expression	Marker defined	5	TCEA3
+CST6 and PDLIM3 expression	Marker defined	6	RRAD
+CST6 and PDLIM3 expression	Marker defined	7	NPTX2
+CST6 and PDLIM3 expression	Marker defined	8	DMKN
+CST6 and PDLIM3 expression	Marker defined	9	CCL4
+CST6 and PDLIM3 expression	Marker defined	10	CCL3
+CST6 and PDLIM3 expression	Marker defined	11	SMOC1
+CST6 and PDLIM3 expression	Marker defined	12	BEX5
+CST6 and PDLIM3 expression	Marker defined	13	ARFGEF3
+FYB1 and LTB expression	Marker defined	1	FYB1
+FYB1 and LTB expression	Marker defined	2	LTB
+FYB1 and LTB expression	Marker defined	3	SDR16C5
+FYB1 and LTB expression	Marker defined	4	NTRK2
+FYB1 and LTB expression	Marker defined	5	LINC02384
+FYB1 and LTB expression	Marker defined	6	UBD
+FYB1 and LTB expression	Marker defined	7	ICAM2
+FYB1 and LTB expression	Marker defined	8	MIR4500HG
+FYB1 and LTB expression	Marker defined	9	TLL1
+FYB1 and LTB expression	Marker defined	10	COL22A1
+FYB1 and LTB expression	Marker defined	11	PRKCG
+FYB1 and LTB expression	Marker defined	12	GPC5
+FYB1 and LTB expression	Marker defined	13	AFAP1-AS1
+FYB1 and LTB expression	Marker defined	14	PCDH15
+FYB1 and LTB expression	Marker defined	15	TUSC3
+FYB1 and LTB expression	Marker defined	16	IGFALS
+FYB1 and LTB expression	Marker defined	17	NRCAM
+FYB1 and LTB expression	Marker defined	18	WIPF3
+FYB1 and LTB expression	Marker defined	19	REG3G
+FYB1 and LTB expression	Marker defined	20	IQCM
+ITLN2 and ANKRD1 expression	Marker defined	1	ITLN2
+ITLN2 and ANKRD1 expression	Marker defined	2	ANKRD1
+ITLN2 and ANKRD1 expression	Marker defined	3	PKDCC
+ITLN2 and ANKRD1 expression	Marker defined	4	RTKN2
+ITLN2 and ANKRD1 expression	Marker defined	5	SERTM1
+ITLN2 and ANKRD1 expression	Marker defined	6	TNNC1
+ITLN2 and ANKRD1 expression	Marker defined	7	LIN7A
+ITLN2 and ANKRD1 expression	Marker defined	8	SPOCK2
+ITLN2 and ANKRD1 expression	Marker defined	9	MYRF
+ITLN2 and ANKRD1 expression	Marker defined	10	MYO16-AS1
+ITLN2 and ANKRD1 expression	Marker defined	11	AGER
+ITLN2 and ANKRD1 expression	Marker defined	12	NTM
+ITLN2 and ANKRD1 expression	Marker defined	13	GGTLC1
+ITLN2 and ANKRD1 expression	Marker defined	14	GPM6A
+ITLN2 and ANKRD1 expression	Marker defined	15	CCL2
+ABCA6 and ADTRP expression	Marker defined	1	ABCA6
+ABCA6 and ADTRP expression	Marker defined	2	ADTRP
+ABCA6 and ADTRP expression	Marker defined	3	TEAD2
+ABCA6 and ADTRP expression	Marker defined	4	SPATS2L
+ABCA6 and ADTRP expression	Marker defined	5	RASGRF1
+ABCA6 and ADTRP expression	Marker defined	6	ROR1
+ABCA6 and ADTRP expression	Marker defined	7	IGFBP4
+AFF3 and SHISA3 expression	Marker defined	1	AFF3
+AFF3 and SHISA3 expression	Marker defined	2	SHISA3
+AFF3 and SHISA3 expression	Marker defined	3	BCHE
+AFF3 and SHISA3 expression	Marker defined	4	REG1A
+AFF3 and SHISA3 expression	Marker defined	5	VWC2
+AFF3 and SHISA3 expression	Marker defined	6	FCER1G
+AFF3 and SHISA3 expression	Marker defined	7	ABCB1
+BRIP1 and CENPK expression	Marker defined	1	BRIP1
+BRIP1 and CENPK expression	Marker defined	2	CENPK
+BRIP1 and CENPK expression	Marker defined	3	NID2
+BRIP1 and CENPK expression	Marker defined	4	KLHL14
+BRIP1 and CENPK expression	Marker defined	5	ADAMTS20
+BRIP1 and CENPK expression	Marker defined	6	TNC
+BRIP1 and CENPK expression	Marker defined	7	SEMA3D
+CLEC2A and LINC02470 expression	Marker defined	1	CLEC2A
+CLEC2A and LINC02470 expression	Marker defined	2	LINC02470
+CLEC2A and LINC02470 expression	Marker defined	3	LINC01708
+CLEC2A and LINC02470 expression	Marker defined	4	LINC00836
+CLEC2A and LINC02470 expression	Marker defined	5	PPM1K-DT
+CLEC2A and LINC02470 expression	Marker defined	6	LINC01363
+CLEC2A and LINC02470 expression	Marker defined	7	FAM66E
+CLEC2A and LINC02470 expression	Marker defined	8	PWP2
+CLEC2A and LINC02470 expression	Marker defined	9	LINC00891
+CLEC2A and LINC02470 expression	Marker defined	10	MET
+CLEC2A and LINC02470 expression	Marker defined	11	GRID2
+CPAMD8 and CYP4F12 expression	Marker defined	1	CPAMD8
+CPAMD8 and CYP4F12 expression	Marker defined	2	CYP4F12
+CPAMD8 and CYP4F12 expression	Marker defined	3	PPP1R1C
+CPAMD8 and CYP4F12 expression	Marker defined	4	CYP4F3
+CPAMD8 and CYP4F12 expression	Marker defined	5	LINC02984
+CPAMD8 and CYP4F12 expression	Marker defined	6	USH1C
+CPAMD8 and CYP4F12 expression	Marker defined	7	LINC00836
+CPAMD8 and CYP4F12 expression	Marker defined	8	NEUROG2-AS1
+CPAMD8 and CYP4F12 expression	Marker defined	9	RERGL
+CPAMD8 and CYP4F12 expression	Marker defined	10	FYB2
+CPAMD8 and CYP4F12 expression	Marker defined	11	SLC16A12
+DPEP2 and RADIL expression	Marker defined	1	DPEP2
+DPEP2 and RADIL expression	Marker defined	2	RADIL
+DPEP2 and RADIL expression	Marker defined	3	RENBP
+DPEP2 and RADIL expression	Marker defined	4	HS3ST2
+DPEP2 and RADIL expression	Marker defined	5	NTS
+DPEP2 and RADIL expression	Marker defined	6	DEGS2
+EYA4 and MCOLN2 expression	Marker defined	1	LINC01687
+EYA4 and MCOLN2 expression	Marker defined	2	EYA4
+EYA4 and MCOLN2 expression	Marker defined	3	MCOLN2
+EYA4 and MCOLN2 expression	Marker defined	4	FREM2
+EYA4 and MCOLN2 expression	Marker defined	5	DRD3
+EYA4 and MCOLN2 expression	Marker defined	6	DSP
+EYA4 and MCOLN2 expression	Marker defined	7	MSR1
+EYA4 and MCOLN2 expression	Marker defined	8	AOX1
+EYA4 and MCOLN2 expression	Marker defined	9	ADAMTS12
+EYA4 and MCOLN2 expression	Marker defined	10	PROKR2
+EYA4 and MCOLN2 expression	Marker defined	11	EYA2
+EYA4 and MCOLN2 expression	Marker defined	12	MME
+EYA4 and MCOLN2 expression	Marker defined	13	DNAI3
+EYA4 and MCOLN2 expression	Marker defined	14	SMOC2
+EYA4 and MCOLN2 expression	Marker defined	15	CLIC6
+HLA-DQA2 and DSP expression	Marker defined	1	HLA-DQA2
+HLA-DQA2 and DSP expression	Marker defined	2	DSP
+HLA-DQA2 and DSP expression	Marker defined	3	TRIM58
+HLA-DQA2 and DSP expression	Marker defined	4	TUBB3
+HLA-DQA2 and DSP expression	Marker defined	5	IGF2BP3
+HLA-DQA2 and DSP expression	Marker defined	6	CDHR3
+HLA-DQA2 and DSP expression	Marker defined	7	DPPA4
+HMGA2-AS1 and VEGFC expression	Marker defined	1	HMGA2-AS1
+HMGA2-AS1 and VEGFC expression	Marker defined	2	VEGFC
+HMGA2-AS1 and VEGFC expression	Marker defined	3	NXPE1
+HMGA2-AS1 and VEGFC expression	Marker defined	4	SMIM23
+HMGA2-AS1 and VEGFC expression	Marker defined	5	NGB
+HMGA2-AS1 and VEGFC expression	Marker defined	6	LINC01363
+HMGA2-AS1 and VEGFC expression	Marker defined	7	RASSF2
+LGR6 and KCNJ16 expression	Marker defined	1	LGR6
+LGR6 and KCNJ16 expression	Marker defined	2	KCNJ16
+LGR6 and KCNJ16 expression	Marker defined	3	LINC01833
+LGR6 and KCNJ16 expression	Marker defined	4	GLI1
+LGR6 and KCNJ16 expression	Marker defined	5	WNT7B
+LGR6 and KCNJ16 expression	Marker defined	6	ZNF676
+LGR6 and KCNJ16 expression	Marker defined	7	CCBE1
+LGR6 and KCNJ16 expression	Marker defined	8	LINC01726
+LINC00457 and LINC02823 expression	Marker defined	1	LINC00457
+LINC00457 and LINC02823 expression	Marker defined	2	LINC02823
+LINC00457 and LINC02823 expression	Marker defined	3	LINC01697
+LINC00457 and LINC02823 expression	Marker defined	4	MACROD2-AS1
+LINC00457 and LINC02823 expression	Marker defined	5	PLAC4
+LINC00457 and LINC02823 expression	Marker defined	6	TMPRSS11A
+LINC00457 and LINC02823 expression	Marker defined	7	SLC7A11-AS1
+LINC00457 and LINC02823 expression	Marker defined	8	LINC02788
+LINC00457 and LINC02823 expression	Marker defined	9	NAV2-AS1
+LINC00457 and LINC02823 expression	Marker defined	10	LINC02426
+LINC00457 and LINC02823 expression	Marker defined	11	SPINK5
+LINC00457 and LINC02823 expression	Marker defined	12	PDE11A-AS1
+LINC00457 and LINC02823 expression	Marker defined	13	PRB1
+LINC00463 and SIM2 expression	Marker defined	1	LINC00463
+LINC00463 and SIM2 expression	Marker defined	2	SLC6A12-AS1
+LINC00463 and SIM2 expression	Marker defined	3	SIM2
+LINC00463 and SIM2 expression	Marker defined	4	LINC00706
+LINC00463 and SIM2 expression	Marker defined	5	PDLIM3
+LINC00463 and SIM2 expression	Marker defined	6	ITM2A
+LINC00463 and SIM2 expression	Marker defined	7	ST3GAL6-AS1
+LINC00463 and SIM2 expression	Marker defined	8	TAGLN2
+LINC00463 and SIM2 expression	Marker defined	9	H1-4
+LINC00463 and SIM2 expression	Marker defined	10	CR1-AS1
+LINC01363 and TSIX expression	Marker defined	1	LINC01363
+LINC01363 and TSIX expression	Marker defined	2	TSIX
+LINC01363 and TSIX expression	Marker defined	3	NXPE1
+LINC01363 and TSIX expression	Marker defined	4	CLCA4
+LINC01363 and TSIX expression	Marker defined	5	HMGA2-AS1
+LINC01363 and TSIX expression	Marker defined	6	LINC03104
+LINC01363 and TSIX expression	Marker defined	7	NGB
+LINC01363 and TSIX expression	Marker defined	8	AHCY
+LINC01363 and TSIX expression	Marker defined	9	SMIM23
+LINC01363 and TSIX expression	Marker defined	10	LINC00836
+LINC01363 and TSIX expression	Marker defined	11	PM20D1-AS1
+LINC01363 and TSIX expression	Marker defined	12	LINC01115
+LINC01363 and TSIX expression	Marker defined	13	LINC01876
+LINC01363 and TSIX expression	Marker defined	14	LINC02899
+MLPH and FER1L6 expression	Marker defined	1	MLPH
+MLPH and FER1L6 expression	Marker defined	2	FER1L6
+MLPH and FER1L6 expression	Marker defined	3	BCAS1
+MLPH and FER1L6 expression	Marker defined	4	POF1B
+MLPH and FER1L6 expression	Marker defined	5	BTNL8
+MLPH and FER1L6 expression	Marker defined	6	PTPRF
+NTNG1 and MIR3659HG expression	Marker defined	1	MIR3659HG
+NTNG1 and MIR3659HG expression	Marker defined	2	NTNG1
+NTNG1 and MIR3659HG expression	Marker defined	3	RREB1
+NTNG1 and MIR3659HG expression	Marker defined	4	LINC02964
+NTNG1 and MIR3659HG expression	Marker defined	5	LINC00326
+NTNG1 and MIR3659HG expression	Marker defined	6	ADRA1A
+NTNG1 and MIR3659HG expression	Marker defined	7	CHST8
+NTNG1 and MIR3659HG expression	Marker defined	8	ATP10A
+NTNG1 and MIR3659HG expression	Marker defined	9	ERG
+NTNG1 and MIR3659HG expression	Marker defined	10	ABCB11
+NTNG1 and MIR3659HG expression	Marker defined	11	LINC01090
+NTNG1 and MIR3659HG expression	Marker defined	12	ANGPT1
+NTNG1 and MIR3659HG expression	Marker defined	13	GULP1
+NTNG1 and MIR3659HG expression	Marker defined	14	LINC02424
+NTNG1 and MIR3659HG expression	Marker defined	15	TXK
+NTNG1 and MIR3659HG expression	Marker defined	16	LINC01721
+NTNG1 and MIR3659HG expression	Marker defined	17	LINC00861
+NXPH4 and HRK expression	Marker defined	1	NXPH4
+NXPH4 and HRK expression	Marker defined	2	HRK
+NXPH4 and HRK expression	Marker defined	3	CLEC4C
+NXPH4 and HRK expression	Marker defined	4	SOX5
+NXPH4 and HRK expression	Marker defined	5	TNFRSF18
+NXPH4 and HRK expression	Marker defined	6	BMP3
+NXPH4 and HRK expression	Marker defined	7	MME
+NXPH4 and HRK expression	Marker defined	8	GNG3
+PTCSC3 and NAA11 expression	Marker defined	1	PTCSC3
+PTCSC3 and NAA11 expression	Marker defined	2	NAA11
+PTCSC3 and NAA11 expression	Marker defined	3	VCAN-AS1
+PTCSC3 and NAA11 expression	Marker defined	4	CASC6
+PTCSC3 and NAA11 expression	Marker defined	5	LINC01649
+PTCSC3 and NAA11 expression	Marker defined	6	LINC01241
+PTCSC3 and NAA11 expression	Marker defined	7	L3MBTL4-AS1
+PTCSC3 and NAA11 expression	Marker defined	8	GPC6-AS1
+PTCSC3 and NAA11 expression	Marker defined	9	LINC03106
+PTCSC3 and NAA11 expression	Marker defined	10	DPP10-AS2
+PTCSC3 and NAA11 expression	Marker defined	11	ADAMTS9-AS1
+PTCSC3 and NAA11 expression	Marker defined	12	LINC02523
+PTCSC3 and NAA11 expression	Marker defined	13	LIPI
+PTCSC3 and NAA11 expression	Marker defined	14	LINC01905
+PTCSC3 and NAA11 expression	Marker defined	15	SLC38A4
+SDR16C5 and PERP expression	Marker defined	1	SDR16C5
+SDR16C5 and PERP expression	Marker defined	2	PERP
+SDR16C5 and PERP expression	Marker defined	3	ETV7
+SDR16C5 and PERP expression	Marker defined	4	AIRE
+SDR16C5 and PERP expression	Marker defined	5	IGHE
+SDR16C5 and PERP expression	Marker defined	6	AK8
+TOX2 and SLCO4C1 expression	Marker defined	1	TOX2
+TOX2 and SLCO4C1 expression	Marker defined	2	SLCO4C1
+TOX2 and SLCO4C1 expression	Marker defined	3	RBPMS2
+TOX2 and SLCO4C1 expression	Marker defined	4	FGF2
+TOX2 and SLCO4C1 expression	Marker defined	5	SLC12A8
+TOX2 and SLCO4C1 expression	Marker defined	6	SYT1
+TOX2 and SLCO4C1 expression	Marker defined	7	DHRS9
+TOX2 and SLCO4C1 expression	Marker defined	8	TOX
+TSIX and LINC02791 expression	Marker defined	1	TSIX
+TSIX and LINC02791 expression	Marker defined	2	LINC02791
+TSIX and LINC02791 expression	Marker defined	3	LINC02050
+TSIX and LINC02791 expression	Marker defined	4	CARD11
+TSIX and LINC02791 expression	Marker defined	5	TSBP1
+TSIX and LINC02791 expression	Marker defined	6	CHRM3-AS2
+TSIX and LINC02791 expression	Marker defined	7	C5orf58
+TSIX and LINC02791 expression	Marker defined	8	NAV2-AS1
+TSIX and LINC02791 expression	Marker defined	9	CDK5R2-AS1
+TSIX and LINC02791 expression	Marker defined	10	LINC02616
+TSIX and LINC02791 expression	Marker defined	11	TYR
+TSIX and LINC02791 expression	Marker defined	12	FLG
+TSIX and LINC02791 expression	Marker defined	13	RNASE11-AS1
+TSIX and LINC02791 expression	Marker defined	14	TAFA3
+TSIX and LINC02791 expression	Marker defined	15	SFTPD
+TSIX and LINC02791 expression	Marker defined	16	CHL1-AS1
+TSIX and LINC02791 expression	Marker defined	17	RNASE10
+TSIX and LINC02791 expression	Marker defined	18	GABRG3-AS1
+TSIX and LINC02791 expression	Marker defined	19	CYLD-AS2
+VEGFA and AREG expression	Marker defined	1	PNMT
+VEGFA and AREG expression	Marker defined	2	IGFBP2
+VEGFA and AREG expression	Marker defined	3	CYGB
+VEGFA and AREG expression	Marker defined	4	VEGFA
+VEGFA and AREG expression	Marker defined	5	AREG
+VEGFA and AREG expression	Marker defined	6	PFKFB2
+FABP4-associated lipid handling	Metabolism	1	LINC01827
+FABP4-associated lipid handling	Metabolism	2	AGRP
+FABP4-associated lipid handling	Metabolism	3	FABP4
+FABP4-associated lipid handling	Metabolism	4	SCD
+FABP4-associated lipid handling	Metabolism	5	NUPR1
+FABP4-associated lipid handling	Metabolism	6	CES1
+FABP4-associated lipid handling	Metabolism	7	PHLDA3
+FABP4-associated lipid handling	Metabolism	8	PARAL1
+FABP4-associated lipid handling	Metabolism	9	GPD1
+FABP4-associated lipid handling	Metabolism	10	AMIGO2
+FABP4-associated lipid handling	Metabolism	11	FHL1
+GPNMB-associated lipid remodeling	Metabolism	1	MMP9
+GPNMB-associated lipid remodeling	Metabolism	2	GPNMB
+GPNMB-associated lipid remodeling	Metabolism	3	APOE
+GPNMB-associated lipid remodeling	Metabolism	4	APOC1
+GPNMB-associated lipid remodeling	Metabolism	5	FN1
+GPNMB-associated lipid remodeling	Metabolism	6	RNASE1
+CRH and SST neuropeptide expression	Neural	1	SLC26A5-AS1
+CRH and SST neuropeptide expression	Neural	2	LINC02456
+CRH and SST neuropeptide expression	Neural	3	CRH
+CRH and SST neuropeptide expression	Neural	4	GRIK1-AS1
+CRH and SST neuropeptide expression	Neural	5	SST
+CRH and SST neuropeptide expression	Neural	6	RBMS3-AS2
+CRH and SST neuropeptide expression	Neural	7	NDNF
+CRH and SST neuropeptide expression	Neural	8	MYO16-AS1
+CRH and SST neuropeptide expression	Neural	9	DAB1-AS1
+CRH and SST neuropeptide expression	Neural	10	DLGAP1-AS5
+NPY neuropeptide expression	Neural	1	NPY
+NPY neuropeptide expression	Neural	2	ANKRD34B
+NPY neuropeptide expression	Neural	3	GPC5-AS2
+NPY neuropeptide expression	Neural	4	LINC02220
+NPY neuropeptide expression	Neural	5	TMEM200A
+NPY neuropeptide expression	Neural	6	LINC01035
+NPY neuropeptide expression	Neural	7	WNT16
+NPY neuropeptide expression	Neural	8	GABRQ
+USP9Y and UTY expression	Sex linked	1	USP9Y
+USP9Y and UTY expression	Sex linked	2	UTY
+USP9Y and UTY expression	Sex linked	3	TTTY14
+USP9Y and UTY expression	Sex linked	4	ZFY
+USP9Y and UTY expression	Sex linked	5	LINC00278
+USP9Y and UTY expression	Sex linked	6	NLGN4Y
+USP9Y and UTY expression	Sex linked	7	TTTY10
+USP9Y and UTY expression	Sex linked	8	PRKY
+USP9Y and UTY expression	Sex linked	9	OVCH1-AS1
+USP9Y and UTY expression	Sex linked	10	HLA-DQA2
+USP9Y and UTY expression	Sex linked	11	TXLNGY
+USP9Y and UTY expression	Sex linked	12	ZFY-AS1
+USP9Y and UTY expression	Sex linked	13	SPP1
+USP9Y and UTY expression	Sex linked	14	SCGB3A1
+USP9Y and UTY expression	Sex linked	15	MT1H
+USP9Y and UTY expression	Sex linked	16	TBL1Y
+USP9Y and UTY expression	Sex linked	17	HSPA6
+USP9Y and UTY expression	Sex linked	18	MT1M
+USP9Y and UTY expression	Sex linked	19	TMEM176A
+USP9Y and UTY expression	Sex linked	20	FMN1
+USP9Y and UTY expression	Sex linked	21	PPBP
+USP9Y and UTY expression	Sex linked	22	OVCH1
+USP9Y and UTY expression	Sex linked	23	MT1G
+USP9Y and UTY expression	Sex linked	24	GSTM1
+USP9Y and UTY expression	Sex linked	25	SCGB3A2
+USP9Y and UTY expression	Sex linked	26	SFTPB
+USP9Y and UTY expression	Sex linked	27	SLC35F1
+USP9Y and UTY expression	Sex linked	28	IGHM
+USP9Y and UTY expression	Sex linked	29	IGHGP
+USP9Y and UTY expression	Sex linked	30	TMEM176B
+UTY and ZFY expression	Sex linked	1	UTY
+UTY and ZFY expression	Sex linked	2	USP9Y
+UTY and ZFY expression	Sex linked	3	ZFY
+UTY and ZFY expression	Sex linked	4	NLGN4Y
+UTY and ZFY expression	Sex linked	5	TTTY14
+UTY and ZFY expression	Sex linked	6	TTTY10
+UTY and ZFY expression	Sex linked	7	LINC00278
+UTY and ZFY expression	Sex linked	8	PRKY
+UTY and ZFY expression	Sex linked	9	ZFY-AS1
+UTY and ZFY expression	Sex linked	10	PCDH11Y
+UTY and ZFY expression	Sex linked	11	TXLNGY
+UTY and ZFY expression	Sex linked	12	BCORP1
+UTY and ZFY expression	Sex linked	13	TBL1Y
+UTY and ZFY expression	Sex linked	14	ADARB2
+UTY and ZFY expression	Sex linked	15	CCL21
+UTY and ZFY expression	Sex linked	16	PM20D1-AS1
+UTY and ZFY expression	Sex linked	17	REG1A
+UTY and ZFY expression	Sex linked	18	MKI67
+UTY and ZFY expression	Sex linked	19	LINC01363
+UTY and ZFY expression	Sex linked	20	ZNF385D
+UTY and ZFY expression	Sex linked	21	LINC00836
+UTY and ZFY expression	Sex linked	22	CALCRL-AS1
+UTY and ZFY expression	Sex linked	23	LINC00279
+UTY and ZFY expression	Sex linked	24	NXPE1
+UTY and ZFY expression	Sex linked	25	DKK3
+UTY and ZFY expression	Sex linked	26	NLGN4Y-AS1
+UTY and ZFY expression	Sex linked	27	CCL19
+UTY and ZFY expression	Sex linked	28	GREM2
+UTY and ZFY expression	Sex linked	29	KLRC1
+UTY and ZFY expression	Sex linked	30	PAX8-AS1
+UTY and LRRN3 expression	Sex linked	1	UTY
+UTY and LRRN3 expression	Sex linked	2	ZFY
+UTY and LRRN3 expression	Sex linked	3	LRRN3
+UTY and LRRN3 expression	Sex linked	4	CDO1
+UTY and LRRN3 expression	Sex linked	5	USP9Y
+UTY and LRRN3 expression	Sex linked	6	KRT1
+UTY and LRRN3 expression	Sex linked	7	OVCH1-AS1
+UTY and LRRN3 expression	Sex linked	8	GSTM1
+UTY and LRRN3 expression	Sex linked	9	B4GALNT3
+UTY and LRRN3 expression	Sex linked	10	DPYSL4
+UTY and LRRN3 expression	Sex linked	11	LINC01954
+UTY and LRRN3 expression	Sex linked	12	GTSCR1
+UTY and LRRN3 expression	Sex linked	13	HLA-DQA2
+UTY and LRRN3 expression	Sex linked	14	NEFL
+UTY and LRRN3 expression	Sex linked	15	SLC4A10
+IGF1 and FGF10 expression	Stroma	1	IGF1
+IGF1 and FGF10 expression	Stroma	2	ITIH5
+IGF1 and FGF10 expression	Stroma	3	FGF10
+IGF1 and FGF10 expression	Stroma	4	VGLL3
+IGF1 and FGF10 expression	Stroma	5	C8B
+IGF1 and FGF10 expression	Stroma	6	TERLR1
+IGF1 and FGF10 expression	Stroma	7	LINC02296
+IGF1 and FGF10 expression	Stroma	8	ICOS
+IGF1 and FGF10 expression	Stroma	9	SLC19A3
+IGF1 and FGF10 expression	Stroma	10	TBX20
+IGF1 and FGF10 expression	Stroma	11	PDGFD
+IGF1 and FGF10 expression	Stroma	12	AOC3
+IGF1 and FGF10 expression	Stroma	13	TRHDE
+IGF1 and FGF10 expression	Stroma	14	RBMS3
+IGF1 and FGF10 expression	Stroma	15	LINC01914
+Chitinase and metalloproteinase expression	Stroma	1	CHI3L1
+Chitinase and metalloproteinase expression	Stroma	2	MMP7
+Chitinase and metalloproteinase expression	Stroma	3	CHIT1
+Chitinase and metalloproteinase expression	Stroma	4	TPPP3
+Chitinase and metalloproteinase expression	Stroma	5	MMP9
+Chitinase and metalloproteinase expression	Stroma	6	DEFB1
+Fibrillar collagen expression	Stroma	1	COL3A1
+Fibrillar collagen expression	Stroma	2	LUM
+Fibrillar collagen expression	Stroma	3	COL1A1
+Fibrillar collagen expression	Stroma	4	COL1A2
+Fibrillar collagen expression	Stroma	5	BAG3
+Fibrillar collagen expression	Stroma	6	PTGDS
+Hyaluronan turnover	Stroma	1	HAS1
+Hyaluronan turnover	Stroma	2	ABHD17C
+Hyaluronan turnover	Stroma	3	CEMIP
+Hyaluronan turnover	Stroma	4	SLAMF1
+Hyaluronan turnover	Stroma	5	NCS1
+Hyaluronan turnover	Stroma	6	ITGAD
+Hyaluronan turnover	Stroma	7	MCTP2
+Hyaluronan turnover	Stroma	8	BMP6
+Hyaluronan turnover	Stroma	9	MN1
+Lymphoid chemokine expression	Stroma	1	TNFSF11
+Lymphoid chemokine expression	Stroma	2	TENM4
+Lymphoid chemokine expression	Stroma	3	C3
+Lymphoid chemokine expression	Stroma	4	PRRX1
+Lymphoid chemokine expression	Stroma	5	TENM3
+Lymphoid chemokine expression	Stroma	6	CCL19
+Lymphoid chemokine expression	Stroma	7	CXCL13
+Lymphoid chemokine expression	Stroma	8	CFB
+Perivascular matrix organization	Stroma	1	COL6A3
+Perivascular matrix organization	Stroma	2	HMCN1
+Perivascular matrix organization	Stroma	3	ITGBL1
+Perivascular matrix organization	Stroma	4	PRDM6
+Perivascular matrix organization	Stroma	5	FGF10
+Perivascular matrix organization	Stroma	6	EYA2
+Perivascular matrix organization	Stroma	7	BNC2
+Perivascular matrix organization	Stroma	8	SNCAIP
+Perivascular matrix organization	Stroma	9	WDR86
+Perivascular matrix organization	Stroma	10	CGNL1
+Perivascular matrix organization	Stroma	11	COL8A1
+Perivascular matrix organization	Stroma	12	CNTNAP3
+Perivascular matrix organization	Stroma	13	OLFML2B
+Perivascular matrix organization	Stroma	14	CRNDE
+Perivascular matrix organization	Stroma	15	ROR2
+Perivascular matrix organization	Stroma	16	GLI2
+Mural cell contractility	Vascular	1	WFDC1
+Mural cell contractility	Vascular	2	LINC00989
+Mural cell contractility	Vascular	3	CNN1
+Mural cell contractility	Vascular	4	RBM24
+Mural cell contractility	Vascular	5	AOC3
+Mural cell contractility	Vascular	6	GPR20
+Mural cell contractility	Vascular	7	CARMAL
+Mural cell contractility	Vascular	8	MN1
+Mural cell contractility	Vascular	9	TGM2
+Mural cell contractility	Vascular	10	COL13A1
+Mural cell contractility	Vascular	11	SBSPON
+Mural cell contractility	Vascular	12	PTGIS
+Mural cell contractility	Vascular	13	KCNAB1-AS2
+PKHD1L1-associated vascular identity	Vascular	1	PKHD1L1
+PKHD1L1-associated vascular identity	Vascular	2	TLL1
+PKHD1L1-associated vascular identity	Vascular	3	NMUR2
+PKHD1L1-associated vascular identity	Vascular	4	RGS2
+PKHD1L1-associated vascular identity	Vascular	5	SRPX
+PKHD1L1-associated vascular identity	Vascular	6	GASK1B
+PKHD1L1-associated vascular identity	Vascular	7	MCTP2
+PKHD1L1-associated vascular identity	Vascular	8	SNTG2
+PKHD1L1-associated vascular identity	Vascular	9	MMRN1
+PKHD1L1-associated vascular identity	Vascular	10	ACKR1
+PKHD1L1-associated vascular identity	Vascular	11	EFEMP1
+PKHD1L1-associated vascular identity	Vascular	12	PCK1
+PKHD1L1-associated vascular identity	Vascular	13	NR2F2-AS1
+PLVAP-associated vascular identity	Vascular	1	SLCO2A1
+PLVAP-associated vascular identity	Vascular	2	RNASE1
+PLVAP-associated vascular identity	Vascular	3	GALNT18
+PLVAP-associated vascular identity	Vascular	4	PLVAP
+PLVAP-associated vascular identity	Vascular	5	CALCRL
+PLVAP-associated vascular identity	Vascular	6	PDE10A
+Vascular inflammatory response	Vascular	1	ICAM1
+Vascular inflammatory response	Vascular	2	TNFAIP2
+Vascular inflammatory response	Vascular	3	BIRC3
+Vascular inflammatory response	Vascular	4	PLAUR
+Vascular inflammatory response	Vascular	5	SOCS3
+Vascular inflammatory response	Vascular	6	TNFAIP3

@@ -1,0 +1,280 @@
+id	project	source	disease	tissue	modality	triad	canonical	donors	profiles	df	clinical	treatment
+233	GEO/GSE279570	sc_e36c8936469a34762cdc	COPD	lung	cell	T|MonoMac|Epithelial	True	18	50819	14	COPD|Study control	
+233	GEO/GSE279570	sc_e36c8936469a34762cdc	COPD	lung	cell	T|MonoMac|NK	True	16	43063	12	COPD|Study control	
+129	GEO/GSE345981	sc_d94984b67018fcb46d1c	Multiple sclerosis	PBMC	cell	T|MonoMac|B	True	15	47039	10	healthy control|primary progressive multiple sclerosis|relapsing-remitting multiple sclerosis	
+129	GEO/GSE345981	sc_d94984b67018fcb46d1c	Multiple sclerosis	PBMC	cell	T|MonoMac|NK	True	15	46624	10	healthy control|primary progressive multiple sclerosis|relapsing-remitting multiple sclerosis	
+233	GEO/GSE279570	sc_e36c8936469a34762cdc	COPD	lung	cell	T|MonoMac|B	True	13	35170	9	COPD|Study control	
+233	GEO/GSE279570	sc_e36c8936469a34762cdc	COPD	lung	cell	T|MonoMac|Fibroblast	True	12	29956	8	COPD|Study control	
+179	GEO/GSE249793	sc_0cd4c1db9cd14993cb51	Hidradenitis suppurativa	blood	cell	T|MonoMac|B	True	10	28259	6	Healthy donor|Hidradenitis suppurativa	
+179	GEO/GSE249793	sc_0cd4c1db9cd14993cb51	Hidradenitis suppurativa	blood	cell	T|MonoMac|NK	True	10	45566	6	Healthy donor|Hidradenitis suppurativa	
+179	GEO/GSE249793	sc_0cd4c1db9cd14993cb51	Hidradenitis suppurativa	skin	cell	T|MonoMac|NK	True	9	21780	5	Healthy donor|Hidradenitis suppurativa	
+99	GEO/GSE335789	sc_737ed1fe64074b3954c4	Atherosclerosis	PBMC	cell	T|MonoMac|B	True	8	73627	4	Atherosclerosis|Healthy	
+99	GEO/GSE335789	sc_737ed1fe64074b3954c4	Atherosclerosis	PBMC	cell	T|MonoMac|NK	True	8	64292	4	Atherosclerosis|Healthy	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	T|MonoMac|B	True	8	101262	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	T|MonoMac|NK	True	8	115514	4	healthy control|progressive non-segmental vitiligo	
+125	GEO/GSE268626	sc_45c3ab713fb001d3409e	Crohn disease | Ulcerative colitis	blood	cell	MonoMac|Platelet|T	False	16	23076	11	Crohn's Disease|Healthy Control|Ulcerative Colitis	
+129	GEO/GSE345981	sc_d94984b67018fcb46d1c	Multiple sclerosis	PBMC	cell	B|NK|T	False	16	57824	11	healthy control|primary progressive multiple sclerosis|relapsing-remitting multiple sclerosis	
+233	GEO/GSE279570	sc_e36c8936469a34762cdc	COPD	lung	cell	Epithelial|MonoMac|NK	False	16	34326	12	COPD|Study control	
+233	GEO/GSE279570	sc_e36c8936469a34762cdc	COPD	lung	cell	Epithelial|MonoMac|Plasma	False	16	28424	12	COPD|Study control	
+233	GEO/GSE279570	sc_e36c8936469a34762cdc	COPD	lung	cell	Epithelial|NK|T	False	16	37651	12	COPD|Study control	
+233	GEO/GSE279570	sc_e36c8936469a34762cdc	COPD	lung	cell	Epithelial|Plasma|T	False	16	31001	12	COPD|Study control	
+233	GEO/GSE279570	sc_e36c8936469a34762cdc	COPD	lung	cell	MonoMac|Plasma|T	False	16	36671	12	COPD|Study control	
+129	GEO/GSE345981	sc_d94984b67018fcb46d1c	Multiple sclerosis	PBMC	cell	B|MonoMac|NK	False	15	19311	10	healthy control|primary progressive multiple sclerosis|relapsing-remitting multiple sclerosis	
+129	GEO/GSE345981	sc_d94984b67018fcb46d1c	Multiple sclerosis	PBMC	cell	B|NK|Plasma	False	15	18702	10	healthy control|primary progressive multiple sclerosis|relapsing-remitting multiple sclerosis	
+129	GEO/GSE345981	sc_d94984b67018fcb46d1c	Multiple sclerosis	PBMC	cell	B|Plasma|T	False	15	45874	10	healthy control|primary progressive multiple sclerosis|relapsing-remitting multiple sclerosis	
+129	GEO/GSE345981	sc_d94984b67018fcb46d1c	Multiple sclerosis	PBMC	cell	NK|Plasma|T	False	15	45271	10	healthy control|primary progressive multiple sclerosis|relapsing-remitting multiple sclerosis	
+233	GEO/GSE279570	sc_e36c8936469a34762cdc	COPD	lung	cell	DC|Epithelial|MonoMac	False	15	27919	11	COPD|Study control	
+233	GEO/GSE279570	sc_e36c8936469a34762cdc	COPD	lung	cell	DC|Epithelial|Plasma	False	15	12192	11	COPD|Study control	
+233	GEO/GSE279570	sc_e36c8936469a34762cdc	COPD	lung	cell	DC|Epithelial|T	False	15	30680	11	COPD|Study control	
+233	GEO/GSE279570	sc_e36c8936469a34762cdc	COPD	lung	cell	DC|MonoMac|Plasma	False	15	17567	11	COPD|Study control	
+233	GEO/GSE279570	sc_e36c8936469a34762cdc	COPD	lung	cell	DC|MonoMac|T	False	15	36055	11	COPD|Study control	
+233	GEO/GSE279570	sc_e36c8936469a34762cdc	COPD	lung	cell	DC|Plasma|T	False	15	20328	11	COPD|Study control	
+233	GEO/GSE279570	sc_e36c8936469a34762cdc	COPD	lung	cell	Epithelial|NK|Plasma	False	15	18659	11	COPD|Study control	
+233	GEO/GSE279570	sc_e36c8936469a34762cdc	COPD	lung	cell	MonoMac|NK|Plasma	False	15	24089	11	COPD|Study control	
+233	GEO/GSE279570	sc_e36c8936469a34762cdc	COPD	lung	cell	NK|Plasma|T	False	15	27369	11	COPD|Study control	
+129	GEO/GSE345981	sc_d94984b67018fcb46d1c	Multiple sclerosis	PBMC	cell	B|MonoMac|Plasma	False	14	10007	9	healthy control|primary progressive multiple sclerosis|relapsing-remitting multiple sclerosis	
+129	GEO/GSE345981	sc_d94984b67018fcb46d1c	Multiple sclerosis	PBMC	cell	MonoMac|NK|Plasma	False	14	10255	9	healthy control|primary progressive multiple sclerosis|relapsing-remitting multiple sclerosis	
+129	GEO/GSE345981	sc_d94984b67018fcb46d1c	Multiple sclerosis	PBMC	cell	MonoMac|Plasma|T	False	14	35561	9	healthy control|primary progressive multiple sclerosis|relapsing-remitting multiple sclerosis	
+233	GEO/GSE279570	sc_e36c8936469a34762cdc	COPD	lung	cell	DC|Epithelial|NK	False	14	18239	10	COPD|Study control	
+233	GEO/GSE279570	sc_e36c8936469a34762cdc	COPD	lung	cell	DC|MonoMac|NK	False	14	23374	10	COPD|Study control	
+233	GEO/GSE279570	sc_e36c8936469a34762cdc	COPD	lung	cell	DC|NK|Plasma	False	14	8318	10	COPD|Study control	
+233	GEO/GSE279570	sc_e36c8936469a34762cdc	COPD	lung	cell	DC|NK|T	False	14	26838	10	COPD|Study control	
+129	GEO/GSE345981	sc_d94984b67018fcb46d1c	Multiple sclerosis	PBMC	cell	B|MonoMac|Platelet	False	13	8853	8	healthy control|primary progressive multiple sclerosis|relapsing-remitting multiple sclerosis	
+129	GEO/GSE345981	sc_d94984b67018fcb46d1c	Multiple sclerosis	PBMC	cell	B|NK|Platelet	False	13	16420	8	healthy control|primary progressive multiple sclerosis|relapsing-remitting multiple sclerosis	
+129	GEO/GSE345981	sc_d94984b67018fcb46d1c	Multiple sclerosis	PBMC	cell	B|Platelet|T	False	13	40410	8	healthy control|primary progressive multiple sclerosis|relapsing-remitting multiple sclerosis	
+129	GEO/GSE345981	sc_d94984b67018fcb46d1c	Multiple sclerosis	PBMC	cell	MonoMac|NK|Platelet	False	13	10095	8	healthy control|primary progressive multiple sclerosis|relapsing-remitting multiple sclerosis	
+129	GEO/GSE345981	sc_d94984b67018fcb46d1c	Multiple sclerosis	PBMC	cell	MonoMac|Platelet|T	False	13	34085	8	healthy control|primary progressive multiple sclerosis|relapsing-remitting multiple sclerosis	
+129	GEO/GSE345981	sc_d94984b67018fcb46d1c	Multiple sclerosis	PBMC	cell	NK|Platelet|T	False	13	41652	8	healthy control|primary progressive multiple sclerosis|relapsing-remitting multiple sclerosis	
+233	GEO/GSE279570	sc_e36c8936469a34762cdc	COPD	lung	cell	B|Epithelial|MonoMac	False	13	25824	9	COPD|Study control	
+233	GEO/GSE279570	sc_e36c8936469a34762cdc	COPD	lung	cell	B|Epithelial|NK	False	13	18009	9	COPD|Study control	
+233	GEO/GSE279570	sc_e36c8936469a34762cdc	COPD	lung	cell	B|Epithelial|Plasma	False	13	11201	9	COPD|Study control	
+233	GEO/GSE279570	sc_e36c8936469a34762cdc	COPD	lung	cell	B|Epithelial|T	False	13	29767	9	COPD|Study control	
+233	GEO/GSE279570	sc_e36c8936469a34762cdc	COPD	lung	cell	B|MonoMac|NK	False	13	23412	9	COPD|Study control	
+233	GEO/GSE279570	sc_e36c8936469a34762cdc	COPD	lung	cell	B|MonoMac|Plasma	False	13	16604	9	COPD|Study control	
+233	GEO/GSE279570	sc_e36c8936469a34762cdc	COPD	lung	cell	B|NK|Plasma	False	13	8789	9	COPD|Study control	
+233	GEO/GSE279570	sc_e36c8936469a34762cdc	COPD	lung	cell	B|NK|T	False	13	27355	9	COPD|Study control	
+233	GEO/GSE279570	sc_e36c8936469a34762cdc	COPD	lung	cell	B|Plasma|T	False	13	20547	9	COPD|Study control	
+55	GEO/GSE227781	sc_ddeb93dc6f992aebe1db	Multiple sclerosis	brain	nucleus	Astrocyte|Neuron|OPC	False	12	15514	8		
+55	GEO/GSE227781	sc_ddeb93dc6f992aebe1db	Multiple sclerosis	brain	nucleus	Astrocyte|Neuron|Oligodendrocyte	False	12	28930	8		
+55	GEO/GSE227781	sc_ddeb93dc6f992aebe1db	Multiple sclerosis	brain	nucleus	Astrocyte|OPC|Oligodendrocyte	False	12	20870	8		
+55	GEO/GSE227781	sc_ddeb93dc6f992aebe1db	Multiple sclerosis	brain	nucleus	Neuron|OPC|Oligodendrocyte	False	12	27392	8		
+129	GEO/GSE345981	sc_d94984b67018fcb46d1c	Multiple sclerosis	PBMC	cell	B|Plasma|Platelet	False	12	7399	7	healthy control|primary progressive multiple sclerosis|relapsing-remitting multiple sclerosis	
+129	GEO/GSE345981	sc_d94984b67018fcb46d1c	Multiple sclerosis	PBMC	cell	MonoMac|Plasma|Platelet	False	12	1907	7	healthy control|primary progressive multiple sclerosis|relapsing-remitting multiple sclerosis	
+129	GEO/GSE345981	sc_d94984b67018fcb46d1c	Multiple sclerosis	PBMC	cell	NK|Plasma|Platelet	False	12	9304	7	healthy control|primary progressive multiple sclerosis|relapsing-remitting multiple sclerosis	
+129	GEO/GSE345981	sc_d94984b67018fcb46d1c	Multiple sclerosis	PBMC	cell	Plasma|Platelet|T	False	12	30872	7	healthy control|primary progressive multiple sclerosis|relapsing-remitting multiple sclerosis	
+233	GEO/GSE279570	sc_e36c8936469a34762cdc	COPD	lung	cell	B|DC|Epithelial	False	12	11112	8	COPD|Study control	
+233	GEO/GSE279570	sc_e36c8936469a34762cdc	COPD	lung	cell	B|DC|MonoMac	False	12	16220	8	COPD|Study control	
+233	GEO/GSE279570	sc_e36c8936469a34762cdc	COPD	lung	cell	B|DC|NK	False	12	8461	8	COPD|Study control	
+233	GEO/GSE279570	sc_e36c8936469a34762cdc	COPD	lung	cell	B|DC|Plasma	False	12	1990	8	COPD|Study control	
+233	GEO/GSE279570	sc_e36c8936469a34762cdc	COPD	lung	cell	B|DC|T	False	12	20347	8	COPD|Study control	
+233	GEO/GSE279570	sc_e36c8936469a34762cdc	COPD	lung	cell	Epithelial|Fibroblast|MonoMac	False	12	25336	8	COPD|Study control	
+233	GEO/GSE279570	sc_e36c8936469a34762cdc	COPD	lung	cell	Epithelial|Fibroblast|T	False	12	23495	8	COPD|Study control	
+30	CELLxGENE/3d8d8c97-9c3b-4743-881d-40a5f42fa560	pooled_sc_88667	Rheumatoid arthritis | Systemic lupus erythematosus | Sjögren syndrome | Systemic sclerosis | Lupus nephritis	blood	cell	DC|MonoMac|Neutrophil	False	11	142488	3	01.01|01.02|01.02|01.02|01.04|01.02|01.04|07.02|01.02|01.05|01.02|07.02	
+55	GEO/GSE227781	sc_ddeb93dc6f992aebe1db	Multiple sclerosis	brain	nucleus	Astrocyte|Endothelial|Neuron	False	11	13866	7		
+55	GEO/GSE227781	sc_ddeb93dc6f992aebe1db	Multiple sclerosis	brain	nucleus	Astrocyte|Endothelial|OPC	False	11	5740	7		
+55	GEO/GSE227781	sc_ddeb93dc6f992aebe1db	Multiple sclerosis	brain	nucleus	Astrocyte|Endothelial|Oligodendrocyte	False	11	17111	7		
+55	GEO/GSE227781	sc_ddeb93dc6f992aebe1db	Multiple sclerosis	brain	nucleus	Astrocyte|MonoMac|Neuron	False	11	13486	7		
+55	GEO/GSE227781	sc_ddeb93dc6f992aebe1db	Multiple sclerosis	brain	nucleus	Astrocyte|MonoMac|OPC	False	11	6517	7		
+55	GEO/GSE227781	sc_ddeb93dc6f992aebe1db	Multiple sclerosis	brain	nucleus	Astrocyte|MonoMac|Oligodendrocyte	False	11	19849	7		
+55	GEO/GSE227781	sc_ddeb93dc6f992aebe1db	Multiple sclerosis	brain	nucleus	Astrocyte|Mural|Neuron	False	11	13909	7		
+55	GEO/GSE227781	sc_ddeb93dc6f992aebe1db	Multiple sclerosis	brain	nucleus	Astrocyte|Mural|OPC	False	11	5705	7		
+55	GEO/GSE227781	sc_ddeb93dc6f992aebe1db	Multiple sclerosis	brain	nucleus	Astrocyte|Mural|Oligodendrocyte	False	11	14588	7		
+55	GEO/GSE227781	sc_ddeb93dc6f992aebe1db	Multiple sclerosis	brain	nucleus	Endothelial|Neuron|OPC	False	11	12315	7		
+55	GEO/GSE227781	sc_ddeb93dc6f992aebe1db	Multiple sclerosis	brain	nucleus	Endothelial|Neuron|Oligodendrocyte	False	11	23686	7		
+55	GEO/GSE227781	sc_ddeb93dc6f992aebe1db	Multiple sclerosis	brain	nucleus	Endothelial|OPC|Oligodendrocyte	False	11	15560	7		
+55	GEO/GSE227781	sc_ddeb93dc6f992aebe1db	Multiple sclerosis	brain	nucleus	MonoMac|Neuron|OPC	False	11	12536	7		
+55	GEO/GSE227781	sc_ddeb93dc6f992aebe1db	Multiple sclerosis	brain	nucleus	MonoMac|Neuron|Oligodendrocyte	False	11	25868	7		
+55	GEO/GSE227781	sc_ddeb93dc6f992aebe1db	Multiple sclerosis	brain	nucleus	MonoMac|OPC|Oligodendrocyte	False	11	18899	7		
+55	GEO/GSE227781	sc_ddeb93dc6f992aebe1db	Multiple sclerosis	brain	nucleus	Mural|Neuron|OPC	False	11	12236	7		
+55	GEO/GSE227781	sc_ddeb93dc6f992aebe1db	Multiple sclerosis	brain	nucleus	Mural|Neuron|Oligodendrocyte	False	11	21119	7		
+55	GEO/GSE227781	sc_ddeb93dc6f992aebe1db	Multiple sclerosis	brain	nucleus	Mural|OPC|Oligodendrocyte	False	11	12915	7		
+129	GEO/GSE345981	sc_d94984b67018fcb46d1c	Multiple sclerosis	PBMC	cell	B|DC|NK	False	11	13838	6	healthy control|primary progressive multiple sclerosis|relapsing-remitting multiple sclerosis	
+129	GEO/GSE345981	sc_d94984b67018fcb46d1c	Multiple sclerosis	PBMC	cell	B|DC|Plasma	False	11	7599	6	healthy control|primary progressive multiple sclerosis|relapsing-remitting multiple sclerosis	
+129	GEO/GSE345981	sc_d94984b67018fcb46d1c	Multiple sclerosis	PBMC	cell	B|DC|T	False	11	35768	6	healthy control|primary progressive multiple sclerosis|relapsing-remitting multiple sclerosis	
+129	GEO/GSE345981	sc_d94984b67018fcb46d1c	Multiple sclerosis	PBMC	cell	DC|NK|Plasma	False	11	7287	6	healthy control|primary progressive multiple sclerosis|relapsing-remitting multiple sclerosis	
+129	GEO/GSE345981	sc_d94984b67018fcb46d1c	Multiple sclerosis	PBMC	cell	DC|NK|T	False	11	35456	6	healthy control|primary progressive multiple sclerosis|relapsing-remitting multiple sclerosis	
+129	GEO/GSE345981	sc_d94984b67018fcb46d1c	Multiple sclerosis	PBMC	cell	DC|Plasma|T	False	11	29217	6	healthy control|primary progressive multiple sclerosis|relapsing-remitting multiple sclerosis	
+233	GEO/GSE279570	sc_e36c8936469a34762cdc	COPD	lung	cell	B|Epithelial|Fibroblast	False	11	10119	7	COPD|Study control	
+233	GEO/GSE279570	sc_e36c8936469a34762cdc	COPD	lung	cell	B|Fibroblast|MonoMac	False	11	13538	7	COPD|Study control	
+233	GEO/GSE279570	sc_e36c8936469a34762cdc	COPD	lung	cell	B|Fibroblast|NK	False	11	7348	7	COPD|Study control	
+233	GEO/GSE279570	sc_e36c8936469a34762cdc	COPD	lung	cell	B|Fibroblast|Plasma	False	11	1572	7	COPD|Study control	
+233	GEO/GSE279570	sc_e36c8936469a34762cdc	COPD	lung	cell	B|Fibroblast|T	False	11	14878	7	COPD|Study control	
+233	GEO/GSE279570	sc_e36c8936469a34762cdc	COPD	lung	cell	Epithelial|Fibroblast|NK	False	11	15710	7	COPD|Study control	
+233	GEO/GSE279570	sc_e36c8936469a34762cdc	COPD	lung	cell	Epithelial|Fibroblast|Plasma	False	11	9934	7	COPD|Study control	
+233	GEO/GSE279570	sc_e36c8936469a34762cdc	COPD	lung	cell	Fibroblast|MonoMac|NK	False	11	19129	7	COPD|Study control	
+233	GEO/GSE279570	sc_e36c8936469a34762cdc	COPD	lung	cell	Fibroblast|MonoMac|Plasma	False	11	13353	7	COPD|Study control	
+233	GEO/GSE279570	sc_e36c8936469a34762cdc	COPD	lung	cell	Fibroblast|NK|Plasma	False	11	7163	7	COPD|Study control	
+233	GEO/GSE279570	sc_e36c8936469a34762cdc	COPD	lung	cell	Fibroblast|NK|T	False	11	20469	7	COPD|Study control	
+233	GEO/GSE279570	sc_e36c8936469a34762cdc	COPD	lung	cell	Fibroblast|Plasma|T	False	11	14693	7	COPD|Study control	
+55	GEO/GSE227781	sc_ddeb93dc6f992aebe1db	Multiple sclerosis	brain	nucleus	Astrocyte|Endothelial|MonoMac	False	10	4893	6		
+55	GEO/GSE227781	sc_ddeb93dc6f992aebe1db	Multiple sclerosis	brain	nucleus	Astrocyte|Endothelial|Mural	False	10	4238	6		
+55	GEO/GSE227781	sc_ddeb93dc6f992aebe1db	Multiple sclerosis	brain	nucleus	Astrocyte|Microglia|MonoMac	False	10	4971	6		
+55	GEO/GSE227781	sc_ddeb93dc6f992aebe1db	Multiple sclerosis	brain	nucleus	Astrocyte|Microglia|Neuron	False	10	11608	6		
+55	GEO/GSE227781	sc_ddeb93dc6f992aebe1db	Multiple sclerosis	brain	nucleus	Astrocyte|Microglia|OPC	False	10	5004	6		
+55	GEO/GSE227781	sc_ddeb93dc6f992aebe1db	Multiple sclerosis	brain	nucleus	Astrocyte|Microglia|Oligodendrocyte	False	10	18044	6		
+55	GEO/GSE227781	sc_ddeb93dc6f992aebe1db	Multiple sclerosis	brain	nucleus	Astrocyte|MonoMac|Mural	False	10	5028	6		
+55	GEO/GSE227781	sc_ddeb93dc6f992aebe1db	Multiple sclerosis	brain	nucleus	Endothelial|MonoMac|Neuron	False	10	10965	6		
+55	GEO/GSE227781	sc_ddeb93dc6f992aebe1db	Multiple sclerosis	brain	nucleus	Endothelial|MonoMac|OPC	False	10	3930	6		
+55	GEO/GSE227781	sc_ddeb93dc6f992aebe1db	Multiple sclerosis	brain	nucleus	Endothelial|MonoMac|Oligodendrocyte	False	10	15217	6		
+55	GEO/GSE227781	sc_ddeb93dc6f992aebe1db	Multiple sclerosis	brain	nucleus	Endothelial|Mural|Neuron	False	10	10822	6		
+55	GEO/GSE227781	sc_ddeb93dc6f992aebe1db	Multiple sclerosis	brain	nucleus	Endothelial|Mural|OPC	False	10	2552	6		
+55	GEO/GSE227781	sc_ddeb93dc6f992aebe1db	Multiple sclerosis	brain	nucleus	Endothelial|Mural|Oligodendrocyte	False	10	9390	6		
+55	GEO/GSE227781	sc_ddeb93dc6f992aebe1db	Multiple sclerosis	brain	nucleus	Microglia|MonoMac|Neuron	False	10	10846	6		
+55	GEO/GSE227781	sc_ddeb93dc6f992aebe1db	Multiple sclerosis	brain	nucleus	Microglia|MonoMac|OPC	False	10	4242	6		
+55	GEO/GSE227781	sc_ddeb93dc6f992aebe1db	Multiple sclerosis	brain	nucleus	Microglia|MonoMac|Oligodendrocyte	False	10	17282	6		
+55	GEO/GSE227781	sc_ddeb93dc6f992aebe1db	Multiple sclerosis	brain	nucleus	Microglia|Neuron|OPC	False	10	10879	6		
+55	GEO/GSE227781	sc_ddeb93dc6f992aebe1db	Multiple sclerosis	brain	nucleus	Microglia|Neuron|Oligodendrocyte	False	10	23919	6		
+55	GEO/GSE227781	sc_ddeb93dc6f992aebe1db	Multiple sclerosis	brain	nucleus	Microglia|OPC|Oligodendrocyte	False	10	17315	6		
+55	GEO/GSE227781	sc_ddeb93dc6f992aebe1db	Multiple sclerosis	brain	nucleus	MonoMac|Mural|Neuron	False	10	11056	6		
+55	GEO/GSE227781	sc_ddeb93dc6f992aebe1db	Multiple sclerosis	brain	nucleus	MonoMac|Mural|OPC	False	10	3943	6		
+55	GEO/GSE227781	sc_ddeb93dc6f992aebe1db	Multiple sclerosis	brain	nucleus	MonoMac|Mural|Oligodendrocyte	False	10	12742	6		
+75	GEO/GSE214088	sc_264edd386fe70d789dca	Systemic sclerosis	skin	cell	Endothelial|Fibroblast|Mural	False	10	12274	6		
+129	GEO/GSE345981	sc_d94984b67018fcb46d1c	Multiple sclerosis	PBMC	cell	B|DC|MonoMac	False	10	7173	5	healthy control|primary progressive multiple sclerosis|relapsing-remitting multiple sclerosis	
+129	GEO/GSE345981	sc_d94984b67018fcb46d1c	Multiple sclerosis	PBMC	cell	DC|MonoMac|NK	False	10	7712	5	healthy control|primary progressive multiple sclerosis|relapsing-remitting multiple sclerosis	
+129	GEO/GSE345981	sc_d94984b67018fcb46d1c	Multiple sclerosis	PBMC	cell	DC|MonoMac|Plasma	False	10	1527	5	healthy control|primary progressive multiple sclerosis|relapsing-remitting multiple sclerosis	
+129	GEO/GSE345981	sc_d94984b67018fcb46d1c	Multiple sclerosis	PBMC	cell	DC|MonoMac|T	False	10	27776	5	healthy control|primary progressive multiple sclerosis|relapsing-remitting multiple sclerosis	
+179	GEO/GSE249793	sc_0cd4c1db9cd14993cb51	Hidradenitis suppurativa	blood	cell	B|MonoMac|NK	False	10	63703	6	Healthy donor|Hidradenitis suppurativa	
+179	GEO/GSE249793	sc_0cd4c1db9cd14993cb51	Hidradenitis suppurativa	blood	cell	B|NK|T	False	10	57079	6	Healthy donor|Hidradenitis suppurativa	
+179	GEO/GSE249793	sc_0cd4c1db9cd14993cb51	Hidradenitis suppurativa	skin	cell	DC|NK|T	False	10	14133	6	Healthy donor|Hidradenitis suppurativa	
+233	GEO/GSE279570	sc_e36c8936469a34762cdc	COPD	lung	cell	B|DC|Fibroblast	False	10	1410	6	COPD|Study control	
+233	GEO/GSE279570	sc_e36c8936469a34762cdc	COPD	lung	cell	DC|Epithelial|Fibroblast	False	10	9672	6	COPD|Study control	
+233	GEO/GSE279570	sc_e36c8936469a34762cdc	COPD	lung	cell	DC|Fibroblast|MonoMac	False	10	12796	6	COPD|Study control	
+233	GEO/GSE279570	sc_e36c8936469a34762cdc	COPD	lung	cell	DC|Fibroblast|NK	False	10	6662	6	COPD|Study control	
+233	GEO/GSE279570	sc_e36c8936469a34762cdc	COPD	lung	cell	DC|Fibroblast|Plasma	False	10	1223	6	COPD|Study control	
+233	GEO/GSE279570	sc_e36c8936469a34762cdc	COPD	lung	cell	DC|Fibroblast|T	False	10	14320	6	COPD|Study control	
+29	GEO/GSE212837	sc_81ecddc45d9609fa0827	Metabolic steatohepatitis	liver	nucleus	Cholangiocyte|Endothelial|Hepatocyte	False	9	43739	5	|02.06	
+55	GEO/GSE227781	sc_ddeb93dc6f992aebe1db	Multiple sclerosis	brain	nucleus	Astrocyte|Endothelial|Microglia	False	9	3487	5		
+55	GEO/GSE227781	sc_ddeb93dc6f992aebe1db	Multiple sclerosis	brain	nucleus	Astrocyte|Microglia|Mural	False	9	3519	5		
+55	GEO/GSE227781	sc_ddeb93dc6f992aebe1db	Multiple sclerosis	brain	nucleus	Endothelial|Microglia|MonoMac	False	9	2764	5		
+55	GEO/GSE227781	sc_ddeb93dc6f992aebe1db	Multiple sclerosis	brain	nucleus	Endothelial|Microglia|Neuron	False	9	9415	5		
+55	GEO/GSE227781	sc_ddeb93dc6f992aebe1db	Multiple sclerosis	brain	nucleus	Endothelial|Microglia|OPC	False	9	2745	5		
+55	GEO/GSE227781	sc_ddeb93dc6f992aebe1db	Multiple sclerosis	brain	nucleus	Endothelial|Microglia|Oligodendrocyte	False	9	13740	5		
+55	GEO/GSE227781	sc_ddeb93dc6f992aebe1db	Multiple sclerosis	brain	nucleus	Endothelial|MonoMac|Mural	False	9	2553	5		
+55	GEO/GSE227781	sc_ddeb93dc6f992aebe1db	Multiple sclerosis	brain	nucleus	Microglia|MonoMac|Mural	False	9	2771	5		
+55	GEO/GSE227781	sc_ddeb93dc6f992aebe1db	Multiple sclerosis	brain	nucleus	Microglia|Mural|Neuron	False	9	9403	5		
+55	GEO/GSE227781	sc_ddeb93dc6f992aebe1db	Multiple sclerosis	brain	nucleus	Microglia|Mural|OPC	False	9	2655	5		
+55	GEO/GSE227781	sc_ddeb93dc6f992aebe1db	Multiple sclerosis	brain	nucleus	Microglia|Mural|Oligodendrocyte	False	9	11162	5		
+75	GEO/GSE214088	sc_264edd386fe70d789dca	Systemic sclerosis	skin	cell	Endothelial|Fibroblast|T	False	9	8750	5		
+75	GEO/GSE214088	sc_264edd386fe70d789dca	Systemic sclerosis	skin	cell	Endothelial|Mural|T	False	9	7216	5		
+75	GEO/GSE214088	sc_264edd386fe70d789dca	Systemic sclerosis	skin	cell	Fibroblast|Mural|T	False	9	9906	5		
+129	GEO/GSE345981	sc_d94984b67018fcb46d1c	Multiple sclerosis	PBMC	cell	B|DC|Platelet	False	9	5518	4	healthy control|primary progressive multiple sclerosis|relapsing-remitting multiple sclerosis	
+129	GEO/GSE345981	sc_d94984b67018fcb46d1c	Multiple sclerosis	PBMC	cell	DC|MonoMac|Platelet	False	9	1440	4	healthy control|primary progressive multiple sclerosis|relapsing-remitting multiple sclerosis	
+129	GEO/GSE345981	sc_d94984b67018fcb46d1c	Multiple sclerosis	PBMC	cell	DC|NK|Platelet	False	9	6980	4	healthy control|primary progressive multiple sclerosis|relapsing-remitting multiple sclerosis	
+129	GEO/GSE345981	sc_d94984b67018fcb46d1c	Multiple sclerosis	PBMC	cell	DC|Plasma|Platelet	False	9	898	4	healthy control|primary progressive multiple sclerosis|relapsing-remitting multiple sclerosis	
+129	GEO/GSE345981	sc_d94984b67018fcb46d1c	Multiple sclerosis	PBMC	cell	DC|Platelet|T	False	9	25115	4	healthy control|primary progressive multiple sclerosis|relapsing-remitting multiple sclerosis	
+179	GEO/GSE249793	sc_0cd4c1db9cd14993cb51	Hidradenitis suppurativa	skin	cell	DC|MonoMac|NK	False	9	19776	5	Healthy donor|Hidradenitis suppurativa	
+179	GEO/GSE249793	sc_0cd4c1db9cd14993cb51	Hidradenitis suppurativa	skin	cell	DC|MonoMac|T	False	9	17027	5	Healthy donor|Hidradenitis suppurativa	
+29	GEO/GSE212837	sc_81ecddc45d9609fa0827	Metabolic steatohepatitis	liver	nucleus	Endothelial|Hepatocyte|Stellate	False	8	33446	4	|02.06	
+43	GEO/GSE180759	sc_507772ac2bc69c95a720	Multiple sclerosis	brain	nucleus	Astrocyte|OPC|Oligodendrocyte	False	8	35142	4		
+55	GEO/GSE227781	sc_ddeb93dc6f992aebe1db	Multiple sclerosis	brain	nucleus	Endothelial|Microglia|Mural	False	8	1372	4		
+67	GEO/GSE159354	sc_d95e2e09cf52023a061f	Systemic sclerosis	lung	cell	Epithelial|Fibroblast|MonoMac	False	8	33747	4		
+67	GEO/GSE159354	sc_d95e2e09cf52023a061f	Systemic sclerosis	lung	cell	Epithelial|MonoMac|Mural	False	8	29916	4		
+75	GEO/GSE214088	sc_264edd386fe70d789dca	Systemic sclerosis	skin	cell	Endothelial|Epithelial|Fibroblast	False	8	8998	4		
+75	GEO/GSE214088	sc_264edd386fe70d789dca	Systemic sclerosis	skin	cell	Endothelial|Epithelial|MonoMac	False	8	4023	4		
+75	GEO/GSE214088	sc_264edd386fe70d789dca	Systemic sclerosis	skin	cell	Endothelial|Epithelial|Mural	False	8	7182	4		
+75	GEO/GSE214088	sc_264edd386fe70d789dca	Systemic sclerosis	skin	cell	Endothelial|Fibroblast|MonoMac	False	8	8714	4		
+75	GEO/GSE214088	sc_264edd386fe70d789dca	Systemic sclerosis	skin	cell	Endothelial|MonoMac|Mural	False	8	6898	4		
+75	GEO/GSE214088	sc_264edd386fe70d789dca	Systemic sclerosis	skin	cell	Epithelial|Fibroblast|MonoMac	False	8	6927	4		
+75	GEO/GSE214088	sc_264edd386fe70d789dca	Systemic sclerosis	skin	cell	Epithelial|Fibroblast|Mural	False	8	10086	4		
+75	GEO/GSE214088	sc_264edd386fe70d789dca	Systemic sclerosis	skin	cell	Epithelial|MonoMac|Mural	False	8	5111	4		
+75	GEO/GSE214088	sc_264edd386fe70d789dca	Systemic sclerosis	skin	cell	Fibroblast|MonoMac|Mural	False	8	9802	4		
+80	GEO/GSE168191	sc_6462519944afe15b475c	COPD	lung	cell	Endothelial|Epithelial|Fibroblast	False	8	28607	4	COPD|Healthy	
+80	GEO/GSE168191	sc_6462519944afe15b475c	COPD	lung	cell	Endothelial|Epithelial|MonoMac	False	8	51883	4	COPD|Healthy	
+80	GEO/GSE168191	sc_6462519944afe15b475c	COPD	lung	cell	Endothelial|Fibroblast|MonoMac	False	8	36112	4	COPD|Healthy	
+80	GEO/GSE168191	sc_6462519944afe15b475c	COPD	lung	cell	Epithelial|Fibroblast|MonoMac	False	8	50975	4	COPD|Healthy	
+99	GEO/GSE335789	sc_737ed1fe64074b3954c4	Atherosclerosis	PBMC	cell	B|MonoMac|NK	False	8	24507	4	Atherosclerosis|Healthy	
+99	GEO/GSE335789	sc_737ed1fe64074b3954c4	Atherosclerosis	PBMC	cell	B|MonoMac|Platelet	False	8	26299	4	Atherosclerosis|Healthy	
+99	GEO/GSE335789	sc_737ed1fe64074b3954c4	Atherosclerosis	PBMC	cell	B|NK|Platelet	False	8	14238	4	Atherosclerosis|Healthy	
+99	GEO/GSE335789	sc_737ed1fe64074b3954c4	Atherosclerosis	PBMC	cell	B|NK|T	False	8	61566	4	Atherosclerosis|Healthy	
+99	GEO/GSE335789	sc_737ed1fe64074b3954c4	Atherosclerosis	PBMC	cell	B|Platelet|T	False	8	63358	4	Atherosclerosis|Healthy	
+99	GEO/GSE335789	sc_737ed1fe64074b3954c4	Atherosclerosis	PBMC	cell	MonoMac|NK|Platelet	False	8	16964	4	Atherosclerosis|Healthy	
+99	GEO/GSE335789	sc_737ed1fe64074b3954c4	Atherosclerosis	PBMC	cell	MonoMac|Platelet|T	False	8	66084	4	Atherosclerosis|Healthy	
+99	GEO/GSE335789	sc_737ed1fe64074b3954c4	Atherosclerosis	PBMC	cell	NK|Platelet|T	False	8	54023	4	Atherosclerosis|Healthy	
+125	GEO/GSE268626	sc_45c3ab713fb001d3409e	Crohn disease | Ulcerative colitis	blood	cell	MonoMac|Plasma|Platelet	False	8	12802	3	Crohn's Disease|Healthy Control|Ulcerative Colitis	
+125	GEO/GSE268626	sc_45c3ab713fb001d3409e	Crohn disease | Ulcerative colitis	blood	cell	MonoMac|Plasma|T	False	8	15361	3	Crohn's Disease|Healthy Control|Ulcerative Colitis	
+125	GEO/GSE268626	sc_45c3ab713fb001d3409e	Crohn disease | Ulcerative colitis	blood	cell	Plasma|Platelet|T	False	8	3268	3	Crohn's Disease|Healthy Control|Ulcerative Colitis	
+179	GEO/GSE249793	sc_0cd4c1db9cd14993cb51	Hidradenitis suppurativa	skin	cell	B|DC|NK	False	8	15927	4	Healthy donor|Hidradenitis suppurativa	
+179	GEO/GSE249793	sc_0cd4c1db9cd14993cb51	Hidradenitis suppurativa	skin	cell	B|DC|T	False	8	13112	4	Healthy donor|Hidradenitis suppurativa	
+179	GEO/GSE249793	sc_0cd4c1db9cd14993cb51	Hidradenitis suppurativa	skin	cell	B|NK|T	False	8	18163	4	Healthy donor|Hidradenitis suppurativa	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	Basophil|DC|MonoMac	False	8	25109	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	Basophil|DC|NK	False	8	24321	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	Basophil|DC|Neutrophil	False	8	3823	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	Basophil|DC|Plasma	False	8	1928	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	Basophil|DC|Platelet	False	8	1846	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	Basophil|DC|T	False	8	69579	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	Basophil|MonoMac|NK	False	8	48030	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	Basophil|MonoMac|Neutrophil	False	8	27532	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	Basophil|MonoMac|Plasma	False	8	25637	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	Basophil|MonoMac|Platelet	False	8	25555	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	Basophil|MonoMac|T	False	8	93288	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	Basophil|NK|Neutrophil	False	8	26744	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	Basophil|NK|Plasma	False	8	24849	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	Basophil|NK|Platelet	False	8	24767	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	Basophil|NK|T	False	8	92500	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	Basophil|Neutrophil|Plasma	False	8	4351	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	Basophil|Neutrophil|Platelet	False	8	4269	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	Basophil|Neutrophil|T	False	8	72002	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	Basophil|Plasma|Platelet	False	8	2374	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	Basophil|Plasma|T	False	8	70107	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	Basophil|Platelet|T	False	8	70025	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	B|Basophil|DC	False	8	10069	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	B|Basophil|MonoMac	False	8	33778	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	B|Basophil|NK	False	8	32990	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	B|Basophil|Neutrophil	False	8	12492	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	B|Basophil|Plasma	False	8	10597	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	B|Basophil|Platelet	False	8	10515	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	B|Basophil|T	False	8	78248	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	B|DC|MonoMac	False	8	33083	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	B|DC|NK	False	8	32295	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	B|DC|Neutrophil	False	8	11797	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	B|DC|Plasma	False	8	9902	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	B|DC|Platelet	False	8	9820	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	B|DC|T	False	8	77553	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	B|MonoMac|NK	False	8	56004	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	B|MonoMac|Neutrophil	False	8	35506	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	B|MonoMac|Plasma	False	8	33611	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	B|MonoMac|Platelet	False	8	33529	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	B|NK|Neutrophil	False	8	34718	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	B|NK|Plasma	False	8	32823	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	B|NK|Platelet	False	8	32741	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	B|NK|T	False	8	100474	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	B|Neutrophil|Plasma	False	8	12325	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	B|Neutrophil|Platelet	False	8	12243	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	B|Neutrophil|T	False	8	79976	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	B|Plasma|Platelet	False	8	10348	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	B|Plasma|T	False	8	78081	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	B|Platelet|T	False	8	77999	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	DC|MonoMac|NK	False	8	47335	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	DC|MonoMac|Neutrophil	False	8	26837	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	DC|MonoMac|Plasma	False	8	24942	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	DC|MonoMac|Platelet	False	8	24860	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	DC|MonoMac|T	False	8	92593	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	DC|NK|Neutrophil	False	8	26049	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	DC|NK|Plasma	False	8	24154	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	DC|NK|Platelet	False	8	24072	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	DC|NK|T	False	8	91805	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	DC|Neutrophil|Plasma	False	8	3656	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	DC|Neutrophil|Platelet	False	8	3574	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	DC|Neutrophil|T	False	8	71307	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	DC|Plasma|Platelet	False	8	1679	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	DC|Plasma|T	False	8	69412	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	DC|Platelet|T	False	8	69330	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	MonoMac|NK|Neutrophil	False	8	49758	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	MonoMac|NK|Plasma	False	8	47863	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	MonoMac|NK|Platelet	False	8	47781	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	MonoMac|Neutrophil|Plasma	False	8	27365	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	MonoMac|Neutrophil|Platelet	False	8	27283	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	MonoMac|Neutrophil|T	False	8	95016	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	MonoMac|Plasma|Platelet	False	8	25388	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	MonoMac|Plasma|T	False	8	93121	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	MonoMac|Platelet|T	False	8	93039	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	NK|Neutrophil|Plasma	False	8	26577	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	NK|Neutrophil|Platelet	False	8	26495	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	NK|Neutrophil|T	False	8	94228	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	NK|Plasma|Platelet	False	8	24600	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	NK|Plasma|T	False	8	92333	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	NK|Platelet|T	False	8	92251	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	Neutrophil|Plasma|Platelet	False	8	4102	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	Neutrophil|Plasma|T	False	8	71835	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	Neutrophil|Platelet|T	False	8	71753	4	healthy control|progressive non-segmental vitiligo	
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	Plasma|Platelet|T	False	8	69858	4	healthy control|progressive non-segmental vitiligo	

@@ -1,0 +1,267 @@
+split	disease	first	second	metric	rho	n	sources
+Donors	Asthma	Early response	Cytotoxicity	bias	0.6892857143	15	1
+Donors	Asthma	Early response	Cytotoxicity	intensity	0.7964285714	15	1
+Donors	Asthma	IFN response	Early response	bias	0.7892857143	15	1
+Donors	Asthma	IFN response	Early response	intensity	0.6464285714	15	1
+Donors	Asthma	IFN response	Vascular response	bias	0.8607142857	15	1
+Donors	Asthma	IFN response	Vascular response	intensity	0.5285714286	15	1
+Donors	Asthma	OSM / HBEGF	Cytotoxicity	bias	0.1535714286	15	1
+Donors	Asthma	OSM / HBEGF	Cytotoxicity	intensity	0.5178571429	15	1
+Donors	COPD	Early response	Cytotoxicity	bias	0.7411723412	126	2
+Donors	COPD	Early response	Cytotoxicity	intensity	0.7678527554	126	2
+Donors	COPD	IFN response	Early response	bias	0.7947964198	126	2
+Donors	COPD	IFN response	Early response	intensity	0.6576123201	126	2
+Donors	COPD	IFN response	Vascular response	bias	0.5666856792	126	2
+Donors	COPD	IFN response	Vascular response	intensity	0.569493682	126	2
+Donors	COPD	OSM / HBEGF	Cytotoxicity	bias	0.3527027027	126	2
+Donors	COPD	OSM / HBEGF	Cytotoxicity	intensity	0.5274570025	126	2
+Donors	Crohn disease	Early response	Cytotoxicity	bias	0.8045685085	161	2
+Donors	Crohn disease	Early response	Cytotoxicity	intensity	0.8698795235	161	2
+Donors	Crohn disease	IFN response	Early response	bias	0.7484890305	161	2
+Donors	Crohn disease	IFN response	Early response	intensity	0.9280904914	161	2
+Donors	Crohn disease	IFN response	Vascular response	bias	0.5360622864	161	2
+Donors	Crohn disease	IFN response	Vascular response	intensity	0.9391404418	161	2
+Donors	Crohn disease	OSM / HBEGF	Cytotoxicity	bias	0.5554083741	161	2
+Donors	Crohn disease	OSM / HBEGF	Cytotoxicity	intensity	0.7345907472	161	2
+Donors	Dermatomyositis	Early response	Cytotoxicity	bias	0.7528957529	36	1
+Donors	Dermatomyositis	Early response	Cytotoxicity	intensity	0.7930501931	36	1
+Donors	Dermatomyositis	IFN response	Early response	bias	0.7335907336	36	1
+Donors	Dermatomyositis	IFN response	Early response	intensity	0.9194337194	36	1
+Donors	Dermatomyositis	IFN response	Vascular response	bias	0.5845559846	36	1
+Donors	Dermatomyositis	IFN response	Vascular response	intensity	0.8854568855	36	1
+Donors	Dermatomyositis	OSM / HBEGF	Cytotoxicity	bias	0.4342342342	36	1
+Donors	Dermatomyositis	OSM / HBEGF	Cytotoxicity	intensity	0.4396396396	36	1
+Donors	Hidradenitis	Early response	Cytotoxicity	bias	0.3941176471	16	1
+Donors	Hidradenitis	Early response	Cytotoxicity	intensity	0.3823529412	16	1
+Donors	Hidradenitis	IFN response	Early response	bias	0.6176470588	16	1
+Donors	Hidradenitis	IFN response	Early response	intensity	0.6852941176	16	1
+Donors	Hidradenitis	IFN response	Vascular response	bias	0.7470588235	16	1
+Donors	Hidradenitis	IFN response	Vascular response	intensity	0.7823529412	16	1
+Donors	Hidradenitis	OSM / HBEGF	Cytotoxicity	bias	0.6647058824	16	1
+Donors	Hidradenitis	OSM / HBEGF	Cytotoxicity	intensity	0.3147058824	16	1
+Donors	Lupus	Early response	Cytotoxicity	bias	0.738319699	242	2
+Donors	Lupus	Early response	Cytotoxicity	intensity	0.459051402	242	2
+Donors	Lupus	IFN response	Early response	bias	0.604996917	242	2
+Donors	Lupus	IFN response	Early response	intensity	0.7770917844	242	2
+Donors	Lupus	IFN response	Vascular response	bias	0.476716373	242	2
+Donors	Lupus	IFN response	Vascular response	intensity	0.6219614179	242	2
+Donors	Lupus	OSM / HBEGF	Cytotoxicity	bias	0.6432805548	242	2
+Donors	Lupus	OSM / HBEGF	Cytotoxicity	intensity	0.2905484453	242	2
+Donors	Lupus nephritis	Early response	Cytotoxicity	bias	0.8596041056	32	1
+Donors	Lupus nephritis	Early response	Cytotoxicity	intensity	0.831744868	32	1
+Donors	Lupus nephritis	IFN response	Early response	bias	0.8511730205	32	1
+Donors	Lupus nephritis	IFN response	Early response	intensity	0.9365835777	32	1
+Donors	Lupus nephritis	IFN response	Vascular response	bias	0.6099706745	32	1
+Donors	Lupus nephritis	IFN response	Vascular response	intensity	0.8445747801	32	1
+Donors	Psoriasis	Early response	Cytotoxicity	bias	0.6629357874	79	2
+Donors	Psoriasis	Early response	Cytotoxicity	intensity	0.5371891674	79	2
+Donors	Psoriasis	IFN response	Early response	bias	0.5355016848	79	2
+Donors	Psoriasis	IFN response	Early response	intensity	0.7075778303	79	2
+Donors	Psoriasis	IFN response	Vascular response	bias	0.4488466846	79	2
+Donors	Psoriasis	IFN response	Vascular response	intensity	0.7154964734	79	2
+Donors	Psoriasis	OSM / HBEGF	Cytotoxicity	bias	0.5079944451	79	2
+Donors	Psoriasis	OSM / HBEGF	Cytotoxicity	intensity	0.47689579	79	2
+Donors	Rheumatoid arthritis	Early response	Cytotoxicity	bias	0.6729699666	30	1
+Donors	Rheumatoid arthritis	Early response	Cytotoxicity	intensity	0.5119021135	30	1
+Donors	Rheumatoid arthritis	IFN response	Early response	bias	0.6155728587	30	1
+Donors	Rheumatoid arthritis	IFN response	Early response	intensity	0.6636262514	30	1
+Donors	Rheumatoid arthritis	IFN response	Vascular response	bias	0.6231368187	30	1
+Donors	Rheumatoid arthritis	IFN response	Vascular response	intensity	0.5684093437	30	1
+Donors	Rheumatoid arthritis	OSM / HBEGF	Cytotoxicity	bias	0.8033370412	30	1
+Donors	Rheumatoid arthritis	OSM / HBEGF	Cytotoxicity	intensity	0.4825361513	30	1
+Donors	Still disease	Early response	Cytotoxicity	bias	0.8420463032	104	1
+Donors	Still disease	Early response	Cytotoxicity	intensity	0.5205057079	104	1
+Donors	Still disease	IFN response	Early response	bias	0.7553398058	104	1
+Donors	Still disease	IFN response	Early response	intensity	0.7874533234	104	1
+Donors	Still disease	IFN response	Vascular response	bias	0.5128667449	104	1
+Donors	Still disease	IFN response	Vascular response	intensity	0.7309612717	104	1
+Donors	Still disease	OSM / HBEGF	Cytotoxicity	bias	0.6504534301	104	1
+Donors	Still disease	OSM / HBEGF	Cytotoxicity	intensity	0.5620932466	104	1
+Donors	Ulcerative colitis	Early response	Cytotoxicity	bias	0.7503605051	680	3
+Donors	Ulcerative colitis	Early response	Cytotoxicity	intensity	0.8976723063	680	3
+Donors	Ulcerative colitis	IFN response	Early response	bias	0.7541073426	680	3
+Donors	Ulcerative colitis	IFN response	Early response	intensity	0.9273096019	680	3
+Donors	Ulcerative colitis	IFN response	Vascular response	bias	0.5813847356	680	3
+Donors	Ulcerative colitis	IFN response	Vascular response	intensity	0.911616062	680	3
+Donors	Ulcerative colitis	OSM / HBEGF	Cytotoxicity	bias	0.4279738184	680	3
+Donors	Ulcerative colitis	OSM / HBEGF	Cytotoxicity	intensity	0.757293418	680	3
+Learning	ANCA vasculitis	Early response	Cytotoxicity	bias	0.824865634	73	2
+Learning	ANCA vasculitis	Early response	Cytotoxicity	intensity	0.9152053297	73	2
+Learning	ANCA vasculitis	IFN response	Early response	bias	0.9484163457	73	2
+Learning	ANCA vasculitis	IFN response	Early response	intensity	0.938803938	73	2
+Learning	ANCA vasculitis	IFN response	Vascular response	bias	0.7690204563	73	2
+Learning	ANCA vasculitis	IFN response	Vascular response	intensity	0.8072878243	73	2
+Learning	ANCA vasculitis	OSM / HBEGF	Cytotoxicity	bias	0.715484152	73	2
+Learning	ANCA vasculitis	OSM / HBEGF	Cytotoxicity	intensity	0.820899154	73	2
+Learning	Acute pancreatitis	IFN response	Vascular response	bias	0.690001458	87	1
+Learning	Acute pancreatitis	IFN response	Vascular response	intensity	0.4909054458	87	1
+Learning	Acute pancreatitis	OSM / HBEGF	Cytotoxicity	bias	0.4419333674	87	1
+Learning	Acute pancreatitis	OSM / HBEGF	Cytotoxicity	intensity	0.1492126558	87	1
+Learning	Atopic dermatitis	Early response	Cytotoxicity	bias	0.2266009852	28	1
+Learning	Atopic dermatitis	Early response	Cytotoxicity	intensity	0.3147235906	28	1
+Learning	Atopic dermatitis	IFN response	Early response	bias	0.04761904762	28	1
+Learning	Atopic dermatitis	IFN response	Early response	intensity	0.4088669951	28	1
+Learning	Atopic dermatitis	IFN response	Vascular response	bias	-0.3820470717	28	1
+Learning	Atopic dermatitis	IFN response	Vascular response	intensity	0.2129173508	28	1
+Learning	Atopic dermatitis	OSM / HBEGF	Cytotoxicity	bias	0.5172413793	28	1
+Learning	Atopic dermatitis	OSM / HBEGF	Cytotoxicity	intensity	0.06622879037	28	1
+Learning	Axial spondyloarthritis	Early response	Cytotoxicity	bias	0.6537383115	70	2
+Learning	Axial spondyloarthritis	Early response	Cytotoxicity	intensity	0.4291827494	70	2
+Learning	Axial spondyloarthritis	IFN response	Early response	bias	0.5610724926	70	2
+Learning	Axial spondyloarthritis	IFN response	Early response	intensity	0.5449904964	70	2
+Learning	Axial spondyloarthritis	IFN response	Vascular response	bias	0.2271302991	70	2
+Learning	Axial spondyloarthritis	IFN response	Vascular response	intensity	0.474021218	70	2
+Learning	Axial spondyloarthritis	OSM / HBEGF	Cytotoxicity	bias	0.4847223283	70	2
+Learning	Axial spondyloarthritis	OSM / HBEGF	Cytotoxicity	intensity	0.433147455	70	2
+Learning	Behçet disease	Early response	Cytotoxicity	bias	0.7415640394	44	2
+Learning	Behçet disease	Early response	Cytotoxicity	intensity	0.7003694581	44	2
+Learning	Behçet disease	IFN response	Early response	bias	0.6794334975	44	2
+Learning	Behçet disease	IFN response	Early response	intensity	0.7878078818	44	2
+Learning	Behçet disease	IFN response	Vascular response	bias	0.4123152709	44	2
+Learning	Behçet disease	IFN response	Vascular response	intensity	0.6485221675	44	2
+Learning	Behçet disease	OSM / HBEGF	Cytotoxicity	bias	0.6602832512	44	2
+Learning	Behçet disease	OSM / HBEGF	Cytotoxicity	intensity	0.6185960591	44	2
+Learning	Biliary cholangitis	Early response	Cytotoxicity	bias	0.5405687945	90	1
+Learning	Biliary cholangitis	Early response	Cytotoxicity	intensity	0.4906531671	90	1
+Learning	Biliary cholangitis	IFN response	Early response	bias	0.299271515	90	1
+Learning	Biliary cholangitis	IFN response	Early response	intensity	0.4981438038	90	1
+Learning	Biliary cholangitis	IFN response	Vascular response	bias	0.4318804791	90	1
+Learning	Biliary cholangitis	IFN response	Vascular response	intensity	0.4539902046	90	1
+Learning	Biliary cholangitis	OSM / HBEGF	Cytotoxicity	bias	0.4616619336	90	1
+Learning	Biliary cholangitis	OSM / HBEGF	Cytotoxicity	intensity	0.3701609252	90	1
+Learning	Coeliac disease	Early response	Cytotoxicity	bias	0.7072255773	127	2
+Learning	Coeliac disease	Early response	Cytotoxicity	intensity	0.6611743115	127	2
+Learning	Coeliac disease	IFN response	Early response	bias	0.5528061717	127	2
+Learning	Coeliac disease	IFN response	Early response	intensity	0.6648832625	127	2
+Learning	Coeliac disease	IFN response	Vascular response	bias	0.3106506128	127	2
+Learning	Coeliac disease	IFN response	Vascular response	intensity	0.2160679187	127	2
+Learning	Coeliac disease	OSM / HBEGF	Cytotoxicity	bias	0.6497291563	127	2
+Learning	Coeliac disease	OSM / HBEGF	Cytotoxicity	intensity	0.5369644727	127	2
+Learning	IgA nephropathy	Early response	Cytotoxicity	bias	0.572712772	164	5
+Learning	IgA nephropathy	Early response	Cytotoxicity	intensity	0.8907252586	164	5
+Learning	IgA nephropathy	IFN response	Early response	bias	0.5620385424	164	5
+Learning	IgA nephropathy	IFN response	Early response	intensity	0.8088252404	164	5
+Learning	IgA nephropathy	IFN response	Vascular response	bias	0.4784094984	164	5
+Learning	IgA nephropathy	IFN response	Vascular response	intensity	0.7408254102	164	5
+Learning	IgA nephropathy	OSM / HBEGF	Cytotoxicity	bias	0.2223518395	139	4
+Learning	IgA nephropathy	OSM / HBEGF	Cytotoxicity	intensity	0.5337717781	139	4
+Learning	Multiple sclerosis	Early response	Cytotoxicity	bias	0.6806100876	43	1
+Learning	Multiple sclerosis	Early response	Cytotoxicity	intensity	0.6562971912	43	1
+Learning	Multiple sclerosis	IFN response	Early response	bias	0.6114466928	43	1
+Learning	Multiple sclerosis	IFN response	Early response	intensity	0.5223497433	43	1
+Learning	Multiple sclerosis	IFN response	Vascular response	bias	0.2749924494	43	1
+Learning	Multiple sclerosis	IFN response	Vascular response	intensity	0.2919057686	43	1
+Learning	Multiple sclerosis	OSM / HBEGF	Cytotoxicity	bias	0.5120809423	43	1
+Learning	Multiple sclerosis	OSM / HBEGF	Cytotoxicity	intensity	0.4335548173	43	1
+Learning	Oral lichen planus	Early response	Cytotoxicity	bias	0.9235294118	16	1
+Learning	Oral lichen planus	Early response	Cytotoxicity	intensity	0.7588235294	16	1
+Learning	Oral lichen planus	IFN response	Early response	bias	0.8117647059	16	1
+Learning	Oral lichen planus	IFN response	Early response	intensity	0.8735294118	16	1
+Learning	Oral lichen planus	IFN response	Vascular response	bias	0.2294117647	16	1
+Learning	Oral lichen planus	IFN response	Vascular response	intensity	0.9117647059	16	1
+Learning	Oral lichen planus	OSM / HBEGF	Cytotoxicity	bias	0.3882352941	16	1
+Learning	Oral lichen planus	OSM / HBEGF	Cytotoxicity	intensity	0.6264705882	16	1
+Learning	Sepsis	Early response	Cytotoxicity	bias	0.783424664	507	8
+Learning	Sepsis	Early response	Cytotoxicity	intensity	0.7987357919	507	8
+Learning	Sepsis	IFN response	Early response	bias	0.6512338477	507	8
+Learning	Sepsis	IFN response	Early response	intensity	0.8014713105	507	8
+Learning	Sepsis	IFN response	Vascular response	bias	0.5608148037	772	11
+Learning	Sepsis	IFN response	Vascular response	intensity	0.5817375219	772	11
+Learning	Sepsis	OSM / HBEGF	Cytotoxicity	bias	0.5839839294	752	10
+Learning	Sepsis	OSM / HBEGF	Cytotoxicity	intensity	0.5444285972	752	10
+Learning	Sjögren disease	Early response	Cytotoxicity	bias	0.7210520828	89	3
+Learning	Sjögren disease	Early response	Cytotoxicity	intensity	0.6919578437	89	3
+Learning	Sjögren disease	IFN response	Early response	bias	0.649822902	89	3
+Learning	Sjögren disease	IFN response	Early response	intensity	0.7731574605	89	3
+Learning	Sjögren disease	IFN response	Vascular response	bias	0.5470065582	89	3
+Learning	Sjögren disease	IFN response	Vascular response	intensity	0.7831677431	89	3
+Learning	Sjögren disease	OSM / HBEGF	Cytotoxicity	bias	0.3842853821	279	4
+Learning	Sjögren disease	OSM / HBEGF	Cytotoxicity	intensity	0.4023516683	279	4
+Learning	Steatohepatitis	Early response	Cytotoxicity	bias	0.6773993808	37	2
+Learning	Steatohepatitis	Early response	Cytotoxicity	intensity	0.7194530444	37	2
+Learning	Steatohepatitis	IFN response	Early response	bias	0.6880288958	37	2
+Learning	Steatohepatitis	IFN response	Early response	intensity	0.8154798762	37	2
+Learning	Steatohepatitis	IFN response	Vascular response	bias	0.6061919505	37	2
+Learning	Steatohepatitis	IFN response	Vascular response	intensity	0.7446336429	37	2
+Learning	Steatohepatitis	OSM / HBEGF	Cytotoxicity	bias	0.3207430341	37	2
+Learning	Steatohepatitis	OSM / HBEGF	Cytotoxicity	intensity	0.5424148607	37	2
+Learning	Systemic sclerosis	Early response	Cytotoxicity	bias	0.7931389541	199	6
+Learning	Systemic sclerosis	Early response	Cytotoxicity	intensity	0.7358157365	199	6
+Learning	Systemic sclerosis	IFN response	Early response	bias	0.6901693095	199	6
+Learning	Systemic sclerosis	IFN response	Early response	intensity	0.861415087	199	6
+Learning	Systemic sclerosis	IFN response	Vascular response	bias	0.6689525103	199	6
+Learning	Systemic sclerosis	IFN response	Vascular response	intensity	0.7468562235	199	6
+Learning	Systemic sclerosis	OSM / HBEGF	Cytotoxicity	bias	0.6585756582	199	6
+Learning	Systemic sclerosis	OSM / HBEGF	Cytotoxicity	intensity	0.4578678141	199	6
+Samples	Asthma	Early response	Cytotoxicity	bias	0.8069533917	800	13
+Samples	Asthma	Early response	Cytotoxicity	intensity	0.7681857481	800	13
+Samples	Asthma	IFN response	Early response	bias	0.784824987	836	14
+Samples	Asthma	IFN response	Early response	intensity	0.8588871616	836	14
+Samples	Asthma	IFN response	Vascular response	bias	0.6318633145	836	14
+Samples	Asthma	IFN response	Vascular response	intensity	0.7333572656	836	14
+Samples	Asthma	OSM / HBEGF	Cytotoxicity	bias	0.6408101716	800	13
+Samples	Asthma	OSM / HBEGF	Cytotoxicity	intensity	0.5895640417	800	13
+Samples	COPD	Early response	Cytotoxicity	bias	0.840824369	392	7
+Samples	COPD	Early response	Cytotoxicity	intensity	0.845652482	392	7
+Samples	COPD	IFN response	Early response	bias	0.8550738633	392	7
+Samples	COPD	IFN response	Early response	intensity	0.8722372233	392	7
+Samples	COPD	IFN response	Vascular response	bias	0.6797955018	952	8
+Samples	COPD	IFN response	Vascular response	intensity	0.8095692838	952	8
+Samples	COPD	OSM / HBEGF	Cytotoxicity	bias	0.5270148873	952	8
+Samples	COPD	OSM / HBEGF	Cytotoxicity	intensity	0.6718670108	952	8
+Samples	Crohn disease	Early response	Cytotoxicity	bias	0.5854239357	166	3
+Samples	Crohn disease	Early response	Cytotoxicity	intensity	0.4307186723	166	3
+Samples	Crohn disease	IFN response	Early response	bias	0.3786932322	166	3
+Samples	Crohn disease	IFN response	Early response	intensity	0.4726383064	166	3
+Samples	Crohn disease	IFN response	Vascular response	bias	0.303681794	166	3
+Samples	Crohn disease	IFN response	Vascular response	intensity	0.4460150079	166	3
+Samples	Crohn disease	OSM / HBEGF	Cytotoxicity	bias	0.5776204578	98	2
+Samples	Crohn disease	OSM / HBEGF	Cytotoxicity	intensity	0.4705235473	98	2
+Samples	Dermatomyositis	Early response	Cytotoxicity	bias	0.6913698729	78	2
+Samples	Dermatomyositis	Early response	Cytotoxicity	intensity	0.8295397105	78	2
+Samples	Dermatomyositis	IFN response	Early response	bias	0.7729211981	78	2
+Samples	Dermatomyositis	IFN response	Early response	intensity	0.8173910259	78	2
+Samples	Dermatomyositis	IFN response	Vascular response	bias	0.4625766282	78	2
+Samples	Dermatomyositis	IFN response	Vascular response	intensity	0.6515416374	78	2
+Samples	Dermatomyositis	OSM / HBEGF	Cytotoxicity	bias	0.5187870798	78	2
+Samples	Dermatomyositis	OSM / HBEGF	Cytotoxicity	intensity	0.5398646647	78	2
+Samples	Lupus	Early response	Cytotoxicity	bias	0.7411106361	312	5
+Samples	Lupus	Early response	Cytotoxicity	intensity	0.6561310325	312	5
+Samples	Lupus	IFN response	Early response	bias	0.6694052707	312	5
+Samples	Lupus	IFN response	Early response	intensity	0.751523731	312	5
+Samples	Lupus	IFN response	Vascular response	bias	0.550957128	312	5
+Samples	Lupus	IFN response	Vascular response	intensity	0.6618648376	312	5
+Samples	Lupus	OSM / HBEGF	Cytotoxicity	bias	0.5617730819	312	5
+Samples	Lupus	OSM / HBEGF	Cytotoxicity	intensity	0.5516087354	312	5
+Samples	Lupus nephritis	Early response	Cytotoxicity	bias	0.6255639098	20	1
+Samples	Lupus nephritis	Early response	Cytotoxicity	intensity	0.9353383459	20	1
+Samples	Lupus nephritis	IFN response	Early response	bias	0.7654135338	20	1
+Samples	Lupus nephritis	IFN response	Early response	intensity	0.9533834586	20	1
+Samples	Lupus nephritis	IFN response	Vascular response	bias	0.9127819549	20	1
+Samples	Lupus nephritis	IFN response	Vascular response	intensity	0.9518796992	20	1
+Samples	Lupus nephritis	OSM / HBEGF	Cytotoxicity	bias	0.2992481203	20	1
+Samples	Lupus nephritis	OSM / HBEGF	Cytotoxicity	intensity	0.8586466165	20	1
+Samples	Psoriasis	Early response	Cytotoxicity	bias	0.6041326218	214	8
+Samples	Psoriasis	Early response	Cytotoxicity	intensity	0.7556487732	214	8
+Samples	Psoriasis	IFN response	Early response	bias	0.6689574763	214	8
+Samples	Psoriasis	IFN response	Early response	intensity	0.8000550094	214	8
+Samples	Psoriasis	IFN response	Vascular response	bias	0.6189372059	214	8
+Samples	Psoriasis	IFN response	Vascular response	intensity	0.8214257399	214	8
+Samples	Psoriasis	OSM / HBEGF	Cytotoxicity	bias	0.3503304526	214	8
+Samples	Psoriasis	OSM / HBEGF	Cytotoxicity	intensity	0.4857968208	214	8
+Samples	Rheumatoid arthritis	Early response	Cytotoxicity	bias	0.7055406338	186	3
+Samples	Rheumatoid arthritis	Early response	Cytotoxicity	intensity	0.7042118021	186	3
+Samples	Rheumatoid arthritis	IFN response	Early response	bias	0.5687896537	186	3
+Samples	Rheumatoid arthritis	IFN response	Early response	intensity	0.6546813241	186	3
+Samples	Rheumatoid arthritis	IFN response	Vascular response	bias	0.508450486	186	3
+Samples	Rheumatoid arthritis	IFN response	Vascular response	intensity	0.8105322389	186	3
+Samples	Rheumatoid arthritis	OSM / HBEGF	Cytotoxicity	bias	0.425865062	186	3
+Samples	Rheumatoid arthritis	OSM / HBEGF	Cytotoxicity	intensity	0.6388904836	186	3
+Samples	Ulcerative colitis	Early response	Cytotoxicity	bias	0.7138319647	187	6
+Samples	Ulcerative colitis	Early response	Cytotoxicity	intensity	0.8829576769	187	6
+Samples	Ulcerative colitis	IFN response	Early response	bias	0.7802562425	187	6
+Samples	Ulcerative colitis	IFN response	Early response	intensity	0.8936547192	187	6
+Samples	Ulcerative colitis	IFN response	Vascular response	bias	0.4836780754	494	8
+Samples	Ulcerative colitis	IFN response	Vascular response	intensity	0.8021518677	494	8
+Samples	Ulcerative colitis	OSM / HBEGF	Cytotoxicity	bias	0.518697998	494	8
+Samples	Ulcerative colitis	OSM / HBEGF	Cytotoxicity	intensity	0.6025215522	494	8

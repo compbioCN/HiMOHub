@@ -1,0 +1,60 @@
+source	panel	tissue	donors	projects	in_NMF	in_previous
+sc_1fd70461a2174d4bbc87	Matched	Gut	367.0	CELLxGENE/0e5c75da-7bc9-4a2c-83fc-ef1e378bd5f9|CELLxGENE/5e9d9956-b1f8-4b59-9c67-91d13b47c8bd	True	False
+sc_3250ea29174b41621baa	Matched	Gut	39.0	CELLxGENE/0f4865d5-8000-4f68-8ac7-f5efea9e5e70|CELLxGENE/a37f857c-779f-464e-9310-3db43a1811e7|CELLxGENE/fe4b89d5-461e-440c-a5a8-621b37b122c0	True	False
+sc_43c9f860acfa5b0d579d	Matched	Gut	48.0	GEO/GSE242086|GEO/GSE266616	True	False
+sc_61a7d25077a0399663af	Matched	Gut	8.0	GEO/GSE231993	False	False
+sc_8d44e4602e29e0b5ba58	Matched	Gut	40.0	GEO/GSE282122	True	True
+sc_9e4900927a0ff81fc752	Matched	Gut	10.0	CELLxGENE/56bbabcb-3968-4206-8e0b-4a7d6bda5195	False	False
+sc_b3b29be9786932c28c16	Matched	Gut	11.0	CELLxGENE/8e47ed12-c658-4252-b126-381df8d52a3d	False	False
+sc_ca29448245b072b35cb8	Matched	Gut	31.0	GEO/GSE277276	True	False
+sc_cb6789a1e9fd845ec26d	Matched	Gut	16.0	CELLxGENE/9bfecd44-e6b5-4072-9b64-cb7f0a117f88	False	False
+sc_d16062d4661957c4b079	Matched	Gut	22.0	CELLxGENE/19053a82-9c89-4fb8-bd19-d7b1800b0b7b	True	False
+sc_520c91799692411c9b98	Matched	Lung	6.0	CELLxGENE/1e5bd3b8-6a0e-4959-8d69-cafed30fe814|CELLxGENE/4b6af54a-4a21-46e0-bc8d-673c0561a836	False	False
+sc_5680b00cf226b001710c	Matched	Lung	55.0	GEO/GSE302339	True	False
+sc_b6599964c8d3c5ca3dd8	Matched	Lung	71.0	GEO/GSE136831	True	False
+sc_d95e2e09cf52023a061f	Matched	Lung	9.0	GEO/GSE159354	False	False
+sc_de107e441d3d3e5fc5f7	Matched	Lung	16.0	CELLxGENE/8fbed309-d3d4-441b-b3ff-e2dcbcec2d35|GEO/GSE173896	True	False
+sc_dee9a204a0e3bbdb94ff	Matched	Lung	9.0	GEO/GSE307297	False	False
+sc_ebfe473e6f29d3c9900c	Matched	Lung	90.0	CELLxGENE/9f222629-9e39-47d0-b83f-e08d610c7479	True	False
+sc_f3785597a22e13a63d0a	Matched	Lung	6.0	GEO/GSE270667	False	False
+sc_18b0b26dc148ffb6c765	Matched	Skin	19.0	GEO/GSE151177|GEO/GSE220116|GEO/GSE278330|GEO/GSE295706	True	True
+sc_264edd386fe70d789dca	Matched	Skin	8.0	GEO/GSE214088	False	False
+sc_30ccbdd9b0439d350aba	Matched	Skin	6.0	CELLxGENE/b796f27e-e191-4f2d-b40c-e6ac58163b4e	False	False
+sc_5e8fcc7c552aca0e360c	Matched	Skin	17.0	CELLxGENE/b0ef440b-e303-4ad2-ada8-ce13336280ba	True	False
+sc_86373dacfcaa4152bee1	Matched	Skin	14.0	GEO/GSE292979	True	False
+sc_87b8cb76a1467adad539	Matched	Skin	15.0	GEO/GSE209635	True	False
+sc_b1554bff4e3455312523	Matched	Skin	5.0	GEO/GSE228421	False	True
+sc_c38994bac4960c138d46	Matched	Skin	16.0	GEO/GSE154775|GEO/GSE173706	True	False
+sc_129f42f17abac5d6fbc1	Additional	Gut		GEO/GSE225199	False	False
+sc_15b0e6292bb1f94f05ef	Additional	Gut		GEO/GSE202052	False	False
+sc_63d589ad9495c678a05c	Additional	Gut		GEO/GSE164985	False	False
+sc_81ba109b662a2c89857e	Additional	Gut		GEO/GSE228148	False	False
+sc_89ddcd3fa9052eb12bd5	Additional	Gut		ArrayExpress/E-MTAB-17641	False	False
+sc_a97d6017d317be449c5d	Additional	Gut		GEO/GSE290220|GEO/GSE291125	False	False
+sc_f348358f12fa4d6a884a	Additional	Gut		GEO/GSE315728	False	False
+sc_14c5aed128482dc359b0	Additional	Lung		GEO/GSE269390	False	False
+sc_30aaeffc44c5a11bb97e	Additional	Lung		GEO/GSE296912	False	False
+sc_52dc5d0fea98d0423a17	Additional	Lung		GEO/GSE293580	False	False
+sc_6462519944afe15b475c	Additional	Lung		GEO/GSE168191	False	False
+sc_cba2095b2d4b44b51c89	Additional	Lung		GEO/GSE244781	False	False
+sc_dc5c0b4c1c9c3a8ec208	Additional	Lung		GEO/GSE171541	False	False
+sc_e36c8936469a34762cdc	Additional	Lung		GEO/GSE279570	False	False
+sc_ef63e947dcc55a58918b	Additional	Lung		HCA/daf9d982-7ce6-43f6-ab51-272577290606	False	False
+sc_f6c0a00c478af55cb112	Additional	Lung		GEO/GSE196341	False	False
+sc_0ed90d265263c2629154	Additional	Skin		GEO/GSE334588	False	False
+sc_15cdaa823d1e3c960e8b	Additional	Skin		GEO/GSE236111	False	False
+sc_174652c0b7fc61434270	Additional	Skin		HCA/7f351a4c-d24c-4fcd-9040-f79071b097d0	False	False
+sc_1a4fed7b9859e5eddc28	Additional	Skin		GEO/GSE158432	False	False
+sc_1dd3b00568054c08a452	Additional	Skin		GEO/GSE221648	False	False
+sc_2e5cb175de2287a0677a	Additional	Skin		GEO/GSE307017	False	False
+sc_3cdaf5c69717b60bef08	Additional	Skin		GEO/GSE337821	False	False
+sc_4dde8aa25d9c04a0682b	Additional	Skin		GEO/GSE179633	False	False
+sc_9327532ecf7836a08d25	Additional	Skin		GEO/GSE324954	False	False
+sc_a591e0cecb8f7e28e90b	Additional	Skin		GEO/GSE248121	False	False
+sc_b089a8d9e37121a5b329	Additional	Skin		GEO/GSE274880	False	False
+sc_b08b641a89a65a7fb911	Additional	Skin		GEO/GSE334533	False	False
+sc_be75e9c5945cca8505aa	Additional	Skin		GEO/GSE155850	False	False
+sc_bf4e9db3a0a62d9b53d1	Additional	Skin		GEO/GSE153760|GEO/GSE162054	False	False
+sc_c3660d272a56ed7b996c	Additional	Skin		GEO/GSE175990	False	False
+sc_d22af6ba175a930df7c9	Additional	Skin		GEO/GSE298871	False	False
+sc_f5c74f66712db1afd0a2	Additional	Skin		GEO/GSE198805	False	False

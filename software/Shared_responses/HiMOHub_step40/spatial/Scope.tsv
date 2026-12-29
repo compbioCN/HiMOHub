@@ -1,0 +1,15 @@
+study	src	tissue	unit_type	group	sections	units	spots	min_markers	max_markers
+CELLxGENE	Gland	Salivary gland	Donor	disease	18	18	4103	6	6
+GSE202011	Skin II	Skin	Donor	healthy	7	3	5584	6	6
+GSE202011	Skin II	Skin	Donor	lesion	12	9	8838	6	6
+GSE202011	Skin II	Skin	Donor	reference	9	9	5504	6	6
+GSE206391	Skin I	Skin	Donor	lesion	24	12	18817	6	6
+GSE206391	Skin I	Skin	Donor	reference	24	12	11990	6	6
+GSE252545	Duodenum	Duodenum	Donor	external	8	4	35050	6	6
+GSE277435	Brain	Brain	Donor	disease	12	7	31636	6	6
+GSE283945	Intestine	Intestine	Specimen	external	25	25	85812	6	6
+GSE318039	Lung	Lung	Specimen	disease	5	5	9558	6	6
+GSE318039	Lung	Lung	Specimen	healthy	3	3	8989	6	6
+GSE347797	Synovium	Synovium	Specimen	disease	6	6	7245	6	6
+GSE347797	Synovium	Synovium	Specimen	healthy	3	3	2657	6	6
+GSE347797	Synovium	Synovium	Specimen	osteoarthritis	3	3	5766	6	6

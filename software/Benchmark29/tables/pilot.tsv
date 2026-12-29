@@ -1,0 +1,121 @@
+question
+Drop largest 0102_PBMC_09
+Drop largest 0102_PBMC_04
+Drop largest 0102_PBMC_06
+Drop largest 0102_PBMC_02
+Drop largest 0102_PBMC_11
+Recompute 0901_PBMC_08 without GSE241238
+Recompute 0201_Rectum_03 without GSE48634
+Recompute 0202_Blood_09 without GSE119600
+Recompute 0401_PBMC_20 without GSE17393
+Recompute 0201_Blood_01 without GSE126124
+Mean 0101_PBMC_02
+Mean 0804_Oral_mucosa_04
+Mean 0302_Blood_03
+Mean 0108_PBMC_02
+Mean 0202_Rectum_03
+Exclude GSE61635 from 0102_Blood_01
+Exclude GSE121212 from 0601_Skin_13
+Exclude GSE73754 from 0103_Blood_01
+Exclude GSE89632 from 0206_Liver_04
+Exclude GSE141623 from 0301_Blood_08
+Exclude largest 0301_Blood_12
+Exclude largest 0301_Airway_epithelium_01
+Exclude largest 0602_Skin_09
+Exclude largest 0901_Blood_11
+Exclude largest 0201_Ileum_03
+Exclude largest 0301_Airway_epithelium_12
+Exclude largest 0206_Liver_02
+Exclude largest 0103_Blood_08
+Exclude largest 0601_Skin_12
+Exclude largest 0301_Sputum_04
+Omit the largest replication cohort from 0801_Gingiva_03 and update the mean.
+Drop largest 0301_PBMC_06.
+Which effect remains for 0302_Lung_10 when the biggest study is left out?
+Remove largest 0202_Blood_08?
+Rerun 0601_Skin_01 without the largest test dataset.
+排除最大队列后复算 0202_Colon_08。
+0301_Nose_02 去掉人数最多的研究后均值是多少？
+请剔除 0606_Skin_03 最大验证集后算区间。
+排除最大队列后复算0201_Colon_05
+去除样本量最高的队列，0102_Blood_02 效应还显著吗？
+Recompute 0301_Airway_epithelium_09 without GSE104468
+Recompute 0201_Colon_01 without GSE126124
+Recompute 0102_PBMC_12 without GSE175839
+Recompute 0301_Airway_epithelium_06 without GSE64913
+Recompute 0102_Blood_04 without GSE80183
+Recompute 0601_Skin_15 without GSE185764
+Recompute 0606_Skin_05 without GSE115099
+Recompute 0202_Colon_04 without GSE47908
+Recompute 0103_Blood_06 without GSE181364
+Recompute 0901_Blood_02 without GSE69528
+Leave out GSE57148 from 0302_Lung_11 and recalculate.
+Mean for 0302_Lung_05 excluding GSE57148?
+Can you update the pooled estimate for 0301_Blood_04 after removing GSE195599?
+Drop GSE48634 from 0201_Ileum_02 and average the rest.
+Repeat the analysis of 0801_Gingiva_05, omitting GSE223328.
+排除 GSE165934 0301_PBMC_04
+0602_Skin_04 去掉 GSE237920 再算一遍。
+复算 0601_Skin_11 的效应及区间，排除 GSE226244。
+排除GSE126124 0202_Blood_02。
+不考虑 GSE147880，0301_Sputum_06 的平均效应是多少？
+Opposite effects for 0104_Salivary_01
+Opposite effects for 0202_Intestine_unspecified_01
+Opposite effects for 0804_Oral_mucosa_06
+Opposite effects for 0301_Blood_10
+Opposite effects for 0101_PBMC_04
+Opposite effects for 0105_Skin_03
+Opposite effects for 0108_PBMC_01
+Opposite effects for 0202_Rectum_07
+Opposite effects for 0401_PBMC_10
+Opposite effects for 0901_PBMC_04
+Which studies disagree with 0201_PBMC_02?
+Find direction reversals in 0104_Blood_06.
+List projects with the opposite sign for 0107_Muscle_06.
+Where did 0104_PBMC_03 change in the other direction?
+Does any cohort show the reverse of the training effect for 0601_Skin_04?
+哪些研究里 0111_Blood_03 的效应翻转了？
+找出 0302_Sputum_04 方向相反的项目。
+0105_Blood_12 是否有反例？
+0101_Synovium_09 和发现集不一致的队列有哪些？
+列出 0301_PBMC_05 方向逆转的验证数据。
+Effect of 0202_Rectum_08 in GSE66407
+Effect of 0105_Skin_01 in GSE231692
+Effect of 0108_PBMC_03 in GSE165254
+Effect of 0401_PBMC_09 in GSE23832
+Effect of 0105_Blood_09 in GSE231691
+Effect of 0301_PBMC_07 in GSE165934
+Effect of 0804_Oral_mucosa_07 in GSE38616
+Effect of 0602_Skin_01 in GSE237920
+Effect of 0201_PBMC_07 in GSE110186
+Effect of 0202_Intestine_unspecified_03 in GSE114527
+Give the estimate for 0301_Blood_06 from GSE141631.
+Report the case difference of 0104_Blood_04 at GSE84844.
+What is the effect and interval for 0305_Blood_07 in GSE141631?
+How big was the case-control difference for 0301_Airway_epithelium_11 in GSE64913?
+What was the estimated effect of 0901_PBMC_05 in GSE48080?
+在 GSE100153 中 0302_Blood_01 的效应有多大？
+给我 0302_Lung_14 在 GSE8581 的效应和区间。
+GSE57183 的 0111_Blood_07 效应是多少？
+GSE48634 里 0201_Rectum_02 病例相对对照的差异呢？
+请报告 0104_PBMC_02 在 GSE164885 的估计值。
+Source for 0305_Blood_05
+Source for 0202_Intestine_unspecified_04
+Source for 0606_Skin_08
+Source for 0301_Airway_epithelium_14
+Source for 0107_Skin_07
+Source for 0601_Skin_10
+Source for 0702_Kidney_02
+Source for 0301_Blood_07
+Source for 0302_Blood_07
+Source for 0104_PBMC_06
+Where was 0202_Blood_04 discovered?
+Which study trained 0301_PBMC_08?
+Give the discovery accession of 0108_PBMC_12.
+What is the original GEO dataset for 0202_Rectum_04?
+Which cohort was used to learn 0201_Rectum_06?
+来源研究 0104_Blood_12
+0202_Ileum_03 训练用的是什么队列？
+0401_PBMC_01 出自哪个研究？
+来源研究 0111_Blood_05？
+请列出 0105_Blood_02 的发现集登录号。

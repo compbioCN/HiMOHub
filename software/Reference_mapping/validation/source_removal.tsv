@@ -1,0 +1,2193 @@
+study_id	modality	status	cluster_in_reference	same_class	same_name	same_cluster	profiles
+0	cell	Ambiguous class	1	0	0	0	1
+0	cell	Ambiguous class	1	1	0	0	3
+0	cell	Ambiguous class	1	1	1	1	5
+0	cell	Ambiguous subtype	1	1	0	0	20
+0	cell	Ambiguous subtype	1	1	1	0	3
+0	cell	Ambiguous subtype	1	1	1	1	11
+0	cell	Matched	1	1	0	0	11
+0	cell	Matched	1	1	1	1	74
+1	cell	Ambiguous class	1	0	0	0	3
+1	cell	Ambiguous class	1	1	0	0	4
+1	cell	Ambiguous class	1	1	1	1	7
+1	cell	Ambiguous subtype	1	1	0	0	24
+1	cell	Ambiguous subtype	1	1	1	0	1
+1	cell	Ambiguous subtype	1	1	1	1	20
+1	cell	Matched	1	0	0	0	2
+1	cell	Matched	1	1	0	0	6
+1	cell	Matched	1	1	1	0	2
+1	cell	Matched	1	1	1	1	59
+2	cell	Ambiguous class	1	0	0	0	11
+2	cell	Ambiguous class	1	1	0	0	8
+2	cell	Ambiguous class	1	1	1	0	1
+2	cell	Ambiguous class	1	1	1	1	16
+2	cell	Ambiguous subtype	1	0	0	0	3
+2	cell	Ambiguous subtype	1	1	0	0	8
+2	cell	Ambiguous subtype	1	1	1	1	10
+2	cell	Matched	1	0	0	0	5
+2	cell	Matched	1	1	0	0	5
+2	cell	Matched	1	1	1	1	61
+3	nucleus	Ambiguous subtype	1	1	0	0	17
+3	nucleus	Ambiguous subtype	1	1	1	1	45
+3	nucleus	Matched	1	1	1	1	66
+4	cell	Ambiguous class	1	0	0	0	3
+4	cell	Ambiguous class	1	1	0	0	1
+4	cell	Ambiguous class	1	1	1	0	1
+4	cell	Ambiguous class	1	1	1	1	2
+4	cell	Ambiguous subtype	1	0	0	0	1
+4	cell	Ambiguous subtype	1	1	0	0	25
+4	cell	Ambiguous subtype	1	1	1	0	1
+4	cell	Ambiguous subtype	1	1	1	1	56
+4	cell	Matched	1	1	0	0	3
+4	cell	Matched	1	1	1	0	1
+4	cell	Matched	1	1	1	1	34
+5	cell	Ambiguous class	1	0	0	0	3
+5	cell	Ambiguous class	1	1	0	0	5
+5	cell	Ambiguous class	1	1	1	1	8
+5	cell	Ambiguous subtype	1	1	0	0	26
+5	cell	Ambiguous subtype	1	1	1	0	3
+5	cell	Ambiguous subtype	1	1	1	1	44
+5	cell	Matched	1	1	0	0	5
+5	cell	Matched	1	1	1	1	34
+6	cell	Ambiguous class	1	0	0	0	7
+6	cell	Ambiguous class	1	1	0	0	12
+6	cell	Ambiguous class	1	1	1	1	8
+6	cell	Ambiguous subtype	1	1	0	0	15
+6	cell	Ambiguous subtype	1	1	1	1	32
+6	cell	Matched	1	0	0	0	4
+6	cell	Matched	1	1	0	0	4
+6	cell	Matched	1	1	1	1	46
+7	cell	Ambiguous class	1	0	0	0	6
+7	cell	Ambiguous class	1	1	0	0	4
+7	cell	Ambiguous class	1	1	1	0	3
+7	cell	Ambiguous class	1	1	1	1	9
+7	cell	Ambiguous subtype	1	0	0	0	1
+7	cell	Ambiguous subtype	1	1	0	0	19
+7	cell	Ambiguous subtype	1	1	1	0	9
+7	cell	Ambiguous subtype	1	1	1	1	21
+7	cell	Matched	1	0	0	0	2
+7	cell	Matched	1	1	0	0	6
+7	cell	Matched	1	1	1	0	15
+7	cell	Matched	1	1	1	1	33
+8	nucleus	Ambiguous class	0	1	0	0	1
+8	nucleus	Ambiguous class	1	1	1	1	1
+8	nucleus	Ambiguous subtype	0	1	0	0	1
+8	nucleus	Ambiguous subtype	1	0	0	0	2
+8	nucleus	Ambiguous subtype	1	1	0	0	8
+8	nucleus	Ambiguous subtype	1	1	1	0	5
+8	nucleus	Ambiguous subtype	1	1	1	1	5
+8	nucleus	Matched	1	0	0	0	1
+8	nucleus	Matched	1	1	0	0	5
+8	nucleus	Matched	1	1	1	0	57
+8	nucleus	Matched	1	1	1	1	42
+9	nucleus	Ambiguous class	1	0	0	0	2
+9	nucleus	Ambiguous class	1	1	0	0	1
+9	nucleus	Ambiguous class	1	1	1	1	6
+9	nucleus	Ambiguous subtype	1	1	0	0	2
+9	nucleus	Matched	1	1	0	0	4
+9	nucleus	Matched	1	1	1	1	113
+10	cell	Ambiguous class	1	0	0	0	1
+10	cell	Ambiguous class	1	1	1	0	1
+10	cell	Ambiguous subtype	1	1	0	0	7
+10	cell	Ambiguous subtype	1	1	1	1	9
+10	cell	Matched	1	1	0	0	2
+10	cell	Matched	1	1	1	0	5
+10	cell	Matched	1	1	1	1	103
+11	cell	Ambiguous class	1	1	0	0	1
+11	cell	Ambiguous class	1	1	1	1	1
+11	cell	Ambiguous subtype	1	1	0	0	2
+11	cell	Ambiguous subtype	1	1	1	1	36
+11	cell	Matched	1	1	0	0	1
+11	cell	Matched	1	1	1	1	87
+12	cell	Ambiguous class	1	1	1	0	1
+12	cell	Ambiguous subtype	1	0	0	0	8
+12	cell	Ambiguous subtype	1	1	0	0	27
+12	cell	Ambiguous subtype	1	1	1	0	20
+12	cell	Ambiguous subtype	1	1	1	1	23
+12	cell	Matched	1	0	0	0	13
+12	cell	Matched	1	1	0	0	7
+12	cell	Matched	1	1	1	0	7
+12	cell	Matched	1	1	1	1	22
+13	cell	Ambiguous class	1	1	1	0	1
+13	cell	Ambiguous class	1	1	1	1	2
+13	cell	Ambiguous subtype	1	1	0	0	2
+13	cell	Ambiguous subtype	1	1	1	1	3
+13	cell	Matched	1	1	0	0	4
+13	cell	Matched	1	1	1	0	14
+13	cell	Matched	1	1	1	1	102
+14	cell	Ambiguous class	1	0	0	0	70
+14	cell	Ambiguous subtype	1	0	0	0	44
+14	cell	Ambiguous subtype	1	1	1	1	1
+14	cell	Matched	1	0	0	0	13
+15	cell	Ambiguous class	1	1	0	0	1
+15	cell	Ambiguous class	1	1	1	1	1
+15	cell	Ambiguous subtype	1	1	0	0	22
+15	cell	Ambiguous subtype	1	1	1	0	6
+15	cell	Ambiguous subtype	1	1	1	1	22
+15	cell	Matched	1	0	0	0	2
+15	cell	Matched	1	1	0	0	6
+15	cell	Matched	1	1	1	0	7
+15	cell	Matched	1	1	1	1	61
+16	cell	Ambiguous subtype	1	1	0	0	36
+16	cell	Ambiguous subtype	1	1	1	0	20
+16	cell	Ambiguous subtype	1	1	1	1	13
+16	cell	Matched	1	1	0	0	3
+16	cell	Matched	1	1	1	0	29
+16	cell	Matched	1	1	1	1	27
+17	cell	Ambiguous class	1	0	0	0	4
+17	cell	Ambiguous class	1	1	0	0	8
+17	cell	Ambiguous class	1	1	1	1	9
+17	cell	Ambiguous subtype	1	1	0	0	25
+17	cell	Ambiguous subtype	1	1	1	1	48
+17	cell	Matched	1	1	0	0	6
+17	cell	Matched	1	1	1	1	28
+18	cell	Ambiguous class	1	0	0	0	11
+18	cell	Ambiguous class	1	1	0	0	8
+18	cell	Ambiguous class	1	1	1	1	17
+18	cell	Ambiguous subtype	1	0	0	0	2
+18	cell	Ambiguous subtype	1	1	0	0	30
+18	cell	Ambiguous subtype	1	1	1	1	11
+18	cell	Matched	1	0	0	0	12
+18	cell	Matched	1	1	0	0	12
+18	cell	Matched	1	1	1	1	25
+19	cell	Ambiguous class	1	1	0	0	12
+19	cell	Ambiguous class	1	1	1	1	15
+19	cell	Ambiguous subtype	1	1	0	0	40
+19	cell	Ambiguous subtype	1	1	1	1	36
+19	cell	Matched	1	1	0	0	4
+19	cell	Matched	1	1	1	1	21
+20	cell	Ambiguous class	1	0	0	0	26
+20	cell	Ambiguous class	1	1	0	0	23
+20	cell	Ambiguous class	1	1	1	1	16
+20	cell	Ambiguous subtype	1	0	0	0	5
+20	cell	Ambiguous subtype	1	1	0	0	14
+20	cell	Ambiguous subtype	1	1	1	0	1
+20	cell	Ambiguous subtype	1	1	1	1	13
+20	cell	Matched	1	1	0	0	8
+20	cell	Matched	1	1	1	0	1
+20	cell	Matched	1	1	1	1	21
+21	cell	Ambiguous subtype	1	1	0	0	17
+21	cell	Ambiguous subtype	1	1	1	1	15
+21	cell	Matched	1	1	0	0	61
+21	cell	Matched	1	1	1	1	35
+22	cell	Ambiguous class	1	0	0	0	3
+22	cell	Ambiguous class	1	1	0	0	6
+22	cell	Ambiguous class	1	1	1	1	11
+22	cell	Ambiguous subtype	1	1	0	0	7
+22	cell	Ambiguous subtype	1	1	1	1	12
+22	cell	Matched	1	1	0	0	19
+22	cell	Matched	1	1	1	0	1
+22	cell	Matched	1	1	1	1	69
+23	cell	Ambiguous class	1	0	0	0	9
+23	cell	Ambiguous class	1	1	0	0	7
+23	cell	Ambiguous class	1	1	1	1	12
+23	cell	Ambiguous subtype	1	0	0	0	4
+23	cell	Ambiguous subtype	1	1	0	0	16
+23	cell	Ambiguous subtype	1	1	1	0	2
+23	cell	Ambiguous subtype	1	1	1	1	17
+23	cell	Matched	1	0	0	0	10
+23	cell	Matched	1	1	0	0	6
+23	cell	Matched	1	1	1	0	4
+23	cell	Matched	1	1	1	1	41
+24	cell	Ambiguous class	1	0	0	0	7
+24	cell	Ambiguous class	1	1	0	0	6
+24	cell	Ambiguous class	1	1	1	1	28
+24	cell	Ambiguous subtype	1	0	0	0	1
+24	cell	Ambiguous subtype	1	1	0	0	9
+24	cell	Ambiguous subtype	1	1	1	1	15
+24	cell	Matched	1	0	0	0	6
+24	cell	Matched	1	1	0	0	1
+24	cell	Matched	1	1	1	1	55
+25	nucleus	Ambiguous class	1	0	0	0	1
+25	nucleus	Ambiguous class	1	1	1	1	1
+25	nucleus	Ambiguous subtype	1	1	0	0	4
+25	nucleus	Ambiguous subtype	1	1	1	0	4
+25	nucleus	Ambiguous subtype	1	1	1	1	18
+25	nucleus	Matched	1	1	1	0	2
+25	nucleus	Matched	1	1	1	1	98
+26	nucleus	Ambiguous subtype	1	1	0	0	11
+26	nucleus	Ambiguous subtype	1	1	1	0	1
+26	nucleus	Ambiguous subtype	1	1	1	1	15
+26	nucleus	Matched	1	1	0	0	2
+26	nucleus	Matched	1	1	1	0	4
+26	nucleus	Matched	1	1	1	1	95
+27	cell	Ambiguous class	1	0	0	0	5
+27	cell	Ambiguous class	1	1	0	0	5
+27	cell	Ambiguous class	1	1	1	1	7
+27	cell	Ambiguous subtype	1	0	0	0	1
+27	cell	Ambiguous subtype	1	1	0	0	13
+27	cell	Ambiguous subtype	1	1	1	0	1
+27	cell	Ambiguous subtype	1	1	1	1	9
+27	cell	Matched	1	1	0	0	10
+27	cell	Matched	1	1	1	0	15
+27	cell	Matched	1	1	1	1	62
+28	cell	Ambiguous class	1	0	0	0	2
+28	cell	Ambiguous class	1	1	0	0	3
+28	cell	Ambiguous class	1	1	1	1	6
+28	cell	Ambiguous subtype	1	0	0	0	3
+28	cell	Ambiguous subtype	1	1	0	0	24
+28	cell	Ambiguous subtype	1	1	1	0	2
+28	cell	Ambiguous subtype	1	1	1	1	46
+28	cell	Matched	1	0	0	0	2
+28	cell	Matched	1	1	0	0	5
+28	cell	Matched	1	1	1	1	35
+29	nucleus	Ambiguous subtype	1	1	0	0	16
+29	nucleus	Ambiguous subtype	1	1	1	1	107
+29	nucleus	Matched	1	1	1	1	5
+30	cell	Ambiguous class	1	1	0	0	3
+30	cell	Ambiguous class	1	1	1	0	1
+30	cell	Ambiguous class	1	1	1	1	3
+30	cell	Ambiguous subtype	1	1	0	0	33
+30	cell	Ambiguous subtype	1	1	1	0	26
+30	cell	Ambiguous subtype	1	1	1	1	28
+30	cell	Matched	1	0	0	0	1
+30	cell	Matched	1	1	0	0	3
+30	cell	Matched	1	1	1	0	1
+30	cell	Matched	1	1	1	1	29
+31	cell	Ambiguous class	1	0	0	0	9
+31	cell	Ambiguous class	1	1	0	0	4
+31	cell	Ambiguous class	1	1	1	0	28
+31	cell	Ambiguous class	1	1	1	1	67
+31	cell	Ambiguous subtype	1	1	0	0	6
+31	cell	Ambiguous subtype	1	1	1	0	3
+31	cell	Ambiguous subtype	1	1	1	1	1
+31	cell	Matched	1	1	0	0	2
+31	cell	Matched	1	1	1	1	8
+32	cell	Ambiguous class	1	0	0	0	1
+32	cell	Ambiguous class	1	1	1	1	1
+32	cell	Ambiguous subtype	1	1	0	0	14
+32	cell	Ambiguous subtype	1	1	1	0	20
+32	cell	Ambiguous subtype	1	1	1	1	17
+32	cell	Matched	1	1	0	0	3
+32	cell	Matched	1	1	1	0	1
+32	cell	Matched	1	1	1	1	71
+33	cell	Ambiguous class	1	0	0	0	4
+33	cell	Ambiguous class	1	1	0	0	5
+33	cell	Ambiguous class	1	1	1	1	2
+33	cell	Ambiguous subtype	1	1	0	0	13
+33	cell	Ambiguous subtype	1	1	1	1	21
+33	cell	Matched	1	0	0	0	1
+33	cell	Matched	1	1	0	0	4
+33	cell	Matched	1	1	1	1	78
+34	cell	Ambiguous class	1	0	0	0	7
+34	cell	Ambiguous class	1	1	0	0	14
+34	cell	Ambiguous class	1	1	1	1	12
+34	cell	Ambiguous subtype	1	1	0	0	10
+34	cell	Ambiguous subtype	1	1	1	0	1
+34	cell	Ambiguous subtype	1	1	1	1	23
+34	cell	Matched	1	1	0	0	12
+34	cell	Matched	1	1	1	1	49
+35	cell	Ambiguous class	1	0	0	0	3
+35	cell	Ambiguous class	1	1	0	0	29
+35	cell	Ambiguous class	1	1	1	1	20
+35	cell	Ambiguous subtype	1	0	0	0	1
+35	cell	Ambiguous subtype	1	1	0	0	26
+35	cell	Ambiguous subtype	1	1	1	1	25
+35	cell	Matched	1	0	0	0	1
+35	cell	Matched	1	1	0	0	6
+35	cell	Matched	1	1	1	1	17
+36	cell	Ambiguous class	1	0	0	0	7
+36	cell	Ambiguous class	1	1	0	0	11
+36	cell	Ambiguous class	1	1	1	1	11
+36	cell	Ambiguous subtype	1	1	0	0	22
+36	cell	Ambiguous subtype	1	1	1	1	44
+36	cell	Matched	1	0	0	0	4
+36	cell	Matched	1	1	0	0	6
+36	cell	Matched	1	1	1	1	23
+37	cell	Ambiguous class	0	0	0	0	23
+37	cell	Ambiguous class	1	0	0	0	5
+37	cell	Ambiguous class	1	1	0	0	4
+37	cell	Ambiguous class	1	1	1	1	9
+37	cell	Ambiguous subtype	0	0	0	0	17
+37	cell	Ambiguous subtype	1	0	0	0	7
+37	cell	Ambiguous subtype	1	1	0	0	11
+37	cell	Ambiguous subtype	1	1	1	0	1
+37	cell	Ambiguous subtype	1	1	1	1	10
+37	cell	Matched	0	0	0	0	10
+37	cell	Matched	1	0	0	0	7
+37	cell	Matched	1	1	0	0	3
+37	cell	Matched	1	1	1	1	21
+38	cell	Ambiguous class	1	0	0	0	12
+38	cell	Ambiguous class	1	1	0	0	7
+38	cell	Ambiguous class	1	1	1	0	1
+38	cell	Ambiguous class	1	1	1	1	23
+38	cell	Ambiguous subtype	1	0	0	0	1
+38	cell	Ambiguous subtype	1	1	0	0	15
+38	cell	Ambiguous subtype	1	1	1	0	1
+38	cell	Ambiguous subtype	1	1	1	1	11
+38	cell	Matched	1	0	0	0	3
+38	cell	Matched	1	1	0	0	4
+38	cell	Matched	1	1	1	0	1
+38	cell	Matched	1	1	1	1	49
+39	nucleus	Ambiguous subtype	1	1	0	0	22
+39	nucleus	Ambiguous subtype	1	1	1	1	80
+39	nucleus	Matched	1	1	1	1	26
+40	cell	Matched	1	1	1	1	128
+41	cell	Ambiguous class	1	0	0	0	1
+41	cell	Ambiguous class	1	1	0	0	2
+41	cell	Ambiguous class	1	1	1	1	3
+41	cell	Ambiguous subtype	1	1	0	0	9
+41	cell	Ambiguous subtype	1	1	1	1	9
+41	cell	Matched	1	1	0	0	7
+41	cell	Matched	1	1	1	0	1
+41	cell	Matched	1	1	1	1	88
+41	nucleus	Ambiguous class	1	0	0	0	4
+41	nucleus	Ambiguous class	1	1	0	0	2
+41	nucleus	Matched	1	1	1	1	2
+42	cell	Ambiguous class	1	0	0	0	17
+42	cell	Ambiguous class	1	1	0	0	12
+42	cell	Ambiguous class	1	1	1	1	14
+42	cell	Ambiguous subtype	1	0	0	0	1
+42	cell	Ambiguous subtype	1	1	0	0	9
+42	cell	Ambiguous subtype	1	1	1	1	9
+42	cell	Matched	1	0	0	0	3
+42	cell	Matched	1	1	0	0	1
+42	cell	Matched	1	1	1	1	62
+43	nucleus	Ambiguous subtype	1	1	0	0	35
+43	nucleus	Ambiguous subtype	1	1	1	1	67
+43	nucleus	Matched	1	1	1	1	26
+44	cell	Ambiguous class	1	0	0	0	2
+44	cell	Ambiguous class	1	1	0	0	1
+44	cell	Ambiguous subtype	1	0	0	0	1
+44	cell	Ambiguous subtype	1	1	0	0	17
+44	cell	Ambiguous subtype	1	1	1	0	19
+44	cell	Ambiguous subtype	1	1	1	1	12
+44	cell	Matched	1	1	0	0	12
+44	cell	Matched	1	1	1	0	14
+44	cell	Matched	1	1	1	1	50
+45	cell	Ambiguous class	1	0	0	0	5
+45	cell	Ambiguous class	1	1	0	0	9
+45	cell	Ambiguous class	1	1	1	1	10
+45	cell	Ambiguous subtype	1	1	0	0	11
+45	cell	Ambiguous subtype	1	1	1	0	9
+45	cell	Ambiguous subtype	1	1	1	1	17
+45	cell	Matched	1	1	0	0	4
+45	cell	Matched	1	1	1	0	3
+45	cell	Matched	1	1	1	1	60
+46	nucleus	Ambiguous class	1	0	0	0	39
+46	nucleus	Ambiguous class	1	1	0	0	7
+46	nucleus	Ambiguous class	1	1	1	1	14
+46	nucleus	Ambiguous subtype	1	1	0	0	6
+46	nucleus	Ambiguous subtype	1	1	1	0	3
+46	nucleus	Ambiguous subtype	1	1	1	1	6
+46	nucleus	Matched	1	0	0	0	16
+46	nucleus	Matched	1	1	0	0	29
+46	nucleus	Matched	1	1	1	0	2
+46	nucleus	Matched	1	1	1	1	6
+47	cell	Ambiguous class	1	1	0	0	10
+47	cell	Ambiguous class	1	1	1	1	6
+47	cell	Ambiguous subtype	1	0	0	0	1
+47	cell	Ambiguous subtype	1	1	0	0	9
+47	cell	Ambiguous subtype	1	1	1	1	27
+47	cell	Matched	1	1	0	0	10
+47	cell	Matched	1	1	1	0	5
+47	cell	Matched	1	1	1	1	60
+48	cell	Ambiguous class	1	1	0	0	1
+48	cell	Ambiguous subtype	1	1	0	0	3
+48	cell	Matched	1	1	0	0	3
+48	cell	Matched	1	1	1	0	2
+48	cell	Matched	1	1	1	1	119
+49	cell	Ambiguous subtype	1	1	0	0	4
+49	cell	Ambiguous subtype	1	1	1	1	14
+49	cell	Matched	1	1	0	0	2
+49	cell	Matched	1	1	1	1	108
+50	cell	Ambiguous class	1	0	0	0	4
+50	cell	Ambiguous class	1	1	0	0	1
+50	cell	Ambiguous class	1	1	1	1	25
+50	cell	Ambiguous subtype	1	1	0	0	27
+50	cell	Ambiguous subtype	1	1	1	0	1
+50	cell	Ambiguous subtype	1	1	1	1	46
+50	cell	Matched	1	0	0	0	1
+50	cell	Matched	1	1	1	1	23
+51	cell	Ambiguous class	1	0	0	0	17
+51	cell	Ambiguous class	1	1	0	0	4
+51	cell	Ambiguous class	1	1	1	1	7
+51	cell	Ambiguous subtype	1	0	0	0	1
+51	cell	Ambiguous subtype	1	1	0	0	16
+51	cell	Ambiguous subtype	1	1	1	1	15
+51	cell	Matched	1	0	0	0	1
+51	cell	Matched	1	1	0	0	5
+51	cell	Matched	1	1	1	0	1
+51	cell	Matched	1	1	1	1	61
+52	cell	Ambiguous class	1	0	0	0	8
+52	cell	Ambiguous class	1	1	0	0	4
+52	cell	Ambiguous class	1	1	1	1	9
+52	cell	Ambiguous subtype	1	0	0	0	2
+52	cell	Ambiguous subtype	1	1	0	0	9
+52	cell	Ambiguous subtype	1	1	1	0	15
+52	cell	Ambiguous subtype	1	1	1	1	8
+52	cell	Matched	1	0	0	0	6
+52	cell	Matched	1	1	0	0	5
+52	cell	Matched	1	1	1	0	12
+52	cell	Matched	1	1	1	1	50
+53	cell	Ambiguous class	1	0	0	0	2
+53	cell	Ambiguous class	1	1	0	0	9
+53	cell	Ambiguous class	1	1	1	1	3
+53	cell	Ambiguous subtype	1	0	0	0	1
+53	cell	Ambiguous subtype	1	1	0	0	29
+53	cell	Ambiguous subtype	1	1	1	0	1
+53	cell	Ambiguous subtype	1	1	1	1	15
+53	cell	Matched	1	0	0	0	2
+53	cell	Matched	1	1	0	0	11
+53	cell	Matched	1	1	1	1	55
+54	cell	Ambiguous class	1	0	0	0	2
+54	cell	Ambiguous class	1	1	1	1	1
+54	cell	Ambiguous subtype	1	1	0	0	21
+54	cell	Ambiguous subtype	1	1	1	0	2
+54	cell	Ambiguous subtype	1	1	1	1	47
+54	cell	Matched	1	0	0	0	2
+54	cell	Matched	1	1	0	0	3
+54	cell	Matched	1	1	1	0	1
+54	cell	Matched	1	1	1	1	49
+55	nucleus	Ambiguous class	1	1	0	0	1
+55	nucleus	Ambiguous subtype	1	1	0	0	38
+55	nucleus	Ambiguous subtype	1	1	1	0	1
+55	nucleus	Ambiguous subtype	1	1	1	1	48
+55	nucleus	Matched	1	0	0	0	1
+55	nucleus	Matched	1	1	1	0	4
+55	nucleus	Matched	1	1	1	1	35
+56	cell	Ambiguous class	1	0	0	0	1
+56	cell	Ambiguous class	1	1	0	0	2
+56	cell	Ambiguous class	1	1	1	1	15
+56	cell	Ambiguous subtype	1	1	0	0	12
+56	cell	Ambiguous subtype	1	1	1	1	46
+56	cell	Matched	1	1	1	1	52
+57	cell	Ambiguous class	1	0	0	0	12
+57	cell	Ambiguous class	1	1	0	0	9
+57	cell	Ambiguous class	1	1	1	0	1
+57	cell	Ambiguous class	1	1	1	1	12
+57	cell	Ambiguous subtype	1	1	0	0	12
+57	cell	Ambiguous subtype	1	1	1	0	2
+57	cell	Ambiguous subtype	1	1	1	1	20
+57	cell	Matched	1	0	0	0	2
+57	cell	Matched	1	1	0	0	4
+57	cell	Matched	1	1	1	0	10
+57	cell	Matched	1	1	1	1	44
+58	cell	Ambiguous class	1	0	0	0	5
+58	cell	Ambiguous class	1	1	0	0	9
+58	cell	Ambiguous class	1	1	1	0	1
+58	cell	Ambiguous class	1	1	1	1	5
+58	cell	Ambiguous subtype	1	1	0	0	13
+58	cell	Ambiguous subtype	1	1	1	0	1
+58	cell	Ambiguous subtype	1	1	1	1	14
+58	cell	Matched	1	0	0	0	1
+58	cell	Matched	1	1	0	0	8
+58	cell	Matched	1	1	1	1	71
+59	cell	Ambiguous class	1	1	0	0	1
+59	cell	Ambiguous class	1	1	1	1	1
+59	cell	Ambiguous subtype	1	1	0	0	5
+59	cell	Ambiguous subtype	1	1	1	0	2
+59	cell	Ambiguous subtype	1	1	1	1	6
+59	cell	Matched	1	1	0	0	5
+59	cell	Matched	1	1	1	1	108
+60	cell	Ambiguous class	1	1	0	0	1
+60	cell	Ambiguous class	1	1	1	1	2
+60	cell	Ambiguous subtype	1	1	0	0	38
+60	cell	Ambiguous subtype	1	1	1	0	4
+60	cell	Ambiguous subtype	1	1	1	1	16
+60	cell	Matched	1	1	0	0	21
+60	cell	Matched	1	1	1	0	11
+60	cell	Matched	1	1	1	1	35
+61	nucleus	Ambiguous class	1	0	0	0	4
+61	nucleus	Ambiguous class	1	1	0	0	1
+61	nucleus	Ambiguous class	1	1	1	1	2
+61	nucleus	Matched	1	1	0	0	9
+61	nucleus	Matched	1	1	1	1	112
+62	nucleus	Ambiguous class	1	0	0	0	5
+62	nucleus	Ambiguous class	1	1	0	0	10
+62	nucleus	Ambiguous class	1	1	1	1	9
+62	nucleus	Ambiguous subtype	1	1	0	0	12
+62	nucleus	Ambiguous subtype	1	1	1	1	22
+62	nucleus	Matched	1	0	0	0	1
+62	nucleus	Matched	1	1	0	0	2
+62	nucleus	Matched	1	1	1	1	67
+63	cell	Ambiguous class	1	0	0	0	4
+63	cell	Ambiguous class	1	1	0	0	16
+63	cell	Ambiguous class	1	1	1	1	3
+63	cell	Ambiguous subtype	1	1	0	0	51
+63	cell	Ambiguous subtype	1	1	1	1	22
+63	cell	Matched	1	1	0	0	17
+63	cell	Matched	1	1	1	1	15
+64	cell	Ambiguous class	1	0	0	0	1
+64	cell	Ambiguous subtype	1	1	0	0	9
+64	cell	Ambiguous subtype	1	1	1	1	9
+64	cell	Matched	1	1	0	0	7
+64	cell	Matched	1	1	1	1	102
+65	cell	Ambiguous class	1	0	0	0	8
+65	cell	Ambiguous class	1	1	1	1	13
+65	cell	Ambiguous subtype	1	1	0	0	1
+65	cell	Ambiguous subtype	1	1	1	1	1
+65	cell	Matched	1	1	0	0	2
+65	cell	Matched	1	1	1	1	103
+66	cell	Ambiguous class	1	0	0	0	3
+66	cell	Ambiguous class	1	1	1	1	15
+66	cell	Ambiguous subtype	1	1	0	0	11
+66	cell	Ambiguous subtype	1	1	1	0	2
+66	cell	Ambiguous subtype	1	1	1	1	25
+66	cell	Matched	1	1	0	0	5
+66	cell	Matched	1	1	1	0	1
+66	cell	Matched	1	1	1	1	66
+67	cell	Ambiguous class	1	0	0	0	2
+67	cell	Ambiguous class	1	1	0	0	1
+67	cell	Ambiguous class	1	1	1	1	5
+67	cell	Ambiguous subtype	1	1	0	0	20
+67	cell	Ambiguous subtype	1	1	1	0	8
+67	cell	Ambiguous subtype	1	1	1	1	22
+67	cell	Matched	1	1	0	0	4
+67	cell	Matched	1	1	1	0	5
+67	cell	Matched	1	1	1	1	61
+68	cell	Ambiguous class	1	0	0	0	6
+68	cell	Ambiguous class	1	1	0	0	10
+68	cell	Ambiguous class	1	1	1	1	4
+68	cell	Ambiguous subtype	1	0	0	0	1
+68	cell	Ambiguous subtype	1	1	0	0	22
+68	cell	Ambiguous subtype	1	1	1	1	13
+68	cell	Matched	1	0	0	0	1
+68	cell	Matched	1	1	0	0	12
+68	cell	Matched	1	1	1	0	3
+68	cell	Matched	1	1	1	1	56
+69	cell	Ambiguous class	1	0	0	0	4
+69	cell	Ambiguous class	1	1	0	0	2
+69	cell	Ambiguous class	1	1	1	1	1
+69	cell	Ambiguous subtype	1	1	0	0	44
+69	cell	Ambiguous subtype	1	1	1	1	51
+69	cell	Matched	1	1	0	0	3
+69	cell	Matched	1	1	1	1	23
+70	cell	Ambiguous class	1	0	0	0	4
+70	cell	Ambiguous class	1	1	0	0	2
+70	cell	Ambiguous class	1	1	1	1	8
+70	cell	Ambiguous subtype	1	1	0	0	27
+70	cell	Ambiguous subtype	1	1	1	0	2
+70	cell	Ambiguous subtype	1	1	1	1	45
+70	cell	Matched	1	1	1	0	1
+70	cell	Matched	1	1	1	1	39
+71	cell	Ambiguous class	1	0	0	0	1
+71	cell	Ambiguous class	1	1	0	0	5
+71	cell	Ambiguous class	1	1	1	1	4
+71	cell	Ambiguous subtype	1	1	0	0	28
+71	cell	Ambiguous subtype	1	1	1	0	6
+71	cell	Ambiguous subtype	1	1	1	1	42
+71	cell	Low similarity	1	0	0	0	1
+71	cell	Matched	1	0	0	0	1
+71	cell	Matched	1	1	0	0	2
+71	cell	Matched	1	1	1	1	38
+72	cell	Ambiguous class	1	0	0	0	4
+72	cell	Ambiguous class	1	1	0	0	1
+72	cell	Ambiguous class	1	1	1	1	5
+72	cell	Ambiguous subtype	1	1	0	0	10
+72	cell	Ambiguous subtype	1	1	1	1	27
+72	cell	Matched	1	0	0	0	5
+72	cell	Matched	1	1	0	0	4
+72	cell	Matched	1	1	1	1	72
+73	cell	Ambiguous class	1	0	0	0	3
+73	cell	Ambiguous class	1	1	0	0	3
+73	cell	Ambiguous class	1	1	1	1	8
+73	cell	Ambiguous subtype	1	1	0	0	23
+73	cell	Ambiguous subtype	1	1	1	1	34
+73	cell	Matched	1	0	0	0	1
+73	cell	Matched	1	1	0	0	5
+73	cell	Matched	1	1	1	0	8
+73	cell	Matched	1	1	1	1	43
+74	cell	Ambiguous class	1	0	0	0	3
+74	cell	Ambiguous class	1	1	1	1	5
+74	cell	Ambiguous subtype	1	1	0	0	11
+74	cell	Ambiguous subtype	1	1	1	0	1
+74	cell	Ambiguous subtype	1	1	1	1	6
+74	cell	Matched	1	0	0	0	1
+74	cell	Matched	1	1	0	0	12
+74	cell	Matched	1	1	1	0	4
+74	cell	Matched	1	1	1	1	85
+75	cell	Ambiguous class	1	0	0	0	5
+75	cell	Ambiguous class	1	1	0	0	2
+75	cell	Ambiguous class	1	1	1	1	1
+75	cell	Ambiguous subtype	1	1	0	0	12
+75	cell	Ambiguous subtype	1	1	1	1	8
+75	cell	Matched	1	0	0	0	1
+75	cell	Matched	1	1	0	0	5
+75	cell	Matched	1	1	1	0	12
+75	cell	Matched	1	1	1	1	82
+76	cell	Ambiguous class	1	0	0	0	4
+76	cell	Ambiguous class	1	1	0	0	7
+76	cell	Ambiguous class	1	1	1	1	7
+76	cell	Ambiguous subtype	1	1	0	0	38
+76	cell	Ambiguous subtype	1	1	1	1	46
+76	cell	Matched	1	0	0	0	4
+76	cell	Matched	1	1	0	0	2
+76	cell	Matched	1	1	1	1	20
+77	cell	Ambiguous class	1	0	0	0	3
+77	cell	Ambiguous class	1	1	0	0	6
+77	cell	Ambiguous class	1	1	1	0	1
+77	cell	Ambiguous class	1	1	1	1	8
+77	cell	Ambiguous subtype	1	1	0	0	24
+77	cell	Ambiguous subtype	1	1	1	1	64
+77	cell	Matched	1	0	0	0	1
+77	cell	Matched	1	1	0	0	3
+77	cell	Matched	1	1	1	1	18
+78	cell	Ambiguous class	1	0	0	0	1
+78	cell	Ambiguous class	1	1	0	0	3
+78	cell	Ambiguous class	1	1	1	1	5
+78	cell	Ambiguous subtype	1	1	0	0	50
+78	cell	Ambiguous subtype	1	1	1	0	1
+78	cell	Ambiguous subtype	1	1	1	1	40
+78	cell	Matched	1	1	0	0	5
+78	cell	Matched	1	1	1	0	1
+78	cell	Matched	1	1	1	1	22
+79	cell	Ambiguous class	1	0	0	0	4
+79	cell	Ambiguous class	1	1	0	0	9
+79	cell	Ambiguous class	1	1	1	1	12
+79	cell	Ambiguous subtype	1	0	0	0	3
+79	cell	Ambiguous subtype	1	1	0	0	30
+79	cell	Ambiguous subtype	1	1	1	0	2
+79	cell	Ambiguous subtype	1	1	1	1	37
+79	cell	Matched	1	0	0	0	1
+79	cell	Matched	1	1	0	0	3
+79	cell	Matched	1	1	1	0	1
+79	cell	Matched	1	1	1	1	26
+80	cell	Ambiguous class	1	0	0	0	1
+80	cell	Ambiguous class	1	1	0	0	7
+80	cell	Ambiguous class	1	1	1	0	1
+80	cell	Ambiguous class	1	1	1	1	3
+80	cell	Ambiguous subtype	1	1	0	0	6
+80	cell	Ambiguous subtype	1	1	1	0	1
+80	cell	Ambiguous subtype	1	1	1	1	9
+80	cell	Matched	1	0	0	0	2
+80	cell	Matched	1	1	0	0	5
+80	cell	Matched	1	1	1	0	2
+80	cell	Matched	1	1	1	1	91
+81	cell	Ambiguous class	1	0	0	0	6
+81	cell	Ambiguous class	1	1	0	0	2
+81	cell	Ambiguous class	1	1	1	1	47
+81	cell	Ambiguous subtype	1	1	0	0	7
+81	cell	Ambiguous subtype	1	1	1	1	30
+81	cell	Matched	1	1	0	0	2
+81	cell	Matched	1	1	1	1	34
+82	cell	Ambiguous class	1	0	0	0	5
+82	cell	Ambiguous class	1	1	0	0	14
+82	cell	Ambiguous class	1	1	1	0	1
+82	cell	Ambiguous class	1	1	1	1	4
+82	cell	Ambiguous subtype	1	1	0	0	41
+82	cell	Ambiguous subtype	1	1	1	1	22
+82	cell	Matched	1	0	0	0	1
+82	cell	Matched	1	1	0	0	6
+82	cell	Matched	1	1	1	0	3
+82	cell	Matched	1	1	1	1	31
+83	cell	Ambiguous class	1	1	0	0	1
+83	cell	Ambiguous class	1	1	1	1	8
+83	cell	Ambiguous subtype	1	1	0	0	26
+83	cell	Ambiguous subtype	1	1	1	1	71
+83	cell	Matched	1	1	0	0	3
+83	cell	Matched	1	1	1	1	19
+84	cell	Ambiguous class	1	1	0	0	14
+84	cell	Ambiguous class	1	1	1	1	9
+84	cell	Ambiguous subtype	1	1	0	0	46
+84	cell	Ambiguous subtype	1	1	1	1	33
+84	cell	Matched	1	1	0	0	9
+84	cell	Matched	1	1	1	1	17
+85	cell	Ambiguous class	1	1	1	1	1
+85	cell	Ambiguous subtype	1	1	0	0	31
+85	cell	Ambiguous subtype	1	1	1	0	1
+85	cell	Ambiguous subtype	1	1	1	1	21
+85	cell	Matched	1	1	0	0	6
+85	cell	Matched	1	1	1	1	68
+86	cell	Ambiguous class	1	0	0	0	6
+86	cell	Ambiguous class	1	1	0	0	2
+86	cell	Ambiguous class	1	1	1	0	1
+86	cell	Ambiguous class	1	1	1	1	19
+86	cell	Ambiguous subtype	1	1	0	0	23
+86	cell	Ambiguous subtype	1	1	1	0	2
+86	cell	Ambiguous subtype	1	1	1	1	36
+86	cell	Matched	1	1	0	0	1
+86	cell	Matched	1	1	1	1	38
+87	cell	Ambiguous class	1	1	1	1	2
+87	cell	Ambiguous subtype	1	1	0	0	36
+87	cell	Ambiguous subtype	1	1	1	1	49
+87	cell	Matched	1	1	0	0	4
+87	cell	Matched	1	1	1	1	37
+88	nucleus	Ambiguous class	1	0	0	0	2
+88	nucleus	Ambiguous class	1	1	0	0	2
+88	nucleus	Ambiguous class	1	1	1	1	8
+88	nucleus	Ambiguous subtype	1	1	0	0	4
+88	nucleus	Ambiguous subtype	1	1	1	0	3
+88	nucleus	Ambiguous subtype	1	1	1	1	5
+88	nucleus	Matched	1	0	0	0	5
+88	nucleus	Matched	1	1	0	0	7
+88	nucleus	Matched	1	1	1	0	1
+88	nucleus	Matched	1	1	1	1	91
+89	cell	Ambiguous class	1	1	1	1	4
+89	cell	Ambiguous subtype	1	1	0	0	27
+89	cell	Ambiguous subtype	1	1	1	0	2
+89	cell	Ambiguous subtype	1	1	1	1	39
+89	cell	Matched	1	1	0	0	8
+89	cell	Matched	1	1	1	0	2
+89	cell	Matched	1	1	1	1	46
+90	cell	Ambiguous class	1	0	0	0	3
+90	cell	Ambiguous class	1	1	0	0	1
+90	cell	Ambiguous class	1	1	1	1	4
+90	cell	Ambiguous subtype	1	1	0	0	26
+90	cell	Ambiguous subtype	1	1	1	0	2
+90	cell	Ambiguous subtype	1	1	1	1	30
+90	cell	Matched	1	1	0	0	3
+90	cell	Matched	1	1	1	0	9
+90	cell	Matched	1	1	1	1	50
+91	cell	Ambiguous class	1	1	0	0	1
+91	cell	Ambiguous class	1	1	1	1	1
+91	cell	Ambiguous subtype	1	1	0	0	47
+91	cell	Ambiguous subtype	1	1	1	1	62
+91	cell	Matched	1	1	0	0	2
+91	cell	Matched	1	1	1	1	15
+92	cell	Ambiguous class	1	0	0	0	6
+92	cell	Ambiguous class	1	1	0	0	12
+92	cell	Ambiguous class	1	1	1	1	17
+92	cell	Ambiguous subtype	1	0	0	0	1
+92	cell	Ambiguous subtype	1	1	0	0	7
+92	cell	Ambiguous subtype	1	1	1	0	1
+92	cell	Ambiguous subtype	1	1	1	1	7
+92	cell	Low similarity	1	0	0	0	1
+92	cell	Matched	1	0	0	0	6
+92	cell	Matched	1	1	0	0	11
+92	cell	Matched	1	1	1	0	7
+92	cell	Matched	1	1	1	1	52
+93	cell	Ambiguous class	1	1	0	0	5
+93	cell	Ambiguous class	1	1	1	0	1
+93	cell	Ambiguous class	1	1	1	1	3
+93	cell	Ambiguous subtype	1	1	0	0	7
+93	cell	Ambiguous subtype	1	1	1	0	1
+93	cell	Ambiguous subtype	1	1	1	1	3
+93	cell	Matched	1	0	0	0	2
+93	cell	Matched	1	1	0	0	8
+93	cell	Matched	1	1	1	0	1
+93	cell	Matched	1	1	1	1	97
+94	cell	Ambiguous class	1	0	0	0	2
+94	cell	Ambiguous subtype	1	1	0	0	18
+94	cell	Ambiguous subtype	1	1	1	1	3
+94	cell	Matched	1	1	0	0	7
+94	cell	Matched	1	1	1	0	1
+94	cell	Matched	1	1	1	1	97
+95	cell	Ambiguous class	1	0	0	0	5
+95	cell	Ambiguous class	1	1	0	0	5
+95	cell	Ambiguous class	1	1	1	1	5
+95	cell	Ambiguous subtype	1	1	0	0	8
+95	cell	Ambiguous subtype	1	1	1	0	2
+95	cell	Ambiguous subtype	1	1	1	1	7
+95	cell	Matched	1	0	0	0	2
+95	cell	Matched	1	1	0	0	46
+95	cell	Matched	1	1	1	0	2
+95	cell	Matched	1	1	1	1	46
+96	cell	Ambiguous class	1	0	0	0	1
+96	cell	Ambiguous class	1	1	0	0	2
+96	cell	Ambiguous class	1	1	1	1	23
+96	cell	Ambiguous subtype	1	0	0	0	1
+96	cell	Ambiguous subtype	1	1	0	0	15
+96	cell	Ambiguous subtype	1	1	1	0	5
+96	cell	Ambiguous subtype	1	1	1	1	18
+96	cell	Matched	1	1	0	0	9
+96	cell	Matched	1	1	1	0	3
+96	cell	Matched	1	1	1	1	51
+97	cell	Ambiguous class	1	0	0	0	1
+97	cell	Ambiguous class	1	1	1	0	1
+97	cell	Ambiguous class	1	1	1	1	3
+97	cell	Ambiguous subtype	1	1	0	0	3
+97	cell	Ambiguous subtype	1	1	1	1	1
+97	cell	Matched	1	1	0	0	5
+97	cell	Matched	1	1	1	0	2
+97	cell	Matched	1	1	1	1	112
+98	cell	Ambiguous class	1	0	0	0	2
+98	cell	Ambiguous class	1	1	1	1	1
+98	cell	Ambiguous subtype	1	1	0	0	12
+98	cell	Ambiguous subtype	1	1	1	1	65
+98	cell	Matched	1	0	0	0	1
+98	cell	Matched	1	1	1	1	47
+99	cell	Ambiguous class	1	0	0	0	2
+99	cell	Ambiguous class	1	1	0	0	1
+99	cell	Ambiguous class	1	1	1	1	1
+99	cell	Ambiguous subtype	1	0	0	0	1
+99	cell	Ambiguous subtype	1	1	0	0	9
+99	cell	Ambiguous subtype	1	1	1	0	3
+99	cell	Ambiguous subtype	1	1	1	1	5
+99	cell	Matched	1	0	0	0	2
+99	cell	Matched	1	1	0	0	6
+99	cell	Matched	1	1	1	0	7
+99	cell	Matched	1	1	1	1	91
+100	cell	Ambiguous class	1	0	0	0	10
+100	cell	Ambiguous class	1	1	0	0	14
+100	cell	Ambiguous class	1	1	1	0	2
+100	cell	Ambiguous class	1	1	1	1	7
+100	cell	Ambiguous subtype	1	1	0	0	25
+100	cell	Ambiguous subtype	1	1	1	0	3
+100	cell	Ambiguous subtype	1	1	1	1	30
+100	cell	Matched	1	0	0	0	1
+100	cell	Matched	1	1	0	0	12
+100	cell	Matched	1	1	1	1	24
+101	cell	Ambiguous class	1	1	0	0	2
+101	cell	Ambiguous class	1	1	1	0	1
+101	cell	Ambiguous class	1	1	1	1	2
+101	cell	Ambiguous subtype	1	1	0	0	15
+101	cell	Ambiguous subtype	1	1	1	0	2
+101	cell	Ambiguous subtype	1	1	1	1	16
+101	cell	Matched	1	1	0	0	12
+101	cell	Matched	1	1	1	0	13
+101	cell	Matched	1	1	1	1	65
+102	cell	Ambiguous class	1	0	0	0	1
+102	cell	Ambiguous class	1	1	1	0	1
+102	cell	Ambiguous class	1	1	1	1	3
+102	cell	Ambiguous subtype	1	1	0	0	1
+102	cell	Ambiguous subtype	1	1	1	1	8
+102	cell	Matched	1	0	0	0	1
+102	cell	Matched	1	1	0	0	5
+102	cell	Matched	1	1	1	0	2
+102	cell	Matched	1	1	1	1	106
+103	cell	Ambiguous class	1	0	0	0	14
+103	cell	Ambiguous class	1	1	0	0	9
+103	cell	Ambiguous class	1	1	1	1	11
+103	cell	Ambiguous subtype	1	1	0	0	9
+103	cell	Ambiguous subtype	1	1	1	0	1
+103	cell	Ambiguous subtype	1	1	1	1	12
+103	cell	Matched	1	0	0	0	3
+103	cell	Matched	1	1	0	0	6
+103	cell	Matched	1	1	1	0	3
+103	cell	Matched	1	1	1	1	60
+104	cell	Ambiguous class	1	0	0	0	6
+104	cell	Ambiguous class	1	1	0	0	28
+104	cell	Ambiguous class	1	1	1	1	33
+104	cell	Ambiguous subtype	1	1	0	0	16
+104	cell	Ambiguous subtype	1	1	1	1	11
+104	cell	Matched	1	1	0	0	12
+104	cell	Matched	1	1	1	0	1
+104	cell	Matched	1	1	1	1	21
+105	cell	Ambiguous class	1	0	0	0	16
+105	cell	Ambiguous class	1	1	0	0	8
+105	cell	Ambiguous class	1	1	1	1	12
+105	cell	Ambiguous subtype	1	1	0	0	10
+105	cell	Ambiguous subtype	1	1	1	0	1
+105	cell	Ambiguous subtype	1	1	1	1	13
+105	cell	Matched	1	1	0	0	9
+105	cell	Matched	1	1	1	1	59
+106	cell	Ambiguous class	1	0	0	0	8
+106	cell	Ambiguous class	1	1	0	0	6
+106	cell	Ambiguous class	1	1	1	1	16
+106	cell	Ambiguous subtype	1	0	0	0	1
+106	cell	Ambiguous subtype	1	1	0	0	22
+106	cell	Ambiguous subtype	1	1	1	0	10
+106	cell	Ambiguous subtype	1	1	1	1	25
+106	cell	Matched	1	1	0	0	6
+106	cell	Matched	1	1	1	0	5
+106	cell	Matched	1	1	1	1	29
+107	cell	Ambiguous class	1	0	0	0	13
+107	cell	Ambiguous class	1	1	0	0	20
+107	cell	Ambiguous class	1	1	1	1	4
+107	cell	Ambiguous subtype	1	1	0	0	11
+107	cell	Ambiguous subtype	1	1	1	0	1
+107	cell	Ambiguous subtype	1	1	1	1	13
+107	cell	Matched	1	0	0	0	1
+107	cell	Matched	1	1	0	0	11
+107	cell	Matched	1	1	1	0	3
+107	cell	Matched	1	1	1	1	51
+108	cell	Ambiguous subtype	1	1	1	1	2
+108	cell	Matched	1	1	0	0	1
+108	cell	Matched	1	1	1	1	125
+109	cell	Matched	1	1	1	1	128
+110	cell	Ambiguous class	1	0	0	0	6
+110	cell	Ambiguous class	1	1	1	1	15
+110	cell	Ambiguous subtype	1	1	0	0	8
+110	cell	Ambiguous subtype	1	1	1	0	1
+110	cell	Ambiguous subtype	1	1	1	1	20
+110	cell	Matched	1	0	0	0	2
+110	cell	Matched	1	1	1	0	1
+110	cell	Matched	1	1	1	1	75
+111	cell	Ambiguous class	1	0	0	0	21
+111	cell	Ambiguous class	1	1	0	0	12
+111	cell	Ambiguous class	1	1	1	0	9
+111	cell	Ambiguous class	1	1	1	1	30
+111	cell	Ambiguous subtype	1	0	0	0	2
+111	cell	Ambiguous subtype	1	1	0	0	5
+111	cell	Ambiguous subtype	1	1	1	0	3
+111	cell	Ambiguous subtype	1	1	1	1	4
+111	cell	Matched	1	0	0	0	6
+111	cell	Matched	1	1	0	0	4
+111	cell	Matched	1	1	1	0	12
+111	cell	Matched	1	1	1	1	20
+112	cell	Ambiguous class	1	1	0	0	2
+112	cell	Ambiguous class	1	1	1	1	2
+112	cell	Ambiguous subtype	1	1	0	0	18
+112	cell	Ambiguous subtype	1	1	1	1	14
+112	cell	Matched	1	1	0	0	8
+112	cell	Matched	1	1	1	1	84
+113	cell	Ambiguous class	1	0	0	0	4
+113	cell	Ambiguous class	1	1	0	0	3
+113	cell	Ambiguous class	1	1	1	0	2
+113	cell	Ambiguous class	1	1	1	1	7
+113	cell	Ambiguous subtype	1	1	0	0	22
+113	cell	Ambiguous subtype	1	1	1	1	16
+113	cell	Matched	1	0	0	0	1
+113	cell	Matched	1	1	0	0	10
+113	cell	Matched	1	1	1	0	1
+113	cell	Matched	1	1	1	1	62
+114	cell	Ambiguous class	1	0	0	0	6
+114	cell	Ambiguous class	1	1	0	0	3
+114	cell	Ambiguous class	1	1	1	0	20
+114	cell	Ambiguous class	1	1	1	1	14
+114	cell	Ambiguous subtype	1	1	0	0	14
+114	cell	Ambiguous subtype	1	1	1	0	8
+114	cell	Ambiguous subtype	1	1	1	1	18
+114	cell	Matched	1	1	0	0	6
+114	cell	Matched	1	1	1	0	9
+114	cell	Matched	1	1	1	1	30
+115	nucleus	Ambiguous class	1	0	0	0	2
+115	nucleus	Ambiguous subtype	1	1	0	0	5
+115	nucleus	Ambiguous subtype	1	1	1	1	13
+115	nucleus	Matched	1	1	0	0	4
+115	nucleus	Matched	1	1	1	1	104
+116	cell	Ambiguous class	1	0	0	0	4
+116	cell	Ambiguous class	1	1	0	0	2
+116	cell	Ambiguous class	1	1	1	1	22
+116	cell	Ambiguous subtype	1	1	0	0	29
+116	cell	Ambiguous subtype	1	1	1	0	1
+116	cell	Ambiguous subtype	1	1	1	1	37
+116	cell	Matched	1	0	0	0	1
+116	cell	Matched	1	1	0	0	2
+116	cell	Matched	1	1	1	0	1
+116	cell	Matched	1	1	1	1	29
+117	nucleus	Ambiguous class	1	0	0	0	4
+117	nucleus	Ambiguous class	1	1	1	1	1
+117	nucleus	Ambiguous subtype	1	1	0	0	3
+117	nucleus	Ambiguous subtype	1	1	1	1	10
+117	nucleus	Matched	1	0	0	0	16
+117	nucleus	Matched	1	1	0	0	1
+117	nucleus	Matched	1	1	1	0	6
+117	nucleus	Matched	1	1	1	1	87
+118	cell	Ambiguous class	1	1	0	0	1
+118	cell	Ambiguous subtype	1	1	0	0	8
+118	cell	Ambiguous subtype	1	1	1	1	22
+118	cell	Matched	1	1	0	0	9
+118	cell	Matched	1	1	1	1	88
+119	cell	Ambiguous class	1	0	0	0	7
+119	cell	Ambiguous class	1	1	0	0	21
+119	cell	Ambiguous class	1	1	1	1	9
+119	cell	Ambiguous subtype	1	1	0	0	31
+119	cell	Ambiguous subtype	1	1	1	0	1
+119	cell	Ambiguous subtype	1	1	1	1	6
+119	cell	Matched	1	1	0	0	20
+119	cell	Matched	1	1	1	0	1
+119	cell	Matched	1	1	1	1	32
+120	nucleus	Ambiguous class	1	0	0	0	9
+120	nucleus	Ambiguous class	1	1	0	0	6
+120	nucleus	Ambiguous class	1	1	1	1	4
+120	nucleus	Ambiguous subtype	1	0	0	0	1
+120	nucleus	Ambiguous subtype	1	1	0	0	31
+120	nucleus	Ambiguous subtype	1	1	1	0	4
+120	nucleus	Ambiguous subtype	1	1	1	1	21
+120	nucleus	Matched	1	0	0	0	14
+120	nucleus	Matched	1	1	0	0	10
+120	nucleus	Matched	1	1	1	0	3
+120	nucleus	Matched	1	1	1	1	25
+121	cell	Ambiguous class	1	0	0	0	4
+121	cell	Ambiguous class	1	1	0	0	4
+121	cell	Ambiguous class	1	1	1	0	1
+121	cell	Ambiguous class	1	1	1	1	4
+121	cell	Ambiguous subtype	1	1	0	0	15
+121	cell	Ambiguous subtype	1	1	1	1	9
+121	cell	Low similarity	1	0	0	0	1
+121	cell	Matched	1	1	0	0	5
+121	cell	Matched	1	1	1	0	4
+121	cell	Matched	1	1	1	1	81
+122	cell	Ambiguous subtype	1	1	0	0	36
+122	cell	Ambiguous subtype	1	1	1	0	2
+122	cell	Ambiguous subtype	1	1	1	1	36
+122	cell	Matched	1	1	0	0	5
+122	cell	Matched	1	1	1	0	4
+122	cell	Matched	1	1	1	1	45
+123	cell	Ambiguous class	1	0	0	0	4
+123	cell	Ambiguous class	1	1	0	0	2
+123	cell	Ambiguous class	1	1	1	0	1
+123	cell	Ambiguous class	1	1	1	1	5
+123	cell	Ambiguous subtype	1	1	0	0	12
+123	cell	Ambiguous subtype	1	1	1	0	4
+123	cell	Ambiguous subtype	1	1	1	1	9
+123	cell	Matched	1	0	0	0	2
+123	cell	Matched	1	1	0	0	11
+123	cell	Matched	1	1	1	0	7
+123	cell	Matched	1	1	1	1	71
+124	nucleus	Ambiguous class	1	1	1	1	4
+124	nucleus	Ambiguous subtype	1	1	0	0	11
+124	nucleus	Ambiguous subtype	1	1	1	1	13
+124	nucleus	Matched	1	1	0	0	48
+124	nucleus	Matched	1	1	1	1	52
+125	cell	Ambiguous class	1	0	0	0	2
+125	cell	Ambiguous class	1	1	0	0	6
+125	cell	Ambiguous class	1	1	1	1	22
+125	cell	Ambiguous subtype	1	1	0	0	10
+125	cell	Ambiguous subtype	1	1	1	1	44
+125	cell	Matched	1	0	0	0	2
+125	cell	Matched	1	1	0	0	2
+125	cell	Matched	1	1	1	1	40
+126	cell	Ambiguous class	1	0	0	0	2
+126	cell	Ambiguous class	1	1	0	0	1
+126	cell	Ambiguous class	1	1	1	0	1
+126	cell	Ambiguous class	1	1	1	1	4
+126	cell	Ambiguous subtype	1	1	0	0	51
+126	cell	Ambiguous subtype	1	1	1	0	1
+126	cell	Ambiguous subtype	1	1	1	1	53
+126	cell	Matched	1	1	0	0	1
+126	cell	Matched	1	1	1	1	14
+127	cell	Ambiguous class	1	0	0	0	2
+127	cell	Ambiguous class	1	1	0	0	6
+127	cell	Ambiguous class	1	1	1	1	5
+127	cell	Ambiguous subtype	1	1	0	0	20
+127	cell	Ambiguous subtype	1	1	1	0	1
+127	cell	Ambiguous subtype	1	1	1	1	20
+127	cell	Matched	1	1	0	0	13
+127	cell	Matched	1	1	1	0	2
+127	cell	Matched	1	1	1	1	59
+128	cell	Ambiguous class	1	0	0	0	3
+128	cell	Ambiguous class	1	1	0	0	4
+128	cell	Ambiguous class	1	1	1	1	1
+128	cell	Ambiguous subtype	1	0	0	0	2
+128	cell	Ambiguous subtype	1	1	0	0	23
+128	cell	Ambiguous subtype	1	1	1	0	3
+128	cell	Ambiguous subtype	1	1	1	1	18
+128	cell	Matched	1	0	0	0	3
+128	cell	Matched	1	1	0	0	7
+128	cell	Matched	1	1	1	1	64
+129	cell	Ambiguous class	1	0	0	0	4
+129	cell	Ambiguous class	1	1	0	0	7
+129	cell	Ambiguous class	1	1	1	0	1
+129	cell	Ambiguous class	1	1	1	1	4
+129	cell	Ambiguous subtype	1	0	0	0	1
+129	cell	Ambiguous subtype	1	1	0	0	27
+129	cell	Ambiguous subtype	1	1	1	0	1
+129	cell	Ambiguous subtype	1	1	1	1	24
+129	cell	Matched	1	1	0	0	8
+129	cell	Matched	1	1	1	0	7
+129	cell	Matched	1	1	1	1	44
+130	cell	Ambiguous class	1	0	0	0	10
+130	cell	Ambiguous class	1	1	0	0	2
+130	cell	Ambiguous class	1	1	1	1	5
+130	cell	Ambiguous subtype	1	0	0	0	7
+130	cell	Ambiguous subtype	1	1	0	0	7
+130	cell	Ambiguous subtype	1	1	1	1	5
+130	cell	Matched	1	0	0	0	4
+130	cell	Matched	1	1	0	0	2
+130	cell	Matched	1	1	1	1	86
+131	cell	Ambiguous class	1	0	0	0	2
+131	cell	Ambiguous class	1	1	0	0	1
+131	cell	Ambiguous class	1	1	1	1	1
+131	cell	Ambiguous subtype	1	1	0	0	18
+131	cell	Ambiguous subtype	1	1	1	0	2
+131	cell	Ambiguous subtype	1	1	1	1	17
+131	cell	Matched	1	0	0	0	4
+131	cell	Matched	1	1	0	0	16
+131	cell	Matched	1	1	1	0	2
+131	cell	Matched	1	1	1	1	65
+132	cell	Ambiguous class	1	0	0	0	3
+132	cell	Ambiguous class	1	1	0	0	10
+132	cell	Ambiguous class	1	1	1	0	1
+132	cell	Ambiguous class	1	1	1	1	16
+132	cell	Ambiguous subtype	1	1	0	0	32
+132	cell	Ambiguous subtype	1	1	1	0	3
+132	cell	Ambiguous subtype	1	1	1	1	43
+132	cell	Matched	1	1	0	0	3
+132	cell	Matched	1	1	1	0	5
+132	cell	Matched	1	1	1	1	12
+133	cell	Ambiguous class	1	0	0	0	4
+133	cell	Ambiguous class	1	1	0	0	2
+133	cell	Ambiguous class	1	1	1	0	1
+133	cell	Ambiguous class	1	1	1	1	17
+133	cell	Ambiguous subtype	1	1	0	0	10
+133	cell	Ambiguous subtype	1	1	1	0	1
+133	cell	Ambiguous subtype	1	1	1	1	31
+133	cell	Matched	1	0	0	0	3
+133	cell	Matched	1	1	0	0	5
+133	cell	Matched	1	1	1	0	2
+133	cell	Matched	1	1	1	1	52
+134	cell	Ambiguous class	1	0	0	0	2
+134	cell	Ambiguous subtype	1	1	0	0	3
+134	cell	Ambiguous subtype	1	1	1	1	5
+134	cell	Matched	1	1	0	0	5
+134	cell	Matched	1	1	1	1	113
+135	cell	Ambiguous class	1	0	0	0	7
+135	cell	Ambiguous class	1	1	0	0	13
+135	cell	Ambiguous class	1	1	1	1	11
+135	cell	Ambiguous subtype	1	1	0	0	15
+135	cell	Ambiguous subtype	1	1	1	1	12
+135	cell	Matched	1	1	0	0	20
+135	cell	Matched	1	1	1	0	1
+135	cell	Matched	1	1	1	1	49
+136	cell	Ambiguous class	1	0	0	0	2
+136	cell	Ambiguous class	1	1	0	0	4
+136	cell	Ambiguous class	1	1	1	1	1
+136	cell	Ambiguous subtype	1	1	0	0	19
+136	cell	Ambiguous subtype	1	1	1	1	14
+136	cell	Matched	1	1	0	0	6
+136	cell	Matched	1	1	1	1	82
+137	cell	Ambiguous class	1	0	0	0	11
+137	cell	Ambiguous class	1	1	0	0	4
+137	cell	Ambiguous class	1	1	1	1	12
+137	cell	Ambiguous subtype	1	0	0	0	1
+137	cell	Ambiguous subtype	1	1	0	0	14
+137	cell	Ambiguous subtype	1	1	1	1	11
+137	cell	Matched	1	0	0	0	1
+137	cell	Matched	1	1	0	0	7
+137	cell	Matched	1	1	1	0	1
+137	cell	Matched	1	1	1	1	66
+138	cell	Ambiguous class	1	0	0	0	2
+138	cell	Ambiguous class	1	1	0	0	8
+138	cell	Ambiguous class	1	1	1	1	6
+138	cell	Ambiguous subtype	1	1	0	0	26
+138	cell	Ambiguous subtype	1	1	1	1	27
+138	cell	Matched	1	1	0	0	11
+138	cell	Matched	1	1	1	1	48
+139	cell	Ambiguous class	1	0	0	0	13
+139	cell	Ambiguous class	1	1	0	0	14
+139	cell	Ambiguous class	1	1	1	0	1
+139	cell	Ambiguous class	1	1	1	1	6
+139	cell	Ambiguous subtype	1	1	0	0	8
+139	cell	Ambiguous subtype	1	1	1	1	5
+139	cell	Matched	1	0	0	0	2
+139	cell	Matched	1	1	0	0	31
+139	cell	Matched	1	1	1	0	6
+139	cell	Matched	1	1	1	1	42
+140	cell	Ambiguous class	1	0	0	0	1
+140	cell	Ambiguous class	1	1	0	0	5
+140	cell	Ambiguous class	1	1	1	1	5
+140	cell	Ambiguous subtype	1	1	0	0	20
+140	cell	Ambiguous subtype	1	1	1	1	21
+140	cell	Matched	1	0	0	0	2
+140	cell	Matched	1	1	0	0	4
+140	cell	Matched	1	1	1	0	8
+140	cell	Matched	1	1	1	1	62
+141	cell	Ambiguous class	1	0	0	0	5
+141	cell	Ambiguous class	1	1	0	0	11
+141	cell	Ambiguous class	1	1	1	0	1
+141	cell	Ambiguous class	1	1	1	1	9
+141	cell	Ambiguous subtype	1	0	0	0	1
+141	cell	Ambiguous subtype	1	1	0	0	14
+141	cell	Ambiguous subtype	1	1	1	1	20
+141	cell	Matched	1	1	0	0	10
+141	cell	Matched	1	1	1	0	2
+141	cell	Matched	1	1	1	1	55
+142	cell	Ambiguous class	1	0	0	0	24
+142	cell	Ambiguous class	1	1	0	0	33
+142	cell	Ambiguous class	1	1	1	1	20
+142	cell	Ambiguous subtype	1	1	0	0	8
+142	cell	Ambiguous subtype	1	1	1	1	4
+142	cell	Matched	1	0	0	0	2
+142	cell	Matched	1	1	0	0	4
+142	cell	Matched	1	1	1	1	33
+143	cell	Ambiguous class	1	0	0	0	4
+143	cell	Ambiguous class	1	1	0	0	2
+143	cell	Ambiguous class	1	1	1	0	1
+143	cell	Ambiguous class	1	1	1	1	9
+143	cell	Ambiguous subtype	1	1	0	0	21
+143	cell	Ambiguous subtype	1	1	1	0	7
+143	cell	Ambiguous subtype	1	1	1	1	45
+143	cell	Matched	1	1	0	0	5
+143	cell	Matched	1	1	1	0	3
+143	cell	Matched	1	1	1	1	31
+144	cell	Ambiguous class	1	0	0	0	5
+144	cell	Ambiguous class	1	1	0	0	1
+144	cell	Ambiguous class	1	1	1	0	2
+144	cell	Ambiguous class	1	1	1	1	17
+144	cell	Ambiguous subtype	1	0	0	0	1
+144	cell	Ambiguous subtype	1	1	0	0	7
+144	cell	Ambiguous subtype	1	1	1	1	7
+144	cell	Matched	1	1	0	0	18
+144	cell	Matched	1	1	1	1	70
+145	cell	Ambiguous class	1	0	0	0	4
+145	cell	Ambiguous class	1	1	0	0	3
+145	cell	Ambiguous class	1	1	1	1	22
+145	cell	Ambiguous subtype	1	1	0	0	10
+145	cell	Ambiguous subtype	1	1	1	1	48
+145	cell	Matched	1	1	0	0	1
+145	cell	Matched	1	1	1	0	1
+145	cell	Matched	1	1	1	1	39
+146	cell	Ambiguous class	1	0	0	0	37
+146	cell	Ambiguous class	1	1	0	0	12
+146	cell	Ambiguous class	1	1	1	0	19
+146	cell	Ambiguous class	1	1	1	1	2
+146	cell	Ambiguous subtype	1	1	0	0	5
+146	cell	Ambiguous subtype	1	1	1	0	3
+146	cell	Ambiguous subtype	1	1	1	1	6
+146	cell	Matched	1	0	0	0	3
+146	cell	Matched	1	1	0	0	3
+146	cell	Matched	1	1	1	0	25
+146	cell	Matched	1	1	1	1	13
+147	cell	Ambiguous class	1	0	0	0	2
+147	cell	Ambiguous class	1	1	0	0	6
+147	cell	Ambiguous class	1	1	1	1	5
+147	cell	Ambiguous subtype	1	1	0	0	22
+147	cell	Ambiguous subtype	1	1	1	1	10
+147	cell	Matched	1	0	0	0	1
+147	cell	Matched	1	1	0	0	15
+147	cell	Matched	1	1	1	1	67
+148	cell	Ambiguous class	1	0	0	0	2
+148	cell	Ambiguous class	1	1	0	0	5
+148	cell	Ambiguous class	1	1	1	1	6
+148	cell	Ambiguous subtype	1	1	0	0	20
+148	cell	Ambiguous subtype	1	1	1	1	41
+148	cell	Matched	1	0	0	0	2
+148	cell	Matched	1	1	0	0	3
+148	cell	Matched	1	1	1	1	49
+149	cell	Ambiguous class	1	0	0	0	56
+149	cell	Ambiguous class	1	1	0	0	1
+149	cell	Ambiguous class	1	1	1	1	22
+149	cell	Ambiguous subtype	1	1	0	0	1
+149	cell	Matched	1	0	0	0	34
+149	cell	Matched	1	1	1	1	14
+150	nucleus	Ambiguous class	1	0	0	0	12
+150	nucleus	Ambiguous class	1	1	0	0	41
+150	nucleus	Ambiguous class	1	1	1	1	3
+150	nucleus	Ambiguous subtype	1	0	0	0	4
+150	nucleus	Ambiguous subtype	1	1	0	0	20
+150	nucleus	Ambiguous subtype	1	1	1	1	3
+150	nucleus	Matched	1	0	0	0	2
+150	nucleus	Matched	1	1	0	0	28
+150	nucleus	Matched	1	1	1	1	15
+151	cell	Ambiguous class	1	1	0	0	5
+151	cell	Ambiguous class	1	1	1	1	3
+151	cell	Ambiguous subtype	1	1	0	0	11
+151	cell	Ambiguous subtype	1	1	1	1	23
+151	cell	Matched	1	1	0	0	14
+151	cell	Matched	1	1	1	0	1
+151	cell	Matched	1	1	1	1	71
+152	cell	Ambiguous class	1	0	0	0	5
+152	cell	Ambiguous class	1	1	0	0	10
+152	cell	Ambiguous class	1	1	1	0	2
+152	cell	Ambiguous class	1	1	1	1	5
+152	cell	Ambiguous subtype	1	1	0	0	38
+152	cell	Ambiguous subtype	1	1	1	1	26
+152	cell	Matched	1	0	0	0	1
+152	cell	Matched	1	1	0	0	4
+152	cell	Matched	1	1	1	0	2
+152	cell	Matched	1	1	1	1	35
+153	cell	Ambiguous class	1	0	0	0	3
+153	cell	Ambiguous class	1	1	0	0	22
+153	cell	Ambiguous class	1	1	1	1	8
+153	cell	Ambiguous subtype	1	1	0	0	22
+153	cell	Ambiguous subtype	1	1	1	0	1
+153	cell	Ambiguous subtype	1	1	1	1	27
+153	cell	Matched	1	0	0	0	1
+153	cell	Matched	1	1	0	0	7
+153	cell	Matched	1	1	1	1	37
+154	cell	Ambiguous class	1	0	0	0	3
+154	cell	Ambiguous class	1	1	0	0	6
+154	cell	Ambiguous class	1	1	1	0	3
+154	cell	Ambiguous class	1	1	1	1	7
+154	cell	Ambiguous subtype	1	1	0	0	38
+154	cell	Ambiguous subtype	1	1	1	0	1
+154	cell	Ambiguous subtype	1	1	1	1	25
+154	cell	Matched	1	0	0	0	1
+154	cell	Matched	1	1	0	0	8
+154	cell	Matched	1	1	1	0	1
+154	cell	Matched	1	1	1	1	35
+155	cell	Ambiguous class	1	0	0	0	3
+155	cell	Ambiguous class	1	1	0	0	16
+155	cell	Ambiguous class	1	1	1	1	6
+155	cell	Ambiguous subtype	1	1	0	0	28
+155	cell	Ambiguous subtype	1	1	1	0	1
+155	cell	Ambiguous subtype	1	1	1	1	30
+155	cell	Matched	1	1	0	0	15
+155	cell	Matched	1	1	1	1	29
+156	cell	Ambiguous class	1	0	0	0	6
+156	cell	Ambiguous class	1	1	0	0	30
+156	cell	Ambiguous class	1	1	1	1	31
+156	cell	Ambiguous subtype	1	0	0	0	2
+156	cell	Ambiguous subtype	1	1	0	0	11
+156	cell	Ambiguous subtype	1	1	1	0	1
+156	cell	Ambiguous subtype	1	1	1	1	13
+156	cell	Matched	1	1	0	0	6
+156	cell	Matched	1	1	1	1	28
+157	cell	Ambiguous class	1	0	0	0	7
+157	cell	Ambiguous class	1	1	0	0	16
+157	cell	Ambiguous class	1	1	1	1	6
+157	cell	Ambiguous subtype	1	1	0	0	10
+157	cell	Ambiguous subtype	1	1	1	1	24
+157	cell	Matched	1	0	0	0	5
+157	cell	Matched	1	1	0	0	9
+157	cell	Matched	1	1	1	1	51
+158	cell	Ambiguous class	1	0	0	0	2
+158	cell	Ambiguous class	1	1	0	0	4
+158	cell	Ambiguous class	1	1	1	1	11
+158	cell	Ambiguous subtype	1	0	0	0	1
+158	cell	Ambiguous subtype	1	1	0	0	16
+158	cell	Ambiguous subtype	1	1	1	0	9
+158	cell	Ambiguous subtype	1	1	1	1	22
+158	cell	Matched	1	0	0	0	1
+158	cell	Matched	1	1	0	0	8
+158	cell	Matched	1	1	1	0	3
+158	cell	Matched	1	1	1	1	51
+159	cell	Ambiguous class	1	0	0	0	11
+159	cell	Ambiguous class	1	1	0	0	15
+159	cell	Ambiguous class	1	1	1	1	3
+159	cell	Ambiguous subtype	1	1	0	0	9
+159	cell	Ambiguous subtype	1	1	1	0	1
+159	cell	Ambiguous subtype	1	1	1	1	2
+159	cell	Matched	1	1	0	0	15
+159	cell	Matched	1	1	1	0	3
+159	cell	Matched	1	1	1	1	69
+160	cell	Ambiguous class	1	0	0	0	8
+160	cell	Ambiguous class	1	1	0	0	4
+160	cell	Ambiguous subtype	1	1	0	0	6
+160	cell	Ambiguous subtype	1	1	1	1	5
+160	cell	Matched	1	0	0	0	1
+160	cell	Matched	1	1	0	0	7
+160	cell	Matched	1	1	1	0	4
+160	cell	Matched	1	1	1	1	93
+161	cell	Ambiguous class	1	0	0	0	4
+161	cell	Ambiguous class	1	1	0	0	9
+161	cell	Ambiguous class	1	1	1	1	20
+161	cell	Ambiguous subtype	1	1	0	0	15
+161	cell	Ambiguous subtype	1	1	1	0	1
+161	cell	Ambiguous subtype	1	1	1	1	24
+161	cell	Matched	1	1	0	0	4
+161	cell	Matched	1	1	1	1	51
+162	cell	Ambiguous class	1	0	0	0	9
+162	cell	Ambiguous class	1	1	0	0	3
+162	cell	Ambiguous class	1	1	1	1	9
+162	cell	Ambiguous subtype	1	1	0	0	11
+162	cell	Ambiguous subtype	1	1	1	1	14
+162	cell	Matched	1	0	0	0	3
+162	cell	Matched	1	1	0	0	5
+162	cell	Matched	1	1	1	0	3
+162	cell	Matched	1	1	1	1	71
+163	cell	Ambiguous class	1	0	0	0	5
+163	cell	Ambiguous class	1	1	0	0	4
+163	cell	Ambiguous class	1	1	1	1	5
+163	cell	Ambiguous subtype	1	0	0	0	3
+163	cell	Ambiguous subtype	1	1	0	0	28
+163	cell	Ambiguous subtype	1	1	1	0	1
+163	cell	Ambiguous subtype	1	1	1	1	23
+163	cell	Matched	1	0	0	0	1
+163	cell	Matched	1	1	0	0	16
+163	cell	Matched	1	1	1	0	1
+163	cell	Matched	1	1	1	1	41
+164	cell	Ambiguous class	1	0	0	0	31
+164	cell	Ambiguous class	1	1	0	0	12
+164	cell	Ambiguous class	1	1	1	0	2
+164	cell	Ambiguous class	1	1	1	1	32
+164	cell	Ambiguous subtype	1	1	0	0	3
+164	cell	Ambiguous subtype	1	1	1	1	11
+164	cell	Matched	1	0	0	0	1
+164	cell	Matched	1	1	0	0	1
+164	cell	Matched	1	1	1	0	1
+164	cell	Matched	1	1	1	1	34
+165	cell	Ambiguous class	1	0	0	0	8
+165	cell	Ambiguous class	1	1	0	0	7
+165	cell	Ambiguous class	1	1	1	1	4
+165	cell	Ambiguous subtype	1	1	0	0	4
+165	cell	Ambiguous subtype	1	1	1	0	1
+165	cell	Ambiguous subtype	1	1	1	1	12
+165	cell	Matched	1	0	0	0	4
+165	cell	Matched	1	1	0	0	10
+165	cell	Matched	1	1	1	0	2
+165	cell	Matched	1	1	1	1	76
+166	cell	Ambiguous class	1	0	0	0	5
+166	cell	Ambiguous class	1	1	0	0	6
+166	cell	Ambiguous class	1	1	1	1	16
+166	cell	Ambiguous subtype	1	0	0	0	2
+166	cell	Ambiguous subtype	1	1	0	0	12
+166	cell	Ambiguous subtype	1	1	1	0	1
+166	cell	Ambiguous subtype	1	1	1	1	13
+166	cell	Matched	1	1	0	0	7
+166	cell	Matched	1	1	1	1	66
+167	cell	Ambiguous class	1	0	0	0	6
+167	cell	Ambiguous class	1	1	1	1	8
+167	cell	Ambiguous subtype	1	1	0	0	3
+167	cell	Ambiguous subtype	1	1	1	0	1
+167	cell	Ambiguous subtype	1	1	1	1	11
+167	cell	Matched	1	0	0	0	2
+167	cell	Matched	1	1	0	0	2
+167	cell	Matched	1	1	1	0	5
+167	cell	Matched	1	1	1	1	90
+168	cell	Ambiguous class	1	0	0	0	5
+168	cell	Ambiguous class	1	1	0	0	9
+168	cell	Ambiguous class	1	1	1	1	4
+168	cell	Ambiguous subtype	1	1	0	0	37
+168	cell	Ambiguous subtype	1	1	1	1	50
+168	cell	Matched	1	1	0	0	3
+168	cell	Matched	1	1	1	1	20
+169	cell	Ambiguous class	1	0	0	0	7
+169	cell	Ambiguous class	1	1	0	0	7
+169	cell	Ambiguous class	1	1	1	1	12
+169	cell	Ambiguous subtype	1	0	0	0	1
+169	cell	Ambiguous subtype	1	1	0	0	35
+169	cell	Ambiguous subtype	1	1	1	0	2
+169	cell	Ambiguous subtype	1	1	1	1	43
+169	cell	Matched	1	0	0	0	1
+169	cell	Matched	1	1	0	0	3
+169	cell	Matched	1	1	1	1	17
+170	cell	Ambiguous class	1	0	0	0	3
+170	cell	Ambiguous class	1	1	0	0	3
+170	cell	Ambiguous class	1	1	1	1	10
+170	cell	Ambiguous subtype	1	1	0	0	7
+170	cell	Ambiguous subtype	1	1	1	0	1
+170	cell	Ambiguous subtype	1	1	1	1	8
+170	cell	Matched	1	1	0	0	8
+170	cell	Matched	1	1	1	0	6
+170	cell	Matched	1	1	1	1	82
+171	cell	Ambiguous class	1	1	0	0	15
+171	cell	Ambiguous class	1	1	1	1	9
+171	cell	Ambiguous subtype	1	1	0	0	26
+171	cell	Ambiguous subtype	1	1	1	0	1
+171	cell	Ambiguous subtype	1	1	1	1	8
+171	cell	Matched	1	0	0	0	2
+171	cell	Matched	1	1	0	0	21
+171	cell	Matched	1	1	1	0	4
+171	cell	Matched	1	1	1	1	42
+172	cell	Ambiguous class	1	0	0	0	54
+172	cell	Ambiguous class	1	1	0	0	7
+172	cell	Ambiguous class	1	1	1	0	1
+172	cell	Ambiguous class	1	1	1	1	25
+172	cell	Ambiguous subtype	1	0	0	0	1
+172	cell	Ambiguous subtype	1	1	0	0	7
+172	cell	Ambiguous subtype	1	1	1	0	2
+172	cell	Ambiguous subtype	1	1	1	1	5
+172	cell	Matched	1	0	0	0	12
+172	cell	Matched	1	1	0	0	5
+172	cell	Matched	1	1	1	0	1
+172	cell	Matched	1	1	1	1	8
+173	cell	Ambiguous class	1	0	0	0	14
+173	cell	Ambiguous class	1	1	0	0	20
+173	cell	Ambiguous class	1	1	1	1	61
+173	cell	Ambiguous subtype	1	1	0	0	1
+173	cell	Ambiguous subtype	1	1	1	1	1
+173	cell	Matched	1	1	0	0	6
+173	cell	Matched	1	1	1	1	25
+174	cell	Ambiguous class	1	0	0	0	1
+174	cell	Ambiguous class	1	1	0	0	13
+174	cell	Ambiguous class	1	1	1	1	21
+174	cell	Ambiguous subtype	1	1	0	0	5
+174	cell	Ambiguous subtype	1	1	1	1	16
+174	cell	Matched	1	1	0	0	6
+174	cell	Matched	1	1	1	1	66
+175	cell	Ambiguous class	1	0	0	0	11
+175	cell	Ambiguous class	1	1	0	0	22
+175	cell	Ambiguous class	1	1	1	1	12
+175	cell	Ambiguous subtype	1	0	0	0	2
+175	cell	Ambiguous subtype	1	1	0	0	11
+175	cell	Ambiguous subtype	1	1	1	0	1
+175	cell	Ambiguous subtype	1	1	1	1	10
+175	cell	Matched	1	0	0	0	6
+175	cell	Matched	1	1	0	0	8
+175	cell	Matched	1	1	1	0	2
+175	cell	Matched	1	1	1	1	43
+176	cell	Ambiguous class	1	0	0	0	1
+176	cell	Ambiguous class	1	1	0	0	7
+176	cell	Ambiguous class	1	1	1	1	21
+176	cell	Ambiguous subtype	1	1	0	0	23
+176	cell	Ambiguous subtype	1	1	1	0	1
+176	cell	Ambiguous subtype	1	1	1	1	23
+176	cell	Matched	1	1	0	0	8
+176	cell	Matched	1	1	1	1	44
+177	cell	Ambiguous class	1	0	0	0	5
+177	cell	Ambiguous class	1	1	1	0	1
+177	cell	Ambiguous class	1	1	1	1	18
+177	cell	Ambiguous subtype	1	0	0	0	1
+177	cell	Ambiguous subtype	1	1	0	0	30
+177	cell	Ambiguous subtype	1	1	1	0	1
+177	cell	Ambiguous subtype	1	1	1	1	24
+177	cell	Matched	1	1	0	0	6
+177	cell	Matched	1	1	1	0	1
+177	cell	Matched	1	1	1	1	41
+178	cell	Ambiguous class	1	0	0	0	1
+178	cell	Ambiguous class	1	1	0	0	9
+178	cell	Ambiguous class	1	1	1	1	11
+178	cell	Ambiguous subtype	1	1	0	0	16
+178	cell	Ambiguous subtype	1	1	1	0	2
+178	cell	Ambiguous subtype	1	1	1	1	21
+178	cell	Matched	1	0	0	0	2
+178	cell	Matched	1	1	0	0	4
+178	cell	Matched	1	1	1	0	5
+178	cell	Matched	1	1	1	1	57
+179	cell	Ambiguous class	1	0	0	0	29
+179	cell	Ambiguous class	1	1	0	0	16
+179	cell	Ambiguous class	1	1	1	1	15
+179	cell	Ambiguous subtype	1	0	0	0	1
+179	cell	Ambiguous subtype	1	1	0	0	12
+179	cell	Ambiguous subtype	1	1	1	0	8
+179	cell	Ambiguous subtype	1	1	1	1	8
+179	cell	Matched	1	0	0	0	26
+179	cell	Matched	1	1	0	0	3
+179	cell	Matched	1	1	1	1	10
+180	cell	Ambiguous class	1	0	0	0	2
+180	cell	Ambiguous class	1	1	1	0	1
+180	cell	Ambiguous class	1	1	1	1	1
+180	cell	Ambiguous subtype	1	0	0	0	1
+180	cell	Ambiguous subtype	1	1	0	0	4
+180	cell	Ambiguous subtype	1	1	1	1	3
+180	cell	Matched	1	1	0	0	1
+180	cell	Matched	1	1	1	1	1
+181	cell	Ambiguous class	1	0	0	0	4
+181	cell	Ambiguous class	1	1	0	0	5
+181	cell	Ambiguous class	1	1	1	0	2
+181	cell	Ambiguous class	1	1	1	1	22
+181	cell	Ambiguous subtype	1	1	0	0	10
+181	cell	Ambiguous subtype	1	1	1	0	4
+181	cell	Ambiguous subtype	1	1	1	1	12
+181	cell	Matched	1	0	0	0	1
+181	cell	Matched	1	1	0	0	1
+181	cell	Matched	1	1	1	0	2
+181	cell	Matched	1	1	1	1	65
+182	cell	Ambiguous class	1	0	0	0	3
+182	cell	Ambiguous class	1	1	0	0	5
+182	cell	Ambiguous class	1	1	1	1	2
+182	cell	Ambiguous subtype	1	1	0	0	9
+182	cell	Ambiguous subtype	1	1	1	0	1
+182	cell	Ambiguous subtype	1	1	1	1	8
+182	cell	Matched	1	0	0	0	3
+182	cell	Matched	1	1	0	0	6
+182	cell	Matched	1	1	1	0	1
+182	cell	Matched	1	1	1	1	90
+183	nucleus	Ambiguous class	1	0	0	0	2
+183	nucleus	Ambiguous class	1	1	1	1	3
+183	nucleus	Ambiguous subtype	1	1	0	0	8
+183	nucleus	Ambiguous subtype	1	1	1	1	74
+183	nucleus	Matched	1	0	0	0	1
+183	nucleus	Matched	1	1	1	0	2
+183	nucleus	Matched	1	1	1	1	38
+184	cell	Ambiguous class	1	0	0	0	8
+184	cell	Ambiguous class	1	1	0	0	1
+184	cell	Ambiguous class	1	1	1	1	9
+184	cell	Ambiguous subtype	1	0	0	0	1
+184	cell	Ambiguous subtype	1	1	0	0	17
+184	cell	Ambiguous subtype	1	1	1	0	2
+184	cell	Ambiguous subtype	1	1	1	1	54
+184	cell	Matched	1	1	0	0	4
+184	cell	Matched	1	1	1	1	32
+185	cell	Ambiguous class	1	0	0	0	4
+185	cell	Ambiguous class	1	1	0	0	2
+185	cell	Ambiguous class	1	1	1	1	7
+185	cell	Ambiguous subtype	1	0	0	0	2
+185	cell	Ambiguous subtype	1	1	0	0	16
+185	cell	Ambiguous subtype	1	1	1	0	3
+185	cell	Ambiguous subtype	1	1	1	1	23
+185	cell	Matched	1	0	0	0	1
+185	cell	Matched	1	1	0	0	6
+185	cell	Matched	1	1	1	0	1
+185	cell	Matched	1	1	1	1	63
+186	cell	Ambiguous class	1	0	0	0	2
+186	cell	Ambiguous class	1	1	0	0	6
+186	cell	Ambiguous class	1	1	1	1	13
+186	cell	Ambiguous subtype	1	1	0	0	17
+186	cell	Ambiguous subtype	1	1	1	0	1
+186	cell	Ambiguous subtype	1	1	1	1	28
+186	cell	Matched	1	1	0	0	7
+186	cell	Matched	1	1	1	1	54
+187	cell	Ambiguous class	1	0	0	0	33
+187	cell	Ambiguous class	1	1	0	0	30
+187	cell	Ambiguous class	1	1	1	1	8
+187	cell	Ambiguous subtype	1	1	0	0	4
+187	cell	Ambiguous subtype	1	1	1	1	9
+187	cell	Matched	1	0	0	0	1
+187	cell	Matched	1	1	0	0	3
+187	cell	Matched	1	1	1	0	2
+187	cell	Matched	1	1	1	1	38
+188	cell	Ambiguous class	1	0	0	0	4
+188	cell	Ambiguous class	1	1	0	0	3
+188	cell	Ambiguous class	1	1	1	1	10
+188	cell	Ambiguous subtype	1	0	0	0	1
+188	cell	Ambiguous subtype	1	1	0	0	23
+188	cell	Ambiguous subtype	1	1	1	0	1
+188	cell	Ambiguous subtype	1	1	1	1	30
+188	cell	Matched	1	0	0	0	1
+188	cell	Matched	1	1	0	0	3
+188	cell	Matched	1	1	1	0	2
+188	cell	Matched	1	1	1	1	50
+189	cell	Ambiguous class	1	0	0	0	8
+189	cell	Ambiguous class	1	1	0	0	10
+189	cell	Ambiguous class	1	1	1	1	3
+189	cell	Ambiguous subtype	1	1	0	0	52
+189	cell	Ambiguous subtype	1	1	1	0	1
+189	cell	Ambiguous subtype	1	1	1	1	28
+189	cell	Matched	1	0	0	0	3
+189	cell	Matched	1	1	0	0	9
+189	cell	Matched	1	1	1	1	14
+190	cell	Ambiguous class	1	0	0	0	8
+190	cell	Ambiguous class	1	1	0	0	4
+190	cell	Ambiguous class	1	1	1	1	10
+190	cell	Ambiguous subtype	1	1	0	0	9
+190	cell	Ambiguous subtype	1	1	1	0	1
+190	cell	Ambiguous subtype	1	1	1	1	21
+190	cell	Matched	1	1	0	0	9
+190	cell	Matched	1	1	1	0	3
+190	cell	Matched	1	1	1	1	63
+191	cell	Ambiguous class	1	0	0	0	12
+191	cell	Ambiguous class	1	1	0	0	5
+191	cell	Ambiguous class	1	1	1	1	12
+191	cell	Ambiguous subtype	1	1	0	0	3
+191	cell	Ambiguous subtype	1	1	1	1	5
+191	cell	Matched	1	0	0	0	4
+191	cell	Matched	1	1	0	0	3
+191	cell	Matched	1	1	1	0	2
+191	cell	Matched	1	1	1	1	82
+192	cell	Ambiguous class	1	0	0	0	5
+192	cell	Ambiguous class	1	1	0	0	4
+192	cell	Ambiguous class	1	1	1	1	9
+192	cell	Ambiguous subtype	1	1	0	0	21
+192	cell	Ambiguous subtype	1	1	1	0	3
+192	cell	Ambiguous subtype	1	1	1	1	62
+192	cell	Matched	1	1	1	1	24
+193	cell	Ambiguous class	1	0	0	0	10
+193	cell	Ambiguous class	1	1	0	0	7
+193	cell	Ambiguous class	1	1	1	1	6
+193	cell	Ambiguous subtype	1	1	0	0	27
+193	cell	Ambiguous subtype	1	1	1	0	1
+193	cell	Ambiguous subtype	1	1	1	1	45
+193	cell	Matched	1	0	0	0	2
+193	cell	Matched	1	1	0	0	1
+193	cell	Matched	1	1	1	1	29
+194	cell	Ambiguous class	1	0	0	0	4
+194	cell	Ambiguous class	1	1	0	0	5
+194	cell	Ambiguous class	1	1	1	0	1
+194	cell	Ambiguous class	1	1	1	1	6
+194	cell	Ambiguous subtype	1	1	0	0	9
+194	cell	Ambiguous subtype	1	1	1	0	1
+194	cell	Ambiguous subtype	1	1	1	1	22
+194	cell	Matched	1	1	0	0	3
+194	cell	Matched	1	1	1	0	9
+194	cell	Matched	1	1	1	1	68
+195	cell	Ambiguous class	1	0	0	0	1
+195	cell	Ambiguous class	1	1	0	0	5
+195	cell	Ambiguous class	1	1	1	1	12
+195	cell	Ambiguous subtype	1	0	0	0	1
+195	cell	Ambiguous subtype	1	1	0	0	19
+195	cell	Ambiguous subtype	1	1	1	0	6
+195	cell	Ambiguous subtype	1	1	1	1	12
+195	cell	Matched	1	1	0	0	15
+195	cell	Matched	1	1	1	0	1
+195	cell	Matched	1	1	1	1	56
+196	cell	Ambiguous class	1	0	0	0	1
+196	cell	Ambiguous class	1	1	0	0	13
+196	cell	Ambiguous class	1	1	1	1	6
+196	cell	Ambiguous subtype	1	1	0	0	15
+196	cell	Ambiguous subtype	1	1	1	1	26
+196	cell	Matched	1	1	0	0	10
+196	cell	Matched	1	1	1	1	57
+197	cell	Ambiguous class	1	0	0	0	1
+197	cell	Ambiguous class	1	1	0	0	2
+197	cell	Ambiguous class	1	1	1	0	1
+197	cell	Ambiguous subtype	1	0	0	0	1
+197	cell	Ambiguous subtype	1	1	0	0	35
+197	cell	Ambiguous subtype	1	1	1	1	38
+197	cell	Matched	1	0	0	0	1
+197	cell	Matched	1	1	0	0	24
+197	cell	Matched	1	1	1	1	25
+198	cell	Ambiguous class	1	0	0	0	2
+198	cell	Ambiguous class	1	1	0	0	4
+198	cell	Ambiguous class	1	1	1	1	6
+198	cell	Ambiguous subtype	1	0	0	0	1
+198	cell	Ambiguous subtype	1	1	0	0	8
+198	cell	Ambiguous subtype	1	1	1	1	16
+198	cell	Matched	1	0	0	0	1
+198	cell	Matched	1	1	0	0	3
+198	cell	Matched	1	1	1	0	8
+198	cell	Matched	1	1	1	1	79
+199	cell	Ambiguous class	1	0	0	0	1
+199	cell	Ambiguous class	1	1	0	0	30
+199	cell	Ambiguous class	1	1	1	1	24
+199	cell	Ambiguous subtype	1	1	0	0	14
+199	cell	Ambiguous subtype	1	1	1	1	22
+199	cell	Matched	1	0	0	0	1
+199	cell	Matched	1	1	0	0	2
+199	cell	Matched	1	1	1	1	34
+200	cell	Ambiguous class	1	0	0	0	13
+200	cell	Ambiguous class	1	1	0	0	12
+200	cell	Ambiguous class	1	1	1	1	12
+200	cell	Ambiguous subtype	1	1	0	0	9
+200	cell	Ambiguous subtype	1	1	1	1	9
+200	cell	Matched	1	0	0	0	4
+200	cell	Matched	1	1	0	0	12
+200	cell	Matched	1	1	1	1	57
+201	cell	Ambiguous class	1	0	0	0	3
+201	cell	Ambiguous class	1	1	0	0	6
+201	cell	Ambiguous class	1	1	1	1	7
+201	cell	Ambiguous subtype	1	0	0	0	1
+201	cell	Ambiguous subtype	1	1	0	0	7
+201	cell	Ambiguous subtype	1	1	1	1	29
+201	cell	Matched	1	1	0	0	3
+201	cell	Matched	1	1	1	1	72
+202	cell	Ambiguous class	1	1	0	0	1
+202	cell	Ambiguous class	1	1	1	1	1
+202	cell	Ambiguous subtype	1	1	1	1	7
+202	cell	Matched	1	0	0	0	1
+202	cell	Matched	1	1	0	0	1
+202	cell	Matched	1	1	1	0	3
+202	cell	Matched	1	1	1	1	114
+203	cell	Ambiguous class	1	0	0	0	4
+203	cell	Ambiguous class	1	1	0	0	11
+203	cell	Ambiguous class	1	1	1	1	6
+203	cell	Ambiguous subtype	1	0	0	0	1
+203	cell	Ambiguous subtype	1	1	0	0	20
+203	cell	Ambiguous subtype	1	1	1	0	3
+203	cell	Ambiguous subtype	1	1	1	1	24
+203	cell	Matched	1	0	0	0	1
+203	cell	Matched	1	1	0	0	8
+203	cell	Matched	1	1	1	0	5
+203	cell	Matched	1	1	1	1	45
+204	cell	Ambiguous class	1	0	0	0	1
+204	cell	Ambiguous class	1	1	0	0	2
+204	cell	Ambiguous class	1	1	1	1	3
+204	cell	Ambiguous subtype	1	1	0	0	12
+204	cell	Ambiguous subtype	1	1	1	0	23
+204	cell	Ambiguous subtype	1	1	1	1	18
+204	cell	Matched	1	0	0	0	1
+204	cell	Matched	1	1	0	0	4
+204	cell	Matched	1	1	1	0	29
+204	cell	Matched	1	1	1	1	35
+205	cell	Ambiguous class	1	0	0	0	4
+205	cell	Ambiguous class	1	1	0	0	6
+205	cell	Ambiguous class	1	1	1	1	4
+205	cell	Ambiguous subtype	1	1	0	0	6
+205	cell	Ambiguous subtype	1	1	1	1	12
+205	cell	Matched	1	0	0	0	1
+205	cell	Matched	1	1	0	0	3
+205	cell	Matched	1	1	1	1	92
+206	cell	Ambiguous class	1	1	0	0	3
+206	cell	Ambiguous class	1	1	1	0	2
+206	cell	Ambiguous class	1	1	1	1	1
+206	cell	Ambiguous subtype	1	1	0	0	15
+206	cell	Ambiguous subtype	1	1	1	0	2
+206	cell	Ambiguous subtype	1	1	1	1	12
+206	cell	Matched	1	1	0	0	11
+206	cell	Matched	1	1	1	0	17
+206	cell	Matched	1	1	1	1	65
+207	cell	Ambiguous class	1	0	0	0	15
+207	cell	Ambiguous class	1	1	0	0	30
+207	cell	Ambiguous class	1	1	1	0	2
+207	cell	Ambiguous class	1	1	1	1	3
+207	cell	Ambiguous subtype	1	1	0	0	3
+207	cell	Ambiguous subtype	1	1	1	1	1
+207	cell	Matched	1	0	0	0	6
+207	cell	Matched	1	1	0	0	10
+207	cell	Matched	1	1	1	1	58
+208	cell	Ambiguous class	1	0	0	0	16
+208	cell	Ambiguous class	1	1	0	0	7
+208	cell	Ambiguous class	1	1	1	1	18
+208	cell	Ambiguous subtype	1	0	0	0	1
+208	cell	Ambiguous subtype	1	1	0	0	7
+208	cell	Ambiguous subtype	1	1	1	1	6
+208	cell	Matched	1	0	0	0	7
+208	cell	Matched	1	1	0	0	2
+208	cell	Matched	1	1	1	1	64
+209	cell	Ambiguous class	1	0	0	0	2
+209	cell	Ambiguous class	1	1	1	1	2
+209	cell	Ambiguous subtype	1	1	0	0	15
+209	cell	Ambiguous subtype	1	1	1	0	1
+209	cell	Ambiguous subtype	1	1	1	1	6
+209	cell	Matched	1	1	0	0	1
+209	cell	Matched	1	1	1	0	2
+209	cell	Matched	1	1	1	1	99
+210	cell	Ambiguous class	1	0	0	0	8
+210	cell	Ambiguous class	1	1	0	0	18
+210	cell	Ambiguous class	1	1	1	1	5
+210	cell	Ambiguous subtype	1	1	0	0	12
+210	cell	Ambiguous subtype	1	1	1	1	22
+210	cell	Matched	1	0	0	0	4
+210	cell	Matched	1	1	0	0	5
+210	cell	Matched	1	1	1	1	54
+211	cell	Ambiguous class	1	0	0	0	54
+211	cell	Ambiguous class	1	1	0	0	15
+211	cell	Ambiguous class	1	1	1	1	25
+211	cell	Ambiguous subtype	1	0	0	0	1
+211	cell	Ambiguous subtype	1	1	0	0	2
+211	cell	Ambiguous subtype	1	1	1	1	1
+211	cell	Matched	1	0	0	0	12
+211	cell	Matched	1	1	0	0	1
+211	cell	Matched	1	1	1	1	17
+212	cell	Ambiguous class	1	0	0	0	1
+212	cell	Ambiguous subtype	1	1	0	0	12
+212	cell	Ambiguous subtype	1	1	1	1	24
+212	cell	Matched	1	1	0	0	2
+212	cell	Matched	1	1	1	1	89
+213	cell	Ambiguous class	1	0	0	0	1
+213	cell	Ambiguous class	1	1	0	0	8
+213	cell	Ambiguous class	1	1	1	1	9
+213	cell	Ambiguous subtype	1	1	0	0	22
+213	cell	Ambiguous subtype	1	1	1	1	37
+213	cell	Matched	1	1	0	0	5
+213	cell	Matched	1	1	1	1	46
+214	cell	Ambiguous class	1	0	0	0	50
+214	cell	Ambiguous class	1	1	0	0	11
+214	cell	Ambiguous class	1	1	1	1	57
+214	cell	Ambiguous subtype	1	1	0	0	2
+214	cell	Ambiguous subtype	1	1	1	1	2
+214	cell	Matched	1	0	0	0	2
+214	cell	Matched	1	1	0	0	2
+214	cell	Matched	1	1	1	1	2
+215	nucleus	Ambiguous class	1	0	0	0	20
+215	nucleus	Ambiguous class	1	1	1	0	1
+215	nucleus	Ambiguous class	1	1	1	1	9
+215	nucleus	Ambiguous subtype	1	1	0	0	12
+215	nucleus	Ambiguous subtype	1	1	1	0	2
+215	nucleus	Ambiguous subtype	1	1	1	1	59
+215	nucleus	Matched	1	0	0	0	5
+215	nucleus	Matched	1	1	1	0	3
+215	nucleus	Matched	1	1	1	1	17
+216	cell	Ambiguous class	1	0	0	0	16
+216	cell	Ambiguous class	1	1	0	0	16
+216	cell	Ambiguous class	1	1	1	1	18
+216	cell	Ambiguous subtype	1	0	0	0	1
+216	cell	Ambiguous subtype	1	1	0	0	6
+216	cell	Ambiguous subtype	1	1	1	1	2
+216	cell	Matched	1	0	0	0	2
+216	cell	Matched	1	1	0	0	19
+216	cell	Matched	1	1	1	1	48
+217	cell	Ambiguous class	1	0	0	0	34
+217	cell	Ambiguous class	1	1	0	0	9
+217	cell	Ambiguous class	1	1	1	0	3
+217	cell	Ambiguous class	1	1	1	1	18
+217	cell	Ambiguous subtype	1	0	0	0	4
+217	cell	Ambiguous subtype	1	1	0	0	13
+217	cell	Ambiguous subtype	1	1	1	0	2
+217	cell	Ambiguous subtype	1	1	1	1	21
+217	cell	Matched	1	0	0	0	1
+217	cell	Matched	1	1	0	0	2
+217	cell	Matched	1	1	1	0	5
+217	cell	Matched	1	1	1	1	16
+218	cell	Ambiguous class	1	1	1	1	1
+218	cell	Ambiguous subtype	1	1	0	0	8
+218	cell	Ambiguous subtype	1	1	1	1	31
+218	cell	Matched	1	1	0	0	1
+218	cell	Matched	1	1	1	1	87
+219	cell	Ambiguous class	1	1	0	0	8
+219	cell	Ambiguous class	1	1	1	1	8
+219	cell	Ambiguous subtype	1	1	0	0	13
+219	cell	Ambiguous subtype	1	1	1	1	10
+219	cell	Matched	1	1	0	0	8
+219	cell	Matched	1	1	1	0	4
+219	cell	Matched	1	1	1	1	77
+220	cell	Ambiguous class	1	0	0	0	12
+220	cell	Ambiguous class	1	1	0	0	5
+220	cell	Ambiguous class	1	1	1	1	9
+220	cell	Ambiguous subtype	1	1	0	0	1
+220	cell	Ambiguous subtype	1	1	1	1	1
+220	cell	Matched	1	1	0	0	4
+220	cell	Matched	1	1	1	1	96
+221	cell	Ambiguous subtype	1	1	0	0	3
+221	cell	Ambiguous subtype	1	1	1	0	2
+221	cell	Ambiguous subtype	1	1	1	1	9
+221	cell	Matched	1	1	0	0	4
+221	cell	Matched	1	1	1	0	2
+221	cell	Matched	1	1	1	1	108
+222	cell	Ambiguous class	1	0	0	0	7
+222	cell	Ambiguous class	1	1	0	0	24
+222	cell	Ambiguous class	1	1	1	1	11
+222	cell	Ambiguous subtype	1	0	0	0	2
+222	cell	Ambiguous subtype	1	1	0	0	12
+222	cell	Ambiguous subtype	1	1	1	1	23
+222	cell	Matched	1	1	0	0	13
+222	cell	Matched	1	1	1	1	36
+223	cell	Ambiguous class	1	0	0	0	1
+223	cell	Ambiguous class	1	1	1	1	15
+223	cell	Ambiguous subtype	1	0	0	0	1
+223	cell	Ambiguous subtype	1	1	0	0	34
+223	cell	Ambiguous subtype	1	1	1	0	2
+223	cell	Ambiguous subtype	1	1	1	1	47
+223	cell	Matched	1	0	0	0	2
+223	cell	Matched	1	1	1	1	26
+224	cell	Ambiguous class	1	0	0	0	7
+224	cell	Ambiguous class	1	1	0	0	10
+224	cell	Ambiguous class	1	1	1	1	13
+224	cell	Ambiguous subtype	1	0	0	0	1
+224	cell	Ambiguous subtype	1	1	0	0	28
+224	cell	Ambiguous subtype	1	1	1	1	21
+224	cell	Matched	1	0	0	0	1
+224	cell	Matched	1	1	0	0	23
+224	cell	Matched	1	1	1	1	24
+225	cell	Ambiguous class	1	0	0	0	57
+225	cell	Ambiguous class	1	1	0	0	1
+225	cell	Ambiguous class	1	1	1	1	11
+225	cell	Ambiguous subtype	1	1	0	0	12
+225	cell	Ambiguous subtype	1	1	1	0	1
+225	cell	Ambiguous subtype	1	1	1	1	24
+225	cell	Matched	1	1	1	1	22
+226	nucleus	Ambiguous class	1	0	0	0	3
+226	nucleus	Ambiguous class	1	1	0	0	7
+226	nucleus	Ambiguous subtype	1	0	0	0	1
+226	nucleus	Ambiguous subtype	1	1	0	0	2
+226	nucleus	Ambiguous subtype	1	1	1	1	2
+226	nucleus	Low similarity	1	0	0	0	21
+226	nucleus	Matched	1	0	0	0	10
+226	nucleus	Matched	1	1	0	0	16
+226	nucleus	Matched	1	1	1	1	66
+227	cell	Ambiguous class	1	0	0	0	7
+227	cell	Ambiguous class	1	1	0	0	7
+227	cell	Ambiguous class	1	1	1	1	11
+227	cell	Ambiguous subtype	1	0	0	0	1
+227	cell	Ambiguous subtype	1	1	0	0	22
+227	cell	Ambiguous subtype	1	1	1	0	1
+227	cell	Ambiguous subtype	1	1	1	1	11
+227	cell	Matched	1	0	0	0	7
+227	cell	Matched	1	1	0	0	3
+227	cell	Matched	1	1	1	0	8
+227	cell	Matched	1	1	1	1	50
+228	cell	Ambiguous class	1	0	0	0	11
+228	cell	Ambiguous class	1	1	0	0	9
+228	cell	Ambiguous class	1	1	1	1	10
+228	cell	Ambiguous subtype	1	0	0	0	1
+228	cell	Ambiguous subtype	1	1	0	0	23
+228	cell	Ambiguous subtype	1	1	1	0	5
+228	cell	Ambiguous subtype	1	1	1	1	41
+228	cell	Matched	1	1	0	0	2
+228	cell	Matched	1	1	1	1	26
+229	cell	Ambiguous class	1	0	0	0	4
+229	cell	Ambiguous class	1	1	0	0	6
+229	cell	Ambiguous class	1	1	1	1	1
+229	cell	Ambiguous subtype	1	1	0	0	13
+229	cell	Ambiguous subtype	1	1	1	0	1
+229	cell	Ambiguous subtype	1	1	1	1	9
+229	cell	Matched	1	0	0	0	8
+229	cell	Matched	1	1	0	0	7
+229	cell	Matched	1	1	1	0	1
+229	cell	Matched	1	1	1	1	78
+230	cell	Ambiguous class	1	0	0	0	2
+230	cell	Ambiguous class	1	1	0	0	9
+230	cell	Ambiguous class	1	1	1	1	3
+230	cell	Ambiguous subtype	1	0	0	0	3
+230	cell	Ambiguous subtype	1	1	0	0	12
+230	cell	Ambiguous subtype	1	1	1	1	5
+230	cell	Matched	1	0	0	0	8
+230	cell	Matched	1	1	0	0	7
+230	cell	Matched	1	1	1	0	1
+230	cell	Matched	1	1	1	1	78
+231	cell	Ambiguous class	1	0	0	0	9
+231	cell	Ambiguous class	1	1	0	0	4
+231	cell	Ambiguous class	1	1	1	0	1
+231	cell	Ambiguous class	1	1	1	1	6
+231	cell	Ambiguous subtype	1	1	0	0	7
+231	cell	Ambiguous subtype	1	1	1	1	5
+231	cell	Low similarity	1	0	0	0	10
+231	cell	Matched	1	0	0	0	3
+231	cell	Matched	1	1	0	0	16
+231	cell	Matched	1	1	1	0	8
+231	cell	Matched	1	1	1	1	59
+232	cell	Ambiguous class	1	0	0	0	17
+232	cell	Ambiguous class	1	1	0	0	21
+232	cell	Ambiguous class	1	1	1	1	3
+232	cell	Ambiguous subtype	1	1	0	0	8
+232	cell	Ambiguous subtype	1	1	1	1	2
+232	cell	Low similarity	1	0	0	0	4
+232	cell	Matched	1	0	0	0	10
+232	cell	Matched	1	1	0	0	22
+232	cell	Matched	1	1	1	0	1
+232	cell	Matched	1	1	1	1	40
+233	cell	Ambiguous class	1	0	0	0	2
+233	cell	Ambiguous class	1	1	0	0	2
+233	cell	Ambiguous class	1	1	1	1	2
+233	cell	Ambiguous subtype	1	1	0	0	6
+233	cell	Ambiguous subtype	1	1	1	1	16
+233	cell	Matched	1	1	0	0	3
+233	cell	Matched	1	1	1	1	97
+234	cell	Ambiguous class	1	0	0	0	4
+234	cell	Ambiguous class	1	1	0	0	5
+234	cell	Ambiguous class	1	1	1	0	1
+234	cell	Ambiguous class	1	1	1	1	14
+234	cell	Ambiguous subtype	1	0	0	0	1
+234	cell	Ambiguous subtype	1	1	0	0	19
+234	cell	Ambiguous subtype	1	1	1	0	2
+234	cell	Ambiguous subtype	1	1	1	1	37
+234	cell	Matched	1	0	0	0	2
+234	cell	Matched	1	1	1	1	43
+235	cell	Ambiguous class	1	0	0	0	6
+235	cell	Ambiguous class	1	1	0	0	6
+235	cell	Ambiguous class	1	1	1	1	18
+235	cell	Ambiguous subtype	1	0	0	0	1
+235	cell	Ambiguous subtype	1	1	0	0	13
+235	cell	Ambiguous subtype	1	1	1	1	10
+235	cell	Matched	1	0	0	0	2
+235	cell	Matched	1	1	0	0	7
+235	cell	Matched	1	1	1	0	2
+235	cell	Matched	1	1	1	1	63
+236	cell	Ambiguous class	1	0	0	0	3
+236	cell	Ambiguous class	1	1	0	0	9
+236	cell	Ambiguous class	1	1	1	0	2
+236	cell	Ambiguous class	1	1	1	1	7
+236	cell	Ambiguous subtype	1	1	0	0	29
+236	cell	Ambiguous subtype	1	1	1	1	28
+236	cell	Matched	1	1	0	0	10
+236	cell	Matched	1	1	1	0	8
+236	cell	Matched	1	1	1	1	32
+237	cell	Ambiguous class	1	0	0	0	2
+237	cell	Ambiguous class	1	1	0	0	6
+237	cell	Ambiguous class	1	1	1	1	15
+237	cell	Ambiguous subtype	1	1	0	0	9
+237	cell	Ambiguous subtype	1	1	1	1	7
+237	cell	Matched	1	1	0	0	36
+237	cell	Matched	1	1	1	1	53
+238	cell	Ambiguous class	1	0	0	0	19
+238	cell	Ambiguous class	1	1	0	0	13
+238	cell	Ambiguous class	1	1	1	1	11
+238	cell	Ambiguous subtype	1	0	0	0	1
+238	cell	Ambiguous subtype	1	1	0	0	2
+238	cell	Matched	1	0	0	0	1
+238	cell	Matched	1	1	1	1	3
+239	cell	Ambiguous class	1	0	0	0	14
+239	cell	Ambiguous class	1	1	0	0	14
+239	cell	Ambiguous class	1	1	1	1	16
+239	cell	Ambiguous subtype	1	0	0	0	3
+239	cell	Ambiguous subtype	1	1	0	0	20
+239	cell	Ambiguous subtype	1	1	1	0	2
+239	cell	Ambiguous subtype	1	1	1	1	18
+239	cell	Matched	1	0	0	0	1
+239	cell	Matched	1	1	0	0	8
+239	cell	Matched	1	1	1	1	32
+240	cell	Matched	1	1	1	0	2
+240	cell	Matched	1	1	1	1	126
+241	cell	Ambiguous class	1	0	0	0	2
+241	cell	Ambiguous class	1	1	0	0	9
+241	cell	Ambiguous class	1	1	1	0	2
+241	cell	Ambiguous class	1	1	1	1	11
+241	cell	Ambiguous subtype	1	1	0	0	17
+241	cell	Ambiguous subtype	1	1	1	0	3
+241	cell	Ambiguous subtype	1	1	1	1	18
+241	cell	Matched	1	1	0	0	6
+241	cell	Matched	1	1	1	0	4
+241	cell	Matched	1	1	1	1	56
+242	cell	Ambiguous class	1	0	0	0	5
+242	cell	Ambiguous class	1	1	0	0	8
+242	cell	Ambiguous class	1	1	1	0	1
+242	cell	Ambiguous class	1	1	1	1	33
+242	cell	Ambiguous subtype	1	1	0	0	25
+242	cell	Ambiguous subtype	1	1	1	1	35
+242	cell	Matched	1	1	0	0	3
+242	cell	Matched	1	1	1	1	18
+243	cell	Ambiguous class	1	1	1	1	4
+243	cell	Ambiguous subtype	1	1	0	0	8
+243	cell	Ambiguous subtype	1	1	1	0	5
+243	cell	Ambiguous subtype	1	1	1	1	21
+243	cell	Matched	1	1	0	0	1
+243	cell	Matched	1	1	1	0	9
+243	cell	Matched	1	1	1	1	80
+244	cell	Ambiguous class	1	0	0	0	6
+244	cell	Ambiguous class	1	1	0	0	7
+244	cell	Ambiguous class	1	1	1	1	18
+244	cell	Ambiguous subtype	1	1	0	0	24
+244	cell	Ambiguous subtype	1	1	1	0	5
+244	cell	Ambiguous subtype	1	1	1	1	31
+244	cell	Matched	1	1	0	0	5
+244	cell	Matched	1	1	1	0	2
+244	cell	Matched	1	1	1	1	30
+245	cell	Ambiguous class	1	0	0	0	4
+245	cell	Ambiguous class	1	1	0	0	2
+245	cell	Ambiguous class	1	1	1	1	14
+245	cell	Ambiguous subtype	1	1	0	0	4
+245	cell	Ambiguous subtype	1	1	1	1	13
+245	cell	Matched	1	1	0	0	6
+245	cell	Matched	1	1	1	1	85
+246	cell	Ambiguous class	1	0	0	0	1
+246	cell	Ambiguous class	1	1	0	0	2
+246	cell	Ambiguous class	1	1	1	1	4
+246	cell	Ambiguous subtype	1	1	0	0	41
+246	cell	Ambiguous subtype	1	1	1	0	4
+246	cell	Ambiguous subtype	1	1	1	1	18
+246	cell	Matched	1	0	0	0	3
+246	cell	Matched	1	1	0	0	32
+246	cell	Matched	1	1	1	1	23
+247	cell	Ambiguous class	1	0	0	0	11
+247	cell	Ambiguous class	1	1	0	0	8
+247	cell	Ambiguous class	1	1	1	0	2
+247	cell	Ambiguous class	1	1	1	1	10
+247	cell	Ambiguous subtype	1	1	0	0	2
+247	cell	Ambiguous subtype	1	1	1	1	9
+247	cell	Matched	1	0	0	0	3
+247	cell	Matched	1	1	0	0	6
+247	cell	Matched	1	1	1	0	4
+247	cell	Matched	1	1	1	1	73
+248	cell	Ambiguous class	1	0	0	0	5
+248	cell	Ambiguous class	1	1	0	0	6
+248	cell	Ambiguous class	1	1	1	0	1
+248	cell	Ambiguous class	1	1	1	1	4
+248	cell	Ambiguous subtype	1	1	0	0	9
+248	cell	Ambiguous subtype	1	1	1	1	20
+248	cell	Matched	1	0	0	0	7
+248	cell	Matched	1	1	0	0	3
+248	cell	Matched	1	1	1	0	7
+248	cell	Matched	1	1	1	1	66
+249	cell	Ambiguous class	1	0	0	0	4
+249	cell	Ambiguous class	1	1	0	0	7
+249	cell	Ambiguous class	1	1	1	1	6
+249	cell	Ambiguous subtype	1	1	0	0	25
+249	cell	Ambiguous subtype	1	1	1	0	1
+249	cell	Ambiguous subtype	1	1	1	1	24
+249	cell	Matched	1	0	0	0	1
+249	cell	Matched	1	1	0	0	10
+249	cell	Matched	1	1	1	1	50
+250	cell	Ambiguous class	1	0	0	0	4
+250	cell	Ambiguous class	1	1	0	0	5
+250	cell	Ambiguous class	1	1	1	1	11
+250	cell	Ambiguous subtype	1	0	0	0	2
+250	cell	Ambiguous subtype	1	1	0	0	9
+250	cell	Ambiguous subtype	1	1	1	1	16
+250	cell	Matched	1	0	0	0	3
+250	cell	Matched	1	1	0	0	5
+250	cell	Matched	1	1	1	0	2
+250	cell	Matched	1	1	1	1	71
+251	cell	Ambiguous class	1	0	0	0	13
+251	cell	Ambiguous class	1	1	0	0	1
+251	cell	Ambiguous class	1	1	1	1	2
+251	cell	Ambiguous subtype	1	1	0	0	1
+251	cell	Matched	1	0	0	0	70
+251	cell	Matched	1	1	0	0	38
+251	cell	Matched	1	1	1	1	3
+252	cell	Ambiguous class	1	0	0	0	7
+252	cell	Ambiguous class	1	1	0	0	4
+252	cell	Ambiguous class	1	1	1	1	13
+252	cell	Ambiguous subtype	1	1	0	0	6
+252	cell	Ambiguous subtype	1	1	1	1	10
+252	cell	Matched	1	0	0	0	1
+252	cell	Matched	1	1	0	0	4
+252	cell	Matched	1	1	1	0	5
+252	cell	Matched	1	1	1	1	78
+253	cell	Ambiguous class	1	0	0	0	3
+253	cell	Ambiguous class	1	1	0	0	2
+253	cell	Ambiguous class	1	1	1	1	8
+253	cell	Ambiguous subtype	1	1	0	0	7
+253	cell	Ambiguous subtype	1	1	1	1	38
+253	cell	Matched	1	0	0	0	2
+253	cell	Matched	1	1	0	0	1
+253	cell	Matched	1	1	1	0	1
+253	cell	Matched	1	1	1	1	66
+254	cell	Ambiguous class	1	0	0	0	5
+254	cell	Ambiguous class	1	1	0	0	6
+254	cell	Ambiguous class	1	1	1	1	9
+254	cell	Ambiguous subtype	1	1	0	0	16
+254	cell	Ambiguous subtype	1	1	1	1	57
+254	cell	Matched	1	1	0	0	5
+254	cell	Matched	1	1	1	1	30
+255	nucleus	Ambiguous class	1	0	0	0	10
+255	nucleus	Ambiguous class	1	1	0	0	2
+255	nucleus	Ambiguous class	1	1	1	1	5
+255	nucleus	Ambiguous subtype	1	1	0	0	39
+255	nucleus	Ambiguous subtype	1	1	1	1	51
+255	nucleus	Matched	1	1	0	0	6
+255	nucleus	Matched	1	1	1	1	15
+256	cell	Ambiguous class	1	0	0	0	1
+256	cell	Ambiguous class	1	1	0	0	2
+256	cell	Ambiguous class	1	1	1	1	8
+256	cell	Ambiguous subtype	1	1	0	0	11
+256	cell	Ambiguous subtype	1	1	1	0	6
+256	cell	Ambiguous subtype	1	1	1	1	53
+256	cell	Matched	1	0	0	0	1
+256	cell	Matched	1	1	0	0	3
+256	cell	Matched	1	1	1	1	43
+257	cell	Ambiguous class	1	0	0	0	1
+257	cell	Ambiguous class	1	1	0	0	2
+257	cell	Ambiguous class	1	1	1	1	4
+257	cell	Ambiguous subtype	1	1	0	0	1
+257	cell	Ambiguous subtype	1	1	1	1	6
+257	cell	Matched	1	0	0	0	12
+257	cell	Matched	1	1	0	0	3
+257	cell	Matched	1	1	1	1	99
+258	cell	Ambiguous class	1	0	0	0	1
+258	cell	Ambiguous class	1	1	0	0	6
+258	cell	Ambiguous class	1	1	1	1	14
+258	cell	Ambiguous subtype	1	1	0	0	23
+258	cell	Ambiguous subtype	1	1	1	1	37
+258	cell	Matched	1	1	0	0	2
+258	cell	Matched	1	1	1	1	45
+259	cell	Ambiguous class	1	0	0	0	7
+259	cell	Ambiguous class	1	1	0	0	1
+259	cell	Ambiguous class	1	1	1	1	82
+259	cell	Ambiguous subtype	1	1	0	0	1
+259	cell	Ambiguous subtype	1	1	1	1	4
+259	cell	Matched	1	1	0	0	3
+259	cell	Matched	1	1	1	1	30

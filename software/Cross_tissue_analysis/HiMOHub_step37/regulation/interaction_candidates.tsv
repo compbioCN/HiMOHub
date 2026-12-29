@@ -1,0 +1,26 @@
+archive	number	kind	ensembl	gene	variant	effect	se	nominal	p_model	adjusted	rank	context	term	q	program
+interaction	5881	top	ENSG00000118137	APOA1	chr11:116189630:G:A	-1.17848	0.174702	6.89802e-11	9.14677e-08	0.00145434		dMean__Enterocyte_ti_all	ses_inflamed	0.005590048486	Intestinal epithelial secretion|RFLNB-associated epithelial identity
+interaction	5881	top	ENSG00000110245	APOC3	chr11:116189630:G:A	-1.20268	0.182243	1.66002e-10	2.1962e-07	0.00166044		dMean__Enterocyte_ti_all	ses_inflamed	0.00638223945	Intestinal epithelial secretion|RFLNB-associated epithelial identity
+interaction	5881	top	ENSG00000110244	APOA4	chr11:116189630:G:A	-1.09977	0.168182	2.37161e-10	3.1329e-07	0.00166044		dMean__Enterocyte_ti_all	ses_inflamed	0.00638223945	Intestinal epithelial secretion
+interaction	5858	top	ENSG00000106541	AGR2	chr7:17120988:T:C	0.0206804	0.00326621	7.97868e-10	1.13457e-06	0.0180396		dMean__Enterocyte_ti_all	age_binned	0.01733481139	Intestinal epithelial secretion
+interaction	1166	top	ENSG00000197747	S100A10	chr1:151967927:C:A	1.33031	0.200554	1.24359e-09	1.54206e-06	0.0137289		dMean__Mesenchymal_1_ti_all	ses_cd_binned	0.01884859938	CHI3L2-associated response
+interaction	1005	top	ENSG00000143476	DTL	chr1:211202869:C:A	-0.0413643	0.00657606	1.76165e-09	1.99772e-06	0.0195956		dMean__Epithelial_28_ti_all	age_binned	0.019874598	Mitotic cell cycle
+interaction	5306	top	ENSG00000112232	KHDRBS2	chr6:61724762:A:G	0.850054	0.142534	7.87779e-09	2.37122e-06	0.0304772		dMean__Epithelial_16_ti_all	ses_inflamed	0.019874598	RFLNB-associated epithelial identity
+interaction	2868	top	ENSG00000141837	CACNA1A	chr19:12950636:A:G	0.116662	0.0141673	1.31261e-09	2.6016e-06	0.0318358		dMean__T_4_blood_all	age_binned	0.019874598	Enteroendocrine secretion
+interaction	430	top	ENSG00000091972	CD200	chr3:111729415:T:A	0.94026	0.154832	3.60554e-09	3.24138e-06	0.0364752		dMean__Epithelial_6_ti_all	disease_status	0.02179389107	CXCL13 and IL21 expression
+interaction	5260	top	ENSG00000112232	KHDRBS2	chr6:61879262:A:G	0.667285	0.113382	1.14118e-08	3.62895e-06	0.0466428		dMean__Epithelial_16_ti_all	disease_status	0.02179389107	RFLNB-associated epithelial identity
+interaction	5835	top	ENSG00000112232	KHDRBS2	chr6:61940401:A:G	0.636447	0.109975	1.69765e-08	4.17622e-06	0.00665262		dMean__Enterocyte_ti_all	ses_cd_binned	0.02179389107	RFLNB-associated epithelial identity
+interaction	5835	top	ENSG00000138079	SLC3A1	chr2:44970000:A:G	-0.408242	0.0674028	3.87106e-09	4.59495e-06	0.00665262		dMean__Enterocyte_ti_all	ses_cd_binned	0.02179389107	ALG13-AS1 and ZRANB2-AS1 expression
+interaction	4731	top	ENSG00000147459	DOCK5	chr8:25382254:G:A	-0.75156	0.122767	3.59369e-09	4.63586e-06	0.0237472		dMean__Epithelial_25_ti_all	ses_cd_binned	0.02179389107	Lymphatic endothelial identity
+interaction	5881	top	ENSG00000112232	KHDRBS2	chr6:61848330:C:T	-0.93036	0.162779	2.45906e-08	6.22142e-06	0.0197841		dMean__Enterocyte_ti_all	ses_inflamed	0.02715872024	RFLNB-associated epithelial identity
+interaction	5812	top	ENSG00000112232	KHDRBS2	chr6:61298082:G:A	1.05021	0.186417	3.86826e-08	9.78671e-06	0.0486944		dMean__Enterocyte_ti_all	disease_status	0.03987431878	RFLNB-associated epithelial identity
+interaction	1971	top	ENSG00000233041	PHGR1	chr15:39739514:C:T	0.955582	0.164301	1.60004e-08	1.26563e-05	0.0641738		dMean__Epithelial_15_ti_all	ses_inflamed	0.04834311091	Intestinal epithelial secretion
+interaction	4639	top	ENSG00000277075	H2AC8	chr6:25382542:G:A	0.946007	0.163897	1.90061e-08	1.43306e-05	0.0362765		dMean__Epithelial_14_ti_all	ses_cd_binned	0.051518507	H2AC11-associated histone expression
+interaction	5329	top	ENSG00000197747	S100A10	chr1:151457232:C:A	0.637939	0.115875	7.73507e-08	3.98356e-05	0.0444654		dMean__Epithelial_1_ti_all	ses_cd_binned	0.1281343523	CHI3L2-associated response
+interaction	3397	top	ENSG00000165828	PRAP1	chr10:133621047:C:A	1.31372	0.240573	9.49077e-08	6.39678e-05	0.0278127		dMean__Stem_ti_all	ses_cd_binned	0.1861615284	Intestinal epithelial secretion
+interaction	2109	top	ENSG00000008517	IL32	chr16:3391639:G:A	2.27281	0.3662	4.96849e-08	8.67996e-05	0.0272706		dMean__Myeloid_7_ti_all	disease_status	0.2040291367	Cytotoxic lymphocyte activity
+interaction	3397	top	ENSG00000150687	PRSS23	chr11:86940257:C:T	-0.736946	0.139186	2.21176e-07	0.000212992	0.046863		dMean__Stem_ti_all	ses_cd_binned	0.376981766	Cytotoxic lymphocyte activity
+interaction	5835	top	ENSG00000120057	SFRP5	chr10:98297950:C:T	0.444129	0.0858238	4.02071e-07	0.000329297	0.0365686		dMean__Enterocyte_ti_all	ses_cd_binned	0.479166337	CXCL13 and IL21 expression
+interaction	5835	top	ENSG00000110244	APOA4	chr11:116786845:C:T	0.421311	0.080023	2.56905e-07	0.000338087	0.0365686		dMean__Enterocyte_ti_all	ses_cd_binned	0.4805159769	Intestinal epithelial secretion
+interaction	5214	top	ENSG00000140563	MCTP2	chr15:94019570:G:A	0.483964	0.092557	3.07636e-07	0.000648497	0.0370536		dMean__Epithelial_2_ti_all	ses_cd_binned	0.6269773123	S100 inflammatory response|Hyaluronan turnover|PKHD1L1-associated vascular identity
+interaction	5214	top	ENSG00000006611	USH1C	chr11:16751496:C:T	-0.827221	0.165859	1.00213e-06	0.000889894	0.0445357		dMean__Epithelial_2_ti_all	ses_cd_binned	0.6275104855	CPAMD8 and CYP4F12 expression

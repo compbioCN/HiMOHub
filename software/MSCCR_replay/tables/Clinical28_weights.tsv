@@ -1,0 +1,33 @@
+version	model	variable	beta
+Full	Marker	Intercept	0.1546989013
+Full	Marker	S100	0.12335646977
+Full	Lineages	Intercept	0.15575958045
+Full	Lineages	S100	0.097954996247
+Full	Lineages	Phagocytes	0.023563649359
+Full	Lineages	Lymphocytes	0.021066432282
+Full	Lineages	Stroma	0.023874910262
+Full	Lineages	Epithelium	0.022657575413
+Full	Programs	Intercept	0.15505098979
+Full	Programs	S100	0.068301703997
+Full	Programs	Phagocytes	0.033390797065
+Full	Programs	Lymphocytes	0.01748013803
+Full	Programs	Stroma	0.017912885965
+Full	Programs	Epithelium	0.017758821063
+Full	Programs	S100 response	-0.016998407049
+Full	Programs	Epithelial stress	0.047859418194
+Common	Marker	Intercept	0.1546989013
+Common	Marker	S100	0.12335646977
+Common	Lineages	Intercept	0.15575958045
+Common	Lineages	S100	0.097954996247
+Common	Lineages	Phagocytes	0.023563649359
+Common	Lineages	Lymphocytes	0.021066432282
+Common	Lineages	Stroma	0.023874910262
+Common	Lineages	Epithelium	0.022657575413
+Common	Programs	Intercept	0.15480647629
+Common	Programs	S100	0.074026921531
+Common	Programs	Phagocytes	0.028716048824
+Common	Programs	Lymphocytes	0.014700779604
+Common	Programs	Stroma	0.016203786648
+Common	Programs	Epithelium	0.022748213379
+Common	Programs	S100 response	-0.019481665969
+Common	Programs	Epithelial stress	0.049783228492

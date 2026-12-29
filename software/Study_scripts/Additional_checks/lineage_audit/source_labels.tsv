@@ -1,0 +1,45 @@
+source	block	fold	tissue	sample_diagnoses	registry_codes
+0e5c75da-7bc	sc_1fd70461a2174d4bbc87	Discovery	ileum	02.01	02.01
+218acb0f-9f2	sc_2e05244392d55d156aa4	Discovery	blood	01.02	01.02
+GSE136831	sc_b6599964c8d3c5ca3dd8	Discovery	lung		03.02
+GSE302339	sc_5680b00cf226b001710c	Discovery	lung		03.02
+72955cdb-bd9	sc_f88f8e50a0d1c2e3a57e	Discovery	carotid artery segment	05.01	05.01
+GSE282122	sc_8d44e4602e29e0b5ba58	Discovery	intestine	02.01|02.02	02.01|02.02
+GSE233844	sc_d37bf5ce468255e093dd	Discovery	PBMC		03.03
+GSE266616	sc_43c9f860acfa5b0d579d	Discovery	ileum		02.01
+cdabcf0b-760	sc_17e9f4e21bf9a9ec38cf	Discovery	blood	09.01	09.01
+GSE277276	sc_ca29448245b072b35cb8	Discovery	duodenum		02.09
+E-GEAD-872	sc_8bfec01a5b2aacccfd12	Discovery	PBMC		01.05
+GSE244515	sc_ee9711e37763dda7c284	Discovery	PBMC		08.01
+9fcb0b73-c73	sc_d8bd0796a17f830000f0	Discovery	gingiva	08.01	08.01|08.02
+E-GEAD-887	sc_849e3112c7c292170c70	Discovery	PBMC	04.02	04.02
+df1edb87-e51	sc_b27f1ebe2634c9746de4	Discovery	labial gland	01.04	01.04
+a199ca73-035	sc_3866bb31069a95ca6faa	Discovery	blood	01.07	01.06|01.07
+GSE207633	sc_789bfcecdd5784bcf130	Discovery	PBMC		01.11|09.02
+d18736c3-629	sc_40d8dc7e27ec0047cd7d	Discovery	blood	01.01	01.01
+GSE253568	sc_6bbd4744c203b21c324a	Discovery	PBMC		01.04
+8fbed309-d3d	sc_de107e441d3d3e5fc5f7	Discovery	lung parenchyma	03.02	03.02
+b61a921b-7fa	sc_ea244de8810ec1198e50	Discovery	bronchus	03.02	03.02
+GSE133028	sc_039f9ac7511e3fe68c28	Discovery	CSF		04.01|04.02
+GSE209635	sc_87b8cb76a1467adad539	Discovery	skin		01.05
+GSE267033	sc_e56769b9f7fb903457d0	Discovery	white blood cells	02.06	02.06
+9f222629-9e3	sc_ebfe473e6f29d3c9900c	Discovery	lung		03.02|03.05
+GSE173706	sc_c38994bac4960c138d46	Discovery	skin		06.01
+GSE278330	sc_18b0b26dc148ffb6c765	Discovery	skin		06.01
+GSE292979	sc_86373dacfcaa4152bee1	Discovery	skin	01.05	01.05
+GSE298578	sc_3d36d8088798d0c441c8	Held out	PBMC		01.02
+5bd01deb-01e	sc_101c4ce63c4e82c72605	Held out	skin	06.01|06.02	06.01|06.02
+9bfecd44-e6b	sc_cb6789a1e9fd845ec26d	Held out	mucosa of sigmoid colon	02.01|02.02	02.01|02.02
+E-MTAB-14039	sc_32b7299663214ce6e4da	Discovery	endometrium		07.05
+2b81ecc4-6ee	sc_5a6ce9e0fb6e412c30d8	Held out	endometrium		07.05
+19053a82-9c8	sc_d16062d4661957c4b079	Discovery	ileum	02.01	02.01|02.02|02.09
+8e47ed12-c65	sc_b3b29be9786932c28c16	Held out	ileal mucosa	02.01	02.01
+GSE194078	sc_6ed9303db2997702c93b	Held out	PBMC		04.01
+56bbabcb-396	sc_9e4900927a0ff81fc752	Held out	rectum	02.02	02.02
+E-MTAB-8322	sc_3588b3f2cff1ef587357	Discovery	synovial membrane		01.01
+GSE175453	sc_a8fef895a1ee82e492ed	Held out	blood	09.01	09.01
+GSE296117	sc_7d0e9a24d7db65726aa1	Held out	synovial fluid	01.01	01.01
+GSE307297	sc_dee9a204a0e3bbdb94ff	Held out	lung		01.01
+GSE163314	sc_c5c6bf4244a8bc0222fc	Held out	blood		02.01
+GSE231993	sc_61a7d25077a0399663af	Held out	colon		02.02
+GSE309906	sc_36537cc5c9098a28b357	Held out	blood		01.01

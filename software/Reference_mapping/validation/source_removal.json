@@ -1,0 +1,395 @@
+{
+  "overall": {
+    "n": 33088,
+    "projects": 260,
+    "sources": 240,
+    "mapped": 33050,
+    "sameType": 30568,
+    "sameName": 23003,
+    "sameCluster": 21761
+  },
+  "mapped": {
+    "n": 33050,
+    "projects": 260,
+    "sources": 240,
+    "mapped": 33050,
+    "sameType": 30568,
+    "sameName": 23003,
+    "sameCluster": 21761
+  },
+  "classResolved": {
+    "n": 27196,
+    "projects": 260,
+    "sources": 240,
+    "mapped": 27196,
+    "sameType": 26431,
+    "sameName": 20478,
+    "sameCluster": 19379
+  },
+  "absent": {
+    "n": 52,
+    "projects": 2,
+    "sources": 2,
+    "mapped": 52,
+    "sameType": 2,
+    "sameName": 0,
+    "sameCluster": 0
+  },
+  "status": {
+    "Ambiguous class": {
+      "n": 5854,
+      "projects": 246,
+      "sources": 229,
+      "mapped": 5854,
+      "sameType": 4137,
+      "sameName": 2525,
+      "sameCluster": 2382
+    },
+    "Ambiguous subtype": {
+      "n": 10275,
+      "projects": 256,
+      "sources": 237,
+      "mapped": 10275,
+      "sameType": 10090,
+      "sameName": 5963,
+      "sameCluster": 5527
+    },
+    "Low similarity": {
+      "n": 38,
+      "projects": 6,
+      "sources": 6,
+      "mapped": 0,
+      "sameType": 0,
+      "sameName": 0,
+      "sameCluster": 0
+    },
+    "Matched": {
+      "n": 16921,
+      "projects": 260,
+      "sources": 240,
+      "mapped": 16921,
+      "sameType": 16341,
+      "sameName": 14515,
+      "sameCluster": 13852
+    }
+  },
+  "modality": {
+    "cell": {
+      "n": 30264,
+      "projects": 238,
+      "sources": 220,
+      "mapped": 30247,
+      "sameType": 27964,
+      "sameName": 20958,
+      "sameCluster": 19824
+    },
+    "nucleus": {
+      "n": 2824,
+      "projects": 23,
+      "sources": 23,
+      "mapped": 2803,
+      "sameType": 2604,
+      "sameName": 2045,
+      "sameCluster": 1937
+    }
+  },
+  "types": {
+    "Adipocytes": {
+      "n": 160,
+      "projects": 4,
+      "sources": 4,
+      "mapped": 160,
+      "sameType": 159,
+      "sameName": 81,
+      "sameCluster": 69
+    },
+    "Astrocytes": {
+      "n": 136,
+      "projects": 8,
+      "sources": 8,
+      "mapped": 136,
+      "sameType": 125,
+      "sameName": 107,
+      "sameCluster": 107
+    },
+    "B cells": {
+      "n": 1794,
+      "projects": 136,
+      "sources": 129,
+      "mapped": 1794,
+      "sameType": 1728,
+      "sameName": 1277,
+      "sameCluster": 1129
+    },
+    "Basophils": {
+      "n": 8,
+      "projects": 6,
+      "sources": 6,
+      "mapped": 8,
+      "sameType": 8,
+      "sameName": 5,
+      "sameCluster": 5
+    },
+    "Blood progenitors": {
+      "n": 7,
+      "projects": 4,
+      "sources": 4,
+      "mapped": 7,
+      "sameType": 2,
+      "sameName": 1,
+      "sameCluster": 1
+    },
+    "Cardiomyocytes": {
+      "n": 24,
+      "projects": 2,
+      "sources": 2,
+      "mapped": 24,
+      "sameType": 24,
+      "sameName": 24,
+      "sameCluster": 24
+    },
+    "Cholangiocytes": {
+      "n": 23,
+      "projects": 5,
+      "sources": 4,
+      "mapped": 23,
+      "sameType": 18,
+      "sameName": 17,
+      "sameCluster": 17
+    },
+    "Chondrocytes": {
+      "n": 43,
+      "projects": 2,
+      "sources": 2,
+      "mapped": 43,
+      "sameType": 42,
+      "sameName": 3,
+      "sameCluster": 3
+    },
+    "Dendritic cells": {
+      "n": 449,
+      "projects": 99,
+      "sources": 92,
+      "mapped": 449,
+      "sameType": 417,
+      "sameName": 386,
+      "sameCluster": 376
+    },
+    "Endothelial cells": {
+      "n": 955,
+      "projects": 98,
+      "sources": 90,
+      "mapped": 954,
+      "sameType": 926,
+      "sameName": 838,
+      "sameCluster": 838
+    },
+    "Eosinophils": {
+      "n": 1,
+      "projects": 1,
+      "sources": 1,
+      "mapped": 1,
+      "sameType": 0,
+      "sameName": 0,
+      "sameCluster": 0
+    },
+    "Epithelial cells": {
+      "n": 4736,
+      "projects": 113,
+      "sources": 104,
+      "mapped": 4719,
+      "sameType": 4598,
+      "sameName": 3769,
+      "sameCluster": 3742
+    },
+    "Erythroid cells": {
+      "n": 43,
+      "projects": 14,
+      "sources": 14,
+      "mapped": 42,
+      "sameType": 36,
+      "sameName": 27,
+      "sameCluster": 27
+    },
+    "Fibroblasts": {
+      "n": 2772,
+      "projects": 106,
+      "sources": 100,
+      "mapped": 2758,
+      "sameType": 2400,
+      "sameName": 1940,
+      "sameCluster": 1701
+    },
+    "Hepatocytes": {
+      "n": 305,
+      "projects": 3,
+      "sources": 3,
+      "mapped": 305,
+      "sameType": 300,
+      "sameName": 266,
+      "sameCluster": 201
+    },
+    "Innate lymphoid cells": {
+      "n": 41,
+      "projects": 22,
+      "sources": 22,
+      "mapped": 41,
+      "sameType": 39,
+      "sameName": 28,
+      "sameCluster": 28
+    },
+    "Mast cells": {
+      "n": 216,
+      "projects": 57,
+      "sources": 54,
+      "mapped": 216,
+      "sameType": 205,
+      "sameName": 161,
+      "sameCluster": 161
+    },
+    "Melanocytes": {
+      "n": 48,
+      "projects": 16,
+      "sources": 14,
+      "mapped": 48,
+      "sameType": 46,
+      "sameName": 43,
+      "sameCluster": 27
+    },
+    "Mesothelial cells": {
+      "n": 34,
+      "projects": 3,
+      "sources": 3,
+      "mapped": 34,
+      "sameType": 17,
+      "sameName": 13,
+      "sameCluster": 13
+    },
+    "Microglia": {
+      "n": 185,
+      "projects": 7,
+      "sources": 7,
+      "mapped": 185,
+      "sameType": 54,
+      "sameName": 51,
+      "sameCluster": 37
+    },
+    "Monocytes / macrophages": {
+      "n": 5085,
+      "projects": 200,
+      "sources": 190,
+      "mapped": 5084,
+      "sameType": 4549,
+      "sameName": 3612,
+      "sameCluster": 3526
+    },
+    "Mural cells": {
+      "n": 733,
+      "projects": 81,
+      "sources": 77,
+      "mapped": 733,
+      "sameType": 714,
+      "sameName": 556,
+      "sameCluster": 491
+    },
+    "Natural killer cells": {
+      "n": 1319,
+      "projects": 135,
+      "sources": 128,
+      "mapped": 1318,
+      "sameType": 1198,
+      "sameName": 877,
+      "sameCluster": 714
+    },
+    "Neurons": {
+      "n": 341,
+      "projects": 9,
+      "sources": 9,
+      "mapped": 341,
+      "sameType": 336,
+      "sameName": 324,
+      "sameCluster": 314
+    },
+    "Neutrophils": {
+      "n": 303,
+      "projects": 29,
+      "sources": 27,
+      "mapped": 303,
+      "sameType": 241,
+      "sameName": 220,
+      "sameCluster": 219
+    },
+    "Odontoblasts": {
+      "n": 50,
+      "projects": 1,
+      "sources": 1,
+      "mapped": 50,
+      "sameType": 0,
+      "sameName": 0,
+      "sameCluster": 0
+    },
+    "Oligodendrocyte precursors": {
+      "n": 38,
+      "projects": 7,
+      "sources": 7,
+      "mapped": 38,
+      "sameType": 38,
+      "sameName": 32,
+      "sameCluster": 26
+    },
+    "Oligodendrocytes": {
+      "n": 633,
+      "projects": 11,
+      "sources": 11,
+      "mapped": 633,
+      "sameType": 633,
+      "sameName": 471,
+      "sameCluster": 471
+    },
+    "Other glia": {
+      "n": 36,
+      "projects": 10,
+      "sources": 10,
+      "mapped": 36,
+      "sameType": 35,
+      "sameName": 35,
+      "sameCluster": 35
+    },
+    "Plasma cells / plasmablasts": {
+      "n": 1568,
+      "projects": 122,
+      "sources": 117,
+      "mapped": 1567,
+      "sameType": 1403,
+      "sameName": 1007,
+      "sameCluster": 808
+    },
+    "Platelets / megakaryocytes": {
+      "n": 47,
+      "projects": 20,
+      "sources": 19,
+      "mapped": 47,
+      "sameType": 45,
+      "sameName": 38,
+      "sameCluster": 38
+    },
+    "Stellate cells": {
+      "n": 3,
+      "projects": 2,
+      "sources": 2,
+      "mapped": 3,
+      "sameType": 3,
+      "sameName": 1,
+      "sameCluster": 0
+    },
+    "T cells": {
+      "n": 10952,
+      "projects": 210,
+      "sources": 196,
+      "mapped": 10950,
+      "sameType": 10229,
+      "sameName": 6793,
+      "sameCluster": 6613
+    }
+  }
+}

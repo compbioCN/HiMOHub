@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "Cite the HiMOHub study and record the Git commit used for your analysis."
+type: software
+title: "HiMOHub analysis software for A multi-omic atlas reveals the cellular architecture of inflammation across human diseases"
+repository-code: "https://github.com/compbioCN/HiMOHub"
+authors:
+  - family-names: Zhao
+    given-names: Guile
+  - family-names: Mei
+    given-names: Langye
+  - family-names: Lian
+    given-names: YingYing
+  - family-names: Lu
+    given-names: Yiwen
+  - family-names: Lubamba
+    given-names: Grace Paka
+  - family-names: Cheng
+    given-names: Shouzheng
+  - family-names: Cheng
+    given-names: Huang
+  - family-names: Zuo
+    given-names: Siying
+  - family-names: Li
+    given-names: Chunjie
+  - family-names: Li
+    given-names: Jing
+  - family-names: Li
+    given-names: Taiwen
+keywords:
+  - inflammation
+  - single-cell
+  - multi-omics
+  - spatial transcriptomics

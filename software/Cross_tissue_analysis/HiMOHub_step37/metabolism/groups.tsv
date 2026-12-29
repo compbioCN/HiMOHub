@@ -1,0 +1,7 @@
+group	metabolites	transcripts
+Tryptophan and kynurenine	tryptophan kynurenine	IDO1 KYNU
+Arginine cycle	arginine ornithine citrulline	ARG1 ARG2 ASS1 ASL
+Branched-chain amino acids	leucine isoleucine valine	BCAT1 BCAT2
+Aromatic amino acids	phenylalanine tyrosine tryptophan	IL4I1 PAH
+Purine catabolites	inosine hypoxanthine xanthine	PNP XDH
+Sulfur amino acids	methionine cysteine cystine	CBS CTH

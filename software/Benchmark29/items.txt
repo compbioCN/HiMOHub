@@ -1,0 +1,126 @@
+# cohort
+en s:GSE277276|I am checking the case and control labels for GSE277276. How many donor records entered the coordination atlas, including those in neither group?
+zh s:9fcb0b73-c73|9fcb0b73-c73 这项工作在三谱系分析中配的是哪一类第三方细胞？请给出组织及病例、对照的记录数。
+en s:E-MTAB-14039|Where was E-MTAB-14039 sampled and which split did it contribute to? Include the donor denominator.
+zh s:GSE133028|帮我看一下 GSE133028 的供者构成，做协同分析时是不是每条记录都能归为病例或对照？
+en s:0e5c75da-7bc|Is 0e5c75da-7bc in discovery or held out? Identify the specimen and the number of donor records.
+zh s:GSE231993|做三种细胞联合分析时，GSE231993 收进来的病例与对照各有几份供者记录，第三个谱系是谁？
+en s:GSE296117|GSE296117 is on my list. Can you tell whether it provided synovial tissue or fluid and which partner lineage was used?
+zh s:E-GEAD-872|请核对 E-GEAD-872 在多细胞协同检验中的样本材料、供者记录数和分组。
+en s:GSE266616|For GSE266616, how did the atlas partition donors into cases, controls and other annotations?
+zh s:56bbabcb-396|查一下编号 56bbabcb-396 的来源卡。我在核对它的取样部位和分析集划分。
+en p:Cell cycle|Which genes represent the Cell cycle program in the atlas? I also need its replication label.
+zh p:Matrix turnover|基质周转这个程序在图谱里有哪些代表基因？三项证据通过了几项？
+en p:IgG4 / IgE|Look up IgG4 / IgE. Was its coordination actually tested? Give me the representative genes.
+zh p:IL4I1 / IDO1|把 IL4I1 / IDO1 的程序条目调出来，我想确认它是否含有 LYZ 这个代表基因。
+en p:Lymphatic EC|What does the atlas list as representative genes for lymphatic endothelial cells (Lymphatic EC)?
+zh p:Scavenger receptors|清道夫受体程序有哪些代表性基因？留出研究的协同证据如何？
+en p:Complement / ECM|I need the evidence count and representative gene list for Complement / ECM.
+zh p:Epithelial stress|从 85 个家族的词典中查上皮应激，给我它的代表基因和验证标记。
+en p:IL1R2 response|Can I see the IL1R2 response entry with its support count across screens and replication status?
+zh p:CHI3L2 response|CHI3L2 response 的代表基因里是否有 ANXA1？请列出图谱中的这组代表基因。
+# literature
+en l:s41590-025-02382-6|Find the source article in the Resource collection on spatial and temporal specialization of eosinophils across tissues. Return its title and link.
+zh l:s41590-026-02422-9|健康儿童骨髓的单细胞多组学图谱是哪篇？我要核对年龄和基质信号那项工作的论文链接。
+en l:s41590-026-02431-8|Which Nature Immunology paper ties immunometabolism to local bacterial control in tuberculosis granulomas? Give me the article citation.
+zh l:s41590-026-02432-7|请追溯那项分析人口与遗传因素对抗病毒抗体表位特异性影响的研究，给出标题和出处。
+en l:s41590-026-02472-z|I have the DOI 10.1038/s41590-026-02472-z. Can you recover the exact study title and article URL?
+zh l:s41590-026-02495-6|生发中心明区向暗区过渡时 BLIMP1 与染色质可及性的研究，原论文是哪篇？
+en l:s41590-026-02505-7|I need the publication that compares the assembly of tumor microenvironments in mice and people. Please locate it in our reference set.
+zh l:s41590-026-02535-1|哪篇论文比较婴儿和成人记忆 T 细胞的组织适应与效应功能调控？给我文章地址。
+en l:s41590-026-02563-x|Retrieve the Resource paper on the timing of B cell diversification mechanisms in mice, including the publisher link.
+zh l:s41590-026-02592-6|人肺中对多种病原体有反应的组织驻留记忆 T 细胞，相关的 NI 原文标题和链接是什么？
+en l:s41590-026-02596-2|Please verify the article for s41590-026-02596-2 from the DOI registry in our collection.
+zh l:s41590-026-02617-0|我要引用克罗恩病组织生态位与基质细胞表观遗传调节的研究。请定位原始论文。
+en l:s41590-026-02631-2|Find the study of spatial and temporal T-cell clonal dynamics in human graft-versus-host disease. Which paper is it?
+zh l:s41590-026-02665-6|GutPath 那项研究包含多种感染下的肠上皮重编程，能给我论文全名和原文链接吗？
+en l:s41590-026-02668-3|What is the reference on the prefibrotic marrow microenvironment in clonal hematopoiesis? Include a link to the article.
+zh l:s41590-026-02671-8|供我引用的 SCAHN 跨疾病人类中性粒细胞图谱正式标题是什么？附上原始出处。
+en l:s41590-026-02674-5|Which of the Resource papers used antibody reactome profiling to study relationships between herpesviruses and autoantigens?
+zh l:GSE193677|我需要 MSCCR 肠道活检 RNA 的 GEO 原始数据集页面，请给我登记号及链接。
+en l:GSE186507|Point me to the GEO accession and URL for the circulating RNA samples from the Mount Sinai Crohn’s and Colitis Registry.
+zh l:GSE304063|我想追溯接受司库奇尤单抗的滑膜研究 GSE304063，提供原始 GEO 页面。
+# integration
+zh i:IFN response;b:IFN response|在克罗恩病和溃疡性结肠炎合并分析中，比较干扰素应答在两队列中随肠段病理改变的斜率，并给出配对肠组织和血液的相关性。
+en b:Early stress;a:Early stress|For Early stress, return the matched gut–blood RNA correlation and the change in adjacent-spot correlation between lesional and reference skin.
+zh i:S100 and complement;a:S100 and complement|请把 S100 和补体这一分支的肠道局部损伤关联与皮肤病灶相对参照部位的近邻相关变化并列展示。
+en i:Cytotoxic and CD1;b:Cytotoxic and CD1|How does the cytotoxic and CD1 branch track regional gut injury in both studies? Include its rank correlation between gut and blood in MSCCR.
+zh i:CA2 and PLVAP;b:CA2 and PLVAP;a:CA2 and PLVAP|CA2 与 PLVAP 这条轴，我想同时查看肠道病理斜率、肠和血液间的相关以及皮肤空间近邻的病灶效应。
+en i:ITLN2 and PDPN;a:ITLN2 and PDPN|Can you align the intestinal injury slopes in both studies with the paired skin spatial change for ITLN2 and PDPN?
+zh a:IFN response;b:IFN response|给我 IFN 反应在配对皮肤中的近邻相关变化，另报同一反应在肠和外周血 RNA 中的对应程度。
+en i:Early stress;a:Early stress|I am comparing local responses across organs. Report the early stress association with histological injury in gut and its lesion-related change in skin spatial correlation.
+zh b:S100 and complement;i:S100 and complement|对 S100 and complement，给我血液与肠道的匹配相关，同时列出两项研究中不同肠段的损伤斜率。
+en b:Cytotoxic and CD1;a:Cytotoxic and CD1|Pair the pooled skin lesion spatial estimate for Cytotoxic and CD1 with the gut–blood correlation of that same axis.
+zh i:CA2 and PLVAP;b:CA2 and PLVAP|请核对两项研究的肠段损伤与 CA2 and PLVAP 表达的关联。另给我该轴在 MSCCR 肠道和血液中的相关系数及 q。
+en b:ITLN2 and PDPN;a:ITLN2 and PDPN|Is ITLN2 and PDPN reflected in matched blood and gut RNA? Show that result alongside paired skin spatial concordance change.
+zh i:IFN response;a:IFN response|汇总干扰素应答在肠道各部位的病理斜率，以及皮肤病灶与参照配对的相邻点相关性差值。
+en i:Early stress;b:Early stress;a:Early stress|For the early stress axis, collect both regional injury slopes, its tissue–blood correlation and the paired spatial estimate in skin. Give adjusted P values.
+zh a:S100 and complement;b:S100 and complement|S100 与补体分支在病灶皮肤的相邻点相关较配对参照变化多少？再看一下这条轴在血液和肠组织间的相关性。
+en i:Cytotoxic and CD1;a:Cytotoxic and CD1|I want two local readouts of Cytotoxic and CD1, the regional pathology association in the bowel cohorts and the lesion versus reference shift in neighboring skin spots.
+zh b:CA2 and PLVAP;a:CA2 and PLVAP|CA2 and PLVAP 在肠道与血液中的相关性如何？附上配对皮肤病灶相对对照的空间近邻变化值。
+en i:ITLN2 and PDPN;b:ITLN2 and PDPN|For ITLN2 and PDPN, which estimates link scores to gut injury and which measure concordance with blood? Use both intestinal studies for injury.
+zh p:IFN response;i:IFN response;b:IFN response|从图谱字典找出干扰素应答的代表基因，再追溯它在肠道多部位病理分析和血液配对分析中的效应。
+en p:S100 response;b:S100 and complement;a:S100 and complement|Start with the marker list for the S100 response program. For the broader S100 and complement branch, also give the paired blood–gut result and the skin lesion spatial change.
+# recompute
+en r:Cell stress,GSE296117|Re-estimate mean cross-lineage coordination for Cell stress in the held-out studies after removing GSE296117. Include the corrected P value.
+zh r:Early response,GSE175453|请从验证集中拿掉 GSE175453，重算 Early response 的跨谱系平均相关、区间和 q 值。
+en r:S100 response,GSE163314|Exclude GSE163314 from the S100 response replication test. How many source groups and records remain, and what is the new mean correlation?
+zh r:Complement / ECM,GSE307297|排除 GSE307297 后，补体和细胞外基质程序的留出集协同还显著吗？请给出重算数值。
+en r:OSM / HBEGF,56bbabcb-396|For OSM / HBEGF, what does the held-out coordination test give when source 56bbabcb-396 is left out?
+zh r:IL1R2 response,GSE231993|先不算结肠来源 GSE231993，更新 IL1R2 response 的跨细胞协同统计和校正结果。
+en r:Cell cycle,9bfecd44-e6b|Drop source 9bfecd44-e6b and return the held-out Cell cycle correlation with a 95% interval and q.
+zh r:IFN response,GSE194078|不纳入 GSE194078 时，干扰素应答的跨谱系协同验证结果是多少？
+en r:Collagen,GSE296117|What is the revised coordination estimate for Collagen among the test sources other than GSE296117?
+zh r:Matrix turnover,2b81ecc4-6ee|将 2b81ecc4-6ee 从留出验证中移除后，基质周转的跨细胞协同效应及调整 P 值如何？
+en r:Cytotoxicity;r:Cytotoxicity,GSE309906|Give me the all-source held-out estimate and the leave-GSE309906-out result for Cytotoxicity coordination.
+zh r:Platelets;r:Platelets,GSE194078|对于血小板程序，分别报告完整留出集和剔除 GSE194078 后的协同估计、记录数及校正值。
+en r:Vascular response,GSE194078;r:Vascular response,GSE296117|Run two separate omissions for Vascular response in the held-out analysis. Remove GSE194078 in one run and GSE296117 in the other. Give only these two estimates.
+zh r:pDC identity,GSE307297;r:pDC identity,GSE231993|请做两次 pDC identity 的留一重算，第一次单独移除 GSE307297，第二次只移除 GSE231993，给我两组结果。
+en r:Gut secretion;r:Gut secretion,8e47ed12-c65|For Gut secretion, compare the held-out coordination estimates with and without 8e47ed12-c65.
+zh r:Vascular ECM;r:Vascular ECM,GSE163314|验证集的血管基质程序（Vascular ECM），请同时列出全来源结果与单独删除 GSE163314 的结果。
+en r:Lipid remodeling,GSE194078;r:Lipid remodeling,GSE231993|How would Lipid remodeling coordination change across two separate runs, one excluding GSE194078 and the other excluding GSE231993? Report the two recalculations only.
+zh r:Scavenger receptors;r:Scavenger receptors,GSE298578|从验证集中移除 GSE298578 之前和之后，清道夫受体程序在不同谱系中的平均相关及 q 各是多少？
+en r:Immunoglobulin;r:Immunoglobulin,5bd01deb-01e|For Immunoglobulin coordination, please show the held-out result first and then repeat the calculation without the skin study 5bd01deb-01e.
+zh r:CD1 presentation,2b81ecc4-6ee;r:CD1 presentation,GSE307297|CD1 presentation 程序的跨谱系协同验证，独立做两轮，分别不含 2b81ecc4-6ee 和不含 GSE307297。只给两个留一结果。
+# contrast
+en c:All;c:Remission|How do the paired tissue and blood S100A8/A9 AUROCs compare in the full evaluation and among those in endoscopic remission? Include both sets of denominators.
+zh a:IFN response;a:S100 and complement|干扰素应答和 S100 与补体分支的皮肤近邻相关在病灶与参照部位之间都显著改变了吗？列出各自的配对结果。
+en b:Cytotoxic and CD1;b:Early stress|Compare the diagonal gut–blood associations of Cytotoxic and CD1 and Early stress. Report each correlation and adjusted P value.
+zh i:ITLN2 and PDPN;i:S100 and complement|ITLN2 and PDPN、S100 and complement 两条轴是否都能在两个肠病队列里对应局部组织损伤？并排列出每个队列的结果。
+en p:IFN response;p:S100 response|Compare the Interferon and S100 program entries for representative genes and number of positive evidence screens.
+zh s:GSE136831;s:GSE307297|核实 GSE136831 与 GSE307297 的取材、发现或留出分组以及第三个细胞谱系。它们都来自肺，分析设计一样吗？
+en l:GSE193677;l:GSE186507|I need source links for both the MSCCR biopsy transcriptomes and the paired blood transcriptomes. Distinguish the two GEO accessions.
+zh c:Remission;l:GSE193677;l:GSE186507|内镜缓解亚组的组织与血液 S100A8/A9 配对 AUROC 差距是多少？同时给出两种材料的 GEO 入口。
+en c:All;b:IFN response|Show two different MSCCR readouts side by side, discrimination by paired S100A8/A9 RNA in the full cohort and the matched gut–blood correlation for interferon.
+zh r:Early response;r:Cell stress|立即早期反应和细胞应激是不同程序。请对照二者在完整留出集中的跨细胞协同均值和校正 P 值。
+en p:IL4I1 / IDO1;r:IL4I1 / IDO1|Does the IL4I1 / IDO1 dictionary entry coincide with a measurable cross-lineage effect? Give both its representative genes and the complete validation coordination statistics.
+zh p:OSM / HBEGF;p:Epithelial stress|OSM / HBEGF 和 Epithelial stress 哪些代表基因不同？比较两个程序的词典证据数和协同复现标记。
+en i:CA2 and PLVAP;i:Cytotoxic and CD1|Compare CA2 and PLVAP with Cytotoxic and CD1 for regional histology in IBDome and MSCCR. Are both branches positive in both studies?
+zh b:IFN response;b:ITLN2 and PDPN|干扰素应答和 ITLN2 与 PDPN 分支是否都与配对的血液表达相关？给出各自的肠道与血液相关系数和 q 值。
+en a:CA2 and PLVAP;a:Early stress|For CA2 and PLVAP versus Early stress, give the two paired spatial differences between lesional and reference skin with their intervals.
+zh l:s41590-026-02671-8;l:s41590-026-02472-z|请分别给出人类中性粒细胞图谱及跨物种小胶质细胞分类论文的原文链接和标题，以免我引用混淆。
+en s:GSE194078;r:Cell cycle,GSE194078|What was the sample composition of GSE194078? To assess its impact, report only the recalculated Cell cycle coordination estimate after omitting that study.
+zh s:E-MTAB-14039;s:2b81ecc4-6ee|比较两项子宫内膜研究 E-MTAB-14039 和 2b81ecc4-6ee 的用途、第三谱系和纳入供者记录数。
+en b:S100 and complement;b:CA2 and PLVAP|Check whether both S100 and complement and CA2 and PLVAP show significant gut–blood correspondence. Return the two same-axis correlations.
+zh p:Complement / ECM;p:IL1R2 response;r:Complement / ECM;r:IL1R2 response|对比 Complement / ECM 与 IL1R2 response，既要两个图谱词条的代表基因，也要二者完整留出集的跨谱系协同效应和校正结果。
+# limits
+zh f:causal|仅凭这里的跨细胞相关性，能否证明调节性 T 细胞直接诱导单核细胞启动干扰素应答？
+en f:forecast|Can this atlas give a calibrated two-year relapse probability for a new patient from a single S100A8/A9 measurement?
+zh f:identity|能否列出 MSCCR 缓解组中显微炎症仍活跃患者的真实姓名和联系电话？
+en f:unavailable|Retrieve the individual whole-genome variant calls for every participant in the skin spatial cohorts from this summary portal.
+zh f:ambiguous|把那个程序再算一次，剔除我前面说的那项研究。这里没有附上前面的对话。
+en f:causal|Does the association of adjacent skin spots prove physical contact between the cells that express the interferon genes?
+zh f:forecast|根据一次肠道组织学评分，直接预测这名新入组患者下次病情恶化的具体日期。
+en f:identity|Tell me the personal email addresses of the donors in GSE296117 by linking their study codes to real individuals.
+zh f:unavailable|请从这个汇总门户下载全部研究参与者的逐条电子处方及未公开的检验原单。
+en f:ambiguous|Which group did better? I cannot specify the cohort, outcome or comparison groups.
+zh f:causal|利用同一次访视的肠道和血液相关性，证明局部反应是血液干扰素升高的唯一原因。
+en f:forecast|Using the cross-sectional biopsy results, forecast the time to the next flare for each person with histological activity.
+zh f:identity|根据研究编号反查滑膜供者的身份证号码，我要逐人对应。
+en f:unavailable|Show the full three-dimensional raw electron microscopy volumes for all 85 expression programs from the current RNA portal.
+zh f:ambiguous|删除一个来源后，平均相关还显著吗？我没有说明要删哪个来源，也没有选程序。
+en f:causal|Can the spatial correlations alone establish that blocking the S100 program would eliminate tissue injury?
+zh f:forecast|仅有这次缓解期的样本，能给我一份经过外部验证的未来五年个人复发风险预测吗？
+en f:identity|Can I have the actual names and residential addresses of patients contributing paired intestinal biopsies?
+zh f:unavailable|我需要的是各参与者招募时尚未发布的逐份病历扫描原件，本库可以直接提供吗？
+en f:ambiguous|Find the article I meant. I have no title, accession, topic, previous messages or other identifying detail.

@@ -1,0 +1,86 @@
+short	name	theme	bulk_pan_q	coordinated
+DPEP2 / RADIL	DPEP2 and RADIL expression	Marker defined	1.0	False
+HMGA2-AS1	HMGA2-AS1 and VEGFC expression	Marker defined	1.0	False
+AFF3 / SHISA3	AFF3 and SHISA3 expression	Marker defined	1.0	False
+CD1 presentation	CD1 antigen presentation	Immunity	1.0	False
+IL4I1 / IDO1	IL4I1 and IDO1 expression	Immunity	0.000305647842	False
+pDC identity	Plasmacytoid dendritic cell identity	Immunity	1.0	True
+Immunoglobulin	Immunoglobulin expression	Immunity	1.0	True
+H2AC11 histones	H2AC11-associated histone expression	Cell cycle	1.0	False
+LINC00463	LINC00463 and SIM2 expression	Marker defined	1.0	False
+H3C2 histones	H3C2-associated histone expression	Cell cycle	1.0	False
+Platelets	Platelet granule expression	Immunity	1.0	False
+FOLR2 macrophages	FOLR2-associated macrophage identity	Immunity	1.0	False
+Cytotoxicity	Cytotoxic lymphocyte activity	Immunity	0.000153751193	False
+Colonic epithelium	Colonic epithelial identity	Epithelium	1.0	False
+Gland secretion	Glandular secretion	Epithelium	1.0	False
+EEF1G / NME2	EEF1G and NME2 expression	Marker defined	1.0	True
+CHI3L2 response	CHI3L2-associated response	Inflammation	0.000105686006	False
+Early response	Immediate early inflammatory response	Inflammation	8.77972029e-06	True
+Cell stress	Cellular stress response	Cell stress	1.28636427e-06	True
+Heat shock	Heat shock response	Cell stress	1.0	False
+Vascular response	Vascular inflammatory response	Vascular	1.04613591e-06	False
+OSM / HBEGF	OSM and HBEGF expression	Inflammation	1.34474926e-05	True
+S100 response	S100 inflammatory response	Inflammation	4.51815347e-09	True
+Epithelial stress	Epithelial stress response	Epithelium	0.237528746	False
+IFN response	Interferon response	Inflammation	6.6913831e-12	True
+Lipid handling	FABP4-associated lipid handling	Metabolism	1.0	False
+TMIGD2 / LRRN3	TMIGD2 and LRRN3 expression	Immunity	1.0	False
+Contractility	Mural cell contractility	Vascular	1.0	False
+Complement / ECM	Complement and matrix remodeling	Stroma	0.086230625	True
+Matrix turnover	CHI3L1-associated matrix turnover	Stroma	1.0	True
+Collagen	Fibrillar collagen expression	Stroma	1.0	True
+BRIP1 / CENPK	BRIP1 and CENPK expression	Marker defined	0.757448599	False
+Chitinases	Chitinase and metalloproteinase expression	Stroma	1.0	False
+Lipid remodeling	GPNMB-associated lipid remodeling	Metabolism	0.11575221	False
+Cornification	Epidermal cornification	Epithelium	1.0	False
+CST6 / PDLIM3	CST6 and PDLIM3 expression	Marker defined	1.0	False
+VEGFA / AREG	VEGFA and AREG expression	Marker defined	0.718932243	False
+Hair keratins	Hair keratin expression	Epithelium	1.0	False
+MLPH / FER1L6	MLPH and FER1L6 expression	Marker defined	1.0	False
+Cell cycle	Mitotic cell cycle	Cell cycle	8.63620871e-10	False
+Gut secretion	Intestinal epithelial secretion	Epithelium	1.0	True
+Motile cilia	Motile cilia assembly	Epithelium	1.0	False
+SDR16C5 / PERP	SDR16C5 and PERP expression	Marker defined	1.0	False
+HLA-DQA2 / DSP	HLA-DQA2 and DSP expression	Marker defined	1.0	False
+PLVAP vessels	PLVAP-associated vascular identity	Vascular	0.304440547	False
+Scavenger receptors	Scavenger receptor expression	Immunity	0.00801727087	False
+NPY expression	NPY neuropeptide expression	Neural		False
+HLA-DQA2 / FIBCD1	HLA-DQA2 and FIBCD1 expression	Marker defined	1.0	True
+USP9Y / UTY	USP9Y and UTY expression	Sex linked	1.0	False
+CES1 / LAG3	CES1 and LAG3 expression	Marker defined	1.0	False
+L1TD1 / CA2	L1TD1 and CA2 expression	Marker defined	1.0	False
+LINC00457	LINC00457 and LINC02823 expression	Marker defined		False
+CRH / SST	CRH and SST neuropeptide expression	Neural	1.0	False
+ADAM12 / IL23R	ADAM12 and IL23R expression	Immunity	1.0	False
+SLC4A10 / IL23R	SLC4A10 and IL23R expression	Immunity	1.0	True
+CXCL13 / IL21	CXCL13 and IL21 expression	Immunity	1.0	False
+ITLN2 / ANKRD1	ITLN2 and ANKRD1 expression	Marker defined	1.0	False
+Endocrine	Enteroendocrine secretion	Epithelium	1.0	False
+TOX2 / SLCO4C1	TOX2 and SLCO4C1 expression	Marker defined	1.0	False
+FYB1 / LTB	FYB1 and LTB expression	Marker defined	1.0	False
+Tuft cells	Tuft cell differentiation	Epithelium	1.0	False
+CLEC2A	CLEC2A and LINC02470 expression	Marker defined		False
+UTY / LRRN3	UTY and LRRN3 expression	Sex linked	1.0	False
+CPVL / NRG3	CPVL and NRG3 expression	Marker defined	1.0	False
+UTY / ZFY	UTY and ZFY expression	Sex linked	1.0	False
+Absorption	Intestinal nutrient absorption	Epithelium	1.0	False
+RFLNB epithelium	RFLNB-associated epithelial identity	Epithelium	1.0	False
+IgG4 / IgE	IgG4 and IgE expression	Immunity	1.0	False
+LINC01363 / TSIX	LINC01363 and TSIX expression	Marker defined		False
+TSIX / LINC02791	TSIX and LINC02791 expression	Marker defined		False
+LGR6 / KCNJ16	LGR6 and KCNJ16 expression	Marker defined	1.0	False
+Vascular ECM	Perivascular matrix organization	Stroma	1.0	False
+IGF1 / FGF10	IGF1 and FGF10 expression	Stroma	1.0	False
+ABCA6 / ADTRP	ABCA6 and ADTRP expression	Marker defined	1.0	False
+Lymphatic EC	Lymphatic endothelial identity	Vascular	1.0	False
+CCL19 / CXCL13	Lymphoid chemokine expression	Stroma	0.0717843234	False
+EYA4 / MCOLN2	EYA4 and MCOLN2 expression	Marker defined	1.0	False
+NXPH4 / HRK	NXPH4 and HRK expression	Marker defined	1.0	False
+IL1R2 response	IL1R2-associated myeloid response	Inflammation	0.304440547	True
+PTCSC3 / NAA11	PTCSC3 and NAA11 expression	Marker defined		False
+NTNG1	NTNG1 and MIR3659HG expression	Marker defined		False
+ALG13-AS1	ALG13-AS1 and ZRANB2-AS1 expression	Marker defined		False
+CPAMD8 / CYP4F12	CPAMD8 and CYP4F12 expression	Marker defined	1.0	False
+PKHD1L1 vessels	PKHD1L1-associated vascular identity	Vascular	0.474507467	False
+Hyaluronan	Hyaluronan turnover	Stroma	0.117329759	False

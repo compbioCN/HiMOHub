@@ -1,0 +1,14 @@
+id	project	source	disease	tissue	modality	triad	canonical	donors	profiles	df	clinical	treatment	exclusion
+233	GEO/GSE279570	sc_e36c8936469a34762cdc	COPD	lung	cell	T|MonoMac|Epithelial	True	18	50819	14	COPD|Study control		
+129	GEO/GSE345981	sc_d94984b67018fcb46d1c	Multiple sclerosis	PBMC	cell	T|MonoMac|B	True	15	47039	10	healthy control|primary progressive multiple sclerosis|relapsing-remitting multiple sclerosis		
+179	GEO/GSE249793	sc_0cd4c1db9cd14993cb51	Hidradenitis suppurativa	blood	cell	T|MonoMac|B	True	10	28259	6	Healthy donor|Hidradenitis suppurativa		CD3-negative enrichment
+99	GEO/GSE335789	sc_737ed1fe64074b3954c4	Atherosclerosis	PBMC	cell	T|MonoMac|B	True	8	73627	4	Atherosclerosis|Healthy		
+228	GEO/GSE231794	sc_9e4e6248e1fa05f376a2	Vitiligo	PBMC	cell	T|MonoMac|B	True	8	101262	4	healthy control|progressive non-segmental vitiligo		
+125	GEO/GSE268626	sc_45c3ab713fb001d3409e	Crohn disease | Ulcerative colitis	blood	cell	MonoMac|Platelet|T	False	16	23076	11	Crohn's Disease|Healthy Control|Ulcerative Colitis		Isolated monocytes
+55	GEO/GSE227781	sc_ddeb93dc6f992aebe1db	Multiple sclerosis	brain	nucleus	Astrocyte|Neuron|OPC	False	12	15514	8			
+30	CELLxGENE/3d8d8c97-9c3b-4743-881d-40a5f42fa560	pooled_sc_88667	Rheumatoid arthritis | Systemic lupus erythematosus | Sjögren syndrome | Systemic sclerosis | Lupus nephritis	blood	cell	DC|MonoMac|Neutrophil	False	11	142488	3	01.01|01.02|01.02|01.02|01.04|01.02|01.04|07.02|01.02|01.05|01.02|07.02		Repeated visits
+75	GEO/GSE214088	sc_264edd386fe70d789dca	Systemic sclerosis	skin	cell	Endothelial|Fibroblast|Mural	False	10	12274	6			
+29	GEO/GSE212837	sc_81ecddc45d9609fa0827	Metabolic steatohepatitis	liver	nucleus	Cholangiocyte|Endothelial|Hepatocyte	False	9	43739	5	|02.06		
+43	GEO/GSE180759	sc_507772ac2bc69c95a720	Multiple sclerosis	brain	nucleus	Astrocyte|OPC|Oligodendrocyte	False	8	35142	4			
+67	GEO/GSE159354	sc_d95e2e09cf52023a061f	Systemic sclerosis	lung	cell	Epithelial|Fibroblast|MonoMac	False	8	33747	4			Separately sorted fractions
+80	GEO/GSE168191	sc_6462519944afe15b475c	COPD	lung	cell	Endothelial|Epithelial|Fibroblast	False	8	28607	4	COPD|Healthy		

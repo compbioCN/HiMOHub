@@ -1,0 +1,259 @@
+index	cluster	subtype	type	n	color	confidence	x	y
+0	Adipocyte.01	PLIN1+ lipid-storing adipocytes	Adipocytes	23910	#C6A550	high	7.74574	0.5393
+1	Adipocyte.02	PLIN1+ lipid-storing adipocytes	Adipocytes	14349	#C6A550	moderate	7.97403	0.21232
+2	Adipocyte.03	PLIN1+ lipid-storing adipocytes	Adipocytes	11320	#C6A550	moderate	8.00887	0.02299
+3	Adipocyte.04	CIDEC+ lipid-storing adipocytes	Adipocytes	13876	#C6A550	high	7.84023	0.47293
+4	Adipocyte.05	ADIPOQ+ lipid-storing adipocytes	Adipocytes	8384	#C6A550	moderate	7.46682	0.20313
+5	Adipocyte.07	ADIPOQ+ lipid-storing adipocytes	Adipocytes	8917	#C6A550	moderate	7.62611	-0.07941
+6	Adipocyte.08	UCP1+ thermogenic-like adipocytes	Adipocytes	6945	#C6A550	moderate	7.8017	0.49488
+7	Adipocyte.09	ADIPOQ+ lipid-storing adipocytes	Adipocytes	4365	#C6A550	moderate	7.97052	0.08336
+8	Astrocyte.01	SLC1A3+ transporter-rich astrocytes	Astrocytes	106002	#65BCCD	moderate	8.99231	2.28528
+9	Astrocyte.02	GFAP+ reactive-like astrocytes	Astrocytes	79856	#65BCCD	high	9.40343	1.70149
+10	Astrocyte.04	SERPINA3+ reactive-like astrocytes	Astrocytes	93084	#65BCCD	high	9.16749	1.83991
+11	Astrocyte.08	SERPINA3+ reactive-like astrocytes	Astrocytes	17833	#65BCCD	high	9.83266	7.26993
+12	B.01	IGHD+ naive-like B cells	B cells	315939	#EA945A	high	-3.21349	5.42315
+13	B.02	AIM2+ memory-like B cells	B cells	191857	#EA945A	high	-2.83781	4.97002
+14	B.03	CD83+ activated B cells	B cells	156161	#EA945A	high	-1.96402	4.49059
+15	B.04	IGHD+ naive-like B cells	B cells	239240	#EA945A	high	-1.85817	6.47921
+16	B.05	AIM2+ memory-like B cells	B cells	228754	#EA945A	high	-1.59477	6.17622
+17	B.06	FCER2+ naive-like B cells	B cells	194826	#EA945A	moderate	-2.91478	3.80839
+18	B.08	TBX21+ atypical B cells	B cells	52004	#EA945A	moderate	-3.49351	3.66431
+19	B.10	TCL1A+ naive-like B cells	B cells	52917	#EA945A	high	-3.10436	4.92694
+20	B.11	IFIT3+ interferon-high naive-like B cells	B cells	37640	#EA945A	high	-2.6943	5.32933
+21	B.12	TYMS+ cycling precursor B cells	B cells	7301	#EA945A	high	-2.2805	4.6012
+22	B.13	IGHD+ naive-like B cells	B cells	16553	#EA945A	high	-3.07013	4.3113
+23	B.14	TNFRSF13B+ memory-like B cells	B cells	5266	#EA945A	high	-2.87503	5.52523
+24	B.15	ITGAX+ atypical B cells	B cells	5271	#EA945A	moderate	-2.14598	5.77457
+25	B.16	CD83+ activated B cells	B cells	11106	#EA945A	high	-1.79788	4.78808
+26	Basophil.01	MS4A2+ basophils	Basophils	5147	#485A9C	moderate	1.22455	2.79569
+27	Basophil.02	HDC+ basophils	Basophils	5687	#485A9C	moderate	1.36237	3.02993
+28	Cardiomyocyte.03	NPPA+ atrial-like cardiomyocytes	Cardiomyocytes	4644	#9F415C	high	13.05113	-8.95724
+29	Cholangiocyte.01	CFTR+ biliary epithelial cells	Cholangiocytes	8970	#D88778	high	12.23727	4.11557
+30	Cholangiocyte.02	KRT19+ biliary epithelial cells	Cholangiocytes	1037	#D88778	high	10.92824	2.61994
+31	Chondrocyte.01	CRTAC1+ surface-like chondrocytes	Chondrocytes	10015	#44959B	moderate	9.44797	-0.49889
+32	Chondrocyte.02	MATN3+ matrix-rich chondrocytes	Chondrocytes	10988	#44959B	high	9.69906	-1.04949
+33	DC.01	CLEC10A+ type 2 conventional dendritic cells	Dendritic cells	49681	#276D9F	moderate	0.96044	8.39233
+34	DC.02	CCR7+ migratory dendritic cells	Dendritic cells	40196	#276D9F	high	1.62801	7.71511
+35	DC.03	CADM1+ type 1 conventional dendritic cells	Dendritic cells	21982	#276D9F	high	1.16131	7.9672
+36	DC.04	CLEC10A+ type 2 conventional dendritic cells	Dendritic cells	28752	#276D9F	moderate	1.65779	8.14473
+37	DC.05	CCR7+ migratory dendritic cells	Dendritic cells	34527	#276D9F	moderate	1.50261	7.41127
+38	DC.07	CD207+ Langerhans cells	Dendritic cells	5388	#276D9F	high	1.43818	8.01522
+39	DC.08	GZMB+ plasmacytoid dendritic cells	Dendritic cells	21938	#276D9F	high	0.68141	6.4385
+40	Endothelial.02	CA4+ capillary endothelial cells	Endothelial cells	91368	#86A667	high	4.37142	0.24874
+41	Endothelial.04	ACKR1+ venous endothelial cells	Endothelial cells	61963	#86A667	moderate	3.52938	-0.07224
+42	Endothelial.07	CCL21+ lymphatic endothelial cells	Endothelial cells	60780	#86A667	high	4.47168	-0.66439
+43	Endothelial.08	GJA5+ arterial endothelial cells	Endothelial cells	45244	#86A667	high	4.53421	0.16105
+44	Endothelial.09	SELP+ venous endothelial cells	Endothelial cells	37804	#86A667	moderate	3.69877	0.31224
+45	Endothelial.12	SLC2A1+ brain endothelial cells	Endothelial cells	45468	#86A667	high	5.59573	0.65587
+46	Endothelial.13	STAB2+ sinusoidal endothelial cells	Endothelial cells	17142	#86A667	high	5.74176	1.03805
+47	Endothelial.15	CA4+ capillary endothelial cells	Endothelial cells	9148	#86A667	high	5.08224	0.1497
+48	Endothelial.18	SOSTDC1+ aerocyte capillary cells	Endothelial cells	11005	#86A667	high	5.20375	-2.76468
+49	Endothelial.20	SELP+ venous endothelial cells	Endothelial cells	2523	#86A667	high	5.25702	0.26393
+50	Eosinophil.01	RNASE3+ eosinophils	Eosinophils	12226	#4994BA	moderate	1.82187	3.47559
+51	Eosinophil.02	RNASE3+ eosinophils	Eosinophils	10644	#4994BA	moderate	1.95516	3.48309
+52	Eosinophil.03	RNASE3+ eosinophils	Eosinophils	3070	#4994BA	high	1.90301	3.45185
+53	Epithelial.01	MUC5AC+ goblet cells	Epithelial cells	437701	#E05F48	high	3.21087	-7.22245
+54	Epithelial.02	KRT1+ spinous keratinocytes	Epithelial cells	225876	#E05F48	high	-1.05373	-9.09812
+55	Epithelial.03	KRT6A+ keratin-rich reactive epithelial cells	Epithelial cells	255057	#E05F48	moderate	0.79003	-7.89478
+56	Epithelial.04	SFTPC+ type 2 alveolar cells	Epithelial cells	314974	#E05F48	high	5.99477	-6.78415
+57	Epithelial.07	KCNJ1+ thick ascending limb cells	Epithelial cells	314989	#E05F48	high	5.72205	-11.24961
+58	Epithelial.08	RSPH1+ ciliated cells	Epithelial cells	192960	#E05F48	high	3.27186	-4.06056
+59	Epithelial.09	TPH1+ enterochromaffin cells	Epithelial cells	130549	#E05F48	moderate	2.11752	-9.0309
+60	Epithelial.10	MUC2+ intestinal goblet cells	Epithelial cells	239482	#E05F48	high	2.84486	-12.40189
+61	Epithelial.11	FABP2+ absorptive enterocytes	Epithelial cells	197549	#E05F48	moderate	2.16162	-5.88394
+62	Epithelial.12	SLC34A1+ proximal tubule cells	Epithelial cells	171582	#E05F48	high	6.14383	-10.59668
+63	Epithelial.14	MKI67+ cycling keratin-rich reactive epithelial cells	Epithelial cells	80213	#E05F48	moderate	0.08434	-7.17695
+64	Epithelial.15	MX1+ interferon-high spinous keratinocytes	Epithelial cells	101847	#E05F48	moderate	0.16294	-8.94175
+65	Epithelial.16	SCGB2A1+ endometrial secretory cells	Epithelial cells	80277	#E05F48	high	4.23189	-9.17384
+66	Epithelial.17	SFTPB+ type 2 alveolar cells	Epithelial cells	85865	#E05F48	high	5.39155	-7.70746
+67	Epithelial.18	SI+ absorptive enterocytes	Epithelial cells	47643	#E05F48	moderate	3.88279	-11.34707
+68	Epithelial.19	STATH+ serous acinar cells	Epithelial cells	65741	#E05F48	moderate	3.12568	-8.33769
+69	Epithelial.20	KRT16+ keratin-rich reactive epithelial cells	Epithelial cells	76762	#E05F48	moderate	-2.0877	-6.97843
+70	Epithelial.21	PGC+ gastric chief cells	Epithelial cells	40105	#E05F48	high	3.43098	-9.44837
+71	Epithelial.22	PAEP+ endometrial secretory cells	Epithelial cells	117840	#E05F48	high	6.31157	-9.50299
+72	Epithelial.23	SFTPC+ type 2 alveolar cells	Epithelial cells	45934	#E05F48	moderate	3.621	-6.90797
+73	Epithelial.24	DCD+ sweat gland cells	Epithelial cells	30797	#E05F48	high	3.16207	-8.51534
+74	Epithelial.25	CAV1+ type 1 alveolar cells	Epithelial cells	35607	#E05F48	moderate	5.09638	-7.69382
+75	Epithelial.26	RSPH1+ ciliated cells	Epithelial cells	38628	#E05F48	high	3.68866	-3.38858
+76	Epithelial.28	KRT13+ suprabasal squamous cells	Epithelial cells	6759	#E05F48	moderate	2.60891	-8.04748
+77	Epithelial.29	CUBN+ proximal tubule cells	Epithelial cells	6480	#E05F48	moderate	4.90807	-9.83476
+78	Epithelial.30	POU2F3+ tuft cells	Epithelial cells	27311	#E05F48	high	3.50209	-11.24141
+79	Erythroid.01	TFRC+ erythroblasts	Erythroid cells	9715	#BC454C	moderate	-1.85098	-4.52302
+80	Erythroid.02	HBA2+ hemoglobin-rich erythroid cells	Erythroid cells	14166	#BC454C	moderate	-1.87952	-4.62976
+81	Fibroblast.01	PI16+ adventitial-like fibroblasts	Fibroblasts	116136	#60A897	high	10.65494	-2.16367
+82	Fibroblast.02	PI16+ adventitial-like fibroblasts	Fibroblasts	122463	#60A897	moderate	10.08258	-3.3659
+83	Fibroblast.03	IL6+ inflammatory fibroblasts	Fibroblasts	156776	#60A897	high	9.64074	-2.38254
+84	Fibroblast.04	LEFTY2+ decidual-like stromal cells	Fibroblasts	141692	#60A897	moderate	9.31793	-4.84421
+85	Fibroblast.05	WNT2B+ intestinal niche fibroblasts	Fibroblasts	105855	#60A897	high	11.26586	-4.21583
+86	Fibroblast.06	PI16+ adventitial-like fibroblasts	Fibroblasts	74316	#60A897	moderate	10.86931	-2.78789
+87	Fibroblast.09	IGFBP1+ decidual-like stromal cells	Fibroblasts	131569	#60A897	high	10.25527	-5.19538
+88	Fibroblast.10	PI16+ adventitial-like fibroblasts	Fibroblasts	66545	#60A897	high	10.023	-3.00069
+89	Fibroblast.11	WNT2B+ intestinal niche fibroblasts	Fibroblasts	54669	#60A897	moderate	10.89668	-4.38677
+90	Fibroblast.12	HLA-DRA+ MHC class II-rich fibroblasts	Fibroblasts	56226	#60A897	high	9.63619	-2.82928
+91	Fibroblast.14	PRG4+ lining-like synovial fibroblasts	Fibroblasts	54592	#60A897	high	9.96173	-1.35695
+92	Fibroblast.15	NPNT+ alveolar fibroblasts	Fibroblasts	49569	#60A897	high	10.82091	-3.45841
+93	Fibroblast.16	TAGLN+ myofibroblasts	Fibroblasts	26156	#60A897	moderate	9.71962	-3.46156
+94	Fibroblast.18	CXCL1+ inflammatory fibroblasts	Fibroblasts	29444	#60A897	moderate	11.0476	-2.82741
+95	Fibroblast.19	TOP2A+ cycling matrix-rich fibroblasts	Fibroblasts	63433	#60A897	moderate	9.91352	-5.36955
+96	Fibroblast.21	IL6+ inflammatory fibroblasts	Fibroblasts	8121	#60A897	high	9.11008	-1.47641
+97	Fibroblast.22	DPT+ adventitial-like fibroblasts	Fibroblasts	11074	#60A897	moderate	11.77941	-2.58843
+98	Fibroblast.23	PRG4+ lining-like synovial fibroblasts	Fibroblasts	31362	#60A897	high	9.65776	-0.99548
+99	Fibroblast.24	ACTA2+ myofibroblasts	Fibroblasts	17706	#60A897	high	8.92552	-4.10955
+100	Glia.02	NCAM1+ nonmyelinating Schwann-like cells	Other glia	5679	#915C84	moderate	9.6295	-7.56903
+101	Glia.05	PRX+ myelinating Schwann cells	Other glia	1390	#915C84	high	9.2045	-7.21826
+102	HSPC.01	AVP+ primitive hematopoietic progenitors	Blood progenitors	3017	#BD7090	moderate	-0.67201	2.0159
+103	HSPC.02	MLLT3+ primitive hematopoietic progenitors	Blood progenitors	2244	#BD7090	moderate	-0.68929	2.02211
+104	HSPC.03	MLLT3+ primitive hematopoietic progenitors	Blood progenitors	1784	#BD7090	moderate	1.23966	3.17634
+105	Hepatocyte.01	FASN+ lipid metabolism-rich hepatocytes	Hepatocytes	39603	#BC632E	high	12.9068	5.22113
+106	Hepatocyte.04	ASS1+ periportal hepatocytes	Hepatocytes	18462	#BC632E	high	12.80071	5.43784
+107	Hepatocyte.05	CYP1A2+ pericentral hepatocytes	Hepatocytes	15676	#BC632E	high	12.36714	5.57621
+108	Hepatocyte.06	CYP1A2+ pericentral hepatocytes	Hepatocytes	10953	#BC632E	high	12.43953	5.3494
+109	Hepatocyte.07	HAL+ periportal hepatocytes	Hepatocytes	7974	#BC632E	high	12.32604	5.40806
+110	Hepatocyte.08	HAL+ periportal hepatocytes	Hepatocytes	7216	#BC632E	high	12.43511	5.47445
+111	Hepatocyte.10	FASN+ lipid metabolism-rich hepatocytes	Hepatocytes	4568	#BC632E	moderate	12.0098	4.88289
+112	Hepatocyte.14	ASS1+ periportal hepatocytes	Hepatocytes	6897	#BC632E	moderate	12.47943	5.81962
+113	ILC.01	IL22+ group 3 innate lymphoid cells	Innate lymphoid cells	10076	#AA68AA	moderate	-6.21431	1.42669
+114	ILC.02	NCR2+ group 3 innate lymphoid cells	Innate lymphoid cells	6921	#AA68AA	high	-5.08532	1.37435
+115	ILC.03	PTGDR2+ group 2 innate lymphoid cells	Innate lymphoid cells	4060	#AA68AA	high	-6.45075	0.91996
+116	ILC.04	RORC+ group 3 innate lymphoid cells	Innate lymphoid cells	1841	#AA68AA	moderate	-6.21643	1.45083
+117	ILC.05	IL13+ group 2 innate lymphoid cells	Innate lymphoid cells	1168	#AA68AA	high	-6.22204	-2.61377
+118	Mast.01	CTSG+ mast cells	Mast cells	62229	#6488B9	moderate	0.37178	1.51838
+119	Mast.03	TPSG1+ tryptase-rich mast cells	Mast cells	18225	#6488B9	moderate	0.84363	1.64888
+120	Melanocyte.01	DCT+ pigment-producing melanocytes	Melanocytes	10929	#8D5A44	moderate	8.66908	-7.65823
+121	Melanocyte.02	DCT+ pigment-producing melanocytes	Melanocytes	9228	#8D5A44	moderate	8.68974	-7.65499
+122	Melanocyte.03	DCT+ pigment-producing melanocytes	Melanocytes	4436	#8D5A44	moderate	8.68051	-7.69213
+123	Melanocyte.04	TYRP1+ pigment-producing melanocytes	Melanocytes	4428	#8D5A44	moderate	4.35429	-7.23992
+124	Melanocyte.05	TYRP1+ pigment-producing melanocytes	Melanocytes	1633	#8D5A44	moderate	0.41518	-7.99533
+125	Melanocyte.06	TYR+ pigment-producing melanocytes	Melanocytes	475	#8D5A44	high	9.0558	-7.72071
+126	Mesothelial.01	WT1+ mesothelial cells	Mesothelial cells	11836	#208478	moderate	8.37346	-0.44695
+127	Mesothelial.02	UPK3B+ mesothelial cells	Mesothelial cells	8244	#208478	high	8.55542	-1.20793
+128	Microglia.01	P2RY12+ homeostatic-like microglia	Microglia	157653	#2E828C	moderate	9.35492	9.06851
+129	Microglia.02	P2RY12+ homeostatic-like microglia	Microglia	39960	#2E828C	moderate	9.57574	9.28128
+130	Microglia.05	HLA-DPA1+ MHC class II-rich microglia	Microglia	5564	#2E828C	moderate	9.44558	9.18413
+131	MonoMac.01	VCAN+ classical monocytes	Monocytes / macrophages	781892	#8AB6D6	high	1.20063	11.65959
+132	MonoMac.02	FABP4+ alveolar macrophages	Monocytes / macrophages	481533	#8AB6D6	high	5.60066	8.15092
+133	MonoMac.03	FOLR2+ perivascular-like macrophages	Monocytes / macrophages	315023	#8AB6D6	high	3.56877	8.84643
+134	MonoMac.04	CXCL8+ inflammatory monocytes	Monocytes / macrophages	164189	#8AB6D6	high	1.79568	8.99167
+135	MonoMac.05	C1QA+ complement-rich macrophages	Monocytes / macrophages	247764	#8AB6D6	moderate	2.24453	8.96775
+136	MonoMac.06	CDKN1C+ nonclassical monocytes	Monocytes / macrophages	238313	#8AB6D6	high	-0.14703	10.63694
+137	MonoMac.07	IFIT1+ interferon-high classical monocytes	Monocytes / macrophages	226860	#8AB6D6	high	0.40736	11.40726
+138	MonoMac.08	VCAN+ classical monocytes	Monocytes / macrophages	224764	#8AB6D6	high	2.74054	12.14846
+139	MonoMac.09	IL1B+ inflammatory monocytes	Monocytes / macrophages	157603	#8AB6D6	high	2.56864	10.56739
+140	MonoMac.10	PPARG+ alveolar macrophages	Monocytes / macrophages	222081	#8AB6D6	moderate	3.66092	10.35285
+141	MonoMac.11	FCN1+ classical monocytes	Monocytes / macrophages	135890	#8AB6D6	high	0.87246	10.18327
+142	MonoMac.12	PPARG+ alveolar macrophages	Monocytes / macrophages	153447	#8AB6D6	high	5.54759	9.57466
+143	MonoMac.13	LYVE1+ perivascular-like macrophages	Monocytes / macrophages	119255	#8AB6D6	high	4.28711	10.34522
+144	MonoMac.14	FABP4+ alveolar macrophages	Monocytes / macrophages	37848	#8AB6D6	moderate	4.31136	7.13297
+145	MonoMac.15	CXCL8+ inflammatory monocytes	Monocytes / macrophages	27719	#8AB6D6	high	3.57389	4.52038
+146	MonoMac.16	TOP2A+ cycling alveolar macrophages	Monocytes / macrophages	28793	#8AB6D6	moderate	3.98386	7.94776
+147	MonoMac.17	LYVE1+ perivascular-like macrophages	Monocytes / macrophages	12726	#8AB6D6	high	4.17304	8.35609
+148	Mural.01	KCNJ8+ pericytes	Mural cells	51083	#ACD48A	high	6.83584	-2.8493
+149	Mural.02	MYH11+ smooth muscle cells	Mural cells	50685	#ACD48A	moderate	6.30067	-3.69983
+150	Mural.03	IFIT3+ interferon-high pericytes	Mural cells	41000	#ACD48A	high	6.27498	-2.83831
+151	Mural.05	ACTG2+ smooth muscle cells	Mural cells	35642	#ACD48A	moderate	6.76792	-3.36088
+152	Mural.06	MYH11+ smooth muscle cells	Mural cells	29599	#ACD48A	high	6.91111	-4.04296
+153	Mural.07	MYH11+ smooth muscle cells	Mural cells	23804	#ACD48A	high	7.36695	-3.48591
+154	Mural.08	CNN1+ smooth muscle cells	Mural cells	21987	#ACD48A	high	7.57894	-4.00315
+155	Mural.09	ABCC9+ pericytes	Mural cells	15459	#ACD48A	high	7.2739	-2.42908
+156	Mural.10	ACTG2+ smooth muscle cells	Mural cells	14150	#ACD48A	high	6.71771	-3.98275
+157	Mural.12	ABCC9+ pericytes	Mural cells	32025	#ACD48A	high	7.26817	-2.08889
+158	Mural.13	KCNJ8+ pericytes	Mural cells	7188	#ACD48A	high	6.84313	-2.95155
+159	Mural.14	ABCC9+ pericytes	Mural cells	6809	#ACD48A	high	7.18285	-2.61551
+160	NK.01	FCGR3A+ cytotoxic NK cells	Natural killer cells	164474	#726BAE	high	-8.00241	4.76983
+161	NK.02	CXCR6+ resident-like NK cells	Natural killer cells	92588	#726BAE	moderate	-7.04547	2.61238
+162	NK.04	FGFBP2+ cytotoxic NK cells	Natural killer cells	103342	#726BAE	moderate	-8.39059	4.06481
+163	NK.05	GZMB+ cytotoxic NK cells	Natural killer cells	116434	#726BAE	moderate	-8.2278	3.46834
+164	NK.06	FCGR3A+ cytotoxic NK cells	Natural killer cells	155291	#726BAE	high	-7.96056	4.52479
+165	NK.07	FCGR3A+ cytotoxic NK cells	Natural killer cells	59673	#726BAE	moderate	-7.4142	4.42981
+166	NK.08	XCL1+ CD56-bright-like NK cells	Natural killer cells	65702	#726BAE	high	-7.51916	3.39802
+167	NK.09	FCGR3A+ cytotoxic NK cells	Natural killer cells	53210	#726BAE	moderate	-7.27688	4.17445
+168	NK.10	CXCR6+ resident-like NK cells	Natural killer cells	33779	#726BAE	high	-7.3705	2.76185
+169	NK.11	FGFBP2+ cytotoxic NK cells	Natural killer cells	23158	#726BAE	high	-7.9329	3.52829
+170	NK.12	FCGR3A+ cytotoxic NK cells	Natural killer cells	15910	#726BAE	moderate	-7.55969	4.44111
+171	NK.14	NCAM1+ CD56-bright-like NK cells	Natural killer cells	19526	#726BAE	high	-5.63059	2.47673
+172	NK.16	FGFBP2+ cytotoxic NK cells	Natural killer cells	8720	#726BAE	moderate	-8.51168	4.36284
+173	NK.17	GZMB+ cytotoxic NK cells	Natural killer cells	9451	#726BAE	moderate	-7.47571	2.67587
+174	NK.18	GZMB+ cytotoxic NK cells	Natural killer cells	9935	#726BAE	moderate	-6.15096	3.15121
+175	Neuron.01	LINC00507+ upper-layer excitatory neurons	Neurons	245959	#A064B3	high	12.10668	2.00467
+176	Neuron.02	LINC00507+ upper-layer excitatory neurons	Neurons	210707	#A064B3	high	12.0425	1.83289
+177	Neuron.03	VIP+ interneurons	Neurons	191603	#A064B3	high	14.23997	2.21043
+178	Neuron.04	SST+ somatostatin interneurons	Neurons	143213	#A064B3	high	14.22215	1.82289
+179	Neuron.05	PVALB+ parvalbumin interneurons	Neurons	138010	#A064B3	high	14.54651	1.68718
+180	Neuron.06	FOXP2+ deep-layer excitatory neurons	Neurons	137515	#A064B3	moderate	11.87419	2.58112
+181	Neuron.07	LINC00507+ upper-layer excitatory neurons	Neurons	22896	#A064B3	high	12.62793	2.1656
+182	Neuron.08	FOXP2+ deep-layer excitatory neurons	Neurons	132982	#A064B3	high	11.97072	2.38635
+183	Neuron.09	RELN+ LAMP5 interneurons	Neurons	71815	#A064B3	high	14.28134	2.0431
+184	Neuron.10	LAMP5+ interneurons	Neurons	52712	#A064B3	high	14.80835	2.0908
+185	Neuron.11	CUX2+ upper-layer excitatory neurons	Neurons	47436	#A064B3	high	12.05263	2.3433
+186	Neuron.12	LINC00507+ upper-layer excitatory neurons	Neurons	45228	#A064B3	moderate	12.10353	2.11803
+187	Neuron.13	FEZF2+ deep-layer excitatory neurons	Neurons	36082	#A064B3	high	12.6965	1.84732
+188	Neuron.14	PVALB+ parvalbumin interneurons	Neurons	30770	#A064B3	high	14.52908	1.76212
+189	Neuron.15	FEZF2+ deep-layer excitatory neurons	Neurons	27852	#A064B3	high	12.72635	1.79288
+190	Neuron.16	LAMP5+ interneurons	Neurons	27641	#A064B3	high	14.78691	1.98619
+191	Neuron.17	TBR1+ deep-layer excitatory neurons	Neurons	16157	#A064B3	high	12.23816	2.14252
+192	Neuron.18	FEZF2+ deep-layer excitatory neurons	Neurons	23702	#A064B3	high	13.26657	1.70203
+193	Neuron.19	LAMP5+ interneurons	Neurons	1574	#A064B3	moderate	13.0743	1.7432
+194	Neutrophil.01	FCGR3B+ mature neutrophils	Neutrophils	41737	#78C4D4	high	3.54671	4.06643
+195	Neutrophil.02	IFIT1+ interferon-high mature neutrophils	Neutrophils	42821	#78C4D4	high	4.28048	4.04836
+196	Neutrophil.03	FCGR3B+ mature neutrophils	Neutrophils	32529	#78C4D4	moderate	3.47705	4.61003
+197	Neutrophil.04	CXCR2+ mature neutrophils	Neutrophils	22038	#78C4D4	moderate	3.74057	3.98155
+198	Neutrophil.05	BPI+ immature neutrophils	Neutrophils	18090	#78C4D4	high	2.47952	4.1433
+199	Neutrophil.06	BPI+ immature neutrophils	Neutrophils	11157	#78C4D4	high	3.18291	4.19214
+200	Neutrophil.07	CXCL2+ chemokine-rich neutrophils	Neutrophils	18722	#78C4D4	high	3.84985	4.57694
+201	Neutrophil.08	CXCL8+ chemokine-rich neutrophils	Neutrophils	2816	#78C4D4	moderate	3.33134	4.589
+202	Neutrophil.09	CXCL8+ chemokine-rich neutrophils	Neutrophils	2748	#78C4D4	moderate	3.55339	4.82887
+203	OPC.01	VCAN+ oligodendrocyte precursors	Oligodendrocyte precursors	115220	#7C94D7	high	14.06386	7.74434
+204	OPC.02	VCAN+ oligodendrocyte precursors	Oligodendrocyte precursors	43913	#7C94D7	high	14.06469	7.72986
+205	OPC.03	VCAN+ oligodendrocyte precursors	Oligodendrocyte precursors	62440	#7C94D7	high	14.11445	7.68464
+206	OPC.04	VCAN+ oligodendrocyte precursors	Oligodendrocyte precursors	19414	#7C94D7	high	14.11259	7.67603
+207	OPC.05	PDGFRA+ oligodendrocyte precursors	Oligodendrocyte precursors	13116	#7C94D7	high	14.15375	7.64952
+208	Odontoblast.01	ALPL+ matrix-rich odontoblasts	Odontoblasts	312	#837635	high	9.82167	-3.55219
+209	Odontoblast.02	BGLAP+ matrix-rich odontoblasts	Odontoblasts	282	#837635	high	9.94858	-3.40743
+210	Odontoblast.03	DMP1+ dentin-forming odontoblasts	Odontoblasts	156	#837635	high	9.6745	-4.59842
+211	Odontoblast.04	BGLAP+ matrix-rich odontoblasts	Odontoblasts	103	#837635	high	9.84874	-3.38474
+212	Oligodendrocyte.02	MOBP+ myelin-rich oligodendrocytes	Oligodendrocytes	173324	#4C70A2	moderate	7.56142	4.95316
+213	Oligodendrocyte.04	ENPP6+ immature oligodendrocytes	Oligodendrocytes	196090	#4C70A2	high	7.89398	5.37593
+214	Oligodendrocyte.05	MAG+ myelin-rich oligodendrocytes	Oligodendrocytes	22110	#4C70A2	moderate	7.63999	5.14999
+215	Oligodendrocyte.06	HSPB1+ stress-associated oligodendrocytes	Oligodendrocytes	10469	#4C70A2	high	7.4853	5.027
+216	Oligodendrocyte.08	ISG15+ interferon-high myelin-rich oligodendrocytes	Oligodendrocytes	4005	#4C70A2	moderate	6.94377	4.94466
+217	Oligodendrocyte.09	HSPB1+ stress-associated oligodendrocytes	Oligodendrocytes	6330	#4C70A2	high	7.82813	5.30481
+218	Plasma.01	IGHA2+ IgA plasma cells	Plasma cells / plasmablasts	144872	#F5BC6E	high	-0.48456	-3.01124
+219	Plasma.02	IGHA2+ IgA plasma cells	Plasma cells / plasmablasts	158200	#F5BC6E	high	-1.06634	-1.88103
+220	Plasma.03	IGHG2+ IgG plasma cells	Plasma cells / plasmablasts	94060	#F5BC6E	high	-0.47788	-1.96793
+221	Plasma.04	IGHA2+ IgA plasma cells	Plasma cells / plasmablasts	144049	#F5BC6E	moderate	0.26478	-1.40816
+222	Plasma.05	IGHM+ IgM plasma cells	Plasma cells / plasmablasts	39201	#F5BC6E	moderate	0.61995	6.35242
+223	Plasma.06	IGHA2+ IgA plasma cells	Plasma cells / plasmablasts	62672	#F5BC6E	moderate	-0.85494	-1.57705
+224	Plasma.07	MKI67+ cycling plasmablasts	Plasma cells / plasmablasts	60442	#F5BC6E	high	-0.15585	-0.90397
+225	Plasma.08	IGHG3+ IgG plasma cells	Plasma cells / plasmablasts	43903	#F5BC6E	moderate	-0.64212	-1.59362
+226	Plasma.09	IGHG3+ IgG plasma cells	Plasma cells / plasmablasts	48301	#F5BC6E	high	-0.15851	-3.3224
+227	Plasma.10	IGHG2+ IgG plasma cells	Plasma cells / plasmablasts	21476	#F5BC6E	high	0.33056	-2.2958
+228	Plasma.11	IGHM+ IgM plasma cells	Plasma cells / plasmablasts	15794	#F5BC6E	moderate	-0.06849	-1.85182
+229	Plasma.13	IGHA2+ IgA plasma cells	Plasma cells / plasmablasts	18780	#F5BC6E	moderate	-0.10525	-3.3359
+230	Plasma.14	IGHA2+ IgA plasma cells	Plasma cells / plasmablasts	10024	#F5BC6E	high	-0.76561	-2.00054
+231	Platelet.01	PPBP+ platelets	Platelets / megakaryocytes	28012	#E5948E	moderate	0.62347	4.00919
+232	Platelet.03	GATA1+ megakaryocytes	Platelets / megakaryocytes	19365	#E5948E	high	0.47432	3.84044
+233	Stellate.01	LRAT+ retinoid-associated stellate cells	Stellate cells	562	#3C835D	high	11.30692	-0.57442
+234	Stellate.03	LRAT+ retinoid-associated stellate cells	Stellate cells	214	#3C835D	high	11.31281	-0.53034
+235	Stellate.04	POSTN+ matrix-rich stellate cells	Stellate cells	210	#3C835D	moderate	11.41372	-0.11536
+236	Stellate.05	ACTA2+ matrix-rich stellate cells	Stellate cells	154	#3C835D	moderate	11.31251	-0.55994
+237	Stellate.06	ISG15+ interferon-high retinoid-associated stellate cells	Stellate cells	126	#3C835D	moderate	10.64762	-3.62791
+238	Stellate.07	POSTN+ matrix-rich stellate cells	Stellate cells	122	#3C835D	high	11.36412	-0.49511
+239	Stellate.08	RELN+ retinoid-associated stellate cells	Stellate cells	111	#3C835D	moderate	11.30078	-0.64393
+240	Stellate.09	ACTA2+ matrix-rich stellate cells	Stellate cells	97	#3C835D	moderate	11.40814	-0.13245
+241	Stellate.12	COL1A1+ matrix-rich stellate cells	Stellate cells	71	#3C835D	high	11.45339	0.00573
+242	T.01	CCR6+ memory-like CD4 T cells	T cells	760299	#C7AED5	moderate	-7.34922	-2.15083
+243	T.02	CCR7+ naive-like T cells	T cells	1192388	#C7AED5	moderate	-6.93675	-4.85571
+244	T.03	LEF1+ naive-like T cells	T cells	894572	#C7AED5	high	-8.41813	-5.22027
+245	T.04	LTB+ memory-like CD4 T cells	T cells	785134	#C7AED5	moderate	-8.678	-3.95172
+246	T.05	GZMK+ effector memory-like CD8 T cells	T cells	616193	#C7AED5	high	-8.98481	-0.30512
+247	T.06	LEF1+ naive-like T cells	T cells	761030	#C7AED5	high	-5.69189	-1.57284
+248	T.07	FGFBP2+ cytotoxic CD8 T cells	T cells	660452	#C7AED5	high	-9.2984	1.70447
+249	T.08	TRDC+ gamma delta T cells	T cells	292501	#C7AED5	moderate	-7.64649	-0.21977
+250	T.09	FOXP3+ regulatory CD4 T cells	T cells	337339	#C7AED5	high	-7.9469	-2.49211
+251	T.10	FGFBP2+ cytotoxic CD8 T cells	T cells	291140	#C7AED5	high	-6.43409	0.95513
+252	T.12	GZMH+ cytotoxic T cells	T cells	97315	#C7AED5	moderate	-7.3036	-1.20033
+253	T.13	SLC4A10+ MAIT-like cells	T cells	138239	#C7AED5	high	-8.71419	-0.3321
+254	T.14	IFIT1+ interferon-high naive-like T cells	T cells	117472	#C7AED5	moderate	-8.97004	-3.40625
+255	T.15	MKI67+ cycling cytotoxic CD8 T cells	T cells	88138	#C7AED5	moderate	-6.59864	0.76823
+256	T.16	IL2RA+ regulatory T cells	T cells	20598	#C7AED5	moderate	-6.70457	-3.2946
+257	T.17	ZBTB16+ MAIT-like cells	T cells	12564	#C7AED5	high	-6.34581	-4.04777

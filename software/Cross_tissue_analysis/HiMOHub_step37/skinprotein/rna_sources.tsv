@@ -1,0 +1,18 @@
+contrast	project	block_id	organ	unit	group1	group0	n1	n0	assay	platform
+GSE107871__Skin	GEO/GSE107871	block_8e4284b8bde059f25a1e0156	Skin	donor	psoriasis lesion	normal	4	4	counts	GPL10999
+GSE114286__contrast	GEO/GSE114286	block_8653fcb0ab0edd2c1b29382e	Skin	sample	psoriasis	healthy	18	9	counts	GPL17303
+GSE75890__PSO	GEO/GSE75890	block_b0097584720fbf33bd25ff36	Skin	sample	PSO	healthy	9	8	array	GPL17692
+GSE185764__PSO	GEO/GSE185764	block_b1654857283ba8899b0bc1bd	Skin	sample	PSO	healthy	4	4	array	GPL17586
+GSE109248__contrast	GEO/GSE109248	block_ff5345e00c6f6f13e615583c	Skin	sample	psoriasis	skin control	17	14	array	GPL10558
+GSE226244__contrast	GEO/GSE226244	block_e196de671c6ef3172564495f	Skin	sample	psoriasis	control	33	8	array	GPL570
+GSE126124__colon_UC	GEO/GSE126124	block_1ab9a5009fd9973ed2b43d22	Gut	sample	UC	control	18	19	array	GPL6244
+GSE114527__baseline	GEO/GSE114527	block_676e113919671eb7273bc2dc	Gut	sample	UC before glucocorticoids	healthy	15	6	array	GPL14951
+GSE42911__contrast	GEO/GSE42911	block_37081f5e459f73cd2ecb432c	Gut	sample	UC	normal	5	5	array	GPL15207
+GSE53306__active	GEO/GSE53306	block_9e3bf62ec134e9a3ec5fa1c5	Gut	sample	active UC	healthy	16	12	array	GPL14951
+GSE145304__contrast	GEO/GSE145304	block_198292f141444c2ccf580dc5	Skin	sample	psoriasis	control	3	3	array	GPL17586
+GSE79704__contrast	GEO/GSE79704	block_ad01ab79e1b9e28691b59d7b	Skin	sample	plaque psoriasis	normal	12	20	array	GPL19983
+GSE83582__contrast	GEO/GSE83582	block_ad01ab79e1b9e28691b59d7b	Skin	sample	inverse psoriasis	normal	40	20	array	GPL19983
+GSE134025__contrast	GEO/GSE134025	block_863d67119dc1909599cf7ab8	Gut	sample	UC	healthy	3	3	array	GPL20115
+GSE160932__contrast	GEO/GSE160932	block_b8ad67267a6e858e36553da4	Skin	sample	psoriasis	normal	3	3	array	GPL23159
+GSE6731__UC	GEO/GSE6731	block_ab89c7a06c32b1127b716ac6	Gut	sample	UC affected	normal	5	4	array	GPL8300
+GSE52471__contrast	GEO/GSE52471	block_72a6ee3e8b77ce293d657018	Skin	sample	psoriasis	normal	18	13	array	GPL571

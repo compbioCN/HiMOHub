@@ -1,0 +1,28 @@
+{
+  "reference": {
+    "selfMatches": 258,
+    "directCaseProfiles": 50,
+    "directCaseDonors": 4,
+    "directCasePrograms": 47,
+    "directCaseMaxError": 4.05983863194237e-09
+  },
+  "demo": {
+    "n": 120,
+    "matched": 91,
+    "scores": 10200,
+    "memberships": 1365,
+    "maxScoreError": 4.999453789844566e-08,
+    "projections": 120,
+    "cellDiseaseScores": 110,
+    "classDiseaseScores": 166,
+    "broad": 118,
+    "subtype": 96,
+    "cluster": 94
+  },
+  "edges": {
+    "chunkedRows": 525,
+    "invalidValues": 4,
+    "coverageBoundary": true,
+    "abstentions": true
+  }
+}

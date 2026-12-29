@@ -1,0 +1,5 @@
+# CPython 3.13, tested with the six aggregate replays and synthetic mapping
+numpy==2.5.5
+scipy==1.18.1
+pandas==2.3.3
+h5py==3.16.0

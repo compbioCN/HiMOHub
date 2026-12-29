@@ -1,0 +1,9 @@
+source	organ	site	controls	cases	common
+sc_1fd70461a2174d4bbc87	Gut	Ileum	219	112	77
+sc_3250ea29174b41621baa	Gut	Ileum	27	8	71
+sc_b3b29be9786932c28c16	Gut	Ileum	6	5	68
+sc_cb6789a1e9fd845ec26d	Gut	Colon	6	9	75
+sc_5680b00cf226b001710c	Lung	Lung	23	32	82
+sc_b6599964c8d3c5ca3dd8	Lung	Lung	23	48	78
+sc_de107e441d3d3e5fc5f7	Lung	Lung	7	9	82
+sc_5e8fcc7c552aca0e360c	Skin	Skin	6	11	78

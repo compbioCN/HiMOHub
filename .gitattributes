@@ -1,0 +1,6 @@
+# Preserve byte-level hashes of the supplied files on checkout.
+* -text
+*.py linguist-language=Python
+*.tsv linguist-generated=true
+*.tsv.gz binary
+*.npz binary
