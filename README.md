@@ -1,61 +1,91 @@
-# HiMOHub
+<p align="center">
+  <a href="https://himohub.sklod.top/"><img src="assets/himohub.svg" alt="HiMOHub" width="280"></a>
+</p>
+<h1 align="center">Human Inflammation Multi-Omics Hub</h1>
+<p align="center">
+  <a href="https://himohub.sklod.top/"><strong>Explore HiMOHub</strong></a> ·
+  <a href="https://himohub.sklod.top/research">Ask HiMOAgent</a> ·
+  <a href="docs/REPRODUCE.md">Reproduce results</a> ·
+  <a href="https://doi.org/10.5281/zenodo.25744494">Zenodo data</a> ·
+  <a href="CITATION.cff">Cite</a>
+</p>
 
-**Human Inflammation Multi-Omics Hub** · [Analysis guide](docs/analysis.md) · [Cell mapping](software/Reference_mapping/README.md) · [Data and provenance](docs/data.md) · [Citation](CITATION.cff)
+HiMOHub connects inflammatory responses across diseases to the cells and tissue sites in which they occur. Start with a disease, a gene or a transcriptional program. Follow its signal from a tissue measurement to a cell population, then check how consistently the pattern appears across studies.
 
-Analysis code for *A multi-omic atlas reveals the cellular architecture of inflammation across human diseases*.
+The [web portal](https://himohub.sklod.top/) provides interactive analyses. This repository contains the analysis code, reference tables and reproducible examples for *A multi-omic atlas reveals the cellular architecture of inflammation across human diseases*.
 
-HiMOHub links 23,031,807 human single-cell and single-nucleus profiles across 260 projects to bulk, spatial, epigenomic and protein measurements. Use this repository to examine how inflammatory responses vary across cell lineages, individuals and tissue sites.
+| Reference atlas | Cellular resolution | Transcriptional programs | Portal catalog |
+| --- | --- | --- | --- |
+| **23,031,807** profiles across [260 projects](software/Reference_mapping/ref51/studies.tsv) | **33** cell classes and [258 named clusters](software/Reference_mapping/ref51/clusters.tsv) | [**85** gene sets](software/Reference_mapping/ref51/program_genes.tsv) · 77 measurable in bulk tissue · 11 recurrent across diseases | [**2,998** assay records](https://himohub.sklod.top/datasets) across 59 diseases |
 
-| Start here | What you can inspect |
+The atlas includes 18,770,949 single cells and 4,260,858 nuclei. Its 260 projects represent 240 source groups. The broader portal catalog counts assay records, so one study can contribute several entries.
+
+## Explore the portal
+
+| Research task | Where to start | What to inspect |
+| --- | --- | --- |
+| Identify relevant cohorts | [Diseases](https://himohub.sklod.top/diseases) · [Datasets](https://himohub.sklod.top/datasets) | Filter by disease, tissue and assay. Open a study to inspect sample annotations and available comparisons. |
+| Locate a cellular signal | [Cell Atlas](https://himohub.sklod.top/classic#atlas) · [Gene](https://himohub.sklod.top/gene) | Compare cell classes and subtypes, then examine a marker in individual studies. |
+| Compare responses | [Programs](https://himohub.sklod.top/classic#landscape) · [Analysis](https://himohub.sklod.top/analysis) | Inspect program membership, cell-type activity and disease contrasts. Check whether the comparison uses donors or samples. |
+| Resolve tissue context | [Spatial RNA](https://himohub.sklod.top/spatial) · [Spatial protein](https://himohub.sklod.top/spatial-protein) | Examine transcript localization, protein distributions and cellular neighborhoods in available tissue sections. |
+| Analyze a query | [Upload &amp; Analyze](https://himohub.sklod.top/workspace) · [Reference mapping](https://himohub.sklod.top/mapping) | Try a matrix example in the browser or project de-identified single-cell profiles onto the reference atlas. |
+| Trace a result | [HiMOAgent](https://himohub.sklod.top/research) · [Downloads](https://himohub.sklod.top/downloads) · [Documentation](https://himohub.sklod.top/documentation) | Ask a question in English or Chinese, inspect the supporting records and download the corresponding tables. |
+
+**Try a study exclusion in [HiMOAgent](https://himohub.sklod.top/research)**
+
+> Recalculate S100 coordination without GSE163314.
+
+Compare the returned estimate with the full analysis and inspect the sources used in the recalculation. The [benchmark](software/Benchmark29/README.md) evaluates stored tool executions on 120 bilingual tasks. It can be rerun offline, independently of the live assistant.
+
+## Follow a result from observation to evidence
+
+**Joint activity and relative bias capture different aspects of inflammation.** In the study, joint intensity measures how strongly two programs rise together. Relative bias measures which of the two predominates. Across lineages, 42 of 54 measurable program pairs replicated for joint intensity and four replicated for relative bias. Matching measurement reliability reduced the average gap between the two measures.
+
+| Evidence | Inspect the underlying values |
 | --- | --- |
-| [Reference atlas](software/Reference_mapping/ref51/studies.tsv) | Public accessions for 260 projects, 240 source groups and [258 named clusters](software/Reference_mapping/ref51/clusters.tsv) across 33 cell classes |
-| [Program genes](software/Reference_mapping/ref51/program_genes.tsv) | Membership of 85 programs, including interferon (IFN), S100 and ICAM1-associated responses |
-| [Lineage preferences](software/Program_evidence/donor/source_weights.tsv) | Relative myeloid contribution to S100 and IFN in 42 study sources |
-| [Response coordination](software/Validation/reliability/replication.tsv) | Replication of joint intensity and relative bias across lineages, with [reliability analyses](software/Validation/reliability/overall.tsv) |
-| [Spatial evidence](software/Program_evidence/spatial/allocation.tsv) | Relative enrichment of S100A8 and S100A9 transcripts within the measured S100 program |
-| [Regional tissue injury](software/Validation/regional/regional.tsv) | Participant-weighted concordance of scores and histological injury across intestinal sites |
-| [HiMOAgent benchmark](software/Benchmark29/README.md) | Frozen bilingual questions, stored tool executions and scoring rules |
+| The myeloid share of S100 activity exceeded that of interferon by 18.8 percentage points on average across 42 sources. | [Lineage contributions](software/Program_evidence/donor/source_weights.tsv) · [Matched estimates](software/Program_evidence/donor/matched_effects.tsv) |
+| The relative balance of interferon and ICAM1-associated responses showed a mean cross-lineage correlation of 0.302 in 13 held-out sources. | [Worked example](docs/REPRODUCE.md#trace-a-figure-4-result) · [Pair-level results](software/Validation/reliability/replication.tsv) · [Reliability analysis](software/Validation/reliability/design.md) |
+| Within the S100 program, S100A8 and S100A9 transcripts were relatively enriched in keratin-rich cells in psoriatic skin and in CD45-high cells in ulcerative colitis mucosa. | [Spatial estimates](software/Program_evidence/spatial/allocation.tsv) · [Other programs and tissues](software/Validation/spatial/study_summary.tsv) |
+| Across intestinal sites within individuals, joint intensity agreed more often with the ordering of histological injury than signed bias did. | [Participant-weighted comparisons](software/Validation/regional/regional.tsv) · [Study design](docs/analysis.md#read-the-comparisons) |
 
-## Quick start
+## Run a local check
 
-From the repository root, run the following commands with Python 3.11 or later. They need only the standard library and work offline.
+Use Python 3.11 or later. After cloning, the checks and scoring demo need only the standard library. The demo scores two synthetic profiles across all 85 programs.
 
 ```bash
-python -B tools/check.py
-python -B tools/score_demo.py > synthetic_scores.tsv
-python -B -m unittest discover -s tests -v
+git clone https://github.com/compbioCN/HiMOHub.git
+cd HiMOHub
+python3 -B tools/check.py
+python3 -B -m unittest discover -s tests -v
+python3 -B tools/score_demo.py > synthetic_scores.tsv
 ```
 
-The first command checks study counts and selected results against the supplied summary tables. The second scores two artificial profiles with higher counts for either IFN or S100 genes. The resulting file has 85 program rows. The IFN row should read 4.1045014 and 2.2000233. These scores illustrate the transformation on a synthetic panel. They have no clinical interpretation. The last command runs the checkout tests.
+The check prints the atlas counts and the results above. In the demo, the interferon scores should be **4.1045014** and **2.2000233**. For the six offline analyses, use the [pinned Python 3.13 environment](requirements.txt) and the [step-by-step reproduction guide](docs/REPRODUCE.md).
 
-## Recompute summary analyses
+## Code and resources
 
-The following commands use a Python 3.13 environment. Dependency installation needs access to a package index or local wheels. The six replay tasks run offline in separate temporary directories.
+The nine directories under [software](software/) follow the study's Supplementary Software numbering. The [analysis guide](docs/analysis.md) lists entry points, inputs and units of inference.
 
-```bash
-python3.13 -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements.txt
-python -B tools/replay.py shared
-python -B tools/replay.py all
-```
+| Module | Contents | Local entry point or prerequisite |
+| --- | --- | --- |
+| 1 · [Study scripts](software/Study_scripts/README.md) | Source-data checks and original analysis scripts | [Spreadsheet and upstream inputs](software/Study_scripts/INPUTS.tsv) |
+| 2 · [MSCCR](software/MSCCR_replay/README.md) | Matched blood and intestinal measurements | [Four GEO source files](software/MSCCR_replay/tables/Clinical28_sources.tsv) |
+| 3 · [HiMOAgent](software/Benchmark29/README.md) | Questions, tool plans and scoring rules | `python3 -B tools/replay.py benchmark` |
+| 4 · [Bulk modules](software/Bulk_module_replay/README.md) | Tissue-level replication and gene-set overlap | `python3 -B tools/replay.py bulk` |
+| 5 · [Cross-tissue analyses](software/Cross_tissue_analysis/README.md) | Protein matching and multi-assay comparisons | `python3 -B tools/replay.py cross-tissue` |
+| 6 · [Shared responses](software/Shared_responses/README.md) | Coordination across lineages and tissue sites | `python3 -B tools/replay.py shared` |
+| 7 · [Program evidence](software/Program_evidence/README.md) | Donor, methylation and spatial summaries | `python3 -B tools/check.py` for selected contrasts |
+| 8 · [Reference mapping](software/Reference_mapping/README.md) | Cell annotation, projection and program scores | [Mapping reference and file formats](software/Reference_mapping/README.md#inputs-for-this-checkout) |
+| 9 · [Validation](software/Validation/README.md) | Reliability matching and additional cohorts | Run `python3 -B tools/replay.py reliability` and `python3 -B tools/replay.py validation` |
 
-The `shared` task replays source-level tests for 85 programs. Of 55 candidate pairs, 54 had sufficient distinct genes. The multiple-testing family retained all 55. At the study threshold, 42 evaluable pairs replicated for joint intensity and four for relative bias. The [analysis guide](docs/analysis.md) explains the roles of the remaining modules and the units of inference.
+### Data access and privacy
 
-## Map cells locally
+- **Study data** · [Zenodo 10.5281/zenodo.25744494](https://doi.org/10.5281/zenodo.25744494) identifies the derived data archive. The [data guide](docs/data.md) distinguishes these summaries from the original studies and the separate mapping reference.
+- **Query data** · Matrix analysis in [the workspace](https://himohub.sklod.top/workspace) runs in the browser. The [online mapper](https://himohub.sklod.top/mapping) transfers de-identified input to the server for temporary processing. For local processing, follow the [mapping guide](software/Reference_mapping/README.md).
+- **Reproducibility** · The supplied tables support selected checks and six replays. Rebuilding the reference atlas or refitting donor models requires the original matrices and additional intermediates. Keep participant-level files and query outputs outside the checkout.
 
-With the separately supplied, verified mapping reference, run
+## Citation
 
-```bash
-python -B tools/import_reference.py /path/to/HiMOHub_mapping_reference.zip
-python -B tools/test_mapping.py
-python -B software/Reference_mapping/map_cells.py /path/to/query.h5ad --out results
-```
+Zhao G, Mei L, Lian Y, et al. *A multi-omic atlas reveals the cellular architecture of inflammation across human diseases*. Manuscript.
 
-The [mapping guide](software/Reference_mapping/README.md) covers H5AD, h5Seurat, Seurat RDS conversion, 10x H5 and compressed Matrix Market files. Files and outputs remain local. The reference archive is separate from the aggregate-data release. The quick start and the six summary replays work without it.
-
-## Research outputs
-
-The nine [software modules](docs/analysis.md) include analysis code and selected study-level inputs. Rebuilding the atlas or refitting donor models requires original source data and additional intermediates. See [data access and scope](docs/data.md) for what each workflow uses. Keep any individual-level inputs and query results outside the repository.
-
-For citation, use [CITATION.cff](CITATION.cff) and record the Git commit used for your analysis. Cite the original studies when reusing their data. This research code accompanies the manuscript. The online service and its deployment configuration are maintained separately.
+Use [CITATION.cff](CITATION.cff) for the software, include the Git commit used for your analysis and cite the [derived data](https://doi.org/10.5281/zenodo.25744494) when applicable. Cite the original studies when reusing their data.

@@ -3,6 +3,7 @@ message: "Cite the HiMOHub study and record the Git commit used for your analysi
 type: software
 title: "HiMOHub analysis software for A multi-omic atlas reveals the cellular architecture of inflammation across human diseases"
 repository-code: "https://github.com/compbioCN/HiMOHub"
+url: "https://himohub.sklod.top/"
 authors:
   - family-names: Zhao
     given-names: Guile

@@ -1,6 +1,10 @@
 # Data access and provenance
 
-[Home](../README.md) · [Analysis guide](analysis.md)
+[Home](../README.md) · [Reproduce results](REPRODUCE.md) · [Analysis guide](analysis.md) · [Portal downloads](https://himohub.sklod.top/downloads)
+
+## HiMOHub derived data
+
+The data DOI [10.5281/zenodo.25744494](https://doi.org/10.5281/zenodo.25744494) identifies the HiMOHub aggregate tables. Check the record for file access. For a local copy of `HiMOHub_derived_data.zip`, use [the verification instructions and worksheet index](REPRODUCE.md#find-the-corresponding-zenodo-tables). The DOI is for the data. Record the Git commit separately to identify the software revision.
 
 ## Reference population
 
