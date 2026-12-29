@@ -26,7 +26,7 @@ def atlas():
     check(sum(int(c["n"]) for c in classes) == profiles == 23_031_807, "Analysis denominator")
     check(len({c["type"] for c in classes}) == 33 and len(classes) == 258, "Class / cluster count")
     print(f"Atlas: {profiles:,} profiles, 33 cell classes, 258 clusters, 260 projects, 240 source groups.")
-    catalog = list(rows("Shared_responses/HiMOHub_step40/core/public/atlas85.tsv"))
+    catalog = list(rows("Shared_responses/shared_response_figures/core/public/atlas85.tsv"))
     measured = [float(r["tissue_q"]) for r in catalog if r["tissue_q"]]
     check(len(catalog) == 85 and len(measured) == 77 and sum(q < 0.05 for q in measured) == 11,
           "Bulk-tissue screen")
@@ -42,7 +42,7 @@ def lineage():
 
 
 def pairs():
-    core = "Shared_responses/HiMOHub_step40/core/public/"
+    core = "Shared_responses/shared_response_figures/core/public/"
     design = list(rows(core + "contrast_genes.tsv"))
     eligible = {(r["first"], r["second"]) for r in design if r["eligible"] == "True"}
     check(len(design) == 55 and len(eligible) == 54, "Pair screen")

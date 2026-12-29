@@ -1,0 +1,66 @@
+suppressPackageStartupMessages({library(data.table);library(limma);library(edgeR)})
+setDTthreads(2)
+rd=function(p)fread(p,sep='\t',quote='',colClasses='character',na.strings=NULL,data.table=FALSE)
+wr=function(d,p)fwrite(d,p,sep='\t',quote=FALSE,na='')
+loadmat=function(f){
+ d=fread(f,sep='\t',quote='',check.names=FALSE,data.table=FALSE)
+ y=as.matrix(d[,-1]);rownames(y)=d[[1]]
+ stopifnot(all(is.finite(y)),!anyDuplicated(rownames(y)),!anyDuplicated(colnames(y)))
+ y
+}
+fit=function(y,X,feature,gene,method='limma'){
+ stopifnot(qr(X)$rank==ncol(X),length(gene)==nrow(y),!anyDuplicated(feature),nrow(X)==ncol(y))
+ if(method=='voom'){
+  t=DGEList(y)
+  keep=filterByExpr(t,group=X[,2])
+  t=calcNormFactors(t[keep,,keep.lib.sizes=FALSE])
+  y=voom(t,X,plot=FALSE)
+  feature=feature[keep];gene=gene[keep]
+ }
+ z=eBayes(lmFit(y,X),robust=TRUE)
+ out=list()
+ for(term in intersect(colnames(X),c('case','gingivitis'))){
+  e=z$coefficients[,term];se=z$stdev.unscaled[,term]*sqrt(z$s2.post);a=se*qt(.975,z$df.total);p=z$p.value[,term]
+  stopifnot(all(is.finite(c(e,se,a,p))))
+  out[[term]]=data.table(gene,feature,contrast=term,effect=e,se,lo=e-a,hi=e+a,p,fdr=p.adjust(p,'BH'))
+  cat(term,nrow(out[[term]]),sum(out[[term]]$fdr<.05),'\n')
+ }
+ rbindlist(out)
+}
+if('protein'%in%commandArgs(TRUE)){
+ p=rd('work/protein_samples.tsv');ann=rd('protein_annotation.tsv')
+ y=loadmat('work/protein.tsv');stopifnot(identical(rownames(y),ann$assay_id),identical(colnames(y),p$sample))
+ X=model.matrix(~case+sex+age+batch,transform(p,case=as.integer(arm=='case'),age=as.numeric(age)))
+ z=fit(y,X,ann$assay_id,ann$gene)
+ wr(z,'work/protein_results.tsv.gz')
+}
+if('methyl'%in%commandArgs(TRUE)){
+ p=rd('work/methyl_samples.tsv');ann=rd('methyl_annotation.tsv.gz');y=loadmat('work/methyl.tsv')
+ y=y[,p$methyl];stopifnot(identical(rownames(y),ann$probe),all(table(p$arm)==12))
+ X=model.matrix(~case+gingivitis+sex+age+batch,transform(p,case=as.integer(arm=='case'),gingivitis=as.integer(arm=='gingivitis'),age=as.numeric(age)))
+ z=fit(y,X,ann$probe,ann$gene);wr(z,'work/methyl_results.tsv.gz')
+ m=readRDS(file.path(Sys.getenv('HIMOHUB_DISCOVERY_COHORT','../../discovery_cohort'),'results/PD_RNA/normalized.rds'))
+ ix=match(ann$gene,m$symbol);keep=which(!is.na(ix))
+ stopifnot(setequal(colnames(m$expression),p$sample),length(keep)>0,!anyDuplicated(na.omit(m$symbol)))
+ A=qr.resid(qr(X),t(y[keep,]))
+ B=qr.resid(qr(X),t(m$expression[ix[keep],p$sample]))
+ r=colSums(A*B)/sqrt(colSums(A*A)*colSums(B*B));df=nrow(X)-ncol(X)-1
+ stopifnot(df==29,all(is.finite(r)),all(abs(r)<1))
+ fisher_se=1/sqrt(df-1)
+ pv=2*pt(-abs(r)*sqrt(df/(1-r*r)),df)
+ z=data.table(gene=ann$gene[keep],feature=ann$probe[keep],contrast='partial_corr',effect=r,
+ se=NA_real_,lo=tanh(atanh(r)-qnorm(.975)*fisher_se),hi=tanh(atanh(r)+qnorm(.975)*fisher_se),p=pv,fdr=p.adjust(pv,'BH'))
+ wr(z,'work/association_results.tsv.gz')
+ cat('partial correlation',nrow(z),sum(z$fdr<.05),'\n')
+}
+if('space'%in%commandArgs(TRUE)){
+ p=rd('spatial_profiles.tsv');y=loadmat('spatial_sums.tsv.gz')
+ stopifnot(identical(colnames(y),p$profile),all(table(p$subject,p$tissue_status)==1))
+ out=list()
+ for(d in unique(p$disease_id)){
+  keep=p$disease_id==d
+  X=model.matrix(~case+factor(subject),transform(p[keep,],case=as.integer(tissue_status=='lesion')))
+  z=fit(y[,keep],X,rownames(y),rownames(y),'voom');z[,contrast:=d];out[[d]]=z
+ }
+ wr(rbindlist(out),'work/space_results.tsv.gz')
+}

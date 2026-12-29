@@ -1,4 +1,4 @@
-"""Run from this directory after sourcing ../../HiMOHub_step30/env.sh."""
+"""Run from this directory after sourcing ../../backend/env.sh."""
 from inventory import *
 import scipy.stats as st, scipy.sparse as ss
 import itertools, sqlite3, multiprocessing as mp
@@ -10,7 +10,7 @@ A=pd.read_table(M/'methyl/autosome.tsv',keep_default_na=False).set_index('probe'
 A['bin']=A.chr37*1000000+(A.pos37-1)//1000
 A['tss']=A.region.eq('TSS')&A.symbol.ne('')&~A.symbol.str.contains(r'\|')
 A['cgi']=A.island.eq('Island').astype(int)
-SRC=W/'HiMOHub_step46/omics/data'
+SRC=W/'study_models/omics/data'
 def design(z,g,extra=False):
  a=np.c_[np.ones(len(z)),z.arm.astype(int).to_numpy()]
  for k in g.adjust.split('+'):

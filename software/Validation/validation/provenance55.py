@@ -1,12 +1,12 @@
 """Review direct links to discovery or screening studies and to other selected studies."""
 from select55 import *
-A=R/'HiMOHub_phase1/tables'
+A=R/'source_registry/tables'
 a=read(O/'source_audit.tsv')
 d=read(O/'source_means.tsv').query('primary')
 b=read(A/'studies.tsv').set_index('project')
 s=pd.read_table(A/'geo_samples.tsv.gz',usecols=['project','sample_id','biosample','sra_experiment'],keep_default_na=False)
 q=read(A/'overlap_pairs.tsv')
-bulk=set(read(R/'HiMOHub_step32/work/recurrence/bulk.tsv').project)|set(read(C/'bulk_context_sources.tsv').project)|set(read(C/'bulk_split_sources.tsv').project)
+bulk=set(read(R/'figure_drawing/work/recurrence/bulk.tsv').project)|set(read(C/'bulk_context_sources.tsv').project)|set(read(C/'bulk_split_sources.tsv').project)
 atlas=set(a[a.discovery_or_screen].project)
 base=bulk|atlas
 other=set(d.project)

@@ -1,17 +1,20 @@
-"""Donor-level atlas context. Prior named Step 8 only, matched epithelial and T-cell profiles."""
+"""Donor-level atlas context. Prior named reference atlas only, matched epithelial and T-cell profiles."""
 from analyze import *
 from scipy.sparse import load_npz
 from concurrent.futures import ThreadPoolExecutor
 from hashlib import sha256
+# Fixed prefix bytes preserve the published IDs across directory renames.
+UNIT_ID_PREFIX = bytes.fromhex("7374657035355f")
+
 def collect():
     R=D.parents[1]
-    A=R/'HiMOHub_step10/atlas'; M=R/'HiMOHub_step8/release'; N=R/'HiMOHub_step9/discovery'; F=A/'foundation'
+    A=R/'program_families/atlas'; M=R/'reference_atlas/release'; N=R/'program_discovery/discovery'; F=A/'foundation'
     rows=np.load(M/'analysis_rows.npy',mmap_mode='r')
     assert len(rows)==23031807 and np.array_equal(rows,np.load(N/'population/archive_row.npy',mmap_mode='r'))
     def rd(path):return pd.read_table(path,dtype={'unit':str,'donor':str},keep_default_na=False)
     h=rd(F/'strata_clinical.tsv.gz');r=rd(F/'all_rows_lineage.tsv.gz')
     assert h.n.sum()==23031807 and r.n.sum()==15742936
-    alias={b:r.source for r in rd(R/'HiMOHub_step40/origin/source_key.tsv').itertuples() for b in r.blocks.split('|')}
+    alias={b:r.source for r in rd(R/'shared_response_figures/origin/source_key.tsv').itertuples() for b in r.blocks.split('|')}
     h=h[(h.role=='donor_count')&(h.donor!='')&h.tissue.str.contains(r'skin|colon|ileal|ileum|intestin|rectum')&(h.modality=='cell')&(h.scale=='counts')].copy()
     h['organ']=np.where(h.tissue.str.contains('skin'),'Skin','Intestine')
     h['source']=h.block.map(lambda b:alias.get(b,b))
@@ -38,7 +41,7 @@ def collect():
     pick=x.groupby(['source','organ','project']).uid.nunique().reset_index().sort_values(['uid','project'],ascending=[False,True]).drop_duplicates(['source','organ'])
     x=x.merge(pick.drop(columns='uid'),on=['source','organ','project'],validate='m:1')
     x=x[x.groupby(['source','organ']).uid.transform('nunique')>=5].copy()
-    x['key']=x.uid.map(lambda u:sha256(('step55_'+str(u)).encode()).hexdigest()[:16])
+    x['key']=x.uid.map(lambda u:sha256(UNIT_ID_PREFIX + str(u).encode("utf-8")).hexdigest()[:16])
     save(x[['project','source','organ','key','reference_class','disease','lineage','n','mapped']+genes],'atlas_counts')
 def analyze():
     x=read('atlas_counts')

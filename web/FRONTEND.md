@@ -15,26 +15,26 @@ The preview serves an explicit collection of local files on the loopback interfa
 
 ## Find the source for a page
 
-The [route manifest](frontend.tsv) maps each canonical resource URL to the source selected by the Python server. Paths are relative to this directory. The numbered directories preserve the server's import paths and resource names. Each route has one active version. The portal uses plain JavaScript and CSS with no npm build step.
+The [route manifest](frontend.tsv) maps each canonical resource URL to the source selected by the Python server. Paths are relative to this directory. The [frontend](frontend/) directory groups browser code by task. Each route has one active version. The portal uses plain JavaScript and CSS with no npm build step.
 
 | Page or feature | Source | How it works |
 | --- | --- | --- |
-| Home, catalog, gene, analysis and study pages | [Template](HiMOHub_step50/assets/index.html), [router](HiMOHub_step425/public/main.js), [catalog](HiMOHub_step390/public/catalog.js), [study](HiMOHub_step398/public/study44.js) | The server supplies a shared HTML shell. The URL selects the view and the client loads data through same-origin API calls. |
-| Cell Atlas and Programs | [Classic template](HiMOHub_step27/portal/public/index.html), [hash router](HiMOHub_step27/portal/public/app.js), [atlas](HiMOHub_step69/public/atlas52.js), [program landscape](HiMOHub_step67/workbook/workspace.js) | Use `/classic#atlas` or `/classic#landscape`. The separate [cluster wheel](HiMOHub_step27/release/Atlas_clusters_19.html) supplies HTML and a script for the grouped subtype view. |
-| HiMOAgent | [Research and replay](HiMOHub_step426/public/agent65.js), [chat](HiMOHub_step425/public/chat66.js), [drawer](HiMOHub_step425/public/agent37.js), [memory](HiMOHub_step205/public/memory66.js) | The research page and slide-out panel share the answer renderer. The [earlier agent interface](HiMOHub_step29/portal/index.html) remains at `/agent`. |
-| Matrix analysis | [Template](HiMOHub_step51/portal/workspace.html), [interface](HiMOHub_step323/public/workspace47.js), [worker](HiMOHub_step323/public/workcalc47.js), [scores](HiMOHub_step47/refs/score47.js) | The dedicated worker parses local files, calculates QC summaries and runs comparisons. The full portal also provides RNA scoring and cluster matching. |
-| Single-cell mapping | [Template](HiMOHub_step51/portal/mapping.html), [client](HiMOHub_step201/public/map51.js), [server](HiMOHub_step51/portal/api51.py) | This feature requires a server-side mapping reference. The user must consent before submitting a de-identified file for temporary processing. |
-| Spatial and molecular views | [Spatial RNA](HiMOHub_step425/public/spatial30.js), [spatial protein and tools](HiMOHub_step243/public/tools46.js), [bulk assays](HiMOHub_step424/public/bk31.js) | The client reads the selected study, section or contrast from the URL and queries the corresponding data service. |
+| Home, catalog, gene, analysis and study pages | [Template](site_templates/assets/index.html), [router](frontend/portal/main.js), [catalog](frontend/studies/catalog.js), [study](frontend/studies/study44.js) | The server supplies a shared HTML shell. The URL selects the view and the client loads data through same-origin API calls. |
+| Cell Atlas and Programs | [Classic template](cellular_landscape/portal/public/index.html), [hash router](cellular_landscape/portal/public/app.js), [atlas](immune_atlas/public/atlas52.js), [program landscape](single_cell/workbook/workspace.js) | Use `/classic#atlas` or `/classic#landscape`. The separate [cluster wheel](cellular_landscape/release/Atlas_clusters_19.html) supplies HTML and a script for the grouped subtype view. |
+| HiMOAgent | [Research and replay](agent_tools/public/agent65.js), [chat](frontend/portal/chat66.js), [drawer](frontend/portal/agent37.js), [memory](frontend/agent_context/memory66.js) | The research page and slide-out panel share the answer renderer. The [earlier agent interface](clinical_and_agent_studies/portal/index.html) remains at `/agent`. |
+| Matrix analysis | [Template](reference_mapping/portal/workspace.html), [interface](frontend/workspace/workspace47.js), [worker](frontend/workspace/workcalc47.js), [scores](matrix_workspace/refs/score47.js) | The dedicated worker parses local files, calculates QC summaries and runs comparisons. The full portal also provides RNA scoring and cluster matching. |
+| Single-cell mapping | [Template](reference_mapping/portal/mapping.html), [client](frontend/mapping/map51.js), [server](reference_mapping/portal/api51.py) | This feature requires a server-side mapping reference. The user must consent before submitting a de-identified file for temporary processing. |
+| Spatial and molecular views | [Spatial RNA](frontend/portal/spatial30.js), [spatial protein and tools](frontend/models/tools46.js), [bulk assays](frontend/assays/bk31.js) | The client reads the selected study, section or contrast from the URL and queries the corresponding data service. |
 
-The [HTTP handler](HiMOHub_step30/portal31/server31.py) and [navigation frame](HiMOHub_step58/navigation58.py) assemble pages and add shared controls. [Server-side packaging](HiMOHub_step70/perf/perf70.py) combines compatible scripts and styles in memory. Edit the component files in the manifest. Preserve the load order, script tags and worker URLs. The lookup files include small public reference summaries used by browser tools. Some are fetched as JSON despite their `.js` suffix. Their bytes may be checked by the client.
+The [HTTP handler](backend/portal31/server31.py) and [navigation frame](annotations/navigation58.py) assemble pages and add shared controls. [Server-side packaging](clinical_queries/perf/perf70.py) combines compatible scripts and styles in memory. Edit the component files in the manifest. Preserve the load order, script tags and worker URLs. The lookup files include small public reference summaries used by browser tools. Some are fetched as JSON despite their `.js` suffix. Their bytes may be checked by the client.
 
 ## Prepare the full portal
 
-Follow the [server guide](README.md) for the Python environment and matching data release. For a local data store containing the numbered directories, prepare a fresh runtime outside the checkout.
+Follow the [server guide](README.md) for the Python environment and matching data release. For a local data store containing the module directories, prepare a fresh runtime outside the checkout.
 
 ```bash
 python3 -B web/prepare.py --data-root /path/to/data --output /path/to/runtime
-python3 -B /path/to/runtime/HiMOHub_step30/portal31/server31.py --port 8080
+python3 -B /path/to/runtime/backend/portal31/server31.py --port 8080
 ```
 
 Start the portal on a different port if the preview is still running. Open the server URL in a browser. HTML files opened directly from disk lack the server's routing, script injection and API responses.

@@ -55,7 +55,7 @@ import csv
 from pathlib import Path
 from statistics import fmean
 
-folder = Path("software/Shared_responses/HiMOHub_step40/core/public")
+folder = Path("software/Shared_responses/shared_response_figures/core/public")
 with (folder / "contrast_sources.tsv").open(encoding="utf-8", newline="") as stream:
     rows = [r for r in csv.DictReader(stream, delimiter="\t")
             if r["split"] == "Held out" and (r["first"], r["second"]) == ("PF004", "PF068")]
@@ -66,7 +66,7 @@ PY
 
 The result is **0.302**. Each source contributes once. In [replication.tsv](../software/Validation/reliability/replication.tsv), find `PF004` and `PF068` with `metric` set to `bias`, then read `r_test`. The archived label for PF068 is “Vascular response”.
 
-The [gene-set table](../software/Shared_responses/HiMOHub_step40/core/public/contrast_genes.tsv) also explains why the checks print different denominators. After removing shared genes, 54 of 55 pairs retained enough genes for both scores. The analysis kept the remaining pair, PF001 and PF075, in the multiple-testing correction with P = 1. For each metric, `shared` reports all 55 candidates and `tools/check.py` reports 54 measurable pairs. Both count **42 intensity pairs and 4 bias pairs** at `q_joint < 0.05`.
+The [gene-set table](../software/Shared_responses/shared_response_figures/core/public/contrast_genes.tsv) also explains why the checks print different denominators. After removing shared genes, 54 of 55 pairs retained enough genes for both scores. The analysis kept the remaining pair, PF001 and PF075, in the multiple-testing correction with P = 1. For each metric, `shared` reports all 55 candidates and `tools/check.py` reports 54 measurable pairs. Both count **42 intensity pairs and 4 bias pairs** at `q_joint < 0.05`.
 
 ## Find the corresponding Zenodo tables
 
@@ -91,5 +91,5 @@ Read tab-separated files as UTF-8, preserve identifiers as text and keep blanks 
 | --- | --- |
 | Map a local RNA query | The [mapping guide](../software/Reference_mapping/README.md) describes the separate `HiMOHub_mapping_reference.zip` required by [the importer](../tools/import_reference.py). The Zenodo summary archive omits the projection anchors. Use de-identified input and keep query results outside the checkout. |
 | Recompute tissue and blood scores | [MSCCR](../software/MSCCR_replay/README.md) requires the four compressed GEO files listed in the [source manifest](../software/MSCCR_replay/tables/Clinical28_sources.tsv). Preserve the original names and verify the checksums. |
-| Check historical source workbooks | [Study scripts](../software/Study_scripts/README.md) require eight compatible Excel workbooks for the combined check. The selected TSV exports cover only part of those workbooks. |
-| Refit study models | Follow the [input inventory](../software/Study_scripts/INPUTS.tsv) and [module guide](analysis.md) to identify source matrices, study metadata and upstream intermediates. Use a separate working copy because some historical scripts overwrite outputs. |
+| Check historical source workbooks | [Study scripts](../software/analysis/README.md) require eight compatible Excel workbooks for the combined check. The selected TSV exports cover only part of those workbooks. |
+| Refit study models | Follow the [input inventory](../software/analysis/INPUTS.tsv) and [module guide](analysis.md) to identify source matrices, study metadata and upstream intermediates. Use a separate working copy because some historical scripts overwrite outputs. |

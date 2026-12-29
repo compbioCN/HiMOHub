@@ -4,7 +4,7 @@ import numpy as np,pandas as pd
 from scipy import stats
 from scipy.stats import rankdata,false_discovery_control,binomtest
 D=Path(__file__).resolve().parent
-def tab(name):return pd.read_table(D/'HiMOHub_step37'/(name+'.tsv'))
+def tab(name):return pd.read_table(D/'cross_tissue'/(name+'.tsv'))
 def BH(p):return false_discovery_control(np.asarray(p))
 def compare(a,b):
     np.testing.assert_allclose(a,b,atol=1e-13,rtol=1e-6,equal_nan=True)
@@ -45,7 +45,7 @@ compare(BH(p),m.loc[x.index,'sign_q'])
 key=tab('skinprotein/panel_b_key').drop_duplicates('block_id')
 widths=key.column.str.split().str[0].value_counts().to_dict()
 assert widths=={'Skin':10,'Gut':6}
-display=pd.read_table(D/'HiMOHub_step38/fig8/panel_b.tsv',index_col=0)
+display=pd.read_table(D/'source_tables/fig8/panel_b.tsv',index_col=0)
 order=key.set_index('column').loc[display.columns,'block_id']
 assert order.str.len().min()>0
 cols=tab('skinprotein/rna_by_block').pivot(index='gene',columns='block_id',values='effect')

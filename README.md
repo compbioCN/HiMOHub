@@ -24,13 +24,15 @@ The atlas includes 18,770,949 single cells and 4,260,858 nuclei. Its 260 project
 
 ## Navigate the source
 
+The [analysis directory](software/analysis/README.md) groups scripts by research question. The [web guide](web/README.md) pairs each portal feature with its browser and server code.
+
 | Task | Guide | Code |
 | --- | --- | --- |
-| Integrate single-cell and single-nucleus data | [Study workflow](docs/pipeline.md) | [Reference construction and annotations](software/Study_scripts/HiMOHub_step8/README.md) |
-| Identify inflammatory programs | [Local factor models](software/Study_scripts/HiMOHub_step9/README.md) · [Cross-study families](software/Study_scripts/HiMOHub_step10/README.md) | [Recompute the 85 programs from aggregate inputs](software/Study_scripts/HiMOHub_step13/README.md) |
-| Reproduce a reported result | [Numerical checks](docs/REPRODUCE.md) · [Source workbooks](software/Study_scripts/Source_workbooks.md) | [Figure and script index](software/Study_scripts/HiMOHub_step56/figures.tsv) |
-| Run the portal | [Offline example](web/FRONTEND.md) · [Server setup](web/README.md) | [Browser applications](web/frontend.tsv) · [API](web/HiMOHub_step30/portal31/server31.py) · [Data builders](web/BUILD_DATA.md) |
-| Trace a HiMOAgent response | [Question benchmark](software/Benchmark29/README.md) | [Agent engine](web/HiMOHub_step29/agents29/engine29.py) · [Evidence retrieval](web/HiMOHub_step426/agent/evidence426.py) |
+| Integrate single-cell and single-nucleus data | [Study workflow](docs/pipeline.md) | [Reference construction and annotations](software/analysis/reference_atlas/README.md) |
+| Identify inflammatory programs | [Local factor models](software/analysis/program_discovery/README.md) · [Cross-study families](software/analysis/program_families/README.md) | [Recompute the 85 programs from aggregate inputs](software/analysis/program_catalog/README.md) |
+| Reproduce a reported result | [Numerical checks](docs/REPRODUCE.md) · [Source workbooks](software/analysis/Source_workbooks.md) | [Figure and script index](software/analysis/publication_figures/figures.tsv) |
+| Run the portal | [Offline example](web/FRONTEND.md) · [Server setup](web/README.md) | [Browser code](web/frontend/) · [Routes](web/frontend.tsv) · [API](web/backend/portal31/server31.py) · [Data builders](web/BUILD_DATA.md) |
+| Trace a HiMOAgent response | [Question benchmark](software/Benchmark29/README.md) | [HiMOAgent modules](web/HiMOAgent/) · [Benchmark engine](web/clinical_and_agent_studies/agents29/engine29.py) · [Evidence retrieval](web/agent_tools/agent/evidence426.py) |
 
 Use `python3 -B tools/check_source.py` to verify the release files and source indexes. The included examples work offline. The full atlas build and live catalog require [external inputs](docs/data.md).
 
@@ -74,7 +76,7 @@ python3 -B -m unittest discover -s tests -v
 python3 -B tools/score_demo.py > synthetic_scores.tsv
 ```
 
-The check prints the atlas counts and the results above. In the demo, the interferon scores should be **4.1045014** and **2.2000233**. For the six offline analyses, use the [pinned Python 3.13 environment](requirements.txt) and the [step-by-step reproduction guide](docs/REPRODUCE.md).
+The check prints the atlas counts and the results above. In the demo, the interferon scores should be **4.1045014** and **2.2000233**. For the six offline analyses, use the [pinned Python 3.13 environment](requirements.txt) and the [reproduction guide](docs/REPRODUCE.md).
 
 ## Code and resources
 
@@ -82,7 +84,7 @@ The nine directories under [software](software/) follow the study's Supplementar
 
 | Module | Contents | Local entry point or prerequisite |
 | --- | --- | --- |
-| 1 · [Study scripts](software/Study_scripts/README.md) | Source-data checks and original analysis scripts | [Spreadsheet and upstream inputs](software/Study_scripts/INPUTS.tsv) |
+| 1 · [Study scripts](software/analysis/README.md) | Source-data checks and original analysis scripts | [Spreadsheet and upstream inputs](software/analysis/INPUTS.tsv) |
 | 2 · [MSCCR](software/MSCCR_replay/README.md) | Matched blood and intestinal measurements | [Four GEO source files](software/MSCCR_replay/tables/Clinical28_sources.tsv) |
 | 3 · [HiMOAgent](software/Benchmark29/README.md) | Questions, tool plans and scoring rules | `python3 -B tools/replay.py benchmark` |
 | 4 · [Bulk modules](software/Bulk_module_replay/README.md) | Tissue-level replication and gene-set overlap | `python3 -B tools/replay.py bulk` |

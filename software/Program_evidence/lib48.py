@@ -3,7 +3,7 @@ from collections import Counter,defaultdict
 from itertools import combinations
 import sys,csv,json,os
 import numpy as np
-W=Path(__file__).resolve().parent; R=W.parent; F=R/'HiMOHub_step47';E=F/'extra47/release';D=R/'HiMOHub_step46';A=W/'audit'
+W=Path(__file__).resolve().parent; R=W.parent; F=R/'matrix_workspace';E=F/'extra47/release';D=R/'study_models';A=W/'audit'
 def read(f):return json.loads(Path(f).read_text())
 def table(f):
  with Path(f).open() as g:return list(csv.DictReader(g,delimiter='\t'))

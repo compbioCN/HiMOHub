@@ -1,0 +1,20 @@
+suppressPackageStartupMessages({library(data.table);library(matrixStats)})
+setDTthreads(1)
+m=lapply(c("skin","blood"),function(k){
+ o=readRDS(paste0('../discovery_cohort/results/PSO_tx_',k,'/normalized.rds'))
+ ids=o$symbol;ix=which(!duplicated(ids)&!duplicated(ids,fromLast=TRUE)&!is.na(ids)&ids!='')
+ a=o$expression[ix,];rownames(a)=ids[ix];a
+})
+bg=intersect(rownames(m[[1]]),rownames(m[[2]]))
+X=do.call(cbind,lapply(m,function(y)y[bg,]))
+stopifnot(ncol(X)==360,!anyDuplicated(colnames(X)),all(is.finite(X)))
+rank=t(colRanks(X,ties.method='average'));dimnames(rank)=dimnames(X)
+s=100*(rank-.5)/nrow(X)-50
+sets=fread('scripts/programs.tsv')
+Y=fread('../assay_comparisons/integration/candidates.tsv')
+a=lapply(setNames(sets$symbols,sets$program),function(l){g=strsplit(l,' ')[[1]];setNames(rep(1,length(g)),g)})
+a$signed104=setNames(as.numeric(Y$direction),Y$gene)
+hits=lapply(a,function(v)v[names(v)%in%bg])
+scores=sapply(hits,function(h)colMeans(s[names(h),,drop=F]*h))
+fwrite(data.table(program=names(a),expected=lengths(a),common=lengths(hits),universe=length(bg),genes=sapply(hits,function(z)paste(names(z),collapse=','))),'atlas/common_genes.tsv',sep='\t')
+fwrite(data.table(sample=colnames(X),scores),file.path(Sys.getenv('S5'),'common.tsv'),sep='\t')

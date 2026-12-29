@@ -3,10 +3,11 @@
 import argparse
 import csv
 import hashlib
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-STUDY = ROOT / "software/Study_scripts"
+STUDY = ROOT / "software/analysis"
 WEB = ROOT / "web"
 
 
@@ -26,9 +27,9 @@ def paths(rows, key):
     return values
 
 
-def checksums(root):
+def checksums(root, manifest="SHA256SUMS"):
     names = set()
-    for row in (root / "SHA256SUMS").read_text(encoding="utf-8").splitlines():
+    for row in (root / manifest).read_text(encoding="utf-8").splitlines():
         expected, name = row.split("  ", 1)
         path = root / name
         require(name not in names, f"Repeated entry {name}")
@@ -41,11 +42,22 @@ def checksums(root):
     return names
 
 
+def verify_layout(names):
+    """Check paths and text together so moving a directory cannot leave stale links."""
+    obsolete = re.compile(rb"(?:HiMOHub_)?(?:steps?|phases?)[_. -]?[0-9]", re.I)
+    for name in sorted(names):
+        path = ROOT / name
+        require(not obsolete.search(name.encode()), f"Numbered work directory in {name}")
+        if path.suffix in {".md", ".py", ".sh", ".R", ".tsv", ".js", ".html", ".css", ".json"}:
+            require(not obsolete.search(path.read_bytes()), f"Old workspace reference in {name}")
+    print("Verified task names in source paths and references.")
+
+
 def verify_study(names):
-    prefix = "software/Study_scripts/"
+    prefix = "software/analysis/"
     included = {name.removeprefix(prefix) for name in names if name.startswith(prefix)}
     require(checksums(STUDY) | {"SHA256SUMS"} == included, "Study manifest differs from release")
-    rows = read_table(STUDY / "HiMOHub_step56/figures.tsv")
+    rows = read_table(STUDY / "publication_figures/figures.tsv")
     expected = {
         f"{stem}{number}"
         for stem, count in (("Fig", 8), ("EDFig", 10), ("SupFig", 35))
@@ -62,7 +74,10 @@ def verify_study(names):
 
 
 def verify_web(names):
-    included = {name.removeprefix("web/") for name in names if name.startswith("web/HiMOHub_step")}
+    included = {
+        name.removeprefix("web/") for name in names
+        if name.startswith("web/") and name.count("/") >= 2 and not name.startswith("web/demo/")
+    }
     require(
         paths(read_table(WEB / "source.tsv"), "path") == included, "Web source manifest differs"
     )
@@ -84,6 +99,10 @@ def main():
     args = parser.parse_args()
     names = checksums(ROOT)
     print(f"Verified {len(names)} file hashes.")
+    verify_layout(names)
+    for manifest in sorted((ROOT / "software").glob("*/SHA256SUMS*")):
+        if manifest.parent != STUDY:
+            checksums(manifest.parent, manifest.name)
     verify_study(names)
     verify_web(names)
     if args.compile:

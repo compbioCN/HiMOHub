@@ -60,7 +60,7 @@ def build():
     summary['analysis']=summary.analysis.replace({'skin LS minus NL':'Lesional minus nonlesional'})
     def add(name,d,blurb,color,custom=None):
         t=d.copy()
-        for col,ds in {'source_id':src,'endpoint':endpoints,'subset':{'Added unused':'Added outside primary rosters','Added outside steps 10, 27, 28, 40':'Added outside all four rosters','Added':'New clinical linkage','Earlier':'Earlier comparisons'},'cluster':{'MonoMac':'Monocytes and macrophages','Total':'All captured populations','B':'B cells','T':'T cells','DC':'Dendritic cells','ILC':'Innate lymphoid cells','NK':'Natural killer cells','OPC':'Oligodendrocyte precursors'},'modality':{'cell':'scRNA-seq','nucleus':'snRNA-seq'},'test':{'pair':'S100A8 and S100A9'}}.items():
+        for col,ds in {'source_id':src,'endpoint':endpoints,'subset':{'Added unused':'Added outside primary rosters','Additional donor comparisons outside the discovery and tissue analyses':'Added outside all four rosters','Added':'New clinical linkage','Earlier':'Earlier comparisons'},'cluster':{'MonoMac':'Monocytes and macrophages','Total':'All captured populations','B':'B cells','T':'T cells','DC':'Dendritic cells','ILC':'Innate lymphoid cells','NK':'Natural killer cells','OPC':'Oligodendrocyte precursors'},'modality':{'cell':'scRNA-seq','nucleus':'snRNA-seq'},'test':{'pair':'S100A8 and S100A9'}}.items():
             if col in t:t[col]=t[col].replace(ds)
         if 'record' in t:
             t['record']=['U%02d'%int(v) for v in t.record]

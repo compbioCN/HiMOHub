@@ -1,0 +1,23 @@
+Stage	Relative location	Required mapping or prior product
+Standalone	Fig1.xlsx, Fig3.xlsx, EDFig5.xlsx, SupFig20.xlsx, SupFig4.xlsx, SupFig7.xlsx, SupFig11.xlsx, SupFig15.xlsx	Published figure source workbooks. Pass the directory as the command line argument.
+Source lookup	source_registry/tables	manifest.tsv maps file_id to source path and project. file_index.tsv maps projects and name to original_path. geo_samples.tsv.gz maps study and sample keys to donor and biosample fields and characteristics_json. Regenerate local file locations.
+Array conversion	study_harmonization/bulk	array_map.tsv.gz maps array probes to gene symbols.
+Atlas	reference_atlas/release	HiMOHub.h5ad archive, clusters.tsv, analysis_rows.npy, units.tsv, measured_genes.npz and mapped expression shards. Row selection must match figure_selection.py.
+Atlas	reference_atlas/core	genes.tsv gives expression column order. ensembl.tsv maps gene to id. Maintain source feature indices and count flags.
+Annotation	reference_atlas/report	Atlas_subtypes_named_key.tsv provides lineage and named cluster keys.
+Eligibility	cohort_design	screen_lineage.tsv and screen_cluster.tsv contain project and min_arm. blueprint/audit/sc.tsv and projects.tsv require the original block mapping. Disease exclusions also use cohort_inventory/inventory/diseases.tsv.
+Discovery	program_discovery/discovery	Population arrays, pseudobulk matrices, selected strata, units.tsv.gz and counts per source. Generate from mapped archives or stage these products directly.
+Programs	program_families/atlas	foundation/strata_clinical.tsv.gz and all_rows_lineage.tsv.gz map uid and unit to donor, study, site, assay, depth and lineage. Supply the sparse strata matrices and membership.tsv with the original discovery block keys.
+Bulk projection	program_discovery/evaluation/bulk	Expression matrices and sample design from the screened bulk collection. Preserve the study index and expression scale used by program catalog transfer.
+Bulk projection	program_catalog/coordination	arm_definitions.tsv with case and comparator assignments.
+Spatial	multiomics/ecology	signatures.tsv and cell_meta.tsv. regulatory evidence also reads study_atlas/multi/spatial_moran.tsv and study_harmonization/multi/gland_positions.tsv and gland_donors.tsv.
+Program labels	regional_validation/landscape and cellular_landscape/landscape	catalog.tsv requires the ordered signature, short name and gene list separated by vertical bars. Preserve historical program keys.
+Sample linkage	tissue_niches	follow/private/meta.pkl and expression/private/clinical.pkl are study and specimen tables. holdout/data/cd.pkl contains the mapped anatomical sites and donor links used by clinical analyses.
+Exposure and follow-up	cellular_landscape	phenotype/private/IBD.pkl, follow23/private/sources.pkl and core23/private/study.pkl hold aligned source matrices and visit tables. core27/public/Source27_bulk_genes.tsv carries common panel definitions.
+Subset counts	cellular_landscape/perstudy and cellular_landscape/design/public	Named profile matrices and clusters.tsv, matched to the reference atlas row order.
+MSCCR	response_endotypes/clinical28/private	GSE193677_MSCCR_Biopsy_counts.txt.gz and GSE193677_series_matrix.txt.gz. Stage GSE186507 blood counts and metadata in file_index.tsv. Extract and model create inputs.pkl and models.pkl for subsequent stages.
+Matched gene lists	response_endotypes/core28/public	Transfer28_matchedgenes.tsv from bridge uses the locked endotypes28/public/Gradient28_tree.tsv.
+Cell and donor tests	response_endotypes/modules28/private	data.pkl and pairs.pkl from prepare. Both are needed for clinical and agent triplet.
+UC follow-up	clinical_and_agent_studies/clinical29/private	Stage GSE73661.txt.gz, GSE150961_series_matrix.txt.gz and GSE150961_Raw_Counts.txt.gz as expected by longitudinal.py. Map additional archived GEO files through file_index.tsv.
+
+Supplementary Table 2	Additional_checks	Input tables are provided with the offline replay scripts.

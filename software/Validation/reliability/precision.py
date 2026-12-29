@@ -1,10 +1,10 @@
 """Recompute panel precision in split counts and disjoint gene sets. No matrices exported."""
 import sys
 from stats55 import *
-R=D.parents[1];C=R/'HiMOHub_step40/core'
+R=D.parents[1];C=R/'shared_response_figures/core'
 sys.path.insert(0,str(C))
 from inputs import sc,roster
-assert len(np.load(R/'HiMOHub_step8/release/analysis_rows.npy',mmap_mode='r'))==23031807
+assert len(np.load(R/'reference_atlas/release/analysis_rows.npy',mmap_mode='r'))==23031807
 assert sc.x.modality.eq('cell').all()
 arms=pd.read_table(C/'public/contrast_genes.tsv').query('eligible').copy()
 a=pd.read_table(C/'public/contrast_sources.tsv')

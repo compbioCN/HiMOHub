@@ -1,15 +1,15 @@
-"""Select source-disjoint donor triads from the pre-existing Step 8 atlas, without inspecting expression scores."""
+"""Select source-disjoint donor triads from the pre-existing reference atlas, without inspecting expression scores."""
 from pathlib import Path
 import json,itertools,sys
 import numpy as np
 import pandas as pd
 D=Path(__file__).resolve().parent
 R=D.parents[1]
-M=R/'HiMOHub_step8/release'
-N=R/'HiMOHub_step9/discovery'
-X=R/'HiMOHub_step10/atlas'
+M=R/'reference_atlas/release'
+N=R/'program_discovery/discovery'
+X=R/'program_families/atlas'
 F=X/'foundation'
-C=R/'HiMOHub_step40/core/public'
+C=R/'shared_response_figures/core/public'
 O=D/'public';O.mkdir(exist_ok=True)
 def read(p):return pd.read_table(p,keep_default_na=False,dtype={'unit':str,'diagnosis_code':str,'donor':str})
 def save(df,name):df.to_csv(O/(name+'.tsv'),sep='\t',index=False,float_format='%.12g')
@@ -19,24 +19,24 @@ def linked():
     h=read(F/'strata_clinical.tsv.gz'); s=read(N/'strata.tsv.gz'); u=read(M/'units.tsv')
     assert h.n.sum()==s.n.sum()==len(rows)
     keys='unit block project modality donor tissue reference_class disease diagnosis_code site treatment inflammation source_context scale'.split()
-    # Step 10 has additional curated clinical labels in some strata. Join using stratum order and validate counts.
+    # family matching has additional curated clinical labels in some strata. Join using stratum order and validate counts.
     g=s.groupby(keys,sort=False).n.sum().reset_index()
     assert len(h)==len(g)
     for k in ['unit','n','project','donor','modality','tissue']:assert (g[k].values==h[k].values).all(),k
     h=h.rename(columns={'n':'total'}).drop(columns='mapped')
     s['uid']=h.uid.values[s.groupby(keys,sort=False).ngroup().values]
-    proj=read(R/'HiMOHub_step46/release/HiMOHub30_projects.tsv').set_index('id')
+    proj=read(R/'study_models/release/HiMOHub30_projects.tsv').set_index('id')
     assert len(proj)==260
     h['id']=h.project.map(proj.reset_index().set_index('project').id)
     assert h.id.nunique()==260
-    reg=json.loads((R/'HiMOHub_step46/clinical/index/labels.json').read_text())
+    reg=json.loads((R/'study_models/clinical/index/labels.json').read_text())
     update=[62,80,99,125,129,173,179,228,233]
     for i in update:
-        k=R/f'HiMOHub_step46/clinical/index/{i}.npz'
-        if not k.exists():k=R/f'HiMOHub_step42/clinical/index/{i}.npz'
+        k=R/f'study_models/clinical/index/{i}.npz'
+        if not k.exists():k=R/f'clinical_groups/clinical/index/{i}.npz'
         m=np.load(k);dz='dx46' if 'dx46' in m else 'r_diagnosis'
         fields=reg[i]['fields']; dx=m[dz];donor=m['donor']
-        cell=np.load(R/f'HiMOHub_step27/perstudy/data/{i}/cell.npz')['row']
+        cell=np.load(R/f'cellular_landscape/perstudy/data/{i}/cell.npz')['row']
         assert len(cell)==len(dx)==len(donor)==proj.loc[i,'profiles']
         start=0
         for a in u[u.project==proj.loc[i,'project']].sort_values('start').itertuples():
@@ -61,22 +61,22 @@ def linked():
     x=h.merge(z,validate='1:m',on=['uid','unit'])
     return proj,x,s
 def audit(proj):
-    key=read(R/'HiMOHub_step40/origin/source_key.tsv')
+    key=read(R/'shared_response_figures/origin/source_key.tsv')
     aliases={b:r.source for r in key.itertuples() for b in r.blocks.split('|')}
     src=lambda b:aliases.get(b,b)
     member=set(read(X/'membership.tsv').block)
-    screen=set(read(R/'HiMOHub_step28/modules28/public/Module28_roster.tsv').block)
+    screen=set(read(R/'response_endotypes/modules28/public/Module28_roster.tsv').block)
     prior=member|screen
-    assert len(member)==40 and set(read(R/'HiMOHub_step32/work/recurrence/cells.tsv').block)<=prior
+    assert len(member)==40 and set(read(R/'figure_drawing/work/recurrence/cells.tsv').block)<=prior
     assert len(screen)==45
     a=proj[['project','source_group','diseases','profiles']].rename(columns={'source_group':'block'}).copy()
     a['source']=a.block.map(src)
     a['discovery_or_screen']=a.source.isin({src(b) for b in prior})
     a['accession']=a.project.str.split('/').str[-1]
     bulk=set()
-    for f in [R/'HiMOHub_step32/work/recurrence/bulk.tsv',C/'bulk_context_sources.tsv',C/'bulk_split_sources.tsv']:
+    for f in [R/'figure_drawing/work/recurrence/bulk.tsv',C/'bulk_context_sources.tsv',C/'bulk_split_sources.tsv']:
         bulk.update(read(f).project.str.split('/').str[-1])
-    t=R/'HiMOHub_step54/release/Submission/Supplementary_Table_8.xlsx'
+    t=R/'portal_figure/release/Submission/Supplementary_Table_8.xlsx'
     refs=pd.read_excel(t,sheet_name='Article links',keep_default_na=False)
     rec=pd.read_excel(t,sheet_name='Records',keep_default_na=False)
     def evidence(r):

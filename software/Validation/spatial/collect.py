@@ -6,10 +6,10 @@ import pandas as pd
 from scipy import sparse
 D=Path(__file__).resolve().parent
 ROOT=D.parents[1]
-spec=importlib.util.spec_from_file_location('analysis_48',ROOT/'HiMOHub_step48/spatial/analyze.py')
+spec=importlib.util.spec_from_file_location('analysis_48',ROOT/'donor_contrasts/spatial/analyze.py')
 an=importlib.util.module_from_spec(spec)
 spec.loader.exec_module(an)
-P=pd.read_excel(ROOT/'HiMOHub_step54/release/Submission/Source_Data/Fig4.xlsx',sheet_name='A program names')
+P=pd.read_excel(ROOT/'portal_figure/release/Submission/Source_Data/Fig4.xlsx',sheet_name='A program names')
 P['cosmx']=['|'.join(sorted(set(t.split('|'))&an.common)) for t in P.genes]
 P['common_n']=[len(set(t.split('|'))&an.common) for t in P.genes]
 P['eligible']=P.common_n>=5
@@ -18,7 +18,7 @@ print(P[['label','common_n','cosmx']].to_string(index=False),flush=True)
 def save(df,name):
     df.to_csv(D/(name+'.tsv'),index=False,sep='\t',na_rep='NA')
 def collect_cosmx():
-    manifest=pd.read_table(ROOT/'HiMOHub_phase1/tables/manifest.tsv')
+    manifest=pd.read_table(ROOT/'source_registry/tables/manifest.tsv')
     files={Path(t.path).name:t.path for t in manifest.itertuples() if t.projects in ['GEO/'+p for p in an.STUDIES]}
     protein=pd.read_table(an.IF/'cells.tsv.gz').merge(pd.read_table(an.IF/'fields.tsv')[['id','filename']].drop_duplicates(),on='id',how='left',validate='m:1')
     src=pd.read_table(an.IF/'sources.tsv')
@@ -36,13 +36,13 @@ def collect_cosmx():
                 d.update(m.loc[z,genes].sum().astype(int).to_dict())
                 rows.append(d)
     x=pd.DataFrame(rows)
-    prior=pd.read_table(ROOT/'HiMOHub_step48/spatial/gated_counts.tsv')
+    prior=pd.read_table(ROOT/'donor_contrasts/spatial/gated_counts.tsv')
     for a,b in [('profiles','cells'),('S100A8','S100A8'),('S100A9','S100A9')]:
         assert np.array_equal(x[a].values,prior[b].values)
     assert len(x)==1082
     save(x,'cosmx')
 def collect_visium(ref=False,strict=False):
-    meta=pd.read_table(ROOT/'HiMOHub_step40/spatial/local/sections.tsv')
+    meta=pd.read_table(ROOT/'shared_response_figures/spatial/local/sections.tsv')
     meta=meta[meta.src.isin(['Duodenum','Gland','Intestine','Lung','Skin I','Skin II']) & meta.group.isin(['reference'] if ref else ['lesion','disease','external'])]
     e='KRT8 KRT18 KRT19 EPCAM KRT14 KRT5'.split()
     i='PTPRC LST1 CSF1R TYROBP AIF1 FCER1G TRAC CD79A MS4A1 CD19 BANK1'.split()
@@ -87,11 +87,11 @@ def collect_visium(ref=False,strict=False):
     save(pd.DataFrame(rows),'visium'+('_ref' if ref else '')+('_strict' if strict else ''))
     print(pd.DataFrame(inventory).groupby('study').eligible.agg(['sum','size']))
 def collect_renal():
-    K=ROOT/'HiMOHub_step9/spatial_reg/data'
+    K=ROOT/'program_discovery/spatial_reg/data'
     x=sparse.load_npz(K/'renal_matrix.npz').tocsr()
     g=pd.read_table(K/'renal_features.tsv').gene.tolist()
     obs=pd.read_pickle(K/'renal_cells.pkl.gz')
-    qc=pd.read_table(ROOT/'HiMOHub_steps34/spatial/renal_key_qc.tsv')
+    qc=pd.read_table(ROOT/'assay_comparisons/spatial/renal_key_qc.tsv')
     bad=set(qc.loc[qc.participant_labels>1,'unit'])
     assert np.array_equal(x.sum(1).A1,obs.umi)
     common=[t for t in genes if t in g]

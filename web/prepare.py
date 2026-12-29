@@ -26,7 +26,7 @@ def safe_relative(text):
     path = Path(text)
     if (
         not path.parts
-        or not re.fullmatch(r"HiMOHub_(?:step\d+|phase1)", path.parts[0])
+        or not re.fullmatch(r"[A-Za-z][A-Za-z0-9_]*", path.parts[0])
         or any(part.startswith(".") for part in path.parts)
         or "\\" in text
     ):
@@ -42,7 +42,7 @@ def resources():
             path = safe_relative(row["path"])
             if (
                 path.suffix.lower() not in DATA
-                and str(path) != "HiMOHub_step67/workbook/Program_landscape.html"
+                and str(path) != "single_cell/workbook/Program_landscape.html"
             ):
                 raise ValueError(f"Invalid data type in {manifest} for {path}")
             size = int(row["bytes"])
@@ -100,7 +100,7 @@ def stage(output, data_root, extra=None, check=False):
         dst = output / rel
         dst.parent.mkdir(parents=True, exist_ok=True)
         dst.symlink_to(src.resolve(strict=True))
-    kernel = output / "HiMOHub_step30/portal/partners30.cpp"
+    kernel = output / "backend/portal/partners30.cpp"
     subprocess.run(
         [
             "c++",
@@ -119,14 +119,14 @@ def stage(output, data_root, extra=None, check=False):
         rel = safe_relative(row["path"])
         if not (output / rel).is_file():
             raise ValueError(f"Missing asset for {row['route']}: {rel}")
-    print(f"Entry point: {output / 'HiMOHub_step30/portal31/server31.py'}")
+    print(f"Entry point: {output / 'backend/portal31/server31.py'}")
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path)
     parser.add_argument(
-        "--data-root", required=True, type=Path, help="Frozen store with numbered folders"
+        "--data-root", required=True, type=Path, help="Study data store matching startup.tsv and workspace_inputs.tsv"
     )
     parser.add_argument(
         "--extra", type=Path, help="Optional trusted data-only tree for on-demand routes"

@@ -1,7 +1,7 @@
 #!/bin/bash
 set -eu
 cd "$(dirname "$0")"
-source ../../HiMOHub_step30/env.sh
+source ../../backend/env.sh
 umask 077
 export PYTHONDONTWRITEBYTECODE=1
 python overlay.py >overlay.log

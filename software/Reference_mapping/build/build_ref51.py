@@ -11,11 +11,11 @@ HERE = Path(__file__).resolve().parent
 import os
 OUT = HERE / "rebuilt"
 ROOT = Path(os.environ["HIMOHUB_DATA"]).resolve(strict=True)
-REL = ROOT / "HiMOHub_step8/release"
-S17 = ROOT / "HiMOHub_step17/study/index"
-S30 = ROOT / "HiMOHub_step30/index"
-S47 = ROOT / "HiMOHub_step47/refs"
-sys.path[:0] = [str(REL), str(ROOT / "HiMOHub_step27")]
+REL = ROOT / "reference_atlas/release"
+S17 = ROOT / "paired_tissues/study/index"
+S30 = ROOT / "backend/index"
+S47 = ROOT / "matrix_workspace/refs"
+sys.path[:0] = [str(REL), str(ROOT / "cellular_landscape")]
 from open_atlas import summary
 from perstudy import service as study
 
@@ -83,7 +83,7 @@ def cohort(ref):
 
 def projection(data, ref):
     # Expression aggregates and coordinates use exactly the same project × cluster
-    # partition. The Step 14 coordinates are study-specific and never used here.
+    # partition. The multi-omics coordinates are study-specific and never used here.
     labels = read(S30 / "labels.json")
     mapping = {r["label"]:r["key"] for p in study._DISPLAY["projects"] for r in p["subtypes"]}
     c, p, n, cols = [], [], [], []
@@ -174,7 +174,7 @@ def diseases(data, ref):
         idx = np.searchsorted(ids, encode(grp,person,sub))
         assert np.array_equal(ids[idx],encode(grp,person,sub))
         assert np.array_equal(np.bincount(idx),num)
-        # Keep a Step 17 stratum only if all rows are donor-linked cases with
+        # Keep a paired tissues stratum only if all rows are donor-linked cases with
         # the same eligible diagnosis. Do not infer codes from project titles.
         low = np.full(len(num),len(dnames),"i4")
         high = np.full(len(num),-1,"i4")

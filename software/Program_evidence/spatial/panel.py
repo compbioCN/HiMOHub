@@ -23,7 +23,7 @@ def full(m,genes,weights):
     return stats,check.counts(key,P,U,genes,a.W[a.D])
 
 def main():
-    manifest=pd.read_table(a.ROOT/'HiMOHub_phase1/tables/manifest.tsv')
+    manifest=pd.read_table(a.ROOT/'source_registry/tables/manifest.tsv')
     files={a.Path(t.path).name:t.path for t in manifest.itertuples() if t.projects in ['GEO/'+p for p in a.STUDIES]}
     protein=pd.read_table(a.IF/'cells.tsv.gz').merge(pd.read_table(a.IF/'fields.tsv')[['id','filename']].drop_duplicates(),on='id',how='left',validate='m:1')
     src=pd.read_table(a.IF/'sources.tsv')

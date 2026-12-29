@@ -2,7 +2,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const assert = require('node:assert/strict');
-const worker = require('../HiMOHub_step323/public/workcalc47.js');
+const worker = require('../frontend/workspace/workcalc47.js');
 const read = name => fs.readFileSync(path.join(__dirname, name), 'utf8');
 
 const values = worker.parse(read('protein.tsv'), 'protein');

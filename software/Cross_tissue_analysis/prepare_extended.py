@@ -3,7 +3,7 @@ import sys
 from pathlib import Path
 import numpy as np
 import pandas as pd
-here=Path(__file__).resolve().parent/'HiMOHub_step37'
+here=Path(__file__).resolve().parent/'cross_tissue'
 src=Path(sys.argv[1])
 def load(figure,sheet):
     return pd.read_excel(src/({5:'EDFig6.xlsx',6:'SupFig28.xlsx'}[figure]),sheet_name=sheet,engine='openpyxl')

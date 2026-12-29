@@ -1,0 +1,54 @@
+Original source	Retained source	Relationship
+program_history/program/art.py	program_catalog/program/art.py	Revised in later workflow
+program_history/program/dispatch.py	program_catalog/program/dispatch.py	Identical before formatting
+program_history/program/expand.py	program_catalog/program/expand.py	Identical before formatting
+program_history/program/f2.py	program_catalog/program/f2.py	Revised in later workflow
+program_history/program/f3.py	program_catalog/program/f3.py	Revised in later workflow
+program_history/program/helpers.py	program_catalog/program/helpers.py	Identical before formatting
+program_history/program/identity.py	program_catalog/program/identity.py	Identical before formatting
+program_history/program/maps.py	program_catalog/program/maps.py	Identical before formatting
+program_history/program/match.py	program_catalog/program/match.py	Identical before formatting
+program_history/program/recur.py	program_catalog/program/recur.py	Identical before formatting
+program_history/program/reports.py	program_catalog/program/reports.py	Revised in later workflow
+program_history/program/s2.py	program_catalog/program/s2.py	Revised in later workflow
+program_history/program/s3.py	program_catalog/program/s3.py	Revised in later workflow
+program_history/program/s4.py	program_catalog/program/s4.py	Revised in later workflow
+program_history/clinical/analyses.py	program_catalog/clinical/analyses.py	Identical before formatting
+program_history/clinical/audit.py	program_catalog/clinical/audit.py	Revised in later workflow
+program_history/clinical/check.py	program_catalog/clinical/check.py	Identical before formatting
+program_history/clinical/cross.py	program_catalog/clinical/cross.py	Revised in later workflow
+program_history/clinical/detail.py	program_catalog/clinical/detail.py	Identical before formatting
+program_history/clinical/extra.py	program_catalog/clinical/extra.py	Revised in later workflow
+program_history/clinical/gut.py	program_catalog/clinical/gut.py	Revised in later workflow
+program_history/clinical/members.py	program_catalog/clinical/members.py	Identical before formatting
+program_history/clinical/reverse.py	program_catalog/clinical/reverse.py	Identical before formatting
+program_history/clinical/shared.py	program_catalog/clinical/shared.py	Identical before formatting
+program_history/clinical/skin.py	program_catalog/clinical/skin.py	Identical before formatting
+program_history/clinical/style.py	program_catalog/clinical/style.py	Revised in later workflow
+program_history/clinical/transfer.py	program_catalog/clinical/transfer.py	Identical before formatting
+program_history/clinical/tx.py	program_catalog/clinical/tx.py	Revised in later workflow
+program_history/tissue/common.py	program_catalog/tissue/common.py	Revised in later workflow
+program_history/tissue/confirmations.py	program_catalog/tissue/confirmations.py	Identical before formatting
+program_history/tissue/context.py	program_catalog/tissue/context.py	Revised in later workflow
+program_history/tissue/detail.py	program_catalog/tissue/detail.py	Revised in later workflow
+program_history/tissue/genetic.py	program_catalog/tissue/genetic.py	Revised in later workflow
+program_history/tissue/immune.py	program_catalog/tissue/immune.py	Revised in later workflow
+program_history/tissue/index_panels.py	program_catalog/tissue/index_panels.py	Revised in later workflow
+program_history/tissue/kidney.py	program_catalog/tissue/kidney.py	Revised in later workflow
+program_history/tissue/lineage.py	program_catalog/tissue/lineage.py	Identical before formatting
+program_history/tissue/local.py	program_catalog/tissue/local.py	Revised in later workflow
+program_history/tissue/multi.py	program_catalog/tissue/multi.py	Identical before formatting
+program_history/tissue/oral11.py	program_catalog/tissue/oral11.py	Revised in later workflow
+program_history/tissue/regulation.py	program_catalog/tissue/regulation.py	Identical before formatting
+program_history/tissue/source.py	program_catalog/tissue/source.py	Identical before formatting
+program_history/tissue/spot.py	program_catalog/tissue/spot.py	Identical before formatting
+program_history/core/art.py	program_catalog/core/art.py	Identical before formatting
+program_history/core/bulk.py	program_catalog/core/bulk.py	Identical before formatting
+program_history/core/draw.py	program_catalog/core/draw.py	Identical before formatting
+program_history/core/evidence.py	program_catalog/core/evidence.py	Revised in later workflow
+program_history/core/front.py	program_catalog/core/front.py	Revised in later workflow
+program_history/core/info.py	program_catalog/core/info.py	Identical before formatting
+program_history/core/pairs.py	program_catalog/core/pairs.py	Identical before formatting
+program_history/core/rec.py	program_catalog/core/rec.py	Identical before formatting
+program_history/core/support.py	program_catalog/core/support.py	Revised in later workflow
+program_history/core/twelve.py	program_catalog/core/twelve.py	Revised in later workflow

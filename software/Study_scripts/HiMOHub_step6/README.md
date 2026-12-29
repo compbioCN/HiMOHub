@@ -1,9 +1,0 @@
-# Step 6 | Program discovery and transfer
-
-This historical analysis fits four-lineage reference programs and a separate skin model. The repository includes the [53 atlas panels](atlas/programs.tsv), [four skin panels](skin/programs.tsv), [skin feature universe](skin/background.txt), [source file checksums](skin/inputs.tsv) and [eight earlier gene sets](scripts/programs.tsv). The skin reader in skin/expr.R also provides the R preamble used by Step 7 and Step 10. Keep that file intact.
-
-Run `bash run.sh --all` from a private copy with the original sibling project layout. The reference branch assigns comparison classes and checks cohort overlap. The epithelium branch evaluates composition, expression and serum evidence. The skin branch stages matrices, matches visits, fits and transfers programs, then checks sensitivity. The scripts directory contains the discovery, disjoint-sample, transfer, coordination and replication analyses. The `--report` option requires matching prior outputs.
-
-The original reconstruction requires Phase 1 metadata and source files, Phase 2 design tables, Phase 3, 3b and 3_final analysis directories, and the [Step 5](../HiMOHub_step5/README.md) staged inputs and comparison tables. The pseudobulk readers need counts.npz, pseudobulk.tsv, features.tsv.gz, summary.tsv and qc.tsv in each job directory. Excluded local files include the subject and specimen tables, fitted matrices and SQLite databases. Generated records should stay in a private workspace.
-
-Use Python 3.11+ with NumPy, SciPy, h5py and openpyxl, and R with data.table, matrixStats, edgeR and limma. The optional historical PDF export uses Node.js and Playwright Chromium. These scripts retain the original cohorts and reporting conventions. Use [Step 8](../HiMOHub_step8/README.md) for current single-cell and single-nucleus selection.

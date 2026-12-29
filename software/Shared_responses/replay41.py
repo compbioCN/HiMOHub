@@ -6,7 +6,7 @@ import numpy as np
 import pandas as pd
 from scipy import stats
 
-D = Path(__file__).resolve().parent / "HiMOHub_step40"
+D = Path(__file__).resolve().parent / "shared_response_figures"
 bh = stats.false_discovery_control
 pair = ["first", "second"]
 

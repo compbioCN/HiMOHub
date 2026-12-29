@@ -10,7 +10,7 @@ import numpy as np
 
 OUT=Path(__file__).resolve().parent
 HOME=OUT.parents[1]
-ST=HOME/'HiMOHub_step48/spatial'
+ST=HOME/'donor_contrasts/spatial'
 spec=importlib.util.spec_from_file_location('analysis_48', ST/'analyze.py')
 an=importlib.util.module_from_spec(spec)
 spec.loader.exec_module(an)
@@ -28,7 +28,7 @@ def main():
     fovs=select(alloc,counts)
     save(alloc,'specimens')
     save(counts,'fields')
-    manifest=pd.read_table(HOME/'HiMOHub_phase1/tables/manifest.tsv')
+    manifest=pd.read_table(HOME/'source_registry/tables/manifest.tsv')
     files={Path(t.path).name:t.path for t in manifest.itertuples() if t.projects in ['GEO/'+p for p in [SK,UC]]}
     protein=pd.read_table(an.IF/'cells.tsv.gz').merge(pd.read_table(an.IF/'fields.tsv')[['id','filename']].drop_duplicates(),on='id',how='left',validate='m:1')
     src=pd.read_table(an.IF/'sources.tsv')

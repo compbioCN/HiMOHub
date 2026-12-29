@@ -23,7 +23,7 @@ ICAM1-associated program in the text.
 
 ### Analysis files
 
-The HiMOHub_step40 directory contains the original statistical analysis
+The shared_response_figures directory contains the original statistical analysis
 scripts and selected tab-separated aggregate outputs. File names in the
 scripts follow the analysis workspace. Figures 4, 6, 7 and 8 and Extended
 Data Fig. 8 use these analyses. Additional results are in Supplementary
@@ -41,8 +41,8 @@ Table 6 and the corresponding figure source data.
   conditions for their joint test.
 
 Reanalysis from primary data needs earlier processing steps, including
-the 23,031,807 named profiles selected in Step 8, lineage pseudobulk
-matrices, the Step 28 screen module, the Step 13 transfer module, aligned
+the 23,031,807 named profiles selected in reference atlas, lineage pseudobulk
+matrices, the response endotype screen module, the program catalog transfer module, aligned
 spatial sections, the longitudinal clinical data and derived matrices.
 The archive excludes individual records, cached matrices and plotting scripts.
 The upstream inputs and study accessions are described in the Methods and

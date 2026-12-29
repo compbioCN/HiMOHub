@@ -2,7 +2,7 @@
 
 ## Portable files
 
-The local mapper reads the frozen expression reference, class-specific case references, annotations and program definitions from this archive. It has no dependency on the author data tree. All coordinates refer to the global Step 8 UMAP.
+The local mapper reads the frozen expression reference, class-specific case references, annotations and program definitions from this archive. It has no dependency on the author data tree. All coordinates refer to the global reference atlas UMAP.
 
 | Resource | Origin and contents |
 |---|---|
@@ -30,11 +30,11 @@ Run `python -B replay.py` from the extracted package. The script verifies every 
 
 The two Python files in this directory record the author-side procedure. They are provided for inspection and for rebuilding with separately reconstructed HiMOHub study indices. The full input matrices and intermediate indices are outside this archive. Set the environment variable `HIMOHUB_DATA` to the existing directory containing the following analysis releases. The public accession list alone does not recreate these curated intermediate files.
 
-- `HiMOHub_step8/release` contains the expression archive and shards, named analysis row indices, read-only summary views and measured feature masks.
-- `HiMOHub_step27/perstudy` contains the project index, feature universe, marker labels and assay coverage. Its project-level sparse inputs derive from the filtered Step 8 rows.
-- `HiMOHub_step17/study/index` contains the verified row indices, group and donor codes, subtype partitions and aggregate program sums.
-- `HiMOHub_step30/index` contains the disease catalogue, labels and measured expression totals for every project and cluster.
-- `HiMOHub_step47/refs` contains the fixed marker panel, consensus program lists, expression totals and measured denominators.
+- `reference_atlas/release` contains the expression archive and shards, named analysis row indices, read-only summary views and measured feature masks.
+- `cellular_landscape/perstudy` contains the project index, feature universe, marker labels and assay coverage. Its project-level sparse inputs derive from the filtered reference atlas rows.
+- `paired_tissues/study/index` contains the verified row indices, group and donor codes, subtype partitions and aggregate program sums.
+- `backend/index` contains the disease catalogue, labels and measured expression totals for every project and cluster.
+- `matrix_workspace/refs` contains the fixed marker panel, consensus program lists, expression totals and measured denominators.
 
 From this package's root run the following commands with assertions enabled. The scripts require NumPy, SciPy and h5py, and read the supplied HiMOHub study service and atlas reader.
 

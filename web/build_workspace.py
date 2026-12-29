@@ -1,6 +1,6 @@
 """Materialize the matrix worker's public examples in a prepared portal tree.
 
-Pass a directory containing the HiMOHub_step* folders. Input checksums pin the
+Pass a directory containing the portal data folders. Input checksums pin the
 browser reference and eight public examples to this release. No submitted files
 or results are needed. Network access is optional and always explicit.
 """
@@ -51,12 +51,12 @@ def read_inputs(root, fetch):
 def materialize(root, fetch=False):
     """Reproduce the worker scripts and the two historical demo aliases."""
     inputs = read_inputs(root, fetch)
-    step47 = root / "HiMOHub_step47"
-    step50 = root / "HiMOHub_step50"
-    examples = step50 / "examples"
-    reference = inputs[step47 / "refs" / "reference47.json"]
+    matrix_workspace = root / "matrix_workspace"
+    site_templates = root / "site_templates"
+    examples = site_templates / "examples"
+    reference = inputs[matrix_workspace / "refs" / "reference47.json"]
     outputs = {
-        step47 / "assets" / "refdata47.js": b"globalThis.RefData47=" + reference + b";"
+        matrix_workspace / "assets" / "refdata47.js": b"globalThis.RefData47=" + reference + b";"
     }
     for kind in KINDS:
         data = {
@@ -68,10 +68,10 @@ def materialize(root, fetch=False):
         script = ("self.demo47=" + json.dumps(data, ensure_ascii=False) + ";").encode(
             "utf-8"
         )
-        outputs[step50 / "assets" / f"demo50-{kind}.js"] = script + b"\n"
+        outputs[site_templates / "assets" / f"demo50-{kind}.js"] = script + b"\n"
         if kind in ("bulk", "cluster"):
             alias = "atlas47.js" if kind == "cluster" else "expression47.js"
-            outputs[step47 / "assets" / alias] = script
+            outputs[matrix_workspace / "assets" / alias] = script
 
     # Refuse a mismatched tree before creating any new files.
     files = {**inputs, **outputs}
@@ -91,7 +91,7 @@ def materialize(root, fetch=False):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
-        "root", type=Path, help="Portal runtime directory containing the step folders"
+        "root", type=Path, help="Portal runtime directory containing the prepared data folders"
     )
     parser.add_argument(
         "--download",

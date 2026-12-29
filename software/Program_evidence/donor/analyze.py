@@ -17,11 +17,11 @@ def arms(df):
     yield 'Tissue',df[df.compartment=='Tissue']
 def analyze():
     c,m,_=metadata()
-    c['origin_prior']=c.source_id.isin(read(path(40,'origin/source_key.tsv')).source)
+    c['origin_prior']=c.source_id.isin(read(path('shared_response_figures','origin/source_key.tsv')).source)
     c['discov_prior']=c.origin_prior | c.discovery | c.previous_multicell.ne('No') | c.legacy_DE_source
     c['class_design']=np.select([c.control_design,c.paired.eq(1)&c.reference.str.lower().str.endswith(('base','baseline','t0')),c.paired.eq(1)],['Case vs study control','Follow-up vs baseline','Paired tissue state'],'Other comparison')
     save(c,'contrasts.tsv')
-    p0=read(D/'signatures.tsv').merge(read(path(40,'origin/programs.tsv')),left_on='program',right_on='name')
+    p0=read(D/'signatures.tsv').merge(read(path('shared_response_figures','origin/programs.tsv')),left_on='program',right_on='name')
     assert len(p0)==85 and all(set(r.symbols.split('|'))==set(r.genes.split('|')) for r in p0.itertuples())
     x=pd.read_pickle(D/'private_scores.pkl')
     k=['contrast','donor','group']; y=x[x.cluster=='MonoMac'].merge(x[x.cluster=='T'],on=k,suffixes=['_M','_T'],validate='one_to_one')

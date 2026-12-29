@@ -102,7 +102,7 @@ def main():
     d['citation']=d.id.map(a.links).ne('')
     assert d[d.primary].source.is_unique and len(d[d.primary & d.canonical])==4
     # Replay a previously assessed triad as a positive implementation check, never pool it.
-    old=read(R/'HiMOHub_step28/modules28/public/Module28_roster.tsv').query("source=='GSE298578'").iloc[0]
+    old=read(R/'response_endotypes/modules28/public/Module28_roster.tsv').query("source=='GSE298578'").iloc[0]
     oid=p.index[p.project==old.project][0]
     q=x[x.id.isin([oid,*d.id])].reset_index(drop=True)
     mat=matrix(s,q); w=weights()

@@ -1,4 +1,4 @@
-"""Cross-modal localization on matched CosMx fields. Run from the Step 30 Python environment."""
+"""Cross-modal localization on matched CosMx fields. Run from the backend Python environment."""
 from pathlib import Path
 import json
 from itertools import product
@@ -9,9 +9,9 @@ from scipy import sparse, spatial, stats
 
 HERE=Path(__file__).resolve().parent
 ROOT=HERE.parents[1]
-REF=ROOT/'HiMOHub_step47/refs/reference47.json'
-SP=ROOT/'HiMOHub_step30/spatial30/data'
-IF=ROOT/'HiMOHub_step46/spatial/download'
+REF=ROOT/'matrix_workspace/refs/reference47.json'
+SP=ROOT/'backend/spatial30/data'
+IF=ROOT/'study_models/spatial/download'
 PROGS=json.loads(REF.read_text())['programs']
 STUDIES=['GSE234713','GSE283625','GSE314158']
 PROJECTS=dict(zip(STUDIES,['GSM7473682','COL-01','SKN-01']))
@@ -43,7 +43,7 @@ def coverage():
             rows.append(dict(project=p,program=pr['name'],size=len(g),measured=len(g&assay),shared=len(g&common),rna_genes='|'.join(sorted(g&assay)),common_genes='|'.join(sorted(g&common)),fluorescence='CD45|PanCK|'+('CD68' if p==STUDIES[2] else 'CD3'),specific_protein_genes='|'.join(sorted(g&({'PTPRC','CD68'} if p==STUDIES[2] else {'PTPRC'})))))
     save(pd.DataFrame(rows),'coverage')
     save(pd.DataFrame([{'gene':g,'program':name,'weight':W[name][g]} for name in [A,B] for g in genes if g in W[name]]),'genes')
-    (HERE/'reference_sha256.txt').write_text(hashlib.sha256(REF.read_bytes()).hexdigest()+'  HiMOHub_step47/refs/reference47.json\n')
+    (HERE/'reference_sha256.txt').write_text(hashlib.sha256(REF.read_bytes()).hexdigest()+'  matrix_workspace/refs/reference47.json\n')
 def read_section(k,orig,p,targets=genes):
     folder=SP/k
     mp=np.load(folder/'map.npz')
@@ -164,7 +164,7 @@ def summarize(df):
     save(out,'summary')
 def main():
     coverage()
-    manifest=pd.read_table(ROOT/'HiMOHub_phase1/tables/manifest.tsv')
+    manifest=pd.read_table(ROOT/'source_registry/tables/manifest.tsv')
     files={Path(t.path).name:t.path for t in manifest.itertuples() if t.projects in ['GEO/'+p for p in STUDIES]}
     protein=pd.read_table(IF/'cells.tsv.gz').merge(pd.read_table(IF/'fields.tsv')[['id','filename']].drop_duplicates(),on='id',how='left',validate='m:1')
     src=pd.read_table(IF/'sources.tsv')

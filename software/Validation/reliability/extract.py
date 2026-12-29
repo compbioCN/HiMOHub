@@ -3,8 +3,8 @@ from pathlib import Path
 import pandas as pd, numpy as np,itertools
 D=Path(__file__).resolve().parent
 R=D.parents[1]
-C=R/'HiMOHub_step40/core'
-assert len(np.load(R/'HiMOHub_step8/release/analysis_rows.npy',mmap_mode='r'))==23031807
+C=R/'shared_response_figures/core'
+assert len(np.load(R/'reference_atlas/release/analysis_rows.npy',mmap_mode='r'))==23031807
 a=pd.read_table(C/'public/contrast_sources.tsv')
 v=pd.read_pickle(C/'private/contrast.pkl')
 out=[]

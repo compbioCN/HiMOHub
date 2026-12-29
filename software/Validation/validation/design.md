@@ -1,5 +1,5 @@
 # Additional single-cell sources
-Retrospective design chosen after checking donor and lineage eligibility, before scores were calculated. This assesses transport outside the discovery and screening series within the Step 8 reference. It is not an independently constructed atlas.
+Retrospective design chosen after checking donor and lineage eligibility, before scores were calculated. This assesses transport outside the discovery and screening series within the atlas reference. It is not an independently constructed atlas.
 
 Retain the original T cell, monocyte/macrophage and partner design for unsorted or broadly sampled RNA studies. Reuse the original thresholds and diagnosis, treatment, fraction and depth adjustment. Select each source's largest matched trio with alphabetical tie breaking. Exclude GSE249793 (CD3-negative enrichment makes T cells unreliable), GSE268626 (isolated monocytes), GSE159354 (separate sorted fractions) and CELLxGENE 3d8d8c97 (multiple visits without a single prespecified visit in these strata). Additional noncanonical trios, including nuclei, are a separate exploratory analysis. Do not use a noncanonical alternative from an already included source.
 

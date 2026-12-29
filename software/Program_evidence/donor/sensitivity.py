@@ -1,7 +1,7 @@
 """Matched-donor intensity and allocation are distinct. Reconcile previous source rosters."""
 from analyze import *
 z=read(D/'contrasts.tsv')
-prior={p for t in ['studies','weights'] for v in read(path(27,'core27/public/Source27_'+t+'.tsv')).projects for p in v.split('|')}
+prior={p for t in ['studies','weights'] for v in read(path('cellular_landscape','core27/public/Source27_'+t+'.tsv')).projects for p in v.split('|')}
 z['pooled_prior']=z.source_id.isin(z.loc[z.project.isin(prior),'source_id'])
 x=pd.read_pickle(D/'private_scores.pkl')
 k=['contrast','donor','group']
@@ -21,7 +21,7 @@ comp=(post-base).assign(average_gap=(post.gap+base.gap)/2,n1=n[1],n2=n[0]).reset
 comp=comp[comp.control_design&comp.eligible_source&comp.n1.ge(3)&comp.n2.ge(3)]
 save(comp,'matched_contrasts.tsv')
 out=[]
-for sub,v in [('All',comp),('Added',comp[comp.added==1]),('Added outside steps 10, 27, 28, 40',comp[(comp.added==1)&~comp.discov_prior&~comp.pooled_prior])]:
+for sub,v in [('All',comp),('Added',comp[comp.added==1]),('Additional donor comparisons outside the discovery and tissue analyses',comp[(comp.added==1)&~comp.discov_prior&~comp.pooled_prior])]:
     src=v.groupby(['source_id','id'])[fields+['average_gap']].mean().groupby('source_id').mean()
     for col in src.columns:
         out.append(dict(subset=sub,endpoint=col,**test(src[col])))

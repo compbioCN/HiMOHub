@@ -10,7 +10,7 @@ ROOT=Path(__file__).resolve().parent
 read=lambda name:pd.read_table(ROOT/(name+'.tsv'))
 
 def verify():
-    ref=ROOT.parents[1]/'HiMOHub_step47/refs/reference47.json'
+    ref=ROOT.parents[1]/'matrix_workspace/refs/reference47.json'
     assert hashlib.sha256(ref.read_bytes()).hexdigest()==(ROOT/'reference_sha256.txt').read_text().split()[0]
     coverage=read('coverage')
     genes=read('genes')

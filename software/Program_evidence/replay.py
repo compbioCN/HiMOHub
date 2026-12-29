@@ -22,7 +22,7 @@ assert len(sig)==33 and sig.program.nunique()==16 and (sig['mean']>0).all()
 v=tab('donor/source_weights')
 d=tab('donor/matched_effects');assert bh(d)==30
 t=tab('donor/matched_contrasts')
-for k,sel in [('All',t),('Added',t[t.added==1]),('Added outside steps 10, 27, 28, 40',t[(t.added==1)&~t.discov_prior&~t.pooled_prior])]:
+for k,sel in [('All',t),('Added',t[t.added==1]),('Additional donor comparisons outside the discovery and tissue analyses',t[(t.added==1)&~t.discov_prior&~t.pooled_prior])]:
  src=sel.groupby(['source_id','id'])[list(d.endpoint.unique())].mean().groupby('source_id').mean()
  for row in d[d.subset==k].itertuples():
   est=src[row.endpoint]

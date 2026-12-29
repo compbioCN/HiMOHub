@@ -1,4 +1,4 @@
-"""Within-person ranking, an additional descriptive endpoint. Read site tables from Step 40."""
+"""Within-person ranking, an additional descriptive endpoint. Read site tables from shared response."""
 from pathlib import Path
 from itertools import combinations
 import pandas as pd,numpy as np
@@ -41,4 +41,4 @@ def run(data):
  r['q']=stats.false_discovery_control(r.p)
  r.to_csv(D/'regional.tsv',sep='\t',index=False,float_format='%.10g')
  print(r[(r.second=='Vascular response')].round(4).to_string(index=False))
-if __name__=='__main__':run(pd.read_pickle(D.parents[1]/'HiMOHub_step40/blood/private/scores.pkl'))
+if __name__=='__main__':run(pd.read_pickle(D.parents[1]/'shared_response_figures/blood/private/scores.pkl'))

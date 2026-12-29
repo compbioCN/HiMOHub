@@ -1,7 +1,7 @@
 from analyze import *
 import gzip,csv,re
 def metadata():
-    manifest=pd.read_table(D.parents[1]/'HiMOHub_phase1/tables/manifest.tsv')
+    manifest=pd.read_table(D.parents[1]/'source_registry/tables/manifest.tsv')
     f=manifest.loc[manifest.path.str.endswith('/GSE283945_series_matrix.txt.gz'),'path'].iloc[0]
     rows=list(csv.reader(gzip.open(f,'rt'),delimiter='\t'))
     md={}

@@ -1,0 +1,36 @@
+suppressPackageStartupMessages({library(EnsDb.Hsapiens.v86);library(rtracklayer);library(data.table)})
+setDTthreads(1);options(warn=1)
+setDTthreads(1L)
+root="../../assay_comparisons/extended"
+g=fread(file.path(root,'tables/reference19.tsv'))
+t=fread(file.path(root,'tracks.tsv'),quote='')
+t=t[project %in% paste0('GEO/GSE',c('118253','183257','255396','273008'))]
+modules=fread('../../response_endotypes/modules28/public/Module28_atlas.tsv')
+stopifnot(nrow(modules)==85)
+panel=fread('../../study_harmonization/scripts/frozen_panel.tsv')
+genes=unique(c(panel$symbol,unlist(strsplit(modules$genes,'|',fixed=TRUE))))
+g=g[symbol%in%genes]
+cat('Tracks',nrow(t),'Genes',nrow(g),'
+')
+pr=sort(GRanges(g$chr,IRanges(g$tss-999,g$tss+1001),symbol=g$symbol))
+dir.create('tracks',showWarnings=FALSE)
+one=function(i){
+ p=t$path[i];out=paste0('tracks/',t$sid[i],'.tsv')
+ if(file.exists(out) && file.size(out)>100)return('done')
+ tryCatch({
+  f=BigWigFile(p);stopifnot(seqlengths(f)[['chr1']]==249250621)
+  rr=reduce(pr,ignore.strand=T)
+  ans=.Call(rtracklayer:::BWGFile_query,p,as.character(seqnames(rr)),ranges(rr),TRUE,FALSE)
+  x=GRanges(rep(seqnames(rr),ans[[3]]),ans[[1]],score=ans[[2]])
+  v=findOverlaps(pr,x,ignore.strand=TRUE)
+  w=width(pintersect(pr[queryHits(v)],x[subjectHits(v)],ignore.strand=T))
+  z=data.table(i=queryHits(v),v=x$score[subjectHits(v)],w=w)
+  z=z[,.(signal=sum(v*w)/2001,covered=sum(w)),by=i]
+  y=data.table(i=seq_along(pr),symbol=pr$symbol);y=merge(y,z,all.x=T,by='i');y[is.na(signal),c('signal','covered'):=list(0,0)]
+  stopifnot(all(is.finite(y$signal)),max(y$covered)<=2001,any(y$covered>0))
+  fwrite(y,out,sep='\t');cat(i,basename(p),sum(y$signal),min(y$signal),max(y$signal),'\n');'ok'
+ },error=function(e){cat('error',p,conditionMessage(e),'\n');'FAIL'})
+}
+idx=c(which(!endsWith(t$project,'148403')),which(endsWith(t$project,'148403')))
+if("reverse"%in%commandArgs(TRUE))idx=rev(idx)
+print(table(unlist(parallel::mclapply(idx,one,mc.cores=5,mc.preschedule=FALSE))))
