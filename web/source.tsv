@@ -623,6 +623,7 @@ HiMOAgent/corr165/__init__.py
 HiMOAgent/cost256/compare44.py
 HiMOAgent/count213/__init__.py
 HiMOAgent/coverage228/__init__.py
+HiMOAgent/coverage342/audit.py
 HiMOAgent/coverage347/__init__.py
 HiMOAgent/coverage347/generate.py
 HiMOAgent/cross382/__init__.py

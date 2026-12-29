@@ -2,6 +2,10 @@
 import pandas as pd
 from pathlib import Path
 import sys
+
+if not __debug__:
+    raise SystemExit("Checks require assertions. Run without the -O option.")
+
 w=pd.ExcelFile(sys.argv[1])
 d=pd.read_table(Path(__file__).with_name('registrations.tsv'))
 assert d.registration.nunique()==len(d)==3151

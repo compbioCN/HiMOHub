@@ -21,22 +21,22 @@ The first column follows the Supplementary Software index in the paper. Use the 
 
 | No. | Module | Entry point and additional requirements |
 | --- | --- | --- |
-| 1 | [Study scripts](../software/analysis/README.md) | `check_source_data.py` takes a directory of eight compatible source workbooks. See [input map](../software/analysis/INPUTS.tsv) for required inputs. The archived plotting keys refer to the source release used to write each check. |
+| 1 | [Study scripts](../software/analysis/README.md) | `check_source_data.py` takes a directory of nine current source workbooks. See [input map](../software/analysis/INPUTS.tsv) for required inputs. The archived plotting keys refer to the source release used to write each check. |
 | 2 | [MSCCR](../software/MSCCR_replay/README.md) | `replay.py --input /path/to/geo` needs the four compressed GEO files listed with [checksums](../software/MSCCR_replay/tables/Clinical28_sources.tsv). Retain the original filenames. |
-| 3 | [HiMOAgent version 29](../software/Benchmark29/README.md) | `benchmark` uses the internal bilingual tests. The endpoint is correct tool execution on fixed questions. |
+| 3 | [HiMOAgent](../software/Benchmark29/README.md) | `benchmark` uses the internal bilingual tests. The endpoint is correct tool execution on fixed questions. |
 | 4 | [Bulk modules](../software/Bulk_module_replay/README.md) | `bulk` uses the four compressed tables supplied here. |
 | 5 | [Cross-tissue analysis](../software/Cross_tissue_analysis/README.md) | `cross-tissue` covers summary checks. Original association models require study-specific molecular inputs. |
-| 6 | [Shared responses](../software/Shared_responses/README.md) | `shared` uses aggregate tests for Figs. 4, 6, 7 and 8. Module 9 extends these analyses. |
-| 7 | [Lineage and spatial evidence](../software/Program_evidence/README.md) | `tools/check.py` includes the myeloid share in Fig. 3 and RNA allocation in Fig. 7. Plate rendering needs the archived workbooks, spatial inputs and local fonts. |
+| 6 | [Shared responses](../software/Shared_responses/README.md) | `shared` uses aggregate tests for Figs. 4–7. Module 9 extends these analyses. |
+| 7 | [Lineage and spatial evidence](../software/Program_evidence/README.md) | `tools/check.py` includes the myeloid share in Fig. 3 and RNA allocation in Fig. 5. Plate rendering needs the archived workbooks, spatial inputs and local fonts. |
 | 8 | [Reference mapping](../software/Reference_mapping/README.md) | `tools/score_demo.py` uses only the gene catalog. Projection requires a verified mapping reference. |
-| 9 | [Validation](../software/Validation/README.md) | `reliability` and `validation` check source-level inputs for Fig. 4. Additional code and tables cover tissue-specific spatial and regional analyses for Figs. 7 and 8. |
+| 9 | [Validation](../software/Validation/README.md) | `reliability` and `validation` check source-level inputs for Fig. 6. Additional code and tables cover tissue-specific spatial and regional analyses for Figs. 5 and 7. |
 
 ## Read the comparisons
 
 * **Lineages.** Fig. 3 uses the combined monocyte–macrophage population and T cells measured within a donor and site. The myeloid share is computed relative to these two lineages. The S100–IFN gap is measured in percentage points.
-* **Program pairs.** Fig. 4 separates the sum of two standardized scores (joint intensity) from their signed difference (relative bias). In historical tables, `PF004` denotes IFN and `PF068` or `Vascular response` denotes the ICAM1-associated program. The unadjusted mean gap in coordination narrowed after matching the scores by gene-panel agreement. The matched exact test and bootstrap interval are separate summaries.
-* **Spatial assays.** In Fig. 7, keratin-rich and CD45-high cells are compared within fields. An odds ratio above one indicates a larger S100A8/A9 fraction of the measured S100 RNA program in keratin-rich cells. Total protein abundance in whole tissue does not identify the cells that produced that protein.
-* **Clinical sites.** Fig. 8 compares intestinal sites at the same visit, weighting participants equally. `regional.tsv` lists site-ranking concordance for `combined` and `signed`. The continuous injury contrasts use [separate estimates](../software/Shared_responses/shared_response_figures/core/public/local_magnitude.tsv). Cross-sectional blood–gut associations do not establish within-person tracking over time.
+* **Program pairs.** Fig. 6 separates the sum of two standardized scores (joint intensity) from their signed difference (relative bias). In historical tables, `PF004` denotes IFN and `PF068` or `Vascular response` denotes the ICAM1-associated program. The unadjusted mean gap in coordination narrowed after matching the scores by gene-panel agreement. The matched exact test and bootstrap interval are separate summaries.
+* **Spatial assays.** In Fig. 5, keratin-rich and CD45-high cells are compared within fields. An odds ratio above one indicates a larger S100A8/A9 fraction of the measured S100 RNA program in keratin-rich cells. Total protein abundance in whole tissue does not identify the cells that produced that protein.
+* **Clinical sites.** Fig. 7 compares intestinal sites at the same visit, weighting participants equally. `regional.tsv` lists site-ranking concordance for `combined` and `signed`. The continuous injury contrasts use [separate estimates](../software/Shared_responses/shared_response_figures/core/public/local_magnitude.tsv). Cross-sectional blood–gut associations do not establish within-person tracking over time.
 
 ## Environment
 

@@ -1,0 +1,7 @@
+# Linux, CPython 3.13. Offline data builders and optional exports.
+# Use web/requirements.txt in a separate environment for the server.
+-r analysis.txt
+pyarrow==27.0.0
+xlrd==2.0.2
+reportlab==5.1.0
+defusedxml==0.7.1

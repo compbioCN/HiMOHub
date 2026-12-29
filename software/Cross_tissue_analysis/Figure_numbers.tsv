@@ -1,22 +1,21 @@
-Current figure	Earlier release	Earlier file or analysis key	Title	Source workbook
-Figure 1	38	Fig1	A reference atlas of human inflammation across tissues and molecular assays	Fig1.xlsx
-Figure 2	38	Fig2	Transcriptional programs across cell classes and their recurrence in inflamed tissues	Fig2.xlsx
-Figure 3	38	Fig3	Cell populations with recurrent interferon and S100 responses across diseases	Fig3.xlsx
-Figure 4	40	Shared	Cross-lineage coordination of joint intensity and relative bias in inflammatory responses	Fig4.xlsx
-Figure 5	38	Fig7	Reconstruction of tissue differences from cell subtype proportions	Fig5.xlsx
-Figure 6	40	Reversal	An IL1R2-associated program reverses its ranking across myeloid lineages in blood and tissue	Fig6.xlsx
-Figure 7	40	Spatial	Spatial clustering of coordinated programs and their association with fibroblast markers	Fig7.xlsx
-Figure 8	40	Regional	Joint intensity and relative bias in regional injury, circulating responses and clinical outcomes	Fig8.xlsx
-Extended Data Fig. 1	38	EDFig1	Lineage markers in cells and nuclei	EDFig1.xlsx
-Extended Data Fig. 2	38	EDFig2	Evidence for 85 expression programs	EDFig2.xlsx
-Extended Data Fig. 3	38	Fig4	Coordination of transcriptional programs across cell lineages	EDFig3.xlsx
-Extended Data Fig. 4	38	Fig5	Continuous scores capture variation in program expression across diseases	EDFig4.xlsx
-Extended Data Fig. 5	38	Fig6	Relative expression of programs in myeloid cells and T cells across tissues	EDFig5.xlsx
-Extended Data Fig. 6	38	EDFig5	Lineage differences in synovial chromatin accessibility and genetic associations in inflammatory bowel disease	EDFig6.xlsx
-Extended Data Fig. 7	38	Fig8	Shared changes in skin and gut proteins and paired measurements of serum proteins and intestinal RNA	EDFig7.xlsx
-Extended Data Fig. 8	40	Blood	Intestinal and blood RNA differ in their associations with local inflammatory activity	EDFig8.xlsx
-Extended Data Fig. 9	38	EDFig8	Microscopic intestinal activity during endoscopic remission	EDFig9.xlsx
-Extended Data Fig. 10	38	EDFig10	Tracing the S100 response from cell populations to clinical samples in HiMOHub	EDFig10.xlsx
+Manuscript figure	Analysis archive	Internal file or analysis key	Title	Source workbook
+Figure 1	38	Fig1	A multi-omic reference atlas of human inflammation	Fig1.xlsx
+Figure 2	38	Fig2	Recurrent transcriptional programs across inflammatory diseases	Fig2.xlsx
+Figure 3	38; 38	Fig3; EDFig5	The S100 program shows a stronger myeloid preference than the interferon program in both controls and cases	Fig3.xlsx
+Figure 4	38; 40	Fig7; Reversal	Cell composition shapes tissue-specific inflammatory programs	Fig4.xlsx
+Figure 5	40; 38	Spatial; Fig8	S100A8 and S100A9 proteins increase in skin and colon despite differences in the cellular distribution of their transcripts	Fig5.xlsx
+Figure 6	40	Shared	The balance of IFN and ICAM1-associated responses across immune lineages	Fig6.xlsx
+Figure 7	40	Regional	Local intestinal injury and the balance of IFN and ICAM1-associated responses in gut and blood	Fig7.xlsx
+Extended Data Fig. 1	38	EDFig1	Lineage marker enrichment in single cells and nuclei	EDFig1.xlsx
+Extended Data Fig. 2	38	EDFig10	Tracing the S100 response from cell populations to clinical samples in HiMOHub	EDFig2.xlsx
+Extended Data Fig. 3	38	EDFig2	Evidence for 85 expression programs	EDFig3.xlsx
+Extended Data Fig. 4	38	Fig6	Relative expression of programs in myeloid cells and T cells across tissues	EDFig4.xlsx
+Extended Data Fig. 5	38	EDFig5	Lineage differences in synovial chromatin accessibility and genetic associations in inflammatory bowel disease	EDFig5.xlsx
+Extended Data Fig. 6	38	Fig8	Shared changes in skin and gut proteins and paired measurements of serum proteins and intestinal RNA	EDFig6.xlsx
+Extended Data Fig. 7	38	Fig5	Continuous scores capture variation in program expression across diseases	EDFig7.xlsx
+Extended Data Fig. 8	38	Fig4	Coordination of transcriptional programs across cell lineages	EDFig8.xlsx
+Extended Data Fig. 9	40	Blood	Intestinal and blood RNA differ in their associations with local inflammatory activity	EDFig9.xlsx
+Extended Data Fig. 10	38	EDFig8	Microscopic intestinal activity during endoscopic remission	EDFig10.xlsx
 Supplementary Fig. 1	38	SupFig1	Tissue responses across sequencing and microarray studies	SupFig1.xlsx
 Supplementary Fig. 2	38	SupFig2	Expression changes that recur within defined cell populations	SupFig2.xlsx
 Supplementary Fig. 3	38	SupFig3	A circulating IFN axis and concurrent lupus serology	SupFig3.xlsx
@@ -50,3 +49,5 @@ Supplementary Fig. 30	38	EDFig9	Mucosal gene expression over 52 weeks in ulcerat
 Supplementary Fig. 31	40	C1Q	Contribution of C1QB and C1QC to the spatial association between an IL1R2-associated program and fibroblast markers	SupFig31.xlsx
 Supplementary Fig. 32	40	MapA	Expression and evidence across 85 atlas programs, first part	SupFig32.xlsx
 Supplementary Fig. 33	40	MapB	Expression and evidence across 85 atlas programs, second part	SupFig33.xlsx
+Supplementary Fig. 34	Source data	SupFig34	Gene panels, promoter methylation and spatial distribution of inflammatory responses	SupFig34.xlsx
+Supplementary Fig. 35	Source data	SupFig35	Multi-omics analysis, reference mapping and HiMOAgent queries	SupFig35.xlsx

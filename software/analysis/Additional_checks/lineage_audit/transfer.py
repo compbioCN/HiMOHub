@@ -1,4 +1,4 @@
-"""Exploratory Extended Data Fig. 5 extension. Train a ranking of programs by their M:T allocation without any discovery sources from the query anatomical group. Test per source in the existing holdout. Signed tests use only study sources as replication units."""
+"""Exploratory Extended Data Fig. 4 extension. Train a ranking of programs by their M:T allocation without any discovery sources from the query anatomical group. Test per source in the existing holdout. Signed tests use only study sources as replication units."""
 from audit import *
 from collections import Counter
 mask={'UTY','USP9Y','ZFY','TTTY14','TBL1Y','RPS4Y1','DDX3Y','XIST','PRKY','TXLNGY','TSIX','NLGN4Y','KDM5D','EIF1AY','TTTY10','LINC00278'}

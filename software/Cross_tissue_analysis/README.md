@@ -1,29 +1,27 @@
-# HiMOHub supplementary software 5
+# Cross-tissue analysis
 
-> **Version guide.** Figure numbers in this module follow an earlier software archive. For the current panel assignments and required inputs, see the [analysis guide](../../docs/analysis.md).
+Supplementary Software 5 provides aggregate checks and the original plotting scripts for tissue composition, protein changes, chromatin accessibility, spatial measurements and metabolism. The [52-figure index](../analysis/publication_figures/figures.tsv) identifies the panels contributed by each script. The historical PDF names below are the names the commands actually write.
 
-## Cross-tissue analysis
-
-This archive contains the analysis and plotting scripts for one main figure, two extended data figures and four supplementary figures. It supports independent checks from aggregate inputs. The full analysis requires reconstruction of study-specific inputs from the original sources. No participant-level matrices, visits, donor identifiers, specimen rows, maps of individual sections, credentials, collection scripts or fonts are distributed here. No script requests data over the network.
+To run the aggregate checks in a temporary directory, use `python -B tools/replay.py cross-tissue` from the repository root. Full model fitting requires the original study-specific inputs. Participant-level matrices, donor identifiers, individual section maps and fonts are excluded.
 
 ## Environment and directory layout
 
-Use the directory containing this README as the project root. Preserve the relative layout. cross_tissue holds the analysis modules. source_tables holds the combined figure now labeled Extended Data Fig. 7 and Supplementary Figs. 23 and 24. Smaller sibling directories supply gene lists, module definitions, summary slopes and local promoter helpers. File names and folder names are case sensitive.
+Run the commands below from a writable copy of `software/Cross_tissue_analysis`. Preserve the relative layout. The `cross_tissue` directory holds the analysis modules. The `source_tables` directory contains plotting code for the protein comparisons and Supplementary Figs. 23 and 24. Smaller sibling directories supply gene lists, module definitions, summary slopes and local promoter helpers. Names are case sensitive.
 
 The numerical checks used Python 3.13.11 on Linux. requirements.txt records the installed package versions. Plotting requires licensed Arial regular and bold files named ARIAL.TTF and ARIALBD.TTF in a local folder. Set ARIAL_DIR to the absolute path of that folder. Use MPLBACKEND=Agg on a headless machine. The optional peak extraction step uses R 4.5.3 with EnsDb.Hsapiens.v86 2.99.0, rtracklayer 1.64.0 and data.table 1.17.8. It calls an internal rtracklayer function and uses Linux multiprocessing.
 
 ## Checks with the supplied aggregates
 
-Work from a fresh copy. From the root, verify SHA256SUMS.txt before rerunning plots. Recomputed tables may differ in serialization. Scripts write outputs in their own directories.
+Verify the module checksum file before rerunning plots. Recomputed tables may differ in serialization. Scripts write outputs in their own directories.
 
 ```sh
 sha256sum -c SHA256SUMS.txt
-python check_results.py
+python -B check_results.py
 ```
 
 The numerical check verifies the 498 one-to-one protein matches, 15 concordant hits, 250 complete directional tests and the heatmap column map. It recomputes four gene-level permutation tests with 200,000 draws each. It checks the coefficients of the paired contrasts and multiple-testing adjustments. It repeats directional tests on 1,242 proteins and 184 metabolites from assay-level case–control estimates. It also checks selected spatial, lung and metabolic adjustments and the number of genes with strict colocalization support. These checks do not refit patient-level models or establish independent clinical replication.
 
-Five figures can be redrawn directly after setting ARIAL_DIR.
+The following commands produce five historical PDF files from the supplied aggregates. Set `ARIAL_DIR` first.
 
 ```sh
 export MPLBACKEND=Agg
@@ -34,19 +32,21 @@ python source_tables/supp/draw.py
 python cross_tissue/metabolism/plot.py
 ```
 
-| Manuscript figure | Relative output | Statistical inputs |
+| Current figure or panels | Original output path | Statistical inputs |
 | --- | --- | --- |
-| Fig. 7 | cross_tissue/organ/Organ_reconstruction.pdf | 59 source aggregates across 82 programs |
-| Fig. 8 | source_tables/fig8/Fig8.pdf | Skin and gut protein contrasts, RNA slopes, paired regression summaries |
-| Extended Data Fig. 5 | cross_tissue/regulation/Regulation.pdf | Chromatin scores, interaction effects and colocalization probabilities |
-| Extended Data Fig. 6 | cross_tissue/spatial/Spatial.pdf | Spatial transcriptomics, immunofluorescence and paired contrasts |
-| Supplementary Fig. 23 | source_tables/supp/SupFig23.pdf | Lung proteomic contrasts |
-| Supplementary Fig. 24 | source_tables/supp/SupFig24.pdf | Circulating protein and metabolite effects |
-| Supplementary Fig. 25 | cross_tissue/metabolism/Metabolism.pdf | Tissue regressions and circulation contrasts |
+| Figure 4A–G | `cross_tissue/organ/Organ_reconstruction.pdf` | 59 source aggregates across 82 programs |
+| Figure 5A–B and Extended Data Fig. 6 | `source_tables/fig8/Fig8.pdf` | Skin and gut protein contrasts, RNA slopes and paired regression summaries |
+| Figure 3F–G and Extended Data Fig. 5 | `cross_tissue/regulation/Regulation.pdf` | Chromatin scores, lineage differences, genetic interactions and colocalization probabilities |
+| Supplementary Fig. 28 | `cross_tissue/spatial/Spatial.pdf` | Spatial transcriptomics, immunofluorescence and paired contrasts |
+| Supplementary Fig. 23 | `source_tables/supp/SupFig23.pdf` | Lung proteomic contrasts |
+| Supplementary Fig. 24 | `source_tables/supp/SupFig24.pdf` | Circulating protein and metabolite effects |
+| Supplementary Fig. 25 | `cross_tissue/metabolism/Metabolism.pdf` | Tissue regressions and circulation contrasts |
+
+Figures 3–5 combine these results with other analyses. For Figure 3A–E, see the [cellular recurrence checks](../analysis/Additional_checks/recurrence/Methods.md) and [donor estimates](../Program_evidence/donor/). Figure 4H–I uses the [lineage analysis](../Shared_responses/README.md). Figure 5C–G uses [spatial and donor evidence](../Program_evidence/README.md) and [validation](../Validation/README.md).
 
 ### Redraw the chromatin and imaging figures with their separate source workbooks
 
-Use a fresh extraction and supply the directory containing EDFig6.xlsx and SupFig28.xlsx. The optional helper converts only the required anonymous paired observations and map columns into local plotting inputs. These rows remain outside the distributed code archive. Work on a local copy separate from a full recomputation because the helper creates reduced plotting tables.
+Pass the current Source Data directory containing `EDFig5.xlsx` and `SupFig28.xlsx`. The helper reads `A paired scores` from the first workbook and `RNA_map`, `IF_map`, `units` and `IF_specimens` from the second. It writes five reduced TSVs for drawing. Use a separate working copy because the reduced tables omit fields needed by the original model fits.
 
 ```sh
 python prepare_extended.py /path/to/Source_Data
@@ -54,7 +54,7 @@ python prepare_extended.py /path/to/Source_Data
 python cross_tissue/spatial/draw.py
 ```
 
-### Figure 5
+### Tissue reconstruction in Figure 4A–G
 
 The axes of organ/components.npz follow sources.tsv, clusters.tsv and programs.tsv in row order. W is the mean cluster fraction, C the corresponding contribution to program abundance and N the number of profiles contributing to that entry. These arrays contain source-level aggregates. The matched and additional sources represent different panels. Each cell label is a named atlas cluster.
 
@@ -70,7 +70,7 @@ python draw.py
 
 To rebuild components.npz, use build.py after recreating the reference atlas high-confidence row selection, program discovery archive index and cellular landscape count-based score and block caches from the original expression resources. The code checks 23,031,807 retained profiles and the identical row selection in the two archives. The reconstruction uses the eligible single-cell subset. It requires cellular_landscape/design/public/clusters.tsv and figure_assembly/tissue/direct_scores.tsv and programs.tsv. The companion analysis archive contains additional tissue calculations. Keep the relative paths expected in build.py. Recreate all pickle files locally from trusted inputs.
 
-### Extended Data Figure 7
+### Protein comparisons in Figure 5A–B and Extended Data Fig. 6
 
 The skinprotein folder includes the 17 contrast labels and 16 analysis blocks. prepare_heatmap.py restores the unsorted block key from the source labels. fig8.py uses the block identifiers to order Skin 1–10 and Gut 1–6, checks positive directions and missingness within each tissue, then writes the two ordered files beside Fig8.pdf. The two studies sharing the Skin 8 control group contribute one column. The intestinal RNA correlations use 12 S100 program genes per study and a shared UC protein reference.
 
@@ -78,7 +78,7 @@ To repeat the full analysis use the public UC workbook (DOI 10.1186/s12014-019-9
 
 For the paired serum analyses in protein/paired.py rebuild the cellular landscape phenotype IBD.pkl and response endotype bridge.pkl on matching rows. The models use the earliest visit with paired tissue RNA and serum, the injury score, ileal fraction, diagnosis, sex, age and study center. Reconstruct these private files locally from the IBDome release, using the companion analysis scripts for the bridge and tissue preprocessing. Regenerate the two atlas row indexes named in protein/analysis.py. The supplied paired.tsv and paired_contrasts.tsv contain regression and bootstrap summaries only.
 
-### Extended Data Figure 6
+### Chromatin and genetic evidence in Figure 3F–G and Extended Data Fig. 5
 
 Run the scripts from cross_tissue/regulation. Full recomputation requires rebuilding assay_comparisons/extended from the ATAC source projects, including summary.tsv, sample designs, feature lists, input matrices, tracks, promoter references and synovial peak counts. peaks.R processes the local BigWig files listed in tracks.tsv. For calls.py the supplied local peaks.py adapter reads extended/peak_files.tsv. Its columns are projects, name and path. Use GEO/GSE112654 and GEO/GSE282992 study labels, original peak filenames and locally available paths relative to extended. For synovial.py rebuild the synovium_counts.npz, synovium_peaks.tsv.gz and synovium_atac.tsv files from GSE243917 under extended/tables with the GRCh38 reference. The local multiome helper retains the nearest-promoter assignment.
 
@@ -98,4 +98,4 @@ Rebuild assay_comparisons/metabolite from the original assays, including feature
 
 See the accompanying Methods, Supplementary Methods and figure-specific source tables for study accessions, eligibility, denominators and the statistical families.
 
-Output files retain their internal analysis numbers. See Figure_numbers.tsv for the correspondence to manuscript figures.
+For historical analysis keys and current workbook names, see [Figure_numbers.tsv](Figure_numbers.tsv).

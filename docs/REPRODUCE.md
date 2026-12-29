@@ -45,9 +45,30 @@ To run one analysis, replace `all` with its task name. [The runner](../tools/rep
 | `reliability` | [Estimate agreement from covariance summaries](../software/Validation/reliability/stats55.py) and [check sensitivity](../software/Validation/reliability/check.py) | Across 13 held-out sources, the mean coordination gap falls from 0.117 to 0.032 after matching for measurement reliability. |
 | `validation` | [Recompute study means from lineage correlations](../software/Validation/validation/replay55.py) | In the four additional studies that share the atlas, the mean gap is 0.022 with an exact two-sided P value of 0.625. |
 
-## Trace a Figure 4 result
+## Submission files
 
-Figure 4 compares how strongly two measures of program activity correlate across lineages. **Joint intensity** uses the sum of two standardized program scores. **Relative bias** uses the first score minus the second. To recover the held-out bias correlation for IFN and the ICAM1-associated response, run this example from the repository root.
+The [figure guide](figures.md) follows the paper. In the following commands, `Source_Data` contains the original XLSX files as supplied with the submission. `Submission` contains the three folders of individual PDFs. Use an unmodified download for hash checks. Opening and resaving an Excel file can change its digest.
+
+```bash
+python -B tools/verify_submission.py --figure Fig6
+python -B tools/verify_submission.py --source-data /path/to/Source_Data --submission /path/to/Submission
+python -B tools/verify_submission.py --source-data /path/to/Source_Data --replay
+python -B tools/verify_submission.py --zenodo /path/to/HiMOHub_derived_data.zip
+```
+
+The first command resolves a figure without downloading anything. The second checks 52 workbooks and 52 PDFs against the recorded hashes. The third reruns the [nine-workbook checks](../software/analysis/Source_workbooks.md) and prepares the extended analyses in a temporary directory. The last verifies the unchanged ZIP and 56 worksheet references. A matching digest establishes file identity. For statistical replication, use the replays above. The [export guide](../software/analysis/publication_figures/README.md) lists the additional inputs for figure rendering.
+
+### Check the main findings
+
+With `openpyxl` installed, use the [main results script](../tools/main_results.py) to inspect the evidence for each main figure. It checks file identity before opening each workbook, distinguishes recalculations from recorded estimates and reports discrepancies. Add `--figure Fig6` to work from `Fig6.xlsx` alone.
+
+```bash
+python -B tools/main_results.py --source-data /path/to/Source_Data
+```
+
+## Trace a Figure 6 result
+
+Figure 6 compares how strongly two measures of program activity correlate across lineages. **Joint intensity** uses the sum of two standardized program scores. **Relative bias** uses the first score minus the second. To recover the held-out bias correlation for IFN and the ICAM1-associated response, run this example from the repository root.
 
 ```bash
 python -B - <<'PY'
@@ -91,5 +112,5 @@ Read tab-separated files as UTF-8, preserve identifiers as text and keep blanks 
 | --- | --- |
 | Map a local RNA query | The [mapping guide](../software/Reference_mapping/README.md) describes the separate `HiMOHub_mapping_reference.zip` required by [the importer](../tools/import_reference.py). The Zenodo summary archive omits the projection anchors. Use de-identified input and keep query results outside the checkout. |
 | Recompute tissue and blood scores | [MSCCR](../software/MSCCR_replay/README.md) requires the four compressed GEO files listed in the [source manifest](../software/MSCCR_replay/tables/Clinical28_sources.tsv). Preserve the original names and verify the checksums. |
-| Check historical source workbooks | [Study scripts](../software/analysis/README.md) require eight compatible Excel workbooks for the combined check. The selected TSV exports cover only part of those workbooks. |
+| Check current source workbooks | [Study scripts](../software/analysis/README.md) require nine current Excel workbooks for the combined check. The selected TSV exports cover only part of those workbooks. |
 | Refit study models | Follow the [input inventory](../software/analysis/INPUTS.tsv) and [module guide](analysis.md) to identify source matrices, study metadata and upstream intermediates. Use a separate working copy because some historical scripts overwrite outputs. |

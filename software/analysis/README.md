@@ -2,7 +2,7 @@
 
 [Study workflow](../../docs/pipeline.md) · [Data access](../../docs/data.md) · [Numerical checks](../../docs/REPRODUCE.md) · [Source workbooks](Source_workbooks.md) · [Portal](../../web/README.md)
 
-Use the [53-figure index](publication_figures/figures.tsv) to find a published figure, its source workbook and the scripts that generated it. The [figure guide](publication_figures/README.md) explains how to read the index. Earlier workbooks and scripts retain the [historical figure keys](Figure_numbers.tsv).
+The [52-figure index](publication_figures/figures.tsv) covers 7 main figures, 10 Extended Data figures and 35 supplementary figures. It links each current Source Data workbook to the analysis and drawing scripts. The [figure guide](publication_figures/README.md) explains the index. Use the [analysis keys](Figure_numbers.tsv) and [workbook guide](Source_workbooks.md) to trace older filenames across revisions.
 
 Run the examples from `software/analysis` with Python 3.11 or later and assertions enabled. Use a writable copy for scripts that generate tables. The [input inventory](INPUTS.tsv) lists the files needed to rebuild models.
 
@@ -22,7 +22,7 @@ The [program check](program_catalog/README.md) reconstructs 85 programs from fit
 
 ## Check figure workbooks
 
-The [combined checker](check_source_data.py) requires eight external Excel files. Put them together in `../Source_Data` or pass another directory. The checks run offline after installation and stop on discrepancies. They use published estimates and summary tables. Refitting participant models and regenerating resampling distributions require additional inputs.
+The [combined checker](check_source_data.py) reads **nine current Source Data workbooks**. Place them together in `../Source_Data` or pass the path to the submission’s `Supporting_files/Source_Data` directory. The checker lists any missing files before it starts. It runs offline on published estimates and summary tables. Refitting participant models and regenerating resampling distributions require additional inputs.
 
 ```bash
 python -m pip install -r requirements-replay.txt
@@ -32,20 +32,21 @@ python -B check_source_data.py ../Source_Data
 | Workbook | What the checker recalculates |
 | --- | --- |
 | `Fig1.xlsx` | Disease and assay registrations in panel E, counting shared registrations once per listed disease |
-| `Fig3.xlsx` | Recurrence across 3,034 cellular and 77 bulk tests, adjustments for 14,911 donor-model coefficients, 2,629 site tests and IFN versus S100 contrasts |
-| `EDFig5.xlsx` | Lineage shares, rank transfer after anatomical and diagnostic exclusions, sign tests, six program summaries and within-source case–control contrasts |
+| `Fig3.xlsx` | Recurrence across 3,034 cellular and 77 bulk tests, adjustments for 14,911 donor-model coefficients, 2,629 site tests and full-panel IFN versus S100 contrasts |
+| `SupFig34.xlsx` | Panel A source effects and 49 contrasts across the full and exclusive IFN and S100 gene sets, checked alongside `Fig3.xlsx` |
+| `EDFig4.xlsx` | Lineage shares, rank transfer after anatomical and diagnostic exclusions, sign tests, six program summaries and within-source case–control contrasts |
 | `SupFig20.xlsx` | Relative and direct lineage rankings for the same 4,261 source–program pairs, tissue means and Welch contrasts |
 | `SupFig4.xlsx` | Monocyte and macrophage contrasts |
-| `SupFig7.xlsx` | Paired lesional and adjacent skin contrasts |
-| `SupFig11.xlsx` | Correlations between matched blood and bowel ranks |
+| `SupFig7.xlsx` | Paired lesional and adjacent skin contrasts by source and in the pooled sample |
+| `SupFig11.xlsx` | Correlations between matched blood and bowel ranks for IFN and S100 and the difference between them |
 | `SupFig15.xlsx` | Local and remote AUROC gaps and differences between gaps. See `EF_Gap_differences` for remission |
 
-The last four checks repeat Benjamini–Hochberg adjustment within each tested family. See the [MSCCR replay](../MSCCR_replay/README.md) for the within-study analysis. To check any of the first four workbooks individually, run the corresponding command.
+The last four checks repeat Benjamini–Hochberg adjustment within each tested family. See the [MSCCR replay](../MSCCR_replay/README.md) for the within-study analysis. The following four scripts can also run independently. The recurrence script reads `SupFig34.xlsx` from the directory containing `Fig3.xlsx`.
 
 ```bash
 python -B Additional_checks/coverage/verify.py ../Source_Data/Fig1.xlsx
 python -B Additional_checks/recurrence/verify.py ../Source_Data/Fig3.xlsx
-python -B Additional_checks/lineage_audit/verify.py ../Source_Data/EDFig5.xlsx
+python -B Additional_checks/lineage_audit/verify.py ../Source_Data/EDFig4.xlsx
 python -B Additional_checks/tissue/verify.py ../Source_Data/SupFig20.xlsx
 ```
 

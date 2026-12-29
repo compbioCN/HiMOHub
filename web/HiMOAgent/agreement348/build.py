@@ -148,7 +148,7 @@ def comparison(disease, cell):
 def main():
     if not __debug__:
         raise RuntimeError("Assertions must be enabled.")
-    # Cross-check public S217 metadata, selected S8 rows and original GEO arms.
+    # Cross-check the study catalogue, selected atlas rows and original GEO arms.
     from coverage342.audit import main as check
 
     check(write=False)

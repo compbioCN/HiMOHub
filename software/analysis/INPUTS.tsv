@@ -1,5 +1,9 @@
 Stage	Relative location	Required mapping or prior product
-Standalone	Fig1.xlsx, Fig3.xlsx, EDFig5.xlsx, SupFig20.xlsx, SupFig4.xlsx, SupFig7.xlsx, SupFig11.xlsx, SupFig15.xlsx	Published figure source workbooks. Pass the directory as the command line argument.
+Standalone	Fig1.xlsx, Fig3.xlsx, SupFig34.xlsx, EDFig4.xlsx, SupFig20.xlsx, SupFig4.xlsx, SupFig7.xlsx, SupFig11.xlsx, SupFig15.xlsx	Pass the directory containing these nine current Source Data workbooks to check_source_data.py. The recurrence check reads Fig3.xlsx and SupFig34.xlsx together.
+Cross-tissue plot preparation	EDFig5.xlsx, SupFig28.xlsx	Pass the current Source Data directory to ../Cross_tissue_analysis/prepare_extended.py in a writable copy. The five reduced plotting tables omit fields needed for full model fitting.
+Archived shared-response workbooks	shared_response_figures and source_tables/Submission	The shared example uses ../Shared_responses as HIMO_STUDY_ROOT and produces an earlier Fig4.xlsx for current Figure 6. Other tasks require historical workbooks and local inputs.
+Archived spatial workbooks	donor_contrasts/release/Submission/Source_Data	Supply the earlier Fig3.xlsx and spatial Fig7.xlsx to spatial_workbooks/sources49.py. Current Figure 5 uses spatial results. The current Fig7.xlsx covers regional injury.
+Archived validation workbooks	portal_figure/release/Submission/Source_Data	Supply historical Fig4.xlsx, Fig7.xlsx and Fig8.xlsx to figure_revision/tables55.py along with validation summaries. Their results contribute to current Figures 6, 5 and 7, respectively.
 Source lookup	source_registry/tables	manifest.tsv maps file_id to source path and project. file_index.tsv maps projects and name to original_path. geo_samples.tsv.gz maps study and sample keys to donor and biosample fields and characteristics_json. Regenerate local file locations.
 Array conversion	study_harmonization/bulk	array_map.tsv.gz maps array probes to gene symbols.
 Atlas	reference_atlas/release	HiMOHub.h5ad archive, clusters.tsv, analysis_rows.npy, units.tsv, measured_genes.npz and mapped expression shards. Row selection must match figure_selection.py.
@@ -19,5 +23,4 @@ MSCCR	response_endotypes/clinical28/private	GSE193677_MSCCR_Biopsy_counts.txt.gz
 Matched gene lists	response_endotypes/core28/public	Transfer28_matchedgenes.tsv from bridge uses the locked endotypes28/public/Gradient28_tree.tsv.
 Cell and donor tests	response_endotypes/modules28/private	data.pkl and pairs.pkl from prepare. Both are needed for clinical and agent triplet.
 UC follow-up	clinical_and_agent_studies/clinical29/private	Stage GSE73661.txt.gz, GSE150961_series_matrix.txt.gz and GSE150961_Raw_Counts.txt.gz as expected by longitudinal.py. Map additional archived GEO files through file_index.tsv.
-
 Supplementary Table 2	Additional_checks	Input tables are provided with the offline replay scripts.

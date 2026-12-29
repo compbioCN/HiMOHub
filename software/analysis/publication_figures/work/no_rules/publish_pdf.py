@@ -65,7 +65,7 @@ def modify(file, to, layout, check=False):
 
 
 def main():
-    """Rebuild the 53 individual figures in a separate output tree."""
+    """Rebuild the 53 pre-assembly figures in a separate output tree."""
     import argparse
 
     parser = argparse.ArgumentParser(description=main.__doc__)
@@ -79,7 +79,7 @@ def main():
     if args.output.resolve() == args.masters.resolve():
         raise ValueError("Use a separate output directory.")
     check_fonts()
-    manifest = Path(__file__).resolve().parents[2] / "figures.tsv"
+    manifest = Path(__file__).resolve().parents[2] / "legacy_figures.tsv"
     with manifest.open(encoding="utf-8") as fh:
         records = {r["key"]: r for r in csv.DictReader(fh, delimiter="\t")}
     for n in allpages:

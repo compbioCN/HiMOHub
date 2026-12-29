@@ -1,14 +1,16 @@
-from methpeek import *
+from multiprocessing import Pool
 from types import SimpleNamespace
-import warnings, hashlib
+import json
+import re
+import warnings
+
+import numpy as np
+import pandas as pd
+
+from methpeek import root, sources, stream
 
 warnings.filterwarnings("ignore", category=RuntimeWarning)
 target = root / "server/probes"
-target.mkdir(exist_ok=True)
-
-
-def clean(x):
-    return [q.strip().strip('"') for q in x.strip("\n\r").split("\t")]
 
 
 def fetch(t):
@@ -58,7 +60,6 @@ def fetch(t):
                 cols = list(range(1, len(hd)))
             if not cols or len(cols) > 5000:
                 raise ValueError("column range")
-        ext = hd[1:]
         vals = []
         nr = 0
         with stream(t.path) as h:
@@ -133,6 +134,8 @@ def fetch(t):
 
 
 if __name__ == "__main__":
+    d = sources()
+    target.mkdir(exist_ok=True)
     rows = d[
         (
             d.name.str.contains(

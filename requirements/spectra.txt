@@ -1,0 +1,9 @@
+# Optional comparison in program_families/atlas/spectral.py.
+# Use an isolated environment with a compatible PyTorch build.
+anndata>=0.11,<0.13
+numpy>=2,<3
+pandas>=2.2,<3
+scipy>=1.15,<2
+torch>=2,<3
+scspectra==0.2.1
+scrublet==0.2.3

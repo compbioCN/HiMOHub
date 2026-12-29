@@ -4,7 +4,7 @@
 
 ## HiMOHub derived data
 
-The data DOI [10.5281/zenodo.25744494](https://doi.org/10.5281/zenodo.25744494) identifies the HiMOHub aggregate tables. Check the record for file access. For a local copy of `HiMOHub_derived_data.zip`, use [the verification instructions and worksheet index](REPRODUCE.md#find-the-corresponding-zenodo-tables). The DOI is for the data. Record the Git commit separately to identify the software revision.
+The [figure crosswalk](figures.md) links the current figure numbers to the original archive keys. The data DOI [10.5281/zenodo.25744494](https://doi.org/10.5281/zenodo.25744494) identifies the HiMOHub aggregate tables. Check the record for file access. For a local copy of `HiMOHub_derived_data.zip`, use [the verification instructions and worksheet index](REPRODUCE.md#find-the-corresponding-zenodo-tables). The DOI is for the data. Record the Git commit separately to identify the software revision.
 
 ## Reference population
 
@@ -12,7 +12,7 @@ The public study register lists [260 projects grouped into 240 source groups](..
 
 ## What ships with the code
 
-* Summary tables at program, cohort, source, assay or study-comparison level, plus the internal version 29 benchmark.
+* Summary tables at program, cohort, source, assay or study-comparison level, plus the bilingual HiMOAgent benchmark.
 * The [program catalog](../software/Reference_mapping/ref51/program_genes.tsv) and [cluster annotations](../software/Reference_mapping/ref51/clusters.tsv). Program membership is shared across analyses. Each assay can measure a different fraction of a program.
 * The [portal application](../web/README.md), browser assets and data builders. The browser includes a precomputed 120-cell mapping example with display coordinates and scores. The original input matrix and the study-wide coordinate tables are external.
 * Analysis and rendering scripts from Supplementary Software 1–9. The original project layout is retained within each module. Some upstream scripts refer to local intermediate products from preceding pipeline stages. Verify the input paths and output directories before executing a historical stage.

@@ -3,6 +3,10 @@ from pathlib import Path
 import numpy as np,pandas as pd
 from scipy import stats
 from scipy.stats import rankdata,false_discovery_control,binomtest
+
+if not __debug__:
+    raise SystemExit("Checks require assertions. Run without the -O option.")
+
 D=Path(__file__).resolve().parent
 def tab(name):return pd.read_table(D/'cross_tissue'/(name+'.tsv'))
 def BH(p):return false_discovery_control(np.asarray(p))

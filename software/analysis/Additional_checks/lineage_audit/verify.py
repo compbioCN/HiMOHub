@@ -1,13 +1,17 @@
 """Recalculate all scientific panels from the aggregate source workbook.
 
-Run python verify.py [path/to/EDFig5.xlsx]. Libraries: pandas, openpyxl, NumPy and SciPy.
+Run python verify.py [path/to/EDFig4.xlsx]. Libraries: pandas, openpyxl, NumPy and SciPy.
 Only aggregated source-level scores and sample labels are read.
 """
 from pathlib import Path
 import sys
 import numpy as np,pandas as pd
 from scipy import stats
-src=Path(sys.argv[1]) if len(sys.argv)>1 else Path(__file__).with_name('Source.xlsx')
+
+if not __debug__:
+    raise SystemExit("Checks require assertions. Run without the -O option.")
+
+src=Path(sys.argv[1]) if len(sys.argv)>1 else Path(__file__).with_name('EDFig4.xlsx')
 w=pd.ExcelFile(src)
 def sheet(key):return w.parse(key,dtype=str,keep_default_na=False) if key=='B_labels' else w.parse(key)
 def eq(x,y):

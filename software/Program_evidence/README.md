@@ -10,7 +10,17 @@
 
 Run `python -B tools/check.py` from the repository root to recalculate the mean gap in relative myeloid share and to convert log₂ spatial contrasts to odds ratios. See the [source weights](donor/source_weights.tsv), [matched estimates](donor/matched_effects.tsv) and [allocation table](spatial/allocation.tsv).
 
-The study’s original `replay.py` and plotting scripts need additional inputs from Supplementary Software 7, including source workbooks and the selected spatial fields. These materials are separate from this repository. The source-level scripts can also require the original harmonized matrices, accession metadata, program definitions, R dependencies or locally licensed Arial fonts.
+### Current figures and archived plotting inputs
+
+The [52-figure index](../analysis/publication_figures/figures.tsv) records the current workbooks. The original `replay.py` and `draw49.py` use a separate set of workbooks bundled inside Supplementary Software 7 (`Program_evidence.zip`). The following filenames refer to that archive’s `Source_Data` directory.
+
+| Archived workbook | Where to find the results in the current figures |
+| --- | --- |
+| `Fig3.xlsx` | Figure 3 uses donor-level comparisons and lineage shares. The [recurrence checker](../analysis/Additional_checks/recurrence/Methods.md) also checks the current `Fig3.xlsx` and `SupFig34.xlsx` together. |
+| `Fig7.xlsx` | The selected spatial fields and transcript allocation contribute to Figure 5. The current `Fig7.xlsx` covers intestinal injury. |
+| `SupFig34.xlsx` | Supplementary Fig. 34 reports gene panel sensitivity, methylation contrasts and spatial allocation. |
+
+Run the original plotting workflow in an extracted working copy of Supplementary Software 7 with its matching workbooks, spatial fields and specimen summaries. The repository contains a subset of these inputs. The source-level scripts can also require the original harmonized matrices, accession metadata, program definitions, R dependencies or locally licensed Arial fonts.
 
 ### Original workflow
 

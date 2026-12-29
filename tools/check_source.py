@@ -60,7 +60,7 @@ def verify_study(names):
     rows = read_table(STUDY / "publication_figures/figures.tsv")
     expected = {
         f"{stem}{number}"
-        for stem, count in (("Fig", 8), ("EDFig", 10), ("SupFig", 35))
+        for stem, count in (("Fig", 7), ("EDFig", 10), ("SupFig", 35))
         for number in range(1, count + 1)
     }
     require(paths(rows, "key") == expected, "Incomplete figure index")

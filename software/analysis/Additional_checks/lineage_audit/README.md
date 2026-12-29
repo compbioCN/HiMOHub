@@ -4,12 +4,15 @@ This exploratory analysis uses the original source blocks and donor strata. It t
 
 ## Reproduce the source-level analyses
 
-Use Python with pandas, NumPy and SciPy. Run the following scripts in a directory with the supplied aggregation tables.
+To check Extended Data Fig. 4 directly, run `python -B verify.py /path/to/Source_Data/EDFig4.xlsx` with pandas, NumPy, SciPy and openpyxl. The [source data checker](../../check_source_data.py) runs this same test.
+
+To regenerate the aggregate summaries, run the following scripts in a writable copy of this directory with the supplied input tables.
 
     python transfer_strict.py
     python programs.py
+    python groups.py
 
-The first script reads transfer_all_sources.tsv and source_labels.tsv. It writes rank_transfer.tsv and rank_summary.tsv. The second script reads transfer_all_sources.tsv and writes inflammation_six.tsv. The six programs belong to the pre-existing Inflammation theme in the atlas dictionary. The reported order is the order of source-weighted means for each partition. Each interval is a two-sided 95% t interval across equally weighted sources.
+The first script reads transfer_all_sources.tsv and source_labels.tsv. It writes rank_transfer.tsv and rank_summary.tsv. The second script reads transfer_all_sources.tsv and writes inflammation_six.tsv. The third script generates the case and control summaries. The six programs belong to the pre-existing Inflammation theme in the atlas dictionary. The reported order is the order of source-weighted means for each partition. Each interval is a two-sided 95% t interval across equally weighted sources.
 
 ## Inputs and eligibility
 
@@ -19,7 +22,7 @@ Both analyses use the selected atlas rows and single-cell counts. The source ros
 
 ## Source-level comparison for two selected programs
 
-For the IFN and S100 contrast in Extended Data Fig. 5, audit.py reconstructs scores for two disjoint gene sets of 29 and 28 genes, respectively. It checks the results against the published source means. For each donor and lineage, average log2(1 + counts per million) over measured genes. Divide the M score by the sum of the lineage scores in the matched triplet. The paired contrast is 100 times the S100 share minus 100 times the IFN share. The same quantity was recalculated with only M and T in the denominator. Nonpositive denominators are undefined. These comparisons are limited to the 43 sources meeting both panel coverage requirements.
+For the IFN and S100 contrast in Extended Data Fig. 4, audit.py reconstructs scores for two disjoint gene sets of 29 and 28 genes, respectively. It checks the results against the published source means. For each donor and lineage, average log2(1 + counts per million) over measured genes. Divide the M score by the sum of the lineage scores in the matched triplet. The paired contrast is 100 times the S100 share minus 100 times the IFN share. The same quantity was recalculated with only M and T in the denominator. Nonpositive denominators are undefined. These comparisons are limited to the 43 sources meeting both panel coverage requirements.
 
 * source.tsv contains one row per source.
 * case_diagnosis.tsv contains only cases with a recorded diagnosis code. The minimum was eight cases per source per diagnosis. The same source can cover multiple diagnoses. No control inherited a project diagnosis.

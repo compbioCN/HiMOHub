@@ -1,4 +1,4 @@
-"""Post hoc study of Extended Data Fig. 5. Recompute lineage allocation with uniform T and monocyte/macrophage comparison. Keep source and sampling site fixed. Never pool cells as replicates."""
+"""Post hoc study of Extended Data Fig. 4. Recompute lineage allocation with uniform T and monocyte/macrophage comparison. Keep source and sampling site fixed. Never pool cells as replicates."""
 from pathlib import Path
 import numpy as np,pandas as pd
 from scipy import stats as st

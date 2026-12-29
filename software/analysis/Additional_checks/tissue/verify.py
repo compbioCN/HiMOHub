@@ -2,6 +2,10 @@
 import sys,subprocess,tempfile,shutil
 from pathlib import Path
 import pandas as pd
+
+if not __debug__:
+    raise SystemExit("Checks require assertions. Run without the -O option.")
+
 O=Path(__file__).resolve().parent
 X=pd.ExcelFile(sys.argv[1])
 def check(sheet,frame):

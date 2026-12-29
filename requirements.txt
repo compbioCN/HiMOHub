@@ -1,4 +1,5 @@
-# CPython 3.13, tested with the six aggregate replays and synthetic mapping
+# Linux, CPython 3.13. Six aggregate replays and the local mapper.
+# See docs/environment.md for the atlas, workbooks, figures and web server.
 numpy==2.5.5
 scipy==1.18.1
 pandas==2.3.3

@@ -5,22 +5,51 @@
 <p align="center">
   <a href="https://himohub.sklod.top/"><strong>Explore HiMOHub</strong></a> ·
   <a href="https://himohub.sklod.top/research">Ask HiMOAgent</a> ·
-  <a href="docs/pipeline.md">Study code</a> ·
+  <a href="docs/figures.md">Figure guide</a> ·
+  <a href="docs/pipeline.md">Study workflow</a> ·
   <a href="web/README.md">Web application</a> ·
   <a href="docs/REPRODUCE.md">Reproduce results</a> ·
   <a href="https://doi.org/10.5281/zenodo.25744494">Zenodo data</a> ·
   <a href="CITATION.cff">Cite</a>
 </p>
 
-HiMOHub connects inflammatory responses across diseases to the cells and tissue sites in which they occur. Start with a disease, a gene or a transcriptional program. Follow its signal from a tissue measurement to a cell population, then check how consistently the pattern appears across studies.
-
-The [web portal](https://himohub.sklod.top/) provides interactive analyses. This repository contains the atlas construction and analysis code, web application, reference tables and reproducible examples for *A multi-omic atlas reveals the cellular architecture of inflammation across human diseases*.
+Inflammatory diseases often share molecular signals. HiMOHub traces those signals to the cells that express them, the tissues where they occur and the individuals in whom they vary. The [portal](https://himohub.sklod.top/) lets you explore these relationships across studies. This repository contains the analyses, reference tables and web application for *A multi-omic atlas reveals the cellular architecture of inflammation across human diseases*.
 
 | Reference atlas | Cellular resolution | Transcriptional programs | Portal catalog |
 | --- | --- | --- | --- |
 | **23,031,807** profiles across [260 projects](software/Reference_mapping/ref51/studies.tsv) | **33** cell classes and [258 named clusters](software/Reference_mapping/ref51/clusters.tsv) | [**85** gene sets](software/Reference_mapping/ref51/program_genes.tsv) · 77 measurable in bulk tissue · 11 recurrent across diseases | [**2,998** assay records](https://himohub.sklod.top/datasets) across 59 diseases |
 
 The atlas includes 18,770,949 single cells and 4,260,858 nuclei. Its 260 projects represent 240 source groups. The broader portal catalog counts assay records, so one study can contribute several entries.
+
+## Findings and supporting data
+
+**Shared responses differ in their cellular distribution.** Of 77 programs measurable in bulk tissue, 11 repeatedly increased across diseases. The S100 response was more concentrated in myeloid cells than the interferon response in both controls and cases. Across organs, changes in epithelial subtype proportions reproduced much of the tissue specificity in the relative activity of epithelial programs.
+
+**Local injury and variation between people can be distinguished.** In intestinal biopsies, the combined strength of interferon and ICAM1-associated responses tracked regional injury. Their relative balance was correlated across lineages and between blood and gut across individuals. Longitudinal changes in the two compartments did not consistently track each other.
+
+| Figure | Observation | Inspect the evidence |
+| --- | --- | --- |
+| [1 · Reference atlas](docs/figures.md#main-figures) | The same reference supports comparisons across projects and mapping of external profiles. | [Study catalog](software/Reference_mapping/ref51/studies.tsv) · [Mapping](software/Reference_mapping/README.md) |
+| [2 · Recurrent responses](docs/figures.md#main-figures) | Interferon and S100 responses each recurred in 14 disease–site combinations. | [Program genes](software/Reference_mapping/ref51/program_genes.tsv) · [Program discovery](software/analysis/program_catalog/README.md) |
+| [3 · Lineage preferences](docs/figures.md#main-figures) | The myeloid share of S100 exceeded that of interferon by 18.9 percentage points in controls and 18.7 in cases. | [Lineage contributions](software/Program_evidence/donor/source_weights.tsv) · [Matched estimates](software/Program_evidence/donor/matched_effects.tsv) |
+| [4 · Tissue composition](docs/figures.md#main-figures) | Varying subtype proportions alone reproduced a 0.240 gap in program rank correlation, compared with 0.250 observed. | [Composition analysis](software/analysis/Additional_checks/tissue/) |
+| [5 · Tissue localization](docs/figures.md#main-figures) | S100A8 and S100A9 proteins rose in skin and colon. Within the S100 program, their transcripts were relatively enriched in keratin-rich cells in psoriatic skin and CD45-high cells in colitis. | [Spatial estimates](software/Program_evidence/spatial/allocation.tsv) · [Other tissues](software/Validation/spatial/study_summary.tsv) |
+| [6 · Cross-lineage responses](docs/figures.md#main-figures) | Among 54 measurable pairs, 42 replicated for combined activity and four for relative bias. Matching measurement reliability narrowed the difference. | [Worked example](docs/REPRODUCE.md#trace-a-figure-6-result) · [Pair estimates](software/Validation/reliability/replication.tsv) · [Sensitivity analysis](software/Validation/reliability/design.md) |
+| [7 · Intestinal injury](docs/figures.md#main-figures) | Combined activity ranked the more injured site correctly in 79% of comparisons in IBDome and 83% in MSCCR, compared with 55% for bias in each. Only the MSCCR difference survived multiple-testing correction. | [Participant-weighted estimates](software/Validation/regional/regional.tsv) · [Study design](docs/analysis.md#read-the-comparisons) |
+
+## Reproduce a result
+
+Choose any of the [7 main figures](docs/figures.md#main-figures), [10 Extended Data figures](docs/figures.md#extended-data) or [35 supplementary figures](docs/figures.md#supplementary-figures). Each entry identifies the workbook, calculation, plotting code and expected PDF. The [machine-readable index](software/analysis/publication_figures/figures.tsv) preserves both the manuscript numbers and the filenames in the [Zenodo archive](https://doi.org/10.5281/zenodo.25744494).
+
+Run these commands from a clean checkout. The first two use the Python standard library. For the six numerical replays, install the [analysis dependencies](docs/environment.md#offline-checks).
+
+```bash
+python3 -B tools/check_source.py --compile
+python3 -B tools/verify_submission.py --figure Fig6
+python3 -B tools/replay.py all
+```
+
+For example, Figure 6 uses the archived key `Fig4`. The [worked example](docs/REPRODUCE.md#trace-a-figure-6-result) recovers a mean correlation of 0.302 for the interferon–ICAM1 balance in 13 held-out sources. With the current [Source Data](docs/REPRODUCE.md#submission-files), you can also check every workbook and run the statistical tests on nine of them. Run `python3 -B tools/main_results.py --source-data /path/to/Source_Data` to inspect the seven main findings, including the counts behind Figure 6. [PDF assembly](software/analysis/publication_figures/README.md) uses separate inputs.
 
 ## Navigate the source
 
@@ -53,23 +82,12 @@ Use `python3 -B tools/check_source.py` to verify the release files and source in
 
 Compare the returned estimate with the full analysis and inspect the sources used in the recalculation. The [benchmark](software/Benchmark29/README.md) evaluates stored tool executions on 120 bilingual tasks. It can be rerun offline, independently of the live assistant.
 
-## Follow a result from observation to evidence
-
-**Joint activity and relative bias capture different aspects of inflammation.** In the study, joint intensity measures how strongly two programs rise together. Relative bias measures which of the two predominates. Across lineages, 42 of 54 measurable program pairs replicated for joint intensity and four replicated for relative bias. Matching measurement reliability reduced the average gap between the two measures.
-
-| Evidence | Inspect the underlying values |
-| --- | --- |
-| The myeloid share of S100 activity exceeded that of interferon by 18.8 percentage points on average across 42 sources. | [Lineage contributions](software/Program_evidence/donor/source_weights.tsv) · [Matched estimates](software/Program_evidence/donor/matched_effects.tsv) |
-| The relative balance of interferon and ICAM1-associated responses showed a mean cross-lineage correlation of 0.302 in 13 held-out sources. | [Worked example](docs/REPRODUCE.md#trace-a-figure-4-result) · [Pair-level results](software/Validation/reliability/replication.tsv) · [Reliability analysis](software/Validation/reliability/design.md) |
-| Within the S100 program, S100A8 and S100A9 transcripts were relatively enriched in keratin-rich cells in psoriatic skin and in CD45-high cells in ulcerative colitis mucosa. | [Spatial estimates](software/Program_evidence/spatial/allocation.tsv) · [Other programs and tissues](software/Validation/spatial/study_summary.tsv) |
-| Across intestinal sites within individuals, joint intensity agreed more often with the ordering of histological injury than signed bias did. | [Participant-weighted comparisons](software/Validation/regional/regional.tsv) · [Study design](docs/analysis.md#read-the-comparisons) |
-
-## Run a local check
+## Score two example profiles
 
 Use Python 3.11 or later. After cloning, the checks and scoring demo need only the standard library. The demo scores two synthetic profiles across all 85 programs.
 
 ```bash
-git clone https://github.com/compbioCN/HiMOHub.git
+git clone --branch v1.0.0 https://github.com/compbioCN/HiMOHub.git
 cd HiMOHub
 python3 -B tools/check.py
 python3 -B -m unittest discover -s tests -v

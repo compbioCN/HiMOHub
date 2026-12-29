@@ -90,7 +90,7 @@ def evaluate():
         check(len(items) == len({i["id"] for i in items}) == 120, "Task register")
         counts.append(sum(int(i["correct"]) for i in items))
     check(counts == [103, 82, 74], "Benchmark scores")
-    print(f"Version 29 benchmark, stored executions: single {counts[0]}, team {counts[1]}, rules {counts[2]} of 120.")
+    print(f"HiMOAgent benchmark, stored executions: single {counts[0]}, team {counts[1]}, rules {counts[2]} of 120.")
 
 
 if __name__ == "__main__":
